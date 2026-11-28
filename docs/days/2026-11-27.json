@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-11-27",
-  "generated_at": "2026-11-28T07:58:15Z",
+  "generated_at": "2026-11-28T20:15:37Z",
   "headline": "Attorneys General in Virginia and Oregon have filed lawsuits against the operators of the Grok AI tool over allegations involving the generation of non-consensual sexualized images and child sexual abuse material. In other developments, researchers introduced new benchmarks for evaluating computer-using AI agents and video generation models, while new studies explored stability fixes for recurrent attention models. Meanwhile, opinion essays and user experiments highlighted ongoing personal concerns about relying on AI for cognitive tasks and everyday interactions.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://janlukas.blog/posts/ai-self-hosting",
       "source": "hn",
       "category": "Industry",
-      "score": 6.097,
+      "score": 6.117,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1115,
+        "hn_points": 1143,
         "github_stars": 0
       },
       "published_at": "2026-11-26T21:47:45Z",
@@ -29,10 +29,10 @@
       "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
       "source": "hn",
       "category": "Industry",
-      "score": 5.867,
+      "score": 5.968,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 679,
+        "hn_points": 770,
         "github_stars": 0
       },
       "published_at": "2026-11-27T08:28:08Z",
@@ -47,10 +47,10 @@
       "url": "https://construct22.com/",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.862,
+      "score": 5.891,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 701,
+        "hn_points": 727,
         "github_stars": 0
       },
       "published_at": "2026-11-27T06:44:34Z",
@@ -65,10 +65,10 @@
       "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
       "source": "hn",
       "category": "Industry",
-      "score": 5.614,
+      "score": 5.761,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 367,
+        "hn_points": 441,
         "github_stars": 0
       },
       "published_at": "2026-11-27T19:42:25Z",
@@ -83,10 +83,10 @@
       "url": "https://thesoapbox.email/archive/3",
       "source": "hn",
       "category": "Industry",
-      "score": 5.126,
+      "score": 5.152,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 211,
+        "hn_points": 218,
         "github_stars": 0
       },
       "published_at": "2026-11-27T17:45:31Z",
@@ -101,9 +101,9 @@
       "url": "https://huggingface.co/papers/2611.34051",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 5.036,
+      "score": 5.089,
       "signals": {
-        "hf_upvotes": 128,
+        "hf_upvotes": 135,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -119,9 +119,9 @@
       "url": "https://huggingface.co/papers/2611.34232",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.871,
+      "score": 4.933,
       "signals": {
-        "hf_upvotes": 107,
+        "hf_upvotes": 114,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -155,9 +155,9 @@
       "url": "https://huggingface.co/papers/2611.31619",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.591,
+      "score": 4.608,
       "signals": {
-        "hf_upvotes": 58,
+        "hf_upvotes": 59,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -168,14 +168,32 @@
       "summary_status": "done"
     },
     {
+      "id": "github:deadinternetstudios/100x-engineer-skill",
+      "title": "DeadInternetStudios/100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-r",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 4.506,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 1683
+      },
+      "published_at": "2026-11-23T11:06:07Z",
+      "summary": "An open-source skill for coding assistants like Claude Code, Cursor, and Codex aims to turn text prompts into verified production code. It breaks down development tasks into small blocks, formally checks them using a small model and checker, and coordinates a second AI model to review the output.",
+      "why_it_matters": "It attempts to solve the reliability problem of AI-generated code by introducing formal verification steps to catch bugs before deployment.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2611.34813",
       "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
       "url": "https://huggingface.co/papers/2611.34813",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.35,
+      "score": 4.382,
       "signals": {
-        "hf_upvotes": 61,
+        "hf_upvotes": 63,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -186,32 +204,14 @@
       "summary_status": "done"
     },
     {
-      "id": "github:deadinternetstudios/100x-engineer-skill",
-      "title": "DeadInternetStudios/100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-r",
-      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 4.291,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 1176
-      },
-      "published_at": "2026-11-23T11:06:07Z",
-      "summary": "An open-source skill for coding assistants like Claude Code, Cursor, and Codex aims to turn text prompts into verified production code. It breaks down development tasks into small blocks, formally checks them using a small model and checker, and coordinates a second AI model to review the output.",
-      "why_it_matters": "It attempts to solve the reliability problem of AI-generated code by introducing formal verification steps to catch bugs before deployment.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2611.34290",
       "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
       "url": "https://huggingface.co/papers/2611.34290",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.525,
+      "score": 3.56,
       "signals": {
-        "hf_upvotes": 27,
+        "hf_upvotes": 28,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -245,9 +245,9 @@
       "url": "https://huggingface.co/papers/2611.34693",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.307,
+      "score": 3.352,
       "signals": {
-        "hf_upvotes": 21,
+        "hf_upvotes": 22,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -341,16 +341,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2611.30483",
-      "title": "When an AI agent makes a mistake in a database, what decides the damage?",
-      "url": "https://huggingface.co/papers/2611.30483",
+      "id": "arxiv:2611.30494",
+      "title": "Revisiting LLMs as Context Engineers",
+      "url": "https://huggingface.co/papers/2611.30494",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2611.30494",
-      "title": "Revisiting LLMs as Context Engineers",
-      "url": "https://huggingface.co/papers/2611.30494",
+      "id": "arxiv:2611.30483",
+      "title": "When an AI agent makes a mistake in a database, what decides the damage?",
+      "url": "https://huggingface.co/papers/2611.30483",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -362,6 +362,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2611.28849",
+      "title": "Guarding with Judgment: Learning to Intervene for Multimodal Safety",
+      "url": "https://huggingface.co/papers/2611.28849",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2611.28231",
       "title": "Evaluating Memanto on DolphinBench for AI Agents",
       "url": "https://huggingface.co/papers/2611.28231",
@@ -369,9 +376,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2611.28849",
-      "title": "Guarding with Judgment: Learning to Intervene for Multimodal Safety",
-      "url": "https://huggingface.co/papers/2611.28849",
+      "id": "arxiv:2611.30723",
+      "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
+      "url": "https://huggingface.co/papers/2611.30723",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -421,13 +428,6 @@
       "id": "arxiv:2611.30025",
       "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
       "url": "https://huggingface.co/papers/2611.30025",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2611.30723",
-      "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
-      "url": "https://huggingface.co/papers/2611.30723",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -519,13 +519,6 @@
       "id": "arxiv:2611.31155",
       "title": "So Many Ways to Multiply 3times3 Matrices: A Large Dataset of Rank-23 Schemes",
       "url": "https://huggingface.co/papers/2611.31155",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2611.27112",
-      "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-      "url": "https://huggingface.co/papers/2611.27112",
       "source": "hf_papers",
       "category": "Research"
     },

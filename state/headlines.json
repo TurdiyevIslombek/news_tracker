@@ -65,13 +65,14 @@
     "status": "done"
   },
   "2026-11-28": {
-    "headline": "Today's developments feature new local-first tools for interview coaching, coding agent management, and visual prompt consistency, alongside research on preserving image appearance during 3D edits.",
+    "headline": "Today's developments highlight challenges and new tools across the AI ecosystem, including security risks from poisoned model files on Hugging Face, an influx of AI-generated error reports halting submissions for computer scientist Donald Knuth, and research into how prompt framing affects AI coding assistants.",
     "basis": [
-      "arxiv:2611.33885",
-      "github:duzhenxun/pop-agent",
-      "github:senpaispide664/ai-visual-prompt-cookbook",
-      "github:thebodytheory01-commits/final-round-ai-desktop",
-      "web:4e825df2be8b9455"
+      "github:riccardosottini/affrescoui",
+      "github:skeeto/prospero",
+      "web:00b58e4385b88b96",
+      "web:4e825df2be8b9455",
+      "web:51e0eb9f7901e876",
+      "web:a47ff2eccf687aa7"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"

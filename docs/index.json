@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T07:58:48Z",
+  "generated_at": "2026-11-28T20:16:07Z",
   "latest": "2026-11-28",
   "days": [
     {
       "date": "2026-11-28",
-      "headline": "Today's developments feature new local-first tools for interview coaching, coding agent management, and visual prompt consistency, alongside research on preserving image appearance during 3D edits.",
-      "item_count": 5,
-      "generated_at": "2026-11-28T07:58:15Z"
+      "headline": "Today's developments highlight challenges and new tools across the AI ecosystem, including security risks from poisoned model files on Hugging Face, an influx of AI-generated error reports halting submissions for computer scientist Donald Knuth, and research into how prompt framing affects AI coding assistants.",
+      "item_count": 15,
+      "generated_at": "2026-11-28T20:15:37Z"
     },
     {
       "date": "2026-11-27",
       "headline": "Attorneys General in Virginia and Oregon have filed lawsuits against the operators of the Grok AI tool over allegations involving the generation of non-consensual sexualized images and child sexual abuse material. In other developments, researchers introduced new benchmarks for evaluating computer-using AI agents and video generation models, while new studies explored stability fixes for recurrent attention models. Meanwhile, opinion essays and user experiments highlighted ongoing personal concerns about relying on AI for cognitive tasks and everyday interactions.",
       "item_count": 15,
-      "generated_at": "2026-11-28T07:58:15Z"
+      "generated_at": "2026-11-28T20:15:37Z"
     },
     {
       "date": "2026-11-26",
       "headline": "Today's developments feature new AI applications in medicine, software developments including an AMD-focused performance patch, and editorial policy updates regarding AI-generated image metadata. Researchers also shared new architectural and verification tools, such as the Mixture-of-Loops Transformer and a shorter automated proof for the Riemann Hypothesis.",
       "item_count": 15,
-      "generated_at": "2026-11-28T07:58:15Z"
+      "generated_at": "2026-11-28T20:15:37Z"
     },
     {
       "date": "2026-11-25",
@@ -31,13 +31,13 @@
       "date": "2026-11-24",
       "headline": "Today in AI, companies navigate new tool releases, platform policy shifts, and market changes. OpenAI and Cisco introduced an open-source runtime called Shirudo to protect running Linux systems using AI, while Tidal announced a ban on completely AI-generated music. Additionally, financial markets saw Anthropic shares drop below their initial public offering price, and researchers released new benchmarks and models for humanoid robotics and e-commerce.",
       "item_count": 15,
-      "generated_at": "2026-11-28T07:58:15Z"
+      "generated_at": "2026-11-28T20:15:37Z"
     },
     {
       "date": "2026-11-23",
       "headline": "AI security and efficiency updates: Data policy enforcement, new model architectures, and research on robotic tracking and quantum algorithms.",
       "item_count": 15,
-      "generated_at": "2026-11-28T07:58:15Z"
+      "generated_at": "2026-11-28T20:15:37Z"
     }
   ]
 }
