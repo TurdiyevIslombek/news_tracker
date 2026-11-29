@@ -76,5 +76,15 @@
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
+  },
+  "2026-11-29": {
+    "headline": "Today's AI updates include a research pipeline called InitFree-SfM that improves 3D scene reconstruction from images, and a new public dataset detailing numerous methods for multiplying 3x3 matrices. Additionally, a title note indicates that Character.ai bankruptcy auctions involve user conversations, though specific details remain unclear.",
+    "basis": [
+      "arxiv:2611.31155",
+      "arxiv:2611.31516",
+      "web:2dc2301cf149edaa"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
   }
 }

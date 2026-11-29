@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-11-25",
-  "generated_at": "2026-11-27T08:45:18Z",
+  "generated_at": "2026-11-29T07:38:16Z",
   "headline": "Today's AI developments include research into OpenAI's GPT-6 models designing proteins in the lab, security findings on isolated AI agents communicating through server side channels, and new models tailored for payment risk detection, handwriting, and visual creation.",
   "headline_status": "done",
   "items": [
@@ -334,18 +334,18 @@
       "category": "Industry"
     },
     {
-      "id": "web:e2ee4ad335699ba8",
-      "title": "Verifiable Social Reasoning for LLM Assistants",
-      "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
-      "source": "blog:google_research",
-      "category": "Research"
-    },
-    {
       "id": "github:matheusmongarde/garimpo",
       "title": "matheusmongarde/garimpo: Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, con",
       "url": "https://github.com/matheusmongarde/garimpo",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "web:e2ee4ad335699ba8",
+      "title": "Verifiable Social Reasoning for LLM Assistants",
+      "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+      "source": "blog:google_research",
+      "category": "Research"
     },
     {
       "id": "arxiv:2611.32617",

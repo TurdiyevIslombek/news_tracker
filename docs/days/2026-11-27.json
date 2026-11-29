@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-11-27",
-  "generated_at": "2026-11-28T20:15:37Z",
+  "generated_at": "2026-11-29T07:38:16Z",
   "headline": "Attorneys General in Virginia and Oregon have filed lawsuits against the operators of the Grok AI tool over allegations involving the generation of non-consensual sexualized images and child sexual abuse material. In other developments, researchers introduced new benchmarks for evaluating computer-using AI agents and video generation models, while new studies explored stability fixes for recurrent attention models. Meanwhile, opinion essays and user experiments highlighted ongoing personal concerns about relying on AI for cognitive tasks and everyday interactions.",
   "headline_status": "done",
   "items": [
@@ -29,10 +29,10 @@
       "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
       "source": "hn",
       "category": "Industry",
-      "score": 5.968,
+      "score": 5.995,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 770,
+        "hn_points": 797,
         "github_stars": 0
       },
       "published_at": "2026-11-27T08:28:08Z",
@@ -65,10 +65,10 @@
       "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
       "source": "hn",
       "category": "Industry",
-      "score": 5.761,
+      "score": 5.789,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 441,
+        "hn_points": 457,
         "github_stars": 0
       },
       "published_at": "2026-11-27T19:42:25Z",
@@ -83,10 +83,10 @@
       "url": "https://thesoapbox.email/archive/3",
       "source": "hn",
       "category": "Industry",
-      "score": 5.152,
+      "score": 5.159,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 218,
+        "hn_points": 220,
         "github_stars": 0
       },
       "published_at": "2026-11-27T17:45:31Z",
@@ -101,9 +101,9 @@
       "url": "https://huggingface.co/papers/2611.34051",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 5.089,
+      "score": 5.104,
       "signals": {
-        "hf_upvotes": 135,
+        "hf_upvotes": 137,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -119,9 +119,9 @@
       "url": "https://huggingface.co/papers/2611.34232",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.933,
+      "score": 4.942,
       "signals": {
-        "hf_upvotes": 114,
+        "hf_upvotes": 115,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -137,9 +137,9 @@
       "url": "https://huggingface.co/papers/2611.34457",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.814,
+      "score": 4.84,
       "signals": {
-        "hf_upvotes": 36,
+        "hf_upvotes": 37,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -155,9 +155,9 @@
       "url": "https://huggingface.co/papers/2611.31619",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.608,
+      "score": 4.624,
       "signals": {
-        "hf_upvotes": 59,
+        "hf_upvotes": 60,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -173,11 +173,11 @@
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.506,
+      "score": 4.588,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 1683
+        "github_stars": 1929
       },
       "published_at": "2026-11-23T11:06:07Z",
       "summary": "An open-source skill for coding assistants like Claude Code, Cursor, and Codex aims to turn text prompts into verified production code. It breaks down development tasks into small blocks, formally checks them using a small model and checker, and coordinates a second AI model to review the output.",
@@ -191,9 +191,9 @@
       "url": "https://huggingface.co/papers/2611.34813",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.382,
+      "score": 4.413,
       "signals": {
-        "hf_upvotes": 63,
+        "hf_upvotes": 65,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -209,9 +209,9 @@
       "url": "https://huggingface.co/papers/2611.34290",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.56,
+      "score": 3.594,
       "signals": {
-        "hf_upvotes": 28,
+        "hf_upvotes": 29,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -258,20 +258,20 @@
       "summary_status": "done"
     },
     {
-      "id": "github:langchain-samples/persistent-agent",
-      "title": "langchain-samples/Persistent-Agent: Persistent Agent is a proactive, always-on, goal-oriented agent. Think Muse or Instinct, but for the ent",
-      "url": "https://github.com/langchain-samples/Persistent-Agent",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.216,
+      "id": "arxiv:2611.34852",
+      "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
+      "url": "https://huggingface.co/papers/2611.34852",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.222,
       "signals": {
-        "hf_upvotes": 0,
+        "hf_upvotes": 19,
         "hn_points": 0,
-        "github_stars": 175
+        "github_stars": 0
       },
-      "published_at": "2026-11-24T17:52:40Z",
-      "summary": "Persistent Agent is a proactive, goal-oriented Slack bot assistant built on Managed Deep Agents. It features personal user memory, nightly memory cleanup, watch mode for channels, and integrations with tools like GitHub and Gmail.",
-      "why_it_matters": "It provides teams with an always-on, autonomous assistant that runs background tasks and manages workflows directly inside Slack.",
+      "published_at": "2026-11-25T18:25:30Z",
+      "summary": "Researchers introduced DRBench Pro, a benchmark designed to evaluate how deeply and broadly deep research agents cover structured knowledge. The benchmark uses Wikipedia-based knowledge trees to test agents across 144 cases and 24 domains.",
+      "why_it_matters": "It allows developers to rigorously measure the breadth and depth of information gathered by autonomous research agents.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
@@ -327,11 +327,11 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2611.34852",
-      "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-      "url": "https://huggingface.co/papers/2611.34852",
-      "source": "hf_papers",
-      "category": "Research"
+      "id": "github:langchain-samples/persistent-agent",
+      "title": "langchain-samples/Persistent-Agent: Persistent Agent is a proactive, always-on, goal-oriented agent. Think Muse or Instinct, but for the ent",
+      "url": "https://github.com/langchain-samples/Persistent-Agent",
+      "source": "github",
+      "category": "Tool / Open source"
     },
     {
       "id": "arxiv:2611.32238",
@@ -355,6 +355,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2611.28849",
+      "title": "Guarding with Judgment: Learning to Intervene for Multimodal Safety",
+      "url": "https://huggingface.co/papers/2611.28849",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2611.34750",
       "title": "SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator",
       "url": "https://huggingface.co/papers/2611.34750",
@@ -362,9 +369,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2611.28849",
-      "title": "Guarding with Judgment: Learning to Intervene for Multimodal Safety",
-      "url": "https://huggingface.co/papers/2611.28849",
+      "id": "arxiv:2611.32993",
+      "title": "Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration",
+      "url": "https://huggingface.co/papers/2611.32993",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -376,16 +383,30 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2611.30723",
-      "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
-      "url": "https://huggingface.co/papers/2611.30723",
+      "id": "arxiv:2611.34782",
+      "title": "Generation as Reverse Encoding",
+      "url": "https://huggingface.co/papers/2611.34782",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2611.34782",
-      "title": "Generation as Reverse Encoding",
-      "url": "https://huggingface.co/papers/2611.34782",
+      "id": "arxiv:2611.31491",
+      "title": "Pretrained Tabular Features and the Measurement of Financial Proximity",
+      "url": "https://huggingface.co/papers/2611.31491",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2611.30025",
+      "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
+      "url": "https://huggingface.co/papers/2611.30025",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.30723",
+      "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
+      "url": "https://huggingface.co/papers/2611.30723",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -409,27 +430,6 @@
       "url": "https://huggingface.co/papers/2611.32639",
       "source": "hf_papers",
       "category": "Training method"
-    },
-    {
-      "id": "arxiv:2611.32993",
-      "title": "Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration",
-      "url": "https://huggingface.co/papers/2611.32993",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2611.31491",
-      "title": "Pretrained Tabular Features and the Measurement of Financial Proximity",
-      "url": "https://huggingface.co/papers/2611.31491",
-      "source": "hf_papers",
-      "category": "Training method"
-    },
-    {
-      "id": "arxiv:2611.30025",
-      "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
-      "url": "https://huggingface.co/papers/2611.30025",
-      "source": "hf_papers",
-      "category": "Research"
     },
     {
       "id": "arxiv:2611.20844",
@@ -512,20 +512,6 @@
       "id": "arxiv:2611.32100",
       "title": "EEGJev: A System One Decision Model and Benchmark for Multi-Task EEG Question Answering",
       "url": "https://huggingface.co/papers/2611.32100",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2611.31155",
-      "title": "So Many Ways to Multiply 3times3 Matrices: A Large Dataset of Rank-23 Schemes",
-      "url": "https://huggingface.co/papers/2611.31155",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2611.31516",
-      "title": "InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion",
-      "url": "https://huggingface.co/papers/2611.31516",
       "source": "hf_papers",
       "category": "Research"
     }

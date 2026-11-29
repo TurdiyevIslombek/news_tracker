@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T07:38:16Z",
+  "headline": "Today's AI updates include a research pipeline called InitFree-SfM that improves 3D scene reconstruction from images, and a new public dataset detailing numerous methods for multiplying 3x3 matrices. Additionally, a title note indicates that Character.ai bankruptcy auctions involve user conversations, though specific details remain unclear.",
+  "headline_status": "done",
+  "items": [
+    {
+      "id": "web:2dc2301cf149edaa",
+      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.079,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 65,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-28T20:10:36Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "Details are unavailable to determine its significance.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2611.31516",
+      "title": "InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion",
+      "url": "https://huggingface.co/papers/2611.31516",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 0.906,
+      "signals": {
+        "hf_upvotes": 1,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-27T00:00:00Z",
+      "summary": "Researchers introduce InitFree-SfM, a pipeline for recovering camera poses and 3D scene structure from images without needing an initial global estimate. By incorporating learned metric depth and a depth-augmented objective, the method improves reconstruction accuracy and outperforms existing approaches on challenging benchmarks.",
+      "why_it_matters": "It improves 3D reconstruction and camera tracking from images without relying on traditional initial estimations.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2611.31155",
+      "title": "So Many Ways to Multiply 3times3 Matrices: A Large Dataset of Rank-23 Schemes",
+      "url": "https://huggingface.co/papers/2611.31155",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 0.906,
+      "signals": {
+        "hf_upvotes": 1,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-27T00:00:00Z",
+      "summary": "This paper presents a public dataset containing 62,029 pairwise inequivalent rank-23 schemes for 3x3 matrix multiplication. The schemes were discovered using numerical optimization methods like gradient descent and alternating least squares.",
+      "why_it_matters": "It significantly expands the known variety of matrix multiplication schemes, which is important for mathematical and computational efficiency.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    }
+  ],
+  "more": []
+}
