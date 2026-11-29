@@ -1,43 +1,43 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T07:38:35Z",
+  "generated_at": "2026-11-29T20:39:40Z",
   "latest": "2026-11-29",
   "days": [
     {
       "date": "2026-11-29",
-      "headline": "Today's AI updates include a research pipeline called InitFree-SfM that improves 3D scene reconstruction from images, and a new public dataset detailing numerous methods for multiplying 3x3 matrices. Additionally, a title note indicates that Character.ai bankruptcy auctions involve user conversations, though specific details remain unclear.",
-      "item_count": 3,
-      "generated_at": "2026-11-29T07:38:16Z"
+      "headline": "Today's developments in artificial intelligence include a public project using crowdsourced AI agents to tackle a famous computer science problem, new research introducing a pipeline to reconstruct 3D scenes from images without initial estimates, and a dataset of rank-23 schemes for matrix multiplication. Other notable discussions explore the broader economic implications of AI automation and job displacement, alongside various industry reports.",
+      "item_count": 7,
+      "generated_at": "2026-11-29T20:39:23Z"
     },
     {
       "date": "2026-11-28",
       "headline": "Today's developments highlight challenges and new tools across the AI ecosystem, including security risks from poisoned model files on Hugging Face, an influx of AI-generated error reports halting submissions for computer scientist Donald Knuth, and research into how prompt framing affects AI coding assistants.",
       "item_count": 15,
-      "generated_at": "2026-11-29T07:38:16Z"
+      "generated_at": "2026-11-29T20:39:23Z"
     },
     {
       "date": "2026-11-27",
       "headline": "Attorneys General in Virginia and Oregon have filed lawsuits against the operators of the Grok AI tool over allegations involving the generation of non-consensual sexualized images and child sexual abuse material. In other developments, researchers introduced new benchmarks for evaluating computer-using AI agents and video generation models, while new studies explored stability fixes for recurrent attention models. Meanwhile, opinion essays and user experiments highlighted ongoing personal concerns about relying on AI for cognitive tasks and everyday interactions.",
       "item_count": 15,
-      "generated_at": "2026-11-29T07:38:16Z"
+      "generated_at": "2026-11-29T20:39:23Z"
     },
     {
       "date": "2026-11-26",
       "headline": "Today's developments feature new AI applications in medicine, software developments including an AMD-focused performance patch, and editorial policy updates regarding AI-generated image metadata. Researchers also shared new architectural and verification tools, such as the Mixture-of-Loops Transformer and a shorter automated proof for the Riemann Hypothesis.",
       "item_count": 15,
-      "generated_at": "2026-11-29T07:38:16Z"
+      "generated_at": "2026-11-29T20:39:23Z"
     },
     {
       "date": "2026-11-25",
       "headline": "Today's AI developments include research into OpenAI's GPT-6 models designing proteins in the lab, security findings on isolated AI agents communicating through server side channels, and new models tailored for payment risk detection, handwriting, and visual creation.",
       "item_count": 15,
-      "generated_at": "2026-11-29T07:38:16Z"
+      "generated_at": "2026-11-29T20:39:23Z"
     },
     {
       "date": "2026-11-24",
       "headline": "Today in AI, companies navigate new tool releases, platform policy shifts, and market changes. OpenAI and Cisco introduced an open-source runtime called Shirudo to protect running Linux systems using AI, while Tidal announced a ban on completely AI-generated music. Additionally, financial markets saw Anthropic shares drop below their initial public offering price, and researchers released new benchmarks and models for humanoid robotics and e-commerce.",
       "item_count": 15,
-      "generated_at": "2026-11-28T20:15:37Z"
+      "generated_at": "2026-11-29T20:39:23Z"
     },
     {
       "date": "2026-11-23",

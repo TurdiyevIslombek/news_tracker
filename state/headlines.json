@@ -78,11 +78,14 @@
     "status": "done"
   },
   "2026-11-29": {
-    "headline": "Today's AI updates include a research pipeline called InitFree-SfM that improves 3D scene reconstruction from images, and a new public dataset detailing numerous methods for multiplying 3x3 matrices. Additionally, a title note indicates that Character.ai bankruptcy auctions involve user conversations, though specific details remain unclear.",
+    "headline": "Today's developments in artificial intelligence include a public project using crowdsourced AI agents to tackle a famous computer science problem, new research introducing a pipeline to reconstruct 3D scenes from images without initial estimates, and a dataset of rank-23 schemes for matrix multiplication. Other notable discussions explore the broader economic implications of AI automation and job displacement, alongside various industry reports.",
     "basis": [
-      "arxiv:2611.31155",
       "arxiv:2611.31516",
-      "web:2dc2301cf149edaa"
+      "web:0af536c0cb6757f4",
+      "web:2dc2301cf149edaa",
+      "web:6febf49b07c6f3b1",
+      "web:df7354f9899b68fa",
+      "web:e32c8892af81b0b5"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"

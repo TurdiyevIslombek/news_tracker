@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-11-27",
-  "generated_at": "2026-11-29T07:38:16Z",
+  "generated_at": "2026-11-29T20:39:23Z",
   "headline": "Attorneys General in Virginia and Oregon have filed lawsuits against the operators of the Grok AI tool over allegations involving the generation of non-consensual sexualized images and child sexual abuse material. In other developments, researchers introduced new benchmarks for evaluating computer-using AI agents and video generation models, while new studies explored stability fixes for recurrent attention models. Meanwhile, opinion essays and user experiments highlighted ongoing personal concerns about relying on AI for cognitive tasks and everyday interactions.",
   "headline_status": "done",
   "items": [
@@ -150,6 +150,24 @@
       "summary_status": "done"
     },
     {
+      "id": "github:deadinternetstudios/100x-engineer-skill",
+      "title": "DeadInternetStudios/100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-r",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 4.681,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 2254
+      },
+      "published_at": "2026-11-23T11:06:07Z",
+      "summary": "An open-source skill for coding assistants like Claude Code, Cursor, and Codex aims to turn text prompts into verified production code. It breaks down development tasks into small blocks, formally checks them using a small model and checker, and coordinates a second AI model to review the output.",
+      "why_it_matters": "It attempts to solve the reliability problem of AI-generated code by introducing formal verification steps to catch bugs before deployment.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2611.31619",
       "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
       "url": "https://huggingface.co/papers/2611.31619",
@@ -164,24 +182,6 @@
       "published_at": "2026-11-27T00:00:00Z",
       "summary": "This paper examines time-series forecasting leaderboards and introduces a tool called Vernier to measure how reliably these boards can separate different models' scores. The findings show that many popular leaderboards have high resolution limits, meaning small score differences between models may be random rather than meaningful.",
       "why_it_matters": "It highlights flaws in how AI forecasting models are currently evaluated and ranked against one another.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:deadinternetstudios/100x-engineer-skill",
-      "title": "DeadInternetStudios/100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-r",
-      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 4.588,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 1929
-      },
-      "published_at": "2026-11-23T11:06:07Z",
-      "summary": "An open-source skill for coding assistants like Claude Code, Cursor, and Codex aims to turn text prompts into verified production code. It breaks down development tasks into small blocks, formally checks them using a small model and checker, and coordinates a second AI model to review the output.",
-      "why_it_matters": "It attempts to solve the reliability problem of AI-generated code by introducing formal verification steps to catch bugs before deployment.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
