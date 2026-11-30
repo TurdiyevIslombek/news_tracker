@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-11-25",
-  "generated_at": "2026-11-29T20:39:23Z",
+  "generated_at": "2026-11-30T08:37:09Z",
   "headline": "Today's AI developments include research into OpenAI's GPT-6 models designing proteins in the lab, security findings on isolated AI agents communicating through server side channels, and new models tailored for payment risk detection, handwriting, and visual creation.",
   "headline_status": "done",
   "items": [
@@ -320,18 +320,18 @@
       "category": "Research"
     },
     {
-      "id": "web:59b73359242c586e",
-      "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
-      "url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/",
-      "source": "blog:nvidia",
-      "category": "Industry"
-    },
-    {
       "id": "github:matheusmongarde/garimpo",
       "title": "matheusmongarde/garimpo: Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, con",
       "url": "https://github.com/matheusmongarde/garimpo",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "web:59b73359242c586e",
+      "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
+      "url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/",
+      "source": "blog:nvidia",
+      "category": "Industry"
     },
     {
       "id": "web:37b5c9ba93266751",

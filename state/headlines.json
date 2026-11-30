@@ -89,5 +89,18 @@
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
+  },
+  "2026-11-30": {
+    "headline": "AI Developments in Astronomy, Autonomous Driving, and Model Training Methods",
+    "basis": [
+      "arxiv:2611.24578",
+      "arxiv:2611.35081",
+      "arxiv:2611.36088",
+      "github:zkpstandard/latticefrontier",
+      "web:d29d74c6430cb5d1",
+      "web:f85e2047fdfb6fdb"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
   }
 }

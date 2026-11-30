@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T08:37:09Z",
+  "headline": "AI Developments in Astronomy, Autonomous Driving, and Model Training Methods",
+  "headline_status": "done",
+  "items": [
+    {
+      "id": "web:f85e2047fdfb6fdb",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.523,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 413,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-29T19:54:02Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The specific details of the announcement are not provided in the text.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:d29d74c6430cb5d1",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.429,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 333,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-29T23:39:37Z",
+      "summary": "A researcher collaborated with an AI model called Claude to discover a dwarf planet candidate hidden in public telescope archives dating back to 2013. During the analysis, a newer Claude model helped spot a bug in orbit calculation code, enabling the team to verify the object's trajectory across multiple historical datasets. The object is roughly 500 to 700 kilometers wide and orbits twice as far out as Pluto.",
+      "why_it_matters": "It demonstrates how AI tools can assist astronomers in analyzing vast archives of sky survey data to make new planetary discoveries.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:zkpstandard/latticefrontier",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "source": "hn",
+      "category": "Research",
+      "score": 5.273,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 288,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-29T21:46:02Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The specific details of the workshop panel are not provided in the text.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2611.35081",
+      "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+      "url": "https://huggingface.co/papers/2611.35081",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 5.169,
+      "signals": {
+        "hf_upvotes": 79,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T00:00:00Z",
+      "summary": "The paper introduces EponaX, a system designed to scale world-action models for autonomous driving by better handling multi-camera video and long-term scene dynamics. Trained on 35,000 hours of driving data, the approach compresses visual features and integrates them with navigation plans to operate successfully on real vehicles at 10 Hz. Experiments show strong performance across multiple urban navigation benchmarks.",
+      "why_it_matters": "It presents a way to improve how autonomous vehicles process visual information to make real-time driving decisions safely.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2611.24578",
+      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+      "url": "https://huggingface.co/papers/2611.24578",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 4.977,
+      "signals": {
+        "hf_upvotes": 65,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T00:00:00Z",
+      "summary": "The authors propose BaseRSI, a method allowing a base vision-language model to recursively improve itself by internalizing external prompt harnesses directly into its weights without traditional retraining. Using mechanisms called ReGap and ReKey, the model modifies specific internal transformer block weights based on its own responses across multiple rounds. Tests across ten visual reasoning benchmarks show that this approach consistently improves model performance.",
+      "why_it_matters": "It offers a training-free technique for vision-language models to internalize external tools and supervision into their own weights.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2611.36088",
+      "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+      "url": "https://huggingface.co/papers/2611.36088",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.738,
+      "signals": {
+        "hf_upvotes": 51,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T00:00:00Z",
+      "summary": "Researchers introduce LongWM-Bench, a new benchmark designed to test whether interactive world models remain reliable and controllable during extended use over 60 to 180 seconds. Evaluating 12 models revealed that while some maintain consistent appearances or camera responses, they struggle with physical and causal validity, revisit retention, and coherent scene evolution.",
+      "why_it_matters": "It provides a rigorous way to evaluate whether generated interactive worlds stay controllable and physically sound during longer periods of use.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2611.32172",
+      "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+      "url": "https://huggingface.co/papers/2611.32172",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.451,
+      "signals": {
+        "hf_upvotes": 38,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T00:00:00Z",
+      "summary": "The paper introduces MediaStormBench-CameraLog, a multimodal benchmark that tests whether AI models can identify the specific vendor Log curve of a video clip directly from the image pixels without relying on file metadata. Testing 11 models showed that their accuracy barely exceeds random guessing on natural footage, as they tend to rely heavily on scene and brand priors instead of pixel measurements.",
+      "why_it_matters": "It highlights a major limitation in multimodal models: an inability to accurately perform technical photometric measurements on images without relying on superficial guesses.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2611.34703",
+      "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2611.34703",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 4.154,
+      "signals": {
+        "hf_upvotes": 28,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T00:00:00Z",
+      "summary": "The authors propose Maco-RL, an approach for mixed-task reinforcement learning that trains a unified policy across multiple domains to continually expand AI agent capabilities. The method uses a quota-based scheduler for asynchronous rollouts and Tri-Buffer Sampling to balance computing resources across samples with varying mastery levels. Experiments show it improves model performance significantly while using less compute than single-task updates.",
+      "why_it_matters": "It offers a more stable and compute-efficient way to continually scale and expand the capabilities of AI agent policies across different domains.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2611.34043",
+      "title": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
+      "url": "https://huggingface.co/papers/2611.34043",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 3.965,
+      "signals": {
+        "hf_upvotes": 23,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T00:00:00Z",
+      "summary": "This paper presents WISER-RL, a reinforcement learning framework that helps robots transition from a single human demonstration into autonomous control. During a wake phase, a diffusion policy uses a frozen GPT controller to step in when uncertainty arises, while a sleep phase uses conflict-aware experience reweighting to learn from both successes and failures. The resulting policy achieved high success rates across multiple simulated and real-world robot tasks.",
+      "why_it_matters": "It provides a robust learning loop that allows robots to successfully learn complex physical tasks from just one human demonstration.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2611.29912",
+      "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+      "url": "https://huggingface.co/papers/2611.29912",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.923,
+      "signals": {
+        "hf_upvotes": 22,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T00:00:00Z",
+      "summary": "The authors introduce SuperNav-1.5, an agentic navigation system featuring a structured spatial memory built from an area-segmented occupancy map and map-grounded memory nodes. This design helps agents navigate efficiently toward unvisited areas, create executable routes, and perform multi-session relocalization. Experiments show strong improvements in path efficiency across single and multi-object benchmarks.",
+      "why_it_matters": "It improves how AI agents and robots remember and navigate environments across multiple sessions without overwhelming large language models.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2611.37375",
+      "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+      "url": "https://huggingface.co/papers/2611.37375",
+      "source": "hf_papers",
+      "category": "Model release",
+      "score": 3.707,
+      "signals": {
+        "hf_upvotes": 34,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-27T12:44:19Z",
+      "summary": "Researchers introduced LightDecision-1, a family of 4B and 27B open-vocabulary multimodal decision models designed to make fast, scene-grounded choices. The models output a probability distribution over natural-language options in a single forward pass, using a permutation-equivariant attention head to handle options without order sensitivity. Training combined supervised fine-tuning with reinforcement learning for better calibration and efficiency, with the 27B model achieving strong results on benchmarks like GameWorld and EmbodiedBench-Habitat.",
+      "why_it_matters": "It offers an efficient multimodal decision-making model family that scales well to large option sets while maintaining fast latency and strong calibration.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2611.35765",
+      "title": "Agent Learning from Single-Feedback Deployment Experience",
+      "url": "https://huggingface.co/papers/2611.35765",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 3.426,
+      "signals": {
+        "hf_upvotes": 13,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T00:00:00Z",
+      "summary": "The paper investigates how small, self-hosted LLM assistants can learn from deployment-time user experience when tasks arrive sequentially. Finding that single-rollout reinforcement learning suffers from exploration bottlenecks, the authors propose Self-Rewarded Exploration (SRE), which expands additional trajectories from task snapshots and uses live feedback to assign self-rewards. Experiments using Gemma4-E4B-IT and Qwen3.5-9B showed that SRE improves deployment performance, generalizes to unseen tasks, and preserves general capabilities.",
+      "why_it_matters": "It introduces a practical way for deployed AI assistants to continuously improve from real-world user interactions without retraining from scratch.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2611.32016",
+      "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+      "url": "https://huggingface.co/papers/2611.32016",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 3.272,
+      "signals": {
+        "hf_upvotes": 11,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T00:00:00Z",
+      "summary": "The authors present RoboHarness-RL, an agentic reinforcement learning framework that improves vision-language model robot manipulation through tool calls. Starting from supervised fine-tuning, the models undergo multi-turn reinforcement learning with task-outcome rewards using LiteHarness, a hierarchical memory system that keeps interaction contexts compact. Using Qwen3.5-9B, this approach increased success rates on benchmarks like RoboTwin 2.0 and LIBERO-Pro while reducing repetitive tool calls and shortening execution times.",
+      "why_it_matters": "It demonstrates how reinforcement learning can significantly boost the robotic manipulation capabilities of compact open-weight vision-language models.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2611.36564",
+      "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+      "url": "https://huggingface.co/papers/2611.36564",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.228,
+      "signals": {
+        "hf_upvotes": 22,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-26T18:59:12Z",
+      "summary": "The paper introduces LEAP (Lean-as-Policy), a framework for verifiable robot control where a language-model agent writes the feasible set of a task as a Lean 4 action family over a shared library of physical laws. Rather than generating a single unverified action, the system defines all valid actions first, selects one via an objective, and verifies it against physical specifications before the robot moves. This approach was validated across robotic manipulation benchmarks such as RoboDojo, RoboCasa365, and LIBERO-Pro.",
+      "why_it_matters": "It provides a rigorous way to combine language-model agents with formal mathematical verification to ensure physical robot actions obey safety and physics constraints.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2611.36826",
+      "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
+      "url": "https://huggingface.co/papers/2611.36826",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.207,
+      "signals": {
+        "hf_upvotes": 21,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-27T02:56:44Z",
+      "summary": "This empirical analysis examines on-policy distillation (OPD) for retrieval-augmented generation, where a teacher scores a student's generated responses. The researchers discovered a counterintuitive phenomenon: giving the teacher privileged information, such as gold answers or supporting evidence, can actually produce less useful supervision and hurt student performance. The study explains this reversal through reachability, projection, and compatibility, showing how mismatched gradients affect teacher knowledge transfer.",
+      "why_it_matters": "It uncovers a pitfall in model distillation, showing that simply giving a teacher model more information does not automatically lead to better student training outcomes.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    }
+  ],
+  "more": [
+    {
+      "id": "arxiv:2611.35735",
+      "title": "FiatLux: Video Relighting with Lightgrams and Reciprocal Illumination Learning",
+      "url": "https://huggingface.co/papers/2611.35735",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.37359",
+      "title": "MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory",
+      "url": "https://huggingface.co/papers/2611.37359",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.37854",
+      "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+      "url": "https://huggingface.co/papers/2611.37854",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.35782",
+      "title": "MaLiang: Painting Playable Game Worlds from Numbers",
+      "url": "https://huggingface.co/papers/2611.35782",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.35690",
+      "title": "Endogenous and Exogenous Memory for World Action Models",
+      "url": "https://huggingface.co/papers/2611.35690",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.36484",
+      "title": "MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds",
+      "url": "https://huggingface.co/papers/2611.36484",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.34920",
+      "title": "μ-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+      "url": "https://huggingface.co/papers/2611.34920",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.35260",
+      "title": "Data Center Constructions in the United States: When and How does Local Resistance Succeed?",
+      "url": "https://huggingface.co/papers/2611.35260",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.35375",
+      "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+      "url": "https://huggingface.co/papers/2611.35375",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.37846",
+      "title": "Intrinsic Layers: Unifying Amodal Layering and Intrinsic Decomposition for Object Editing and Cross-Scene Reinsertion",
+      "url": "https://huggingface.co/papers/2611.37846",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.30728",
+      "title": "Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling",
+      "url": "https://huggingface.co/papers/2611.30728",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.35051",
+      "title": "Measuring Answer-Gate Selection in Multimodal Self-Training: Held-Out Accuracy on Generated Counting Tasks",
+      "url": "https://huggingface.co/papers/2611.35051",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.25214",
+      "title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
+      "url": "https://huggingface.co/papers/2611.25214",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.35700",
+      "title": "RawMoment: Recovering the Sharp Moment via Generative RAW-to-RGB Deblurring",
+      "url": "https://huggingface.co/papers/2611.35700",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.35430",
+      "title": "TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing",
+      "url": "https://huggingface.co/papers/2611.35430",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.31740",
+      "title": "LeanWAM: Learning Latent World Action Models from Frozen Video Models",
+      "url": "https://huggingface.co/papers/2611.31740",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.36361",
+      "title": "SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models",
+      "url": "https://huggingface.co/papers/2611.36361",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.36048",
+      "title": "VASP: Visual-anchored Agent for Scientific Poster Generation",
+      "url": "https://huggingface.co/papers/2611.36048",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.32660",
+      "title": "Bathys: Advancing Deep Search Agents",
+      "url": "https://huggingface.co/papers/2611.32660",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.36203",
+      "title": "StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos",
+      "url": "https://huggingface.co/papers/2611.36203",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.35672",
+      "title": "You CAN Teach an Old Model New Tricks: Domain Adaptation via Complementary Subspace Expansion",
+      "url": "https://huggingface.co/papers/2611.35672",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.36888",
+      "title": "DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
+      "url": "https://huggingface.co/papers/2611.36888",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.35909",
+      "title": "Entity3R: An End-to-End Entity-Aware Geometric Foundation Model",
+      "url": "https://huggingface.co/papers/2611.35909",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.37957",
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "url": "https://arxiv.org/abs/2611.37957",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.37956",
+      "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
+      "url": "https://arxiv.org/abs/2611.37956",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.37955",
+      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+      "url": "https://arxiv.org/abs/2611.37955",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.37954",
+      "title": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
+      "url": "https://arxiv.org/abs/2611.37954",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.37953",
+      "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+      "url": "https://arxiv.org/abs/2611.37953",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.37952",
+      "title": "Native Position Reindexing for Sparse Attention",
+      "url": "https://arxiv.org/abs/2611.37952",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.37948",
+      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2611.37948",
+      "source": "arxiv",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2611.37947",
+      "title": "Agnostic Online Learning with Reliable Abstention",
+      "url": "https://arxiv.org/abs/2611.37947",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.37946",
+      "title": "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
+      "url": "https://arxiv.org/abs/2611.37946",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.37943",
+      "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+      "url": "https://arxiv.org/abs/2611.37943",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.37942",
+      "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+      "url": "https://arxiv.org/abs/2611.37942",
+      "source": "arxiv",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2611.37941",
+      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+      "url": "https://arxiv.org/abs/2611.37941",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.37938",
+      "title": "What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?",
+      "url": "https://arxiv.org/abs/2611.37938",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.37936",
+      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "url": "https://arxiv.org/abs/2611.37936",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.37934",
+      "title": "A Quantum Duality for Grokking Transformers",
+      "url": "https://arxiv.org/abs/2611.37934",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.37932",
+      "title": "Mundo: Towards Customizable World Models",
+      "url": "https://arxiv.org/abs/2611.37932",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.37929",
+      "title": "Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image",
+      "url": "https://arxiv.org/abs/2611.37929",
+      "source": "arxiv",
+      "category": "Research"
+    }
+  ]
+}
