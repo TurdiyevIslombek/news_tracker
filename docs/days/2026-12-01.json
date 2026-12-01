@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T02:27:22Z",
+  "headline": "Today's developments in artificial intelligence feature new research in language model training, security assessments of post-quantum cryptography, and community-driven open-source tools. Researchers built a model where an LLM generated initial weights as code without gradient descent, while another project introduced CrowdGPT to train models using consumer hardware. Additionally, reports explored the state of open-source AI and assessed Anthropic's findings on lattice cryptography.",
+  "headline_status": "done",
+  "items": [
+    {
+      "id": "web:a4f0bd60150edcd7",
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 6.225,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 1033,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T12:09:28Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The available text is too thin to provide meaningful context.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:a034944dd9a6b9c7",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "source": "hn",
+      "category": "Research",
+      "score": 5.751,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 523,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T15:41:36Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The available text is too thin to provide meaningful context.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:aaf7a170ff7e5a10",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
+      "source": "hn",
+      "category": "Research",
+      "score": 5.636,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 484,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T13:00:19Z",
+      "summary": "Researchers built a language model where an LLM wrote a compiler that generated 97% of the model's initial weights as sparse tables without gradient descent. A small 103M-parameter network was then trained on top using gradient descent, and an external edit layer allows continuous knowledge updates without retraining. The resulting table model achieved better word-level perplexity and higher zero-shot accuracy compared to a baseline model.",
+      "why_it_matters": "This approach demonstrates a new way to combine direct weight programming with traditional training, enabling continuous knowledge updates and improved efficiency.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:0e3bf56e0ae9b22b",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "url": "https://cirg.org/statements/1/?dedupe",
+      "source": "hn",
+      "category": "Research",
+      "score": 5.543,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 328,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T22:55:32Z",
+      "summary": "Anthropic shared mathematical results concerning lattice cryptography, a form of post-quantum cryptography. Their most prominent claim is a quantum algorithm for attacking certain structured lattices, though the attack requires large-scale quantum computation and vastly more computation than current standards need. Meanwhile, the report found no improvements in classical attacks on mainstream lattice systems and strengthened the theoretical basis for unstructured lattices.",
+      "why_it_matters": "This research provides important insights into the long-term quantum security margins of prominent post-quantum cryptography standards.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:c66d4d19a424fb0d",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "source": "hn",
+      "category": "Tool / Open source",
+      "score": 5.436,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 315,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T19:48:01Z",
+      "summary": "CrowdGPT is a community-driven project that trains an open AI model using consumer hardware instead of massive datacenters. Users run a desktop app or terminal client on their own GPUs to train on public data chunks streamed from HuggingFace and upload model updates. The client is a single auditable Python file, and the platform includes server-side validation to monitor updates and prevent abuse.",
+      "why_it_matters": "It offers a decentralized alternative for training AI models without requiring expensive datacenter infrastructure.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:e093bb0035b60f22",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "blog:huggingface",
+      "category": "Industry",
+      "score": 3.89,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T22:15:02Z",
+      "summary": "A Hugging Face report examines the open source AI ecosystem as of Fall 2026, highlighting rapid adoption, a strong presence from Chinese labs, and closing performance gaps with proprietary models at lower costs. The platform now hosts millions of repositories, datasets, and models, with open models increasingly competing in coding and tool use.",
+      "why_it_matters": "It demonstrates that open source AI models are rapidly catching up to proprietary systems in capability while remaining significantly cheaper and more accessible.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:1acced75487b5ba9",
+      "title": "Bringing climate risk into focus with GenFocal",
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+      "source": "blog:google_research",
+      "category": "Research",
+      "score": 3.823,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T19:25:53Z",
+      "summary": "Google Research has introduced GenFocal, a probabilistic machine learning framework published in Nature Machine Intelligence that maps coarse global climate projections onto fine-scale regional weather data. The approach helps assess localized climate risks like hurricanes and heatwaves without the heavy computational cost of traditional regional physics simulations, and the code has been open-sourced on GitHub.",
+      "why_it_matters": "It provides a computationally efficient way to translate global climate models into localized weather forecasts for better infrastructure and community planning.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:e80673100088ff2d",
+      "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+      "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+      "source": "blog:nvidia",
+      "category": "Training method",
+      "score": 3.769,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T17:00:00Z",
+      "summary": "NVIDIA details a post-training workflow for its Nemotron 3.5 Super VL multimodal model to improve browser-based computer-use agents. By combining environment simulation, verifiable rewards, and policy optimization, developers can customize the model to accurately complete complex, multi-step business workflows.",
+      "why_it_matters": "It offers developers a practical method to train and customize AI agents to reliably execute specific tasks on computer interfaces.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:4dbb5820bd85079e",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "blog:huggingface",
+      "category": "Tool / Open source",
+      "score": 3.754,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T16:17:39Z",
+      "summary": "Hugging Face released Olmicro, a suite of five open-source base language models ranging from 275 million to 2.7 billion parameters, designed for researchers with modest hardware. The models use a hybrid architecture combining recurrent layers and full attention, supporting up to 64K token context lengths while sharing code, data, and intermediate checkpoints transparently.",
+      "why_it_matters": "It gives independent researchers and academic labs accessible, fully transparent tools to study how modern language models learn and function.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:7d9b2122caf56112",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "blog:huggingface",
+      "category": "Model release",
+      "score": 3.731,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T15:10:01Z",
+      "summary": "IBM introduced Granite Docling V2, a pair of compact open vision-language models designed to convert entire document pages into structured formats like Markdown, HTML, or JSON in a single step. Available in 2B and 500M parameter sizes, the models accurately preserve layout elements such as tables, formulas, and reading order at high processing speeds.",
+      "why_it_matters": "It provides efficient, open-source tools for converting complex documents into structured data suitable for search, retrieval-augmented generation, and AI agents.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:39c5aa0c0843bc0f",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "source": "blog:huggingface",
+      "category": "Tool / Open source",
+      "score": 3.706,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T13:56:10Z",
+      "summary": "NVIDIA introduced AutoFA, an open-source toolkit designed to analyze and categorize why AI models fail, moving beyond simple aggregate scores. The tool helps researchers identify recurring failure patterns, such as a model guessing benchmark conventions when given ambiguous data.",
+      "why_it_matters": "It gives developers a systematic way to pinpoint the exact root causes of model errors so they can fix training data or evaluation benchmarks accordingly.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:codegeek04/agent-desktop-fleet",
+      "title": "CodeGeek04/agent-desktop-fleet: Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a ",
+      "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.357,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 230
+      },
+      "published_at": "2026-11-27T12:19:13Z",
+      "summary": "This repository provides infrastructure to run lightweight, sandboxed Linux microVM desktops on a personal computer for AI agents to use via Model Context Protocol (MCP). Each desktop runs applications like Firefox and starts up in about a second by sharing memory with a running template. It supports macOS on Apple silicon and Linux with KVM.",
+      "why_it_matters": "It lets developers safely give coding agents isolated local computer environments to execute multi-step tasks in parallel.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2611.38633",
+      "title": "Borrowing Shapes Across Instruments: Synthetic Training Images for Solar Filament Instance Segmentation",
+      "url": "https://arxiv.org/abs/2611.38633",
+      "source": "arxiv",
+      "category": "Research",
+      "score": 0.159,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-28T08:19:35Z",
+      "summary": "Researchers studied how to use synthetic training images from different solar observation instruments to improve full-disk solar filament instance segmentation. By combining real data with synthetic shapes and contrast profiles from alternative instruments, their pipeline slightly improved panoptic quality compared to baseline ensembles.",
+      "why_it_matters": "It shows a practical way to boost computer vision model performance in scientific domains where real training data and annotations are scarce.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2611.38632",
+      "title": "Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision",
+      "url": "https://arxiv.org/abs/2611.38632",
+      "source": "arxiv",
+      "category": "Research",
+      "score": 0.159,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-28T08:18:29Z",
+      "summary": "The authors introduce Code as Tactile Supervisor (CaTS), a framework that grounds robot manipulation agents using human video demonstrations and tactile sensory feedback. CaTS translates demonstrations into executable programs with tactile monitoring rules, allowing robots to handle contact-rich tasks locally without needing continuous foundation model calls.",
+      "why_it_matters": "It improves the reliability and safety of robots performing physical, touch-sensitive manipulation tasks in the real world.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2611.38629",
+      "title": "JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference",
+      "url": "https://arxiv.org/abs/2611.38629",
+      "source": "arxiv",
+      "category": "Training method",
+      "score": 0.159,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-28T08:09:25Z",
+      "summary": "This paper presents JS$^2$, a serving system for agentic large language models that jointly optimizes task scheduling and speculative decoding to reduce job completion times. By prioritizing tasks with fewer remaining steps and dynamically switching speculative decoding on or off based on server load, JS$^2$ achieves up to a 2.10x speedup.",
+      "why_it_matters": "It addresses the specific performance bottlenecks of running complex AI agent workflows that involve frequent tool use and fluctuating server traffic.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    }
+  ],
+  "more": [
+    {
+      "id": "web:aca57ea8df87118e",
+      "title": "AI is now smarter than me",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:88174a0783cc8954",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:454f4efeb323c3c8",
+      "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:7aea384b326d9d41",
+      "title": "GPT-6 Astra sabotages AI safety efforts",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:4c2f3d837df99e55",
+      "title": "Introducing Mistral Multimodal Embed",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "source": "blog:mistral",
+      "category": "Model release"
+    },
+    {
+      "id": "web:3032eb2f1af83c2c",
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "source": "blog:huggingface",
+      "category": "Industry"
+    },
+    {
+      "id": "web:56ed04547c658dca",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "blog:openai",
+      "category": "Industry"
+    },
+    {
+      "id": "web:42e75c4eeacc3a39",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "blog:openai",
+      "category": "Industry"
+    },
+    {
+      "id": "web:e1c113cf7eac76ad",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "blog:openai",
+      "category": "Industry"
+    },
+    {
+      "id": "arxiv:2611.38628",
+      "title": "Easy to Solve, Hard to Break? Label-Free Prediction of Answer Robustness in Reasoning Models",
+      "url": "https://arxiv.org/abs/2611.38628",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38623",
+      "title": "Novelty geometry, plasticity locus, and interference in hierarchical neural networks",
+      "url": "https://arxiv.org/abs/2611.38623",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38621",
+      "title": "Auditing Current-Vector Selectivity in Cross-Model Residual Transfer",
+      "url": "https://arxiv.org/abs/2611.38621",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38620",
+      "title": "Harmfulness Remains Linearly Decodable While Refusal Behavior Degrades under Benign Fine-Tuning",
+      "url": "https://arxiv.org/abs/2611.38620",
+      "source": "arxiv",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2611.38619",
+      "title": "InterScenes: A Multimodal Interaction-Evolution Dataset for VLA Evaluation and Safety Validation in Automated Driving",
+      "url": "https://arxiv.org/abs/2611.38619",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38614",
+      "title": "BFloat16 Writeback Freezing Makes LLM Unlearning Fragile to Wide-Gap Four-Bit Quantization",
+      "url": "https://arxiv.org/abs/2611.38614",
+      "source": "arxiv",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2611.38610",
+      "title": "Recovering the Reduct Family and the Core from Random Samples: Minimax Rates and an Unbounded Separation",
+      "url": "https://arxiv.org/abs/2611.38610",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38609",
+      "title": "WorldSmith: Unified Agentic 3D and 4D Content Creation",
+      "url": "https://arxiv.org/abs/2611.38609",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38608",
+      "title": "Synthetic Participants for Real Interventions: The Limits of Augmenting Behavioral RCTs with Fine-Tuned LLMs",
+      "url": "https://arxiv.org/abs/2611.38608",
+      "source": "arxiv",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2611.38606",
+      "title": "ChromaNest: Stain-Conditioned Nested Graph Attention with Optical-Density Edge Priors for Leakage-Audited H&E Histopathology Classification",
+      "url": "https://arxiv.org/abs/2611.38606",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38605",
+      "title": "A Unified Framework for EEG-Video Emotion Recognition with Brain Anatomy and Temporal Priors",
+      "url": "https://arxiv.org/abs/2611.38605",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38601",
+      "title": "Evidence-Driven Failure Diagnosis and Recovery for Video Object Segmentation",
+      "url": "https://arxiv.org/abs/2611.38601",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38593",
+      "title": "Proximity over Strength in On-Policy Distillation: Evidence from Teacher Swaps in Code and Math",
+      "url": "https://arxiv.org/abs/2611.38593",
+      "source": "arxiv",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2611.38592",
+      "title": "Uncertainty Gated Quantum Kernel Residuals for Face Verification",
+      "url": "https://arxiv.org/abs/2611.38592",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38590",
+      "title": "Can RAG-Based QA Stay Neutral? Selective Amplification of Informational Bias over Politically Framed Sources",
+      "url": "https://arxiv.org/abs/2611.38590",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38588",
+      "title": "SIRCA: Root Cause Attribution in LLM Agent Trajectories via Static Interventions",
+      "url": "https://arxiv.org/abs/2611.38588",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38587",
+      "title": "Beyond Optical Models: Wave-Aware Gaussian Splatting with Two-Bounce Transport for RF Relighting",
+      "url": "https://arxiv.org/abs/2611.38587",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38586",
+      "title": "Where to Search? Generative Search Center Prediction Enhancing Visual Object Tracking Under Fast Motion",
+      "url": "https://arxiv.org/abs/2611.38586",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38585",
+      "title": "Fully Node-Private Gradient Descent",
+      "url": "https://arxiv.org/abs/2611.38585",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38584",
+      "title": "EchoACE: Action-Centric Embodied Echocardiography Foundation Model",
+      "url": "https://arxiv.org/abs/2611.38584",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38583",
+      "title": "Fitting Bayesian stable isotope mixing models in under a second with prior-data fitted networks",
+      "url": "https://arxiv.org/abs/2611.38583",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38579",
+      "title": "LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents",
+      "url": "https://arxiv.org/abs/2611.38579",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38578",
+      "title": "Width Improves Posterior Sampling in Bayesian Neural Networks",
+      "url": "https://arxiv.org/abs/2611.38578",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38573",
+      "title": "Revisiting Compact Streaming Video Memory: Preserving Both Past and Present",
+      "url": "https://arxiv.org/abs/2611.38573",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38572",
+      "title": "AdaTree: Serving-Aware Adaptive Tree Construction for Speculative Decoding",
+      "url": "https://arxiv.org/abs/2611.38572",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38571",
+      "title": "SLAI T-Rex-V2: Full-Stack Post-Training, RL Infrastructure, and Agentic Modeling for Operations Research on Ascend SuperPOD",
+      "url": "https://arxiv.org/abs/2611.38571",
+      "source": "arxiv",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2611.38568",
+      "title": "Replanning in Planar Pushing with Learned Dynamics: Frequency, Timing, and Search Effort",
+      "url": "https://arxiv.org/abs/2611.38568",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38566",
+      "title": "Beyond Expectation: Tail-Sensitive RL through Exponential Utility",
+      "url": "https://arxiv.org/abs/2611.38566",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38564",
+      "title": "Memory-Augmented Scene Understanding and Exploration for Open-World Aerial Object-Goal Navigation",
+      "url": "https://arxiv.org/abs/2611.38564",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38558",
+      "title": "Communication-Efficient Distributed Sketching for Sparse Linear Regression",
+      "url": "https://arxiv.org/abs/2611.38558",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38556",
+      "title": "Model-Agnostic Decomposition of the Difference in Mean Response Between Two Groups via Game-Theoretic Attribution with Minimum-Switching-Distortion Coupling",
+      "url": "https://arxiv.org/abs/2611.38556",
+      "source": "arxiv",
+      "category": "Research"
+    }
+  ]
+}

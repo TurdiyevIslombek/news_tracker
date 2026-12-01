@@ -1,25 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T08:37:44Z",
-  "latest": "2026-11-30",
+  "generated_at": "2026-12-01T02:28:01Z",
+  "latest": "2026-12-01",
   "days": [
+    {
+      "date": "2026-12-01",
+      "headline": "Today's developments in artificial intelligence feature new research in language model training, security assessments of post-quantum cryptography, and community-driven open-source tools. Researchers built a model where an LLM generated initial weights as code without gradient descent, while another project introduced CrowdGPT to train models using consumer hardware. Additionally, reports explored the state of open-source AI and assessed Anthropic's findings on lattice cryptography.",
+      "item_count": 15,
+      "generated_at": "2026-12-01T02:27:22Z"
+    },
     {
       "date": "2026-11-30",
       "headline": "AI Developments in Astronomy, Autonomous Driving, and Model Training Methods",
       "item_count": 15,
-      "generated_at": "2026-11-30T08:37:09Z"
+      "generated_at": "2026-12-01T02:27:22Z"
     },
     {
       "date": "2026-11-29",
       "headline": "Today's developments in artificial intelligence include a public project using crowdsourced AI agents to tackle a famous computer science problem, new research introducing a pipeline to reconstruct 3D scenes from images without initial estimates, and a dataset of rank-23 schemes for matrix multiplication. Other notable discussions explore the broader economic implications of AI automation and job displacement, alongside various industry reports.",
       "item_count": 7,
-      "generated_at": "2026-11-30T08:37:09Z"
+      "generated_at": "2026-12-01T02:27:22Z"
     },
     {
       "date": "2026-11-28",
       "headline": "Today's developments highlight challenges and new tools across the AI ecosystem, including security risks from poisoned model files on Hugging Face, an influx of AI-generated error reports halting submissions for computer scientist Donald Knuth, and research into how prompt framing affects AI coding assistants.",
       "item_count": 15,
-      "generated_at": "2026-11-30T08:37:09Z"
+      "generated_at": "2026-12-01T02:27:22Z"
     },
     {
       "date": "2026-11-27",
@@ -31,7 +37,7 @@
       "date": "2026-11-26",
       "headline": "Today's developments feature new AI applications in medicine, software developments including an AMD-focused performance patch, and editorial policy updates regarding AI-generated image metadata. Researchers also shared new architectural and verification tools, such as the Mixture-of-Loops Transformer and a shorter automated proof for the Riemann Hypothesis.",
       "item_count": 15,
-      "generated_at": "2026-11-30T08:37:09Z"
+      "generated_at": "2026-12-01T02:27:22Z"
     },
     {
       "date": "2026-11-25",

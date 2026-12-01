@@ -102,5 +102,18 @@
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
+  },
+  "2026-12-01": {
+    "headline": "Today's developments in artificial intelligence feature new research in language model training, security assessments of post-quantum cryptography, and community-driven open-source tools. Researchers built a model where an LLM generated initial weights as code without gradient descent, while another project introduced CrowdGPT to train models using consumer hardware. Additionally, reports explored the state of open-source AI and assessed Anthropic's findings on lattice cryptography.",
+    "basis": [
+      "web:0e3bf56e0ae9b22b",
+      "web:a034944dd9a6b9c7",
+      "web:a4f0bd60150edcd7",
+      "web:aaf7a170ff7e5a10",
+      "web:c66d4d19a424fb0d",
+      "web:e093bb0035b60f22"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
   }
 }
