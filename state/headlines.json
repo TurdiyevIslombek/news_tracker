@@ -115,5 +115,18 @@
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
+  },
+  "2026-12-02": {
+    "headline": "Today's AI developments feature new open-weight models and infrastructure updates, alongside research into game generation benchmarks and architecture efficiency.",
+    "basis": [
+      "arxiv:2611.38800",
+      "web:00d0ad161b5f76bf",
+      "web:2fab1b5d17b3d0b4",
+      "web:61444d911f5b1f96",
+      "web:79b71893e69dee6b",
+      "web:d8c1c57edd927f6a"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
   }
 }

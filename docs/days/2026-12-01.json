@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T02:27:22Z",
+  "generated_at": "2026-12-02T02:54:00Z",
   "headline": "Today's developments in artificial intelligence feature new research in language model training, security assessments of post-quantum cryptography, and community-driven open-source tools. Researchers built a model where an LLM generated initial weights as code without gradient descent, while another project introduced CrowdGPT to train models using consumer hardware. Additionally, reports explored the state of open-source AI and assessed Anthropic's findings on lattice cryptography.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
       "source": "hn",
       "category": "Industry",
-      "score": 6.225,
+      "score": 5.972,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1033,
+        "hn_points": 1099,
         "github_stars": 0
       },
       "published_at": "2026-11-30T12:09:28Z",
@@ -24,51 +24,15 @@
       "summary_status": "done"
     },
     {
-      "id": "web:a034944dd9a6b9c7",
-      "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-      "source": "hn",
-      "category": "Research",
-      "score": 5.751,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 523,
-        "github_stars": 0
-      },
-      "published_at": "2026-11-30T15:41:36Z",
-      "summary": "Only a title is available, so details are unclear.",
-      "why_it_matters": "The available text is too thin to provide meaningful context.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:aaf7a170ff7e5a10",
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "url": "https://weights-as-code.pages.dev/",
-      "source": "hn",
-      "category": "Research",
-      "score": 5.636,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 484,
-        "github_stars": 0
-      },
-      "published_at": "2026-11-30T13:00:19Z",
-      "summary": "Researchers built a language model where an LLM wrote a compiler that generated 97% of the model's initial weights as sparse tables without gradient descent. A small 103M-parameter network was then trained on top using gradient descent, and an external edit layer allows continuous knowledge updates without retraining. The resulting table model achieved better word-level perplexity and higher zero-shot accuracy compared to a baseline model.",
-      "why_it_matters": "This approach demonstrates a new way to combine direct weight programming with traditional training, enabling continuous knowledge updates and improved efficiency.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "web:0e3bf56e0ae9b22b",
       "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
       "url": "https://cirg.org/statements/1/?dedupe",
       "source": "hn",
       "category": "Research",
-      "score": 5.543,
+      "score": 5.848,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 328,
+        "hn_points": 801,
         "github_stars": 0
       },
       "published_at": "2026-11-30T22:55:32Z",
@@ -83,10 +47,10 @@
       "url": "https://www.crowdgpt.net/",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.436,
+      "score": 5.558,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 315,
+        "hn_points": 587,
         "github_stars": 0
       },
       "published_at": "2026-11-30T19:48:01Z",
@@ -96,12 +60,48 @@
       "summary_status": "done"
     },
     {
+      "id": "web:a034944dd9a6b9c7",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "source": "hn",
+      "category": "Research",
+      "score": 5.466,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 556,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T15:41:36Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The available text is too thin to provide meaningful context.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:aaf7a170ff7e5a10",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
+      "source": "hn",
+      "category": "Research",
+      "score": 5.395,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 528,
+        "github_stars": 0
+      },
+      "published_at": "2026-11-30T13:00:19Z",
+      "summary": "Researchers built a language model where an LLM wrote a compiler that generated 97% of the model's initial weights as sparse tables without gradient descent. A small 103M-parameter network was then trained on top using gradient descent, and an external edit layer allows continuous knowledge updates without retraining. The resulting table model achieved better word-level perplexity and higher zero-shot accuracy compared to a baseline model.",
+      "why_it_matters": "This approach demonstrates a new way to combine direct weight programming with traditional training, enabling continuous knowledge updates and improved efficiency.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:e093bb0035b60f22",
       "title": "State of Open Source on Hugging Face: Fall 2026",
       "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
       "source": "blog:huggingface",
       "category": "Industry",
-      "score": 3.89,
+      "score": 3.489,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -119,7 +119,7 @@
       "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
       "source": "blog:google_research",
       "category": "Research",
-      "score": 3.823,
+      "score": 3.452,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -137,7 +137,7 @@
       "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
       "source": "blog:nvidia",
       "category": "Training method",
-      "score": 3.769,
+      "score": 3.423,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -155,7 +155,7 @@
       "url": "https://huggingface.co/blog/allenai/olmicro",
       "source": "blog:huggingface",
       "category": "Tool / Open source",
-      "score": 3.754,
+      "score": 3.414,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -173,7 +173,7 @@
       "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "source": "blog:huggingface",
       "category": "Model release",
-      "score": 3.731,
+      "score": 3.402,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -191,7 +191,7 @@
       "url": "https://huggingface.co/blog/nvidia/autofa",
       "source": "blog:huggingface",
       "category": "Tool / Open source",
-      "score": 3.706,
+      "score": 3.388,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -209,11 +209,11 @@
       "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.357,
+      "score": 3.356,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 230
+        "github_stars": 246
       },
       "published_at": "2026-11-27T12:19:13Z",
       "summary": "This repository provides infrastructure to run lightweight, sandboxed Linux microVM desktops on a personal computer for AI agents to use via Model Context Protocol (MCP). Each desktop runs applications like Firefox and starts up in about a second by sharing memory with a running template. It supports macOS on Apple silicon and Linux with KVM.",
@@ -227,7 +227,7 @@
       "url": "https://arxiv.org/abs/2611.38633",
       "source": "arxiv",
       "category": "Research",
-      "score": 0.159,
+      "score": 0.088,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -245,7 +245,7 @@
       "url": "https://arxiv.org/abs/2611.38632",
       "source": "arxiv",
       "category": "Research",
-      "score": 0.159,
+      "score": 0.088,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -263,7 +263,7 @@
       "url": "https://arxiv.org/abs/2611.38629",
       "source": "arxiv",
       "category": "Training method",
-      "score": 0.159,
+      "score": 0.087,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -278,16 +278,16 @@
   ],
   "more": [
     {
-      "id": "web:aca57ea8df87118e",
-      "title": "AI is now smarter than me",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "id": "web:88174a0783cc8954",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
       "source": "hn",
       "category": "Industry"
     },
     {
-      "id": "web:88174a0783cc8954",
-      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "id": "web:aca57ea8df87118e",
+      "title": "AI is now smarter than me",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
       "source": "hn",
       "category": "Industry"
     },

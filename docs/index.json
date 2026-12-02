@@ -1,19 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T02:28:01Z",
-  "latest": "2026-12-01",
+  "generated_at": "2026-12-02T02:54:34Z",
+  "latest": "2026-12-02",
   "days": [
+    {
+      "date": "2026-12-02",
+      "headline": "Today's AI developments feature new open-weight models and infrastructure updates, alongside research into game generation benchmarks and architecture efficiency.",
+      "item_count": 15,
+      "generated_at": "2026-12-02T02:54:00Z"
+    },
     {
       "date": "2026-12-01",
       "headline": "Today's developments in artificial intelligence feature new research in language model training, security assessments of post-quantum cryptography, and community-driven open-source tools. Researchers built a model where an LLM generated initial weights as code without gradient descent, while another project introduced CrowdGPT to train models using consumer hardware. Additionally, reports explored the state of open-source AI and assessed Anthropic's findings on lattice cryptography.",
       "item_count": 15,
-      "generated_at": "2026-12-01T02:27:22Z"
+      "generated_at": "2026-12-02T02:54:00Z"
     },
     {
       "date": "2026-11-30",
       "headline": "AI Developments in Astronomy, Autonomous Driving, and Model Training Methods",
       "item_count": 15,
-      "generated_at": "2026-12-01T02:27:22Z"
+      "generated_at": "2026-12-02T02:54:00Z"
     },
     {
       "date": "2026-11-29",
