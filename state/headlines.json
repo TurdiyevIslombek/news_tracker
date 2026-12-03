@@ -117,14 +117,27 @@
     "status": "done"
   },
   "2026-12-02": {
-    "headline": "Today's AI developments feature new open-weight models and infrastructure updates, alongside research into game generation benchmarks and architecture efficiency.",
+    "headline": "Amazon and Cloudflare release new open-weights models, while Hetzner launches a European inference API service. Meanwhile, researchers introduce new benchmarks and frameworks for AI-generated games and safety evaluation, and industry reports highlight differences in prompt caching costs and automated suspension issues.",
     "basis": [
       "arxiv:2611.38800",
+      "arxiv:2611.41434",
       "web:00d0ad161b5f76bf",
       "web:2fab1b5d17b3d0b4",
       "web:61444d911f5b1f96",
-      "web:79b71893e69dee6b",
       "web:d8c1c57edd927f6a"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
+  },
+  "2026-12-03": {
+    "headline": "Today's developments focus on new agent frameworks and software tools, alongside ongoing industry debates over copyright, energy use, and the regulation of secret internal models.",
+    "basis": [
+      "arxiv:2612.02442",
+      "web:076a2847d4367315",
+      "web:13a779a92103e3e6",
+      "web:488644cd2609e754",
+      "web:71c7aad5f1d4cec4",
+      "web:902bface952075fd"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"

@@ -1,19 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T02:54:34Z",
-  "latest": "2026-12-02",
+  "generated_at": "2026-12-03T07:43:03Z",
+  "latest": "2026-12-03",
   "days": [
     {
-      "date": "2026-12-02",
-      "headline": "Today's AI developments feature new open-weight models and infrastructure updates, alongside research into game generation benchmarks and architecture efficiency.",
+      "date": "2026-12-03",
+      "headline": "Today's developments focus on new agent frameworks and software tools, alongside ongoing industry debates over copyright, energy use, and the regulation of secret internal models.",
       "item_count": 15,
-      "generated_at": "2026-12-02T02:54:00Z"
+      "generated_at": "2026-12-03T07:42:08Z"
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "Amazon and Cloudflare release new open-weights models, while Hetzner launches a European inference API service. Meanwhile, researchers introduce new benchmarks and frameworks for AI-generated games and safety evaluation, and industry reports highlight differences in prompt caching costs and automated suspension issues.",
+      "item_count": 15,
+      "generated_at": "2026-12-03T07:42:08Z"
     },
     {
       "date": "2026-12-01",
       "headline": "Today's developments in artificial intelligence feature new research in language model training, security assessments of post-quantum cryptography, and community-driven open-source tools. Researchers built a model where an LLM generated initial weights as code without gradient descent, while another project introduced CrowdGPT to train models using consumer hardware. Additionally, reports explored the state of open-source AI and assessed Anthropic's findings on lattice cryptography.",
       "item_count": 15,
-      "generated_at": "2026-12-02T02:54:00Z"
+      "generated_at": "2026-12-03T07:42:08Z"
     },
     {
       "date": "2026-11-30",

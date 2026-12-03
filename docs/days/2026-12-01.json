@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-01",
-  "generated_at": "2026-12-02T02:54:00Z",
+  "generated_at": "2026-12-03T07:42:08Z",
   "headline": "Today's developments in artificial intelligence feature new research in language model training, security assessments of post-quantum cryptography, and community-driven open-source tools. Researchers built a model where an LLM generated initial weights as code without gradient descent, while another project introduced CrowdGPT to train models using consumer hardware. Additionally, reports explored the state of open-source AI and assessed Anthropic's findings on lattice cryptography.",
   "headline_status": "done",
   "items": [
@@ -209,11 +209,11 @@
       "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.356,
+      "score": 3.373,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 246
+        "github_stars": 253
       },
       "published_at": "2026-11-27T12:19:13Z",
       "summary": "This repository provides infrastructure to run lightweight, sandboxed Linux microVM desktops on a personal computer for AI agents to use via Model Context Protocol (MCP). Each desktop runs applications like Firefox and starts up in about a second by sharing memory with a running template. It supports macOS on Apple silicon and Linux with KVM.",
