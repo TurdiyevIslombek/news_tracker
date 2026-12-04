@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T07:42:08Z",
-  "headline": "Today's developments focus on new agent frameworks and software tools, alongside ongoing industry debates over copyright, energy use, and the regulation of secret internal models.",
+  "generated_at": "2026-12-04T08:00:21Z",
+  "headline": "Today in AI: Debates over model releases and industry ethics, new open-source tools designed for AI agents, and research into improving agent frameworks and video generation.",
   "headline_status": "done",
   "items": [
     {
@@ -11,10 +11,10 @@
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "source": "hn",
       "category": "Industry",
-      "score": 5.989,
+      "score": 5.995,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 696,
+        "hn_points": 988,
         "github_stars": 0
       },
       "published_at": "2026-12-02T21:26:00Z",
@@ -29,10 +29,10 @@
       "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
       "source": "hn",
       "category": "Industry",
-      "score": 5.964,
+      "score": 5.874,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 691,
+        "hn_points": 862,
         "github_stars": 0
       },
       "published_at": "2026-12-02T20:28:54Z",
@@ -42,20 +42,20 @@
       "summary_status": "done"
     },
     {
-      "id": "web:13a779a92103e3e6",
-      "title": "Objections to \"AI\"",
-      "url": "https://eugenrochko.com/robots",
-      "source": "hn",
-      "category": "Industry",
-      "score": 5.559,
+      "id": "github:wrong-nebula/forma",
+      "title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "url": "https://github.com/wrong-nebula/forma",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 5.665,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 478,
-        "github_stars": 0
+        "hn_points": 0,
+        "github_stars": 6088
       },
-      "published_at": "2026-12-02T14:34:39Z",
-      "summary": "A developer outlines personal objections to large language models, focusing on copyright issues regarding training data, high energy consumption, and the concentration of economic and political power. The text argues that generative tools create digital pollution and shift control from individuals to a few billionaires.",
-      "why_it_matters": "It highlights common ethical, environmental, and socio-economic criticisms raised against the widespread deployment of large language models.",
+      "published_at": "2026-12-02T18:09:07Z",
+      "summary": "Forma is a tiny, pure-Rust 3D modeling engine weighing roughly 1.2 MB that is designed specifically for AI agents instead of humans. It replaces heavy software like headless Blender with a declarative pipe language, semantic selectors, and an MCP server. Benchmarks show it runs significantly faster, uses drastically less memory, and achieves higher task pass rates across multiple models.",
+      "why_it_matters": "It offers a lightweight, high-performance 3D modeling tool built from the ground up for AI agents to interact with efficiently via standard protocols.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -65,9 +65,9 @@
       "url": "https://huggingface.co/papers/2612.02442",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.438,
+      "score": 5.393,
       "signals": {
-        "hf_upvotes": 151,
+        "hf_upvotes": 168,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -78,12 +78,48 @@
       "summary_status": "done"
     },
     {
+      "id": "web:13a779a92103e3e6",
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.359,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 494,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-02T14:34:39Z",
+      "summary": "A developer outlines personal objections to large language models, focusing on copyright issues regarding training data, high energy consumption, and the concentration of economic and political power. The text argues that generative tools create digital pollution and shift control from individuals to a few billionaires.",
+      "why_it_matters": "It highlights common ethical, environmental, and socio-economic criticisms raised against the widespread deployment of large language models.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:488644cd2609e754",
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.219,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 430,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-02T11:52:13Z",
+      "summary": "This blog post argues that complex workflows, prompting tricks, and custom testing skills built on top of AI models frequently become obsolete because newer, more powerful models make them unnecessary. The author cites several examples where simpler setups or raw model capability outperformed engineered frameworks. The piece suggests that chasing elaborate wrappers is often a waste of time as foundational model capabilities advance.",
+      "why_it_matters": "It highlights how rapid progress in core AI model capabilities continually invalidates specialized engineering workflows and prompting frameworks.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:71c7aad5f1d4cec4",
       "title": "Code-driven AI illustrations are more useful than images from image models",
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.328,
+      "score": 5.169,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 451,
@@ -96,32 +132,14 @@
       "summary_status": "done"
     },
     {
-      "id": "web:488644cd2609e754",
-      "title": "The bitter lesson ate your AI factory",
-      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-      "source": "hn",
-      "category": "Industry",
-      "score": 5.292,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 362,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-02T11:52:13Z",
-      "summary": "This blog post argues that complex workflows, prompting tricks, and custom testing skills built on top of AI models frequently become obsolete because newer, more powerful models make them unnecessary. The author cites several examples where simpler setups or raw model capability outperformed engineered frameworks. The piece suggests that chasing elaborate wrappers is often a waste of time as foundational model capabilities advance.",
-      "why_it_matters": "It highlights how rapid progress in core AI model capabilities continually invalidates specialized engineering workflows and prompting frameworks.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.02428",
       "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
       "url": "https://huggingface.co/papers/2612.02428",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.267,
+      "score": 5.139,
       "signals": {
-        "hf_upvotes": 127,
+        "hf_upvotes": 130,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -132,32 +150,14 @@
       "summary_status": "done"
     },
     {
-      "id": "github:wrong-nebula/forma",
-      "title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "url": "https://github.com/wrong-nebula/forma",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 5.257,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 2034
-      },
-      "published_at": "2026-12-02T18:09:07Z",
-      "summary": "Forma is a tiny, pure-Rust 3D modeling engine weighing roughly 1.2 MB that is designed specifically for AI agents instead of humans. It replaces heavy software like headless Blender with a declarative pipe language, semantic selectors, and an MCP server. Benchmarks show it runs significantly faster, uses drastically less memory, and achieves higher task pass rates across multiple models.",
-      "why_it_matters": "It offers a lightweight, high-performance 3D modeling tool built from the ground up for AI agents to interact with efficiently via standard protocols.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2611.36706",
       "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
       "url": "https://huggingface.co/papers/2611.36706",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 5.026,
+      "score": 5.097,
       "signals": {
-        "hf_upvotes": 24,
+        "hf_upvotes": 35,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -168,14 +168,32 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.03216",
+      "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+      "url": "https://huggingface.co/papers/2612.03216",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.993,
+      "signals": {
+        "hf_upvotes": 107,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-02T05:53:48Z",
+      "summary": "Researchers introduce Beers, a unified multimodal model that extends pretrained vision-language models to handle image generation and editing directly. By keeping the native visual encoder and language backbone, the model shares computation across understanding, generation, and editing tasks. A progressive training approach helps avoid conflicts between tasks and allows the model to perform multi-turn image editing without extra fine-tuning.",
+      "why_it_matters": "This approach allows a single model to understand and generate images natively without needing separate image generation components.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2611.41901",
       "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
       "url": "https://huggingface.co/papers/2611.41901",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.925,
+      "score": 4.817,
       "signals": {
-        "hf_upvotes": 90,
+        "hf_upvotes": 94,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -186,20 +204,20 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.02431",
-      "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
-      "url": "https://huggingface.co/papers/2612.02431",
+      "id": "arxiv:2612.04349",
+      "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+      "url": "https://huggingface.co/papers/2612.04349",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.604,
+      "score": 4.681,
       "signals": {
-        "hf_upvotes": 65,
+        "hf_upvotes": 68,
         "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-02T00:00:00Z",
-      "summary": "The authors present EvalOpt, a framework that evolves evaluators for open-ended tasks based on human feedback without altering the base model's weights. By combining preference mining and depth-first evaluator evolution, the method outperforms existing baselines across multiple domains.",
-      "why_it_matters": "It offers a more reliable way to align machine-generated evaluations with human preferences for complex, open-ended tasks.",
+      "published_at": "2026-12-02T18:59:03Z",
+      "summary": "The authors introduce Quartet4D, a framework that improves how multimodal large language models understand motion by framing 3D trajectories from the specific perspective requested in a question. Experiments on motion benchmarks show that question-aligned relative trajectories yield better performance than world coordinate trajectories.",
+      "why_it_matters": "It demonstrates that presenting motion evidence from the correct perspective helps vision-language models reason more effectively about 4D space.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -209,9 +227,9 @@
       "url": "https://huggingface.co/papers/2612.02403",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.593,
+      "score": 4.559,
       "signals": {
-        "hf_upvotes": 23,
+        "hf_upvotes": 26,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -222,56 +240,38 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.03900",
+      "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+      "url": "https://huggingface.co/papers/2612.03900",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 4.551,
+      "signals": {
+        "hf_upvotes": 63,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-02T14:18:52Z",
+      "summary": "The authors present DiffusionPOND, an online reinforcement learning framework designed for few-step generative models. It avoids relying on pretrained teachers or explicit policy likelihoods by using black-box rewards to rank outputs and match distributions toward high-reward results. Experiments across image, video, and audio-video models show it improves generation quality while requiring only a few evaluation steps.",
+      "why_it_matters": "It provides a scalable way to improve few-step generative models using reinforcement learning without complex dependencies on auxiliary models.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.01413",
       "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
       "url": "https://huggingface.co/papers/2612.01413",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.521,
+      "score": 4.539,
       "signals": {
-        "hf_upvotes": 40,
+        "hf_upvotes": 55,
         "hn_points": 0,
         "github_stars": 0
       },
       "published_at": "2026-12-03T00:00:00Z",
       "summary": "Researchers introduce 3AGameFactory-GameBench, a benchmark designed to evaluate how well large language models can handle full-cycle game development across production stages like white-box construction, asset generation, and playtesting. Testing shows that current systems still struggle to reliably produce complete, playable games.",
       "why_it_matters": "It provides a comprehensive testing ground to diagnose current model limitations in end-to-end software and game creation pipelines.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.02084",
-      "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
-      "url": "https://huggingface.co/papers/2612.02084",
-      "source": "hf_papers",
-      "category": "Model release",
-      "score": 4.475,
-      "signals": {
-        "hf_upvotes": 57,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-02T00:00:00Z",
-      "summary": "Sage-Interaction is a new omni-model that combines real-time conversational communication with background task delegation using an asynchronous backend. It was trained using a multi-agent role-playing system and an asymmetric audio-video supervision objective.",
-      "why_it_matters": "It enables real-time AI assistants to chat fluidly with users while simultaneously handling longer-running tasks in the background.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.04349",
-      "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
-      "url": "https://huggingface.co/papers/2612.04349",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.44,
-      "signals": {
-        "hf_upvotes": 41,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-02T18:59:03Z",
-      "summary": "The authors introduce Quartet4D, a framework that improves how multimodal large language models understand motion by framing 3D trajectories from the specific perspective requested in a question. Experiments on motion benchmarks show that question-aligned relative trajectories yield better performance than world coordinate trajectories.",
-      "why_it_matters": "It demonstrates that presenting motion evidence from the correct perspective helps vision-language models reason more effectively about 4D space.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
@@ -292,6 +292,13 @@
       "category": "Industry"
     },
     {
+      "id": "arxiv:2612.02431",
+      "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+      "url": "https://huggingface.co/papers/2612.02431",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "web:18bf94fcbac6dce2",
       "title": "AI 'prepping' for the medium term",
       "url": "https://anil.recoil.org/notes/ai-prepping",
@@ -299,18 +306,25 @@
       "category": "Industry"
     },
     {
+      "id": "arxiv:2612.02557",
+      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2612.02557",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.02084",
+      "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+      "url": "https://huggingface.co/papers/2612.02084",
+      "source": "hf_papers",
+      "category": "Model release"
+    },
+    {
       "id": "web:bef04c4cd1bf5227",
       "title": "Gemini 4 Live and Gemini 4 Live Translate",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
       "source": "hn",
       "category": "Industry"
-    },
-    {
-      "id": "arxiv:2612.03216",
-      "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
-      "url": "https://huggingface.co/papers/2612.03216",
-      "source": "hf_papers",
-      "category": "Training method"
     },
     {
       "id": "arxiv:2612.02356",
@@ -327,18 +341,11 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.03900",
-      "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
-      "url": "https://huggingface.co/papers/2612.03900",
+      "id": "arxiv:2612.04359",
+      "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+      "url": "https://huggingface.co/papers/2612.04359",
       "source": "hf_papers",
-      "category": "Training method"
-    },
-    {
-      "id": "arxiv:2612.02557",
-      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
-      "url": "https://huggingface.co/papers/2612.02557",
-      "source": "hf_papers",
-      "category": "Training method"
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.04169",
@@ -355,9 +362,9 @@
       "category": "Training method"
     },
     {
-      "id": "arxiv:2612.04359",
-      "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
-      "url": "https://huggingface.co/papers/2612.04359",
+      "id": "arxiv:2612.04354",
+      "title": "Rover: Interaction-Preserving Video Reshooting",
+      "url": "https://huggingface.co/papers/2612.04354",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -369,16 +376,44 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.04354",
-      "title": "Rover: Interaction-Preserving Video Reshooting",
-      "url": "https://huggingface.co/papers/2612.04354",
+      "id": "arxiv:2611.39353",
+      "title": "LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning",
+      "url": "https://huggingface.co/papers/2611.39353",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2611.39353",
-      "title": "LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning",
-      "url": "https://huggingface.co/papers/2611.39353",
+      "id": "arxiv:2611.40699",
+      "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
+      "url": "https://huggingface.co/papers/2611.40699",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.01681",
+      "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+      "url": "https://huggingface.co/papers/2612.01681",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "github:matheusmongarde/zapflow",
+      "title": "matheusmongarde/zapflow: 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT",
+      "url": "https://github.com/matheusmongarde/zapflow",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.02077",
+      "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training",
+      "url": "https://huggingface.co/papers/2612.02077",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.35688",
+      "title": "MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory",
+      "url": "https://huggingface.co/papers/2611.35688",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -390,30 +425,30 @@
       "category": "Industry"
     },
     {
-      "id": "github:matheusmongarde/zapflow",
-      "title": "matheusmongarde/zapflow: 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT",
-      "url": "https://github.com/matheusmongarde/zapflow",
-      "source": "github",
-      "category": "Tool / Open source"
-    },
-    {
-      "id": "arxiv:2612.01681",
-      "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
-      "url": "https://huggingface.co/papers/2612.01681",
+      "id": "arxiv:2612.00917",
+      "title": "Can VLMs Reason When to Stop for Human Safety?",
+      "url": "https://huggingface.co/papers/2612.00917",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.02077",
-      "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training",
-      "url": "https://huggingface.co/papers/2612.02077",
+      "id": "arxiv:2612.04177",
+      "title": "JeVLM: System 1.5 Made Easy for VLMs",
+      "url": "https://huggingface.co/papers/2612.04177",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2611.40699",
-      "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
-      "url": "https://huggingface.co/papers/2611.40699",
+      "id": "web:d67c17247bc53687",
+      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+      "url": "https://gomodel.enterpilot.io/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "arxiv:2612.00577",
+      "title": "Zero-Data On-Policy Self-Evolution of Large Language Models",
+      "url": "https://huggingface.co/papers/2612.00577",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -432,24 +467,24 @@
       "category": "Industry"
     },
     {
-      "id": "web:17808eda7307df18",
-      "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
-      "url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/",
-      "source": "blog:nvidia",
-      "category": "Industry"
-    },
-    {
-      "id": "arxiv:2611.35688",
-      "title": "MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory",
-      "url": "https://huggingface.co/papers/2611.35688",
+      "id": "arxiv:2611.39488",
+      "title": "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
+      "url": "https://huggingface.co/papers/2611.39488",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "web:d67c17247bc53687",
-      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
-      "url": "https://gomodel.enterpilot.io/",
-      "source": "hn",
+      "id": "arxiv:2611.34115",
+      "title": "A Simple Yet Effective Agent for Open-World Aerial Object Search",
+      "url": "https://huggingface.co/papers/2611.34115",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "web:17808eda7307df18",
+      "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
+      "url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/",
+      "source": "blog:nvidia",
       "category": "Industry"
     },
     {
@@ -481,9 +516,9 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2612.00577",
-      "title": "Zero-Data On-Policy Self-Evolution of Large Language Models",
-      "url": "https://huggingface.co/papers/2612.00577",
+      "id": "arxiv:2611.35509",
+      "title": "DuoEdit: A Unified Local Video Editing Model Learning Only Two Primitive Operators",
+      "url": "https://huggingface.co/papers/2611.35509",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -502,6 +537,13 @@
       "category": "Industry"
     },
     {
+      "id": "arxiv:2612.02942",
+      "title": "UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory",
+      "url": "https://huggingface.co/papers/2612.02942",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "web:97eeb16efc6f3bb5",
       "title": "Joint statement on transition to post-quantum cryptography",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
@@ -509,53 +551,11 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2611.39488",
-      "title": "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
-      "url": "https://huggingface.co/papers/2611.39488",
+      "id": "arxiv:2612.00862",
+      "title": "LegoReview: Scaling Code Review Data with Verification from Pull Request Histories",
+      "url": "https://huggingface.co/papers/2612.00862",
       "source": "hf_papers",
       "category": "Research"
-    },
-    {
-      "id": "arxiv:2611.35509",
-      "title": "DuoEdit: A Unified Local Video Editing Model Learning Only Two Primitive Operators",
-      "url": "https://huggingface.co/papers/2611.35509",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "web:7a06834cd28ce19f",
-      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
-      "url": "https://mistral.ai/news/glm-5-4/",
-      "source": "blog:mistral",
-      "category": "Model release"
-    },
-    {
-      "id": "web:a7ba952ed867e5a7",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "source": "blog:openai",
-      "category": "Industry"
-    },
-    {
-      "id": "web:257bab04e1f6a924",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "source": "blog:openai",
-      "category": "Industry"
-    },
-    {
-      "id": "web:f9f78bf750281d1a",
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "source": "blog:openai",
-      "category": "Industry"
-    },
-    {
-      "id": "web:472e764eb88a464d",
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "blog:openai",
-      "category": "Industry"
     }
   ]
 }

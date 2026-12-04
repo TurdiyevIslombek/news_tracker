@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-02",
-  "generated_at": "2026-12-03T07:42:08Z",
+  "generated_at": "2026-12-04T08:00:21Z",
   "headline": "Amazon and Cloudflare release new open-weights models, while Hetzner launches a European inference API service. Meanwhile, researchers introduce new benchmarks and frameworks for AI-generated games and safety evaluation, and industry reports highlight differences in prompt caching costs and automated suspension issues.",
   "headline_status": "done",
   "items": [
@@ -263,11 +263,11 @@
       "url": "https://github.com/mocasus/unprompted",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.875,
+      "score": 3.967,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 534
+        "github_stars": 622
       },
       "published_at": "2026-11-29T15:09:21Z",
       "summary": "This repository provides a web design engine and anti-slop filter designed to prevent AI coding agents from generating repetitive, generic user interfaces. It includes anti-slop craft rules, visual direction archetypes, and deterministic verification tools like a rule scanner and auto-fixer. These tools help guide AI-generated code to follow professional design and accessibility standards.",

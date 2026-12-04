@@ -130,14 +130,27 @@
     "status": "done"
   },
   "2026-12-03": {
-    "headline": "Today's developments focus on new agent frameworks and software tools, alongside ongoing industry debates over copyright, energy use, and the regulation of secret internal models.",
+    "headline": "Today in AI: Debates over model releases and industry ethics, new open-source tools designed for AI agents, and research into improving agent frameworks and video generation.",
     "basis": [
       "arxiv:2612.02442",
+      "github:wrong-nebula/forma",
       "web:076a2847d4367315",
       "web:13a779a92103e3e6",
       "web:488644cd2609e754",
-      "web:71c7aad5f1d4cec4",
       "web:902bface952075fd"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
+  },
+  "2026-12-04": {
+    "headline": "Recent developments in artificial intelligence include new physics and multimodal model releases, benchmark tests for physical AI, and tracking data on the performance gap between open-weight and proprietary models. Updates also cover software development experiments using coding agents and discussions on the risks of military AI systems. Together, these releases highlight ongoing progress in physical modeling, multimodal capabilities, and practical engineering applications.",
+    "basis": [
+      "arxiv:2612.01618",
+      "arxiv:2612.04362",
+      "github:minimax-ai/minimax-m4",
+      "web:6adc200fb4c45f2a",
+      "web:e320273d07e810e5",
+      "web:e6feb77fd1b322cc"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
