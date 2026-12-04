@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-03",
-  "generated_at": "2026-12-04T08:00:21Z",
+  "generated_at": "2026-12-04T20:57:18Z",
   "headline": "Today in AI: Debates over model releases and industry ethics, new open-source tools designed for AI agents, and research into improving agent frameworks and video generation.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "source": "hn",
       "category": "Industry",
-      "score": 5.995,
+      "score": 5.999,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 988,
+        "hn_points": 992,
         "github_stars": 0
       },
       "published_at": "2026-12-02T21:26:00Z",
@@ -47,11 +47,11 @@
       "url": "https://github.com/wrong-nebula/forma",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 5.665,
+      "score": 5.79,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 6088
+        "github_stars": 7501
       },
       "published_at": "2026-12-02T18:09:07Z",
       "summary": "Forma is a tiny, pure-Rust 3D modeling engine weighing roughly 1.2 MB that is designed specifically for AI agents instead of humans. It replaces heavy software like headless Blender with a declarative pipe language, semantic selectors, and an MCP server. Benchmarks show it runs significantly faster, uses drastically less memory, and achieves higher task pass rates across multiple models.",
@@ -155,9 +155,9 @@
       "url": "https://huggingface.co/papers/2611.36706",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 5.097,
+      "score": 5.124,
       "signals": {
-        "hf_upvotes": 35,
+        "hf_upvotes": 36,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -173,9 +173,9 @@
       "url": "https://huggingface.co/papers/2612.03216",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.993,
+      "score": 5.011,
       "signals": {
-        "hf_upvotes": 107,
+        "hf_upvotes": 109,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -209,15 +209,51 @@
       "url": "https://huggingface.co/papers/2612.04349",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.681,
+      "score": 4.709,
       "signals": {
-        "hf_upvotes": 68,
+        "hf_upvotes": 70,
         "hn_points": 0,
         "github_stars": 0
       },
       "published_at": "2026-12-02T18:59:03Z",
       "summary": "The authors introduce Quartet4D, a framework that improves how multimodal large language models understand motion by framing 3D trajectories from the specific perspective requested in a question. Experiments on motion benchmarks show that question-aligned relative trajectories yield better performance than world coordinate trajectories.",
       "why_it_matters": "It demonstrates that presenting motion evidence from the correct perspective helps vision-language models reason more effectively about 4D space.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.01413",
+      "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+      "url": "https://huggingface.co/papers/2612.01413",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.574,
+      "signals": {
+        "hf_upvotes": 57,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-03T00:00:00Z",
+      "summary": "Researchers introduce 3AGameFactory-GameBench, a benchmark designed to evaluate how well large language models can handle full-cycle game development across production stages like white-box construction, asset generation, and playtesting. Testing shows that current systems still struggle to reliably produce complete, playable games.",
+      "why_it_matters": "It provides a comprehensive testing ground to diagnose current model limitations in end-to-end software and game creation pipelines.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.03900",
+      "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+      "url": "https://huggingface.co/papers/2612.03900",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 4.567,
+      "signals": {
+        "hf_upvotes": 64,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-02T14:18:52Z",
+      "summary": "The authors present DiffusionPOND, an online reinforcement learning framework designed for few-step generative models. It avoids relying on pretrained teachers or explicit policy likelihoods by using black-box rewards to rank outputs and match distributions toward high-reward results. Experiments across image, video, and audio-video models show it improves generation quality while requiring only a few evaluation steps.",
+      "why_it_matters": "It provides a scalable way to improve few-step generative models using reinforcement learning without complex dependencies on auxiliary models.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -236,42 +272,6 @@
       "published_at": "2026-12-02T00:00:00Z",
       "summary": "This paper introduces DominoPlanner, a framework that uses code tools and execution verification to help video generation models handle physical dynamics and causal dependencies. The researchers also release a dataset of verified code tool trajectories and a benchmark to evaluate multistage event chains.",
       "why_it_matters": "It shifts physical reasoning in video generation from guessing pixels to using verifiable code execution, improving causal consistency.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.03900",
-      "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
-      "url": "https://huggingface.co/papers/2612.03900",
-      "source": "hf_papers",
-      "category": "Training method",
-      "score": 4.551,
-      "signals": {
-        "hf_upvotes": 63,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-02T14:18:52Z",
-      "summary": "The authors present DiffusionPOND, an online reinforcement learning framework designed for few-step generative models. It avoids relying on pretrained teachers or explicit policy likelihoods by using black-box rewards to rank outputs and match distributions toward high-reward results. Experiments across image, video, and audio-video models show it improves generation quality while requiring only a few evaluation steps.",
-      "why_it_matters": "It provides a scalable way to improve few-step generative models using reinforcement learning without complex dependencies on auxiliary models.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.01413",
-      "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
-      "url": "https://huggingface.co/papers/2612.01413",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.539,
-      "signals": {
-        "hf_upvotes": 55,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-03T00:00:00Z",
-      "summary": "Researchers introduce 3AGameFactory-GameBench, a benchmark designed to evaluate how well large language models can handle full-cycle game development across production stages like white-box construction, asset generation, and playtesting. Testing shows that current systems still struggle to reliably produce complete, playable games.",
-      "why_it_matters": "It provides a comprehensive testing ground to diagnose current model limitations in end-to-end software and game creation pipelines.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
@@ -390,18 +390,18 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.01681",
-      "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
-      "url": "https://huggingface.co/papers/2612.01681",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "github:matheusmongarde/zapflow",
       "title": "matheusmongarde/zapflow: 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT",
       "url": "https://github.com/matheusmongarde/zapflow",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.01681",
+      "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+      "url": "https://huggingface.co/papers/2612.01681",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.02077",
@@ -414,6 +414,13 @@
       "id": "arxiv:2611.35688",
       "title": "MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory",
       "url": "https://huggingface.co/papers/2611.35688",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.04177",
+      "title": "JeVLM: System 1.5 Made Easy for VLMs",
+      "url": "https://huggingface.co/papers/2612.04177",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -432,13 +439,6 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.04177",
-      "title": "JeVLM: System 1.5 Made Easy for VLMs",
-      "url": "https://huggingface.co/papers/2612.04177",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "web:d67c17247bc53687",
       "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
       "url": "https://gomodel.enterpilot.io/",
@@ -449,6 +449,13 @@
       "id": "arxiv:2612.00577",
       "title": "Zero-Data On-Policy Self-Evolution of Large Language Models",
       "url": "https://huggingface.co/papers/2612.00577",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.02942",
+      "title": "UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory",
+      "url": "https://huggingface.co/papers/2612.02942",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -535,13 +542,6 @@
       "url": "https://mistral.ai/news/content-authenticity/",
       "source": "blog:mistral",
       "category": "Industry"
-    },
-    {
-      "id": "arxiv:2612.02942",
-      "title": "UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory",
-      "url": "https://huggingface.co/papers/2612.02942",
-      "source": "hf_papers",
-      "category": "Research"
     },
     {
       "id": "web:97eeb16efc6f3bb5",

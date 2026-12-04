@@ -143,11 +143,11 @@
     "status": "done"
   },
   "2026-12-04": {
-    "headline": "Recent developments in artificial intelligence include new physics and multimodal model releases, benchmark tests for physical AI, and tracking data on the performance gap between open-weight and proprietary models. Updates also cover software development experiments using coding agents and discussions on the risks of military AI systems. Together, these releases highlight ongoing progress in physical modeling, multimodal capabilities, and practical engineering applications.",
+    "headline": "Recent developments include physics foundation models for vehicle crashes and robotics, new benchmarks testing GUI efficiency and 3D exploration, and progress analyses tracking open-weight models against proprietary systems.",
     "basis": [
-      "arxiv:2612.01618",
-      "arxiv:2612.04362",
-      "github:minimax-ai/minimax-m4",
+      "arxiv:2611.41659",
+      "arxiv:2612.00725",
+      "web:28b623dd60bf5fbc",
       "web:6adc200fb4c45f2a",
       "web:e320273d07e810e5",
       "web:e6feb77fd1b322cc"

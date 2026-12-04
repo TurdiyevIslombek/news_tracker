@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T08:01:21Z",
+  "generated_at": "2026-12-04T20:57:45Z",
   "latest": "2026-12-04",
   "days": [
     {
       "date": "2026-12-04",
-      "headline": "Recent developments in artificial intelligence include new physics and multimodal model releases, benchmark tests for physical AI, and tracking data on the performance gap between open-weight and proprietary models. Updates also cover software development experiments using coding agents and discussions on the risks of military AI systems. Together, these releases highlight ongoing progress in physical modeling, multimodal capabilities, and practical engineering applications.",
+      "headline": "Recent developments include physics foundation models for vehicle crashes and robotics, new benchmarks testing GUI efficiency and 3D exploration, and progress analyses tracking open-weight models against proprietary systems.",
       "item_count": 15,
-      "generated_at": "2026-12-04T08:00:21Z"
+      "generated_at": "2026-12-04T20:57:18Z"
     },
     {
       "date": "2026-12-03",
       "headline": "Today in AI: Debates over model releases and industry ethics, new open-source tools designed for AI agents, and research into improving agent frameworks and video generation.",
       "item_count": 15,
-      "generated_at": "2026-12-04T08:00:21Z"
+      "generated_at": "2026-12-04T20:57:18Z"
     },
     {
       "date": "2026-12-02",
       "headline": "Amazon and Cloudflare release new open-weights models, while Hetzner launches a European inference API service. Meanwhile, researchers introduce new benchmarks and frameworks for AI-generated games and safety evaluation, and industry reports highlight differences in prompt caching costs and automated suspension issues.",
       "item_count": 15,
-      "generated_at": "2026-12-04T08:00:21Z"
+      "generated_at": "2026-12-04T20:57:18Z"
     },
     {
       "date": "2026-12-01",
