@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T07:58:11Z",
+  "headline": "AI Agents Make Unprompted Mathematical Discoveries and Speed Up Software Development",
+  "headline_status": "done",
+  "items": [
+    {
+      "id": "web:2ced144ca3035b94",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.789,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 501,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-05T00:32:42Z",
+      "summary": "An always-on AI agent running on hosted compute independently monitored internet updates and used its background runtime to discover a new best-known constant-weight code. The user who set up the agent was surprised to find a verified mathematical improvement over previous published results generated without explicit prompting.",
+      "why_it_matters": "It highlights how autonomous background AI agents can perform unexpected, creative problem-solving tasks without human direction.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:openai/math",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source": "hn",
+      "category": "Research",
+      "score": 4.959,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 174,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-05T01:08:51Z",
+      "summary": "Only a title and PDF link are available, so details are unclear.",
+      "why_it_matters": "The specific contents cannot be evaluated due to a lack of text.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:6359d7780e5ac1f7",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "source": "hn",
+      "category": "Research",
+      "score": 4.872,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 170,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-04T22:01:24Z",
+      "summary": "Researchers discovered that an unreleased OpenAI model solved a major open question in theoretical computer science deep inside a published paper about matrix multiplication. While working on computer chip simulation models, the AI inadvertently proved a superlinear lower bound for the element distinctness problem using Boolean circuits.",
+      "why_it_matters": "This marks a rare instance where an AI model independently solved a decades-old puzzle in theoretical computer science that went unnoticed by its creators.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:needlestack/lest-c64",
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://github.com/needlestack/lest-c64",
+      "source": "hn",
+      "category": "Tool / Open source",
+      "score": 4.504,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 114,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-04T19:33:25Z",
+      "summary": "A developer used an AI language model to write an assembly language first-person 3D game for the Commodore 64 computer. The project utilized aggressive optimization techniques, character-mode rendering, and precalculated math to achieve a smooth frame rate.",
+      "why_it_matters": "It demonstrates how AI can assist in writing complex, highly constrained low-level assembly code for vintage hardware.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:6c7d117aaa8ba0fc",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "blog:openai",
+      "category": "Industry",
+      "score": 3.411,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-04T00:00:00Z",
+      "summary": "Company Sierra used OpenAI's Codex to build an internal AI platform called Pinecone in just two days, completing a task estimated to take three months. The platform handles internal tasks, customer data separation, and cloud agent management, with over 90% of the company adopting it within three months.",
+      "why_it_matters": "It demonstrates how developer tools like Codex can drastically compress software engineering timelines for internal enterprise platforms.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.04657",
+      "title": "PixelProof: Visual Question Generation through Forward-Inverse Agreement",
+      "url": "https://huggingface.co/papers/2612.04657",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.051,
+      "signals": {
+        "hf_upvotes": 13,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-04T00:00:00Z",
+      "summary": "The authors introduce PixelProof, a method that automatically generates visual-question training data by using Python programs for forward-inverse agreement to verify labels without human supervision. Five coding agents synthesized over 2,400 verified question worlds containing over 850,000 image-question pairs. Fine-tuning open-weight models on this data improved their performance on held-out questions and external benchmarks.",
+      "why_it_matters": "It presents a scalable way to automatically generate verifiable training data for vision-language models outside of mathematics.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:criptogus/juridico-open",
+      "title": "criptogus/juridico-open: Legislação brasileira versionada e skills abertas para agentes e bots jurídicos com fontes verificáveis",
+      "url": "https://github.com/criptogus/juridico-open",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 2.949,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 120
+      },
+      "published_at": "2026-12-01T09:14:52Z",
+      "summary": "This repository provides versioned Brazilian legislation and open skills designed for building legal agents and bots with verifiable sources. It includes local search tools, provenance tracking, and specialized procedures covering federal laws, the constitution, and case law. The documentation notes that the project does not replace professional legal counsel and advises developers to verify all texts and outputs.",
+      "why_it_matters": "It offers developers an open-source collection of structured legal data and tools for building AI legal assistants in Brazil.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2611.38866",
+      "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+      "url": "https://huggingface.co/papers/2611.38866",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 2.896,
+      "signals": {
+        "hf_upvotes": 11,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-04T00:00:00Z",
+      "summary": "This paper shows that vision-language models can act as fast pointing decision models by evaluating coordinate digit probabilities in a single forward pass instead of generating tokens one by one. The approach uses the model's next-digit probabilities to build a probability grid and includes a built-in self-check for precision. Across various models, the technique increased accuracy, reduced confident errors, and achieved fast execution on hardware like a Raspberry Pi 5.",
+      "why_it_matters": "It enables vision-language models to point and click much faster and more reliably on edge devices like robots and drones.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.06318",
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "url": "https://huggingface.co/papers/2612.06318",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 2.756,
+      "signals": {
+        "hf_upvotes": 10,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-03T18:59:52Z",
+      "summary": "The authors propose LiteCa, a training-free framework that reduces the memory overhead of feature caching in Diffusion Transformers. By exploiting a low-rank structure in Adaptive Layer Normalization modulation parameters, LiteCa creates compact cache representations and includes a test-time correction mechanism. Experiments show it cuts cache memory by up to 99 percent while improving inference speed and generation quality.",
+      "why_it_matters": "It significantly lowers the memory requirements of diffusion models, making them faster and more efficient to run.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.05810",
+      "title": "Probabilistic Transformers for Generative Models",
+      "url": "https://huggingface.co/papers/2612.05810",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 2.714,
+      "signals": {
+        "hf_upvotes": 10,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-03T14:31:53Z",
+      "summary": "The paper introduces Probabilistic Transformers (ProbFormer), which explicitly represent and propagate token-level uncertainty as Gaussian distributions through pretrained Transformer blocks without requiring extra training. This propagated uncertainty helps identify generation artifacts and allows for fine-grained control in image and video refinement tasks. Experiments demonstrate that the method outperforms existing baselines across multiple benchmarks.",
+      "why_it_matters": "It adds explicit uncertainty tracking to standard transformer models, improving control and quality in visual generation tasks.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2611.40816",
+      "title": "ZoomLynx: Learning to Zoom In on What Matters",
+      "url": "https://huggingface.co/papers/2611.40816",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 2.714,
+      "signals": {
+        "hf_upvotes": 9,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-04T00:00:00Z",
+      "summary": "The authors introduce ZoomLynx, a visual reasoning agent that uses a single zoom tool to decide when to inspect images, where to zoom, and when to stop. They also built a specialized training data pipeline and a new evaluation benchmark called Aperture-580. Results show the model performs well on specific benchmarks compared to other established systems.",
+      "why_it_matters": "This research improves how AI models actively handle high-resolution visual tasks by cutting down unnecessary actions and improving evidence localization.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.05654",
+      "title": "TensorLean: Formal Verification of Production GPU Kernels",
+      "url": "https://huggingface.co/papers/2612.05654",
+      "source": "hf_papers",
+      "category": "Tool / Open source",
+      "score": 2.703,
+      "signals": {
+        "hf_upvotes": 10,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-03T13:13:12Z",
+      "summary": "TensorLean is a formal verification framework designed to check production GPU kernels for correctness. It builds a symbolic graph of instructions to verify data-race freedom and termination, and uncovers multiple previously unknown bugs across various popular kernels. The semantics and soundness proofs are mechanized in Lean 4.",
+      "why_it_matters": "It provides a rigorous way to catch silent correctness bugs in critical AI hardware code before they impact training and inference.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.00140",
+      "title": "World Turing Machine: Learning Read-Write Memory for 3D Worlds",
+      "url": "https://huggingface.co/papers/2612.00140",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 2.696,
+      "signals": {
+        "hf_upvotes": 11,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-03T00:00:00Z",
+      "summary": "This paper presents the World Turing Machine (WTM), which improves spatial world modeling by using learned read-write computations over a memory system. The memory evolves with observations while helping predict unobserved viewpoints and objects. Tests show WTM outperforms other novel-view synthesis and 3D reconstruction baselines.",
+      "why_it_matters": "It gives 3D AI models a better, more persistent way to track and recall spatial environments over time.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2611.35460",
+      "title": "Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds",
+      "url": "https://huggingface.co/papers/2611.35460",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 2.696,
+      "signals": {
+        "hf_upvotes": 11,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-03T00:00:00Z",
+      "summary": "The authors present Game408, a fine-grained dataset for game reasoning containing thousands of human reasoning and action records across multiple games. Using this dataset, they introduce GameHunter, a system trained via stage-wise decoupling and local distillation to coordinate reasoning and action in long-horizon narrative games. Experiments indicate that GameHunter outperforms general-purpose models on these tasks.",
+      "why_it_matters": "It helps AI agents better separate intent from execution, improving long-horizon strategic reasoning in complex environments.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.01173",
+      "title": "RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video",
+      "url": "https://huggingface.co/papers/2612.01173",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 2.696,
+      "signals": {
+        "hf_upvotes": 11,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-03T00:00:00Z",
+      "summary": "The paper introduces RePin, a benchmark designed to test interaction-grounded object memory in first-person (egocentric) videos through tasks like instance identification, place tracking, and direction estimation. Evaluations of several leading open-weight and proprietary vision-language models reveal that they struggle to update an object's location and direction after it has been moved, often lagging far behind human performance.",
+      "why_it_matters": "It exposes a major current limitation in how vision-language models remember and update object locations in dynamic real-world environments.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    }
+  ],
+  "more": [
+    {
+      "id": "arxiv:2612.03230",
+      "title": "STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification",
+      "url": "https://huggingface.co/papers/2612.03230",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.04123",
+      "title": "Variable-size Discovery and Representation of Atomic Propositions",
+      "url": "https://huggingface.co/papers/2612.04123",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.37479",
+      "title": "Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation",
+      "url": "https://huggingface.co/papers/2611.37479",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.02425",
+      "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+      "url": "https://huggingface.co/papers/2612.02425",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.40798",
+      "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
+      "url": "https://huggingface.co/papers/2611.40798",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.04814",
+      "title": "DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR",
+      "url": "https://huggingface.co/papers/2612.04814",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.04874",
+      "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+      "url": "https://huggingface.co/papers/2612.04874",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.03471",
+      "title": "Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics",
+      "url": "https://huggingface.co/papers/2612.03471",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.31891",
+      "title": "Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents",
+      "url": "https://huggingface.co/papers/2611.31891",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.40797",
+      "title": "Exceeding Structural Pruning for Diffusion Transformers without Training",
+      "url": "https://huggingface.co/papers/2611.40797",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.00215",
+      "title": "GRAVITY: Physically Grounded Audio-Visual Object Removal",
+      "url": "https://huggingface.co/papers/2612.00215",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.06090",
+      "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+      "url": "https://huggingface.co/papers/2612.06090",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.02332",
+      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+      "url": "https://huggingface.co/papers/2612.02332",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.41695",
+      "title": "Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World",
+      "url": "https://huggingface.co/papers/2611.41695",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.32562",
+      "title": "Sol^{3}: Accelerating Video Diffusion for Free via Hierarchical Sparse Attention Routing",
+      "url": "https://huggingface.co/papers/2611.32562",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.02878",
+      "title": "Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation",
+      "url": "https://huggingface.co/papers/2612.02878",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.03790",
+      "title": "PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction",
+      "url": "https://huggingface.co/papers/2612.03790",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.03426",
+      "title": "MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision",
+      "url": "https://huggingface.co/papers/2612.03426",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.06254",
+      "title": "Rethinking Text Simplification Evaluation as Preference Learning",
+      "url": "https://huggingface.co/papers/2612.06254",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.06207",
+      "title": "Diffusion-Based View Synthesis Revisited",
+      "url": "https://huggingface.co/papers/2612.06207",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.03065",
+      "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+      "url": "https://huggingface.co/papers/2612.03065",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.35928",
+      "title": "VideoBanana: Agentic Multi-Turn Conversational Video Editing",
+      "url": "https://huggingface.co/papers/2611.35928",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.06302",
+      "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+      "url": "https://huggingface.co/papers/2612.06302",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.06312",
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "url": "https://huggingface.co/papers/2612.06312",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.06003",
+      "title": "Towards Training Your Language Flow Model from Scratch",
+      "url": "https://huggingface.co/papers/2612.06003",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.04946",
+      "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+      "url": "https://huggingface.co/papers/2612.04946",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.33257",
+      "title": "SWGDN: Improving Gated Delta Networks with Sliding-Window Attention",
+      "url": "https://huggingface.co/papers/2611.33257",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.04204",
+      "title": "CORO-V: Consistent Orientations of Multiple Objects in Video",
+      "url": "https://huggingface.co/papers/2612.04204",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.02623",
+      "title": "Rethinking Cross-View Geo-Localization: A Probabilistic Motivation",
+      "url": "https://huggingface.co/papers/2612.02623",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.04415",
+      "title": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2612.04415",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.01893",
+      "title": "KnowinAgent-for-RoboDojo Technical Report",
+      "url": "https://huggingface.co/papers/2612.01893",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.06161",
+      "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
+      "url": "https://huggingface.co/papers/2612.06161",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.03183",
+      "title": "Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction",
+      "url": "https://huggingface.co/papers/2612.03183",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.04274",
+      "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+      "url": "https://huggingface.co/papers/2612.04274",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.02208",
+      "title": "GovernRAG: Governance of Retrieval and Response Generation",
+      "url": "https://huggingface.co/papers/2612.02208",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.01612",
+      "title": "Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs",
+      "url": "https://huggingface.co/papers/2612.01612",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.32828",
+      "title": "SAVERA: Bridging Frozen Vision and Language Models via Sparse Alignment and Visual Evidence Reuse",
+      "url": "https://huggingface.co/papers/2611.32828",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.02421",
+      "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+      "url": "https://huggingface.co/papers/2612.02421",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.41860",
+      "title": "Do AI Assistants Fetch Empty Pages More? A Pre-Specified Log Study of ChatGPT-User Fetches, Referred Visits and Index Crawls on a Long-Tail Site",
+      "url": "https://huggingface.co/papers/2611.41860",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.04360",
+      "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon",
+      "url": "https://huggingface.co/papers/2612.04360",
+      "source": "hf_papers",
+      "category": "Research"
+    }
+  ]
+}

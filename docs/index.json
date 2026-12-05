@@ -1,25 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T20:57:45Z",
-  "latest": "2026-12-04",
+  "generated_at": "2026-12-05T07:59:02Z",
+  "latest": "2026-12-05",
   "days": [
     {
-      "date": "2026-12-04",
-      "headline": "Recent developments include physics foundation models for vehicle crashes and robotics, new benchmarks testing GUI efficiency and 3D exploration, and progress analyses tracking open-weight models against proprietary systems.",
+      "date": "2026-12-05",
+      "headline": "AI Agents Make Unprompted Mathematical Discoveries and Speed Up Software Development",
       "item_count": 15,
-      "generated_at": "2026-12-04T20:57:18Z"
+      "generated_at": "2026-12-05T07:58:11Z"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Today's AI developments include new physics and task-based models, industry case studies on software building and delayed cloud alerts, and ongoing research into how open-weight models compare to proprietary options.",
+      "item_count": 15,
+      "generated_at": "2026-12-05T07:58:11Z"
     },
     {
       "date": "2026-12-03",
       "headline": "Today in AI: Debates over model releases and industry ethics, new open-source tools designed for AI agents, and research into improving agent frameworks and video generation.",
       "item_count": 15,
-      "generated_at": "2026-12-04T20:57:18Z"
+      "generated_at": "2026-12-05T07:58:11Z"
     },
     {
       "date": "2026-12-02",
       "headline": "Amazon and Cloudflare release new open-weights models, while Hetzner launches a European inference API service. Meanwhile, researchers introduce new benchmarks and frameworks for AI-generated games and safety evaluation, and industry reports highlight differences in prompt caching costs and automated suspension issues.",
       "item_count": 15,
-      "generated_at": "2026-12-04T20:57:18Z"
+      "generated_at": "2026-12-05T07:58:11Z"
     },
     {
       "date": "2026-12-01",

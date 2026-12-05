@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T20:57:18Z",
-  "headline": "Recent developments include physics foundation models for vehicle crashes and robotics, new benchmarks testing GUI efficiency and 3D exploration, and progress analyses tracking open-weight models against proprietary systems.",
+  "generated_at": "2026-12-05T07:58:11Z",
+  "headline": "Today's AI developments include new physics and task-based models, industry case studies on software building and delayed cloud alerts, and ongoing research into how open-weight models compare to proprietary options.",
   "headline_status": "done",
   "items": [
     {
@@ -11,10 +11,10 @@
       "url": "https://mistral.ai/news/mistral-crash-dynamics/",
       "source": "blog:mistral",
       "category": "Model release",
-      "score": 8.518,
+      "score": 8.504,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 171,
+        "hn_points": 175,
         "github_stars": 0
       },
       "published_at": "2026-12-03T12:00:09Z",
@@ -24,14 +24,32 @@
       "summary_status": "done"
     },
     {
+      "id": "web:28b623dd60bf5fbc",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "source": "hn",
+      "category": "Industry",
+      "score": 6.214,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 867,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-04T16:00:11Z",
+      "summary": "The NSA recently announced discoveries impacting the security of certain elliptic curve cryptography systems widely used on the internet. There is speculation that this weakness was revealed because AI models demonstrated the ability to reproduce it, forcing agencies to abandon keeping it secret. The text discusses how this impacts default cryptographic curves while leaving older security lists largely unaffected.",
+      "why_it_matters": "It highlights a major real-world security implication where AI capabilities may have forced the public disclosure of a long-standing cryptographic vulnerability.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2611.41659",
       "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
       "url": "https://huggingface.co/papers/2611.41659",
       "source": "hf_papers",
       "category": "Research",
-      "score": 6.056,
+      "score": 6.104,
       "signals": {
-        "hf_upvotes": 243,
+        "hf_upvotes": 267,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -47,9 +65,9 @@
       "url": "https://huggingface.co/papers/2612.00725",
       "source": "hf_papers",
       "category": "Research",
-      "score": 6.005,
+      "score": 5.969,
       "signals": {
-        "hf_upvotes": 231,
+        "hf_upvotes": 233,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -65,10 +83,10 @@
       "url": "https://drawsolve.com/blog/building-with-ai",
       "source": "hn",
       "category": "Industry",
-      "score": 5.945,
+      "score": 5.924,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 823,
+        "hn_points": 850,
         "github_stars": 0
       },
       "published_at": "2026-12-04T00:55:48Z",
@@ -78,20 +96,20 @@
       "summary_status": "done"
     },
     {
-      "id": "web:28b623dd60bf5fbc",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
+      "id": "web:fd55e5d2d0fcd1e2",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.927,
+      "score": 5.853,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 554,
+        "hn_points": 589,
         "github_stars": 0
       },
-      "published_at": "2026-12-04T16:00:11Z",
-      "summary": "The NSA recently announced discoveries impacting the security of certain elliptic curve cryptography systems widely used on the internet. There is speculation that this weakness was revealed because AI models demonstrated the ability to reproduce it, forcing agencies to abandon keeping it secret. The text discusses how this impacts default cryptographic curves while leaving older security lists largely unaffected.",
-      "why_it_matters": "It highlights a major real-world security implication where AI capabilities may have forced the public disclosure of a long-standing cryptographic vulnerability.",
+      "published_at": "2026-12-04T13:35:38Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "It highlights potential financial and notification risks associated with cloud computing and AI services.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -101,10 +119,10 @@
       "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
       "source": "hn",
       "category": "Research",
-      "score": 5.794,
+      "score": 5.769,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 793,
+        "hn_points": 805,
         "github_stars": 0
       },
       "published_at": "2026-12-03T16:22:57Z",
@@ -114,22 +132,22 @@
       "summary_status": "done"
     },
     {
-      "id": "web:fd55e5d2d0fcd1e2",
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "source": "hn",
-      "category": "Industry",
-      "score": 5.793,
+      "id": "arxiv:2612.06322",
+      "title": "Agentic Geometric Perception",
+      "url": "https://huggingface.co/papers/2612.06322",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 5.737,
       "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 503,
+        "hf_upvotes": 72,
+        "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-04T13:35:38Z",
-      "summary": "No abstract available yet.",
-      "why_it_matters": "",
-      "summarized_by": null,
-      "summary_status": "pending"
+      "published_at": "2026-12-03T18:59:57Z",
+      "summary": "The authors explore Agentic Geometric Perception, a method where an AI agent uses test-time computation to dynamically write and execute programs tailored to specific 3D structure and motion tasks. Using an off-the-shelf coding agent with existing vision tools, this approach outperforms traditional fixed-procedure methods across 12 tasks.",
+      "why_it_matters": "It shows that letting AI agents dynamically compose tools and reason about visual inputs can dramatically improve geometric perception accuracy.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
     },
     {
       "id": "arxiv:2612.01618",
@@ -137,7 +155,7 @@
       "url": "https://huggingface.co/papers/2612.01618",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.753,
+      "score": 5.73,
       "signals": {
         "hf_upvotes": 86,
         "hn_points": 0,
@@ -155,7 +173,7 @@
       "url": "https://huggingface.co/papers/2612.04362",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.734,
+      "score": 5.71,
       "signals": {
         "hf_upvotes": 231,
         "hn_points": 0,
@@ -168,38 +186,20 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.06322",
-      "title": "Agentic Geometric Perception",
-      "url": "https://huggingface.co/papers/2612.06322",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 5.706,
-      "signals": {
-        "hf_upvotes": 67,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-03T18:59:57Z",
-      "summary": "The authors explore Agentic Geometric Perception, a method where an AI agent uses test-time computation to dynamically write and execute programs tailored to specific 3D structure and motion tasks. Using an off-the-shelf coding agent with existing vision tools, this approach outperforms traditional fixed-procedure methods across 12 tasks.",
-      "why_it_matters": "It shows that letting AI agents dynamically compose tools and reason about visual inputs can dramatically improve geometric perception accuracy.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:minimax-ai/minimax-m4",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "id": "web:25e8d71784839aa8",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
       "source": "hn",
-      "category": "Model release",
-      "score": 5.507,
+      "category": "Research",
+      "score": 5.687,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 558,
+        "hn_points": 555,
         "github_stars": 0
       },
-      "published_at": "2026-12-03T15:52:34Z",
-      "summary": "MiniMax has released MiniMax-M4, an open-weight, multimodal Mixture-of-Experts model featuring 2.74 trillion total parameters and a 1-million-token context window. It uses hardware-aware design and sparse attention mechanisms to offload cache memory to SSDs, improving runtime efficiency. The model was trained using a combination of parallel reinforcement learning clusters and multi-teacher distillation.",
-      "why_it_matters": "It advances the capability and efficiency frontier of open-weight models, demonstrating strong performance on long-horizon coding and agentic tasks.",
+      "published_at": "2026-12-04T07:24:44Z",
+      "summary": "This text discusses the concept of \"intellectual debt,\" drawing parallels to software engineering's \"technical debt.\" It warns that using machine learning and neural networks without fully understanding their underlying mechanisms can create hidden risks and consequences.",
+      "why_it_matters": "It raises important philosophical and practical questions about the long-term societal costs of relying on AI systems whose inner workings we do not understand.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -209,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.03907",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 5.304,
+      "score": 5.276,
       "signals": {
-        "hf_upvotes": 114,
+        "hf_upvotes": 116,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -227,9 +227,9 @@
       "url": "https://huggingface.co/papers/2612.03411",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.196,
+      "score": 5.227,
       "signals": {
-        "hf_upvotes": 37,
+        "hf_upvotes": 40,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -245,9 +245,9 @@
       "url": "https://huggingface.co/papers/2612.05524",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 5.061,
+      "score": 5.172,
       "signals": {
-        "hf_upvotes": 38,
+        "hf_upvotes": 44,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -263,9 +263,9 @@
       "url": "https://huggingface.co/papers/2612.05086",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.764,
+      "score": 4.806,
       "signals": {
-        "hf_upvotes": 82,
+        "hf_upvotes": 88,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -278,16 +278,23 @@
   ],
   "more": [
     {
-      "id": "web:e095c6061f0d71ca",
-      "title": "A fictional, and simplified, account of an AI-enabled attack",
-      "url": "https://ai-killchain.airwars.org",
+      "id": "web:977b13d55e777f24",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
       "source": "hn",
       "category": "Industry"
     },
     {
-      "id": "web:25e8d71784839aa8",
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "id": "github:minimax-ai/minimax-m4",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "source": "hn",
+      "category": "Model release"
+    },
+    {
+      "id": "web:e095c6061f0d71ca",
+      "title": "A fictional, and simplified, account of an AI-enabled attack",
+      "url": "https://ai-killchain.airwars.org",
       "source": "hn",
       "category": "Industry"
     },
@@ -313,9 +320,9 @@
       "category": "Industry"
     },
     {
-      "id": "web:977b13d55e777f24",
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "id": "web:d004d5b27e170bae",
+      "title": "The spectrum between coding and vibe coding",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
       "source": "hn",
       "category": "Industry"
     },
@@ -341,13 +348,6 @@
       "category": "Industry"
     },
     {
-      "id": "web:f1a5d9770d4002fa",
-      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
       "id": "arxiv:2612.02821",
       "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
       "url": "https://huggingface.co/papers/2612.02821",
@@ -355,18 +355,18 @@
       "category": "Training method"
     },
     {
+      "id": "web:f1a5d9770d4002fa",
+      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
       "id": "arxiv:2612.05675",
       "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
       "url": "https://huggingface.co/papers/2612.05675",
       "source": "hf_papers",
       "category": "Research"
-    },
-    {
-      "id": "web:d004d5b27e170bae",
-      "title": "The spectrum between coding and vibe coding",
-      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-      "source": "hn",
-      "category": "Industry"
     },
     {
       "id": "web:157dc7ef0522070c",
@@ -404,11 +404,39 @@
       "category": "Training method"
     },
     {
+      "id": "arxiv:2612.06137",
+      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+      "url": "https://huggingface.co/papers/2612.06137",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.03306",
+      "title": "Rethinking Active Perception with Passive VLMs",
+      "url": "https://huggingface.co/papers/2612.03306",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "web:a7a57e128edf6834",
       "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
       "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
       "source": "blog:nvidia",
       "category": "Industry"
+    },
+    {
+      "id": "arxiv:2612.05396",
+      "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+      "url": "https://huggingface.co/papers/2612.05396",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.06310",
+      "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+      "url": "https://huggingface.co/papers/2612.06310",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "web:2f4c9c47f44a3342",
@@ -430,27 +458,6 @@
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "source": "blog:huggingface",
       "category": "Industry"
-    },
-    {
-      "id": "arxiv:2612.03306",
-      "title": "Rethinking Active Perception with Passive VLMs",
-      "url": "https://huggingface.co/papers/2612.03306",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.06137",
-      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
-      "url": "https://huggingface.co/papers/2612.06137",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.05396",
-      "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
-      "url": "https://huggingface.co/papers/2612.05396",
-      "source": "hf_papers",
-      "category": "Research"
     },
     {
       "id": "arxiv:2612.02632",
@@ -481,9 +488,23 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.06310",
-      "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-      "url": "https://huggingface.co/papers/2612.06310",
+      "id": "web:78563b746a68aca5",
+      "title": "SubQSavant: 4M Context Window LLM",
+      "url": "https://subq.ai/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "github:happyfox001/cleanjepa",
+      "title": "HappyFox001/CleanJepa: Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — ze",
+      "url": "https://github.com/HappyFox001/CleanJepa",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.00589",
+      "title": "VERVE: Verified Visual Search",
+      "url": "https://huggingface.co/papers/2612.00589",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -493,20 +514,6 @@
       "url": "https://huggingface.co/blog/qwen4",
       "source": "blog:huggingface",
       "category": "Industry"
-    },
-    {
-      "id": "web:78563b746a68aca5",
-      "title": "SubQSavant: 4M Context Window LLM",
-      "url": "https://subq.ai/",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
-      "id": "arxiv:2612.00589",
-      "title": "VERVE: Verified Visual Search",
-      "url": "https://huggingface.co/papers/2612.00589",
-      "source": "hf_papers",
-      "category": "Research"
     },
     {
       "id": "arxiv:2612.05986",
@@ -537,13 +544,6 @@
       "category": "Model release"
     },
     {
-      "id": "arxiv:2612.04347",
-      "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
-      "url": "https://huggingface.co/papers/2612.04347",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "web:c794660dc50f3523",
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "url": "https://huggingface.co/blog/allenai/molmo3",
@@ -551,11 +551,11 @@
       "category": "Industry"
     },
     {
-      "id": "github:happyfox001/cleanjepa",
-      "title": "HappyFox001/CleanJepa: Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — ze",
-      "url": "https://github.com/HappyFox001/CleanJepa",
-      "source": "github",
-      "category": "Tool / Open source"
+      "id": "arxiv:2612.04347",
+      "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
+      "url": "https://huggingface.co/papers/2612.04347",
+      "source": "hf_papers",
+      "category": "Research"
     }
   ]
 }

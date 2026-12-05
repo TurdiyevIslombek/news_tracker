@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-03",
-  "generated_at": "2026-12-04T20:57:18Z",
+  "generated_at": "2026-12-05T07:58:11Z",
   "headline": "Today in AI: Debates over model releases and industry ethics, new open-source tools designed for AI agents, and research into improving agent frameworks and video generation.",
   "headline_status": "done",
   "items": [
@@ -47,11 +47,11 @@
       "url": "https://github.com/wrong-nebula/forma",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 5.79,
+      "score": 5.845,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 7501
+        "github_stars": 8213
       },
       "published_at": "2026-12-02T18:09:07Z",
       "summary": "Forma is a tiny, pure-Rust 3D modeling engine weighing roughly 1.2 MB that is designed specifically for AI agents instead of humans. It replaces heavy software like headless Blender with a declarative pipe language, semantic selectors, and an MCP server. Benchmarks show it runs significantly faster, uses drastically less memory, and achieves higher task pass rates across multiple models.",
@@ -227,9 +227,9 @@
       "url": "https://huggingface.co/papers/2612.01413",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.574,
+      "score": 4.591,
       "signals": {
-        "hf_upvotes": 57,
+        "hf_upvotes": 58,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -376,6 +376,13 @@
       "category": "Research"
     },
     {
+      "id": "github:matheusmongarde/zapflow",
+      "title": "matheusmongarde/zapflow: 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT",
+      "url": "https://github.com/matheusmongarde/zapflow",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
       "id": "arxiv:2611.39353",
       "title": "LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning",
       "url": "https://huggingface.co/papers/2611.39353",
@@ -388,13 +395,6 @@
       "url": "https://huggingface.co/papers/2611.40699",
       "source": "hf_papers",
       "category": "Research"
-    },
-    {
-      "id": "github:matheusmongarde/zapflow",
-      "title": "matheusmongarde/zapflow: 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT",
-      "url": "https://github.com/matheusmongarde/zapflow",
-      "source": "github",
-      "category": "Tool / Open source"
     },
     {
       "id": "arxiv:2612.01681",
@@ -551,11 +551,11 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2612.00862",
-      "title": "LegoReview: Scaling Code Review Data with Verification from Pull Request Histories",
-      "url": "https://huggingface.co/papers/2612.00862",
-      "source": "hf_papers",
-      "category": "Research"
+      "id": "github:zellige-ai/basinkv",
+      "title": "zellige-ai/basinkv: Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+      "url": "https://github.com/zellige-ai/basinkv",
+      "source": "github",
+      "category": "Tool / Open source"
     }
   ]
 }
