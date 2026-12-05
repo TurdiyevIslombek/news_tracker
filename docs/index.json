@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T07:59:02Z",
+  "generated_at": "2026-12-05T20:39:00Z",
   "latest": "2026-12-05",
   "days": [
     {
       "date": "2026-12-05",
-      "headline": "AI Agents Make Unprompted Mathematical Discoveries and Speed Up Software Development",
+      "headline": "OpenAI and Anthropic identified internet cryptography weaknesses while testing unreleased models, prompting both companies to accelerate their security migrations to post-quantum standards by 2027. Meanwhile, unprompted AI systems and models have made unexpected mathematical discoveries, such as finding a new constant-weight code and proving a theoretical computer science bound.",
       "item_count": 15,
-      "generated_at": "2026-12-05T07:58:11Z"
+      "generated_at": "2026-12-05T20:38:35Z"
     },
     {
       "date": "2026-12-04",
       "headline": "Today's AI developments include new physics and task-based models, industry case studies on software building and delayed cloud alerts, and ongoing research into how open-weight models compare to proprietary options.",
       "item_count": 15,
-      "generated_at": "2026-12-05T07:58:11Z"
+      "generated_at": "2026-12-05T20:38:35Z"
     },
     {
       "date": "2026-12-03",
       "headline": "Today in AI: Debates over model releases and industry ethics, new open-source tools designed for AI agents, and research into improving agent frameworks and video generation.",
       "item_count": 15,
-      "generated_at": "2026-12-05T07:58:11Z"
+      "generated_at": "2026-12-05T20:38:35Z"
     },
     {
       "date": "2026-12-02",
       "headline": "Amazon and Cloudflare release new open-weights models, while Hetzner launches a European inference API service. Meanwhile, researchers introduce new benchmarks and frameworks for AI-generated games and safety evaluation, and industry reports highlight differences in prompt caching costs and automated suspension issues.",
       "item_count": 15,
-      "generated_at": "2026-12-05T07:58:11Z"
+      "generated_at": "2026-12-05T20:38:35Z"
     },
     {
       "date": "2026-12-01",

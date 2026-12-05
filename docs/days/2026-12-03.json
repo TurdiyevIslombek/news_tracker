@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-03",
-  "generated_at": "2026-12-05T07:58:11Z",
+  "generated_at": "2026-12-05T20:38:35Z",
   "headline": "Today in AI: Debates over model releases and industry ethics, new open-source tools designed for AI agents, and research into improving agent frameworks and video generation.",
   "headline_status": "done",
   "items": [
@@ -24,6 +24,24 @@
       "summary_status": "done"
     },
     {
+      "id": "github:wrong-nebula/forma",
+      "title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "url": "https://github.com/wrong-nebula/forma",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 5.932,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 9498
+      },
+      "published_at": "2026-12-02T18:09:07Z",
+      "summary": "Forma is a tiny, pure-Rust 3D modeling engine weighing roughly 1.2 MB that is designed specifically for AI agents instead of humans. It replaces heavy software like headless Blender with a declarative pipe language, semantic selectors, and an MCP server. Benchmarks show it runs significantly faster, uses drastically less memory, and achieves higher task pass rates across multiple models.",
+      "why_it_matters": "It offers a lightweight, high-performance 3D modeling tool built from the ground up for AI agents to interact with efficiently via standard protocols.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:076a2847d4367315",
       "title": "Anthropic and OpenAI should release their secret internal models",
       "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
@@ -38,24 +56,6 @@
       "published_at": "2026-12-02T20:28:54Z",
       "summary": "An essay proposes that AI labs should be required to publicly deploy their models for at least 90 days before using them to develop more advanced versions. The author argues this would improve alignment, reduce power concentration, and slow down dangerous race dynamics in the industry.",
       "why_it_matters": "It suggests a policy change to force public transparency and safety waiting periods on powerful AI models before they can be used for recursive self-improvement.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:wrong-nebula/forma",
-      "title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "url": "https://github.com/wrong-nebula/forma",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 5.845,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 8213
-      },
-      "published_at": "2026-12-02T18:09:07Z",
-      "summary": "Forma is a tiny, pure-Rust 3D modeling engine weighing roughly 1.2 MB that is designed specifically for AI agents instead of humans. It replaces heavy software like headless Blender with a declarative pipe language, semantic selectors, and an MCP server. Benchmarks show it runs significantly faster, uses drastically less memory, and achieves higher task pass rates across multiple models.",
-      "why_it_matters": "It offers a lightweight, high-performance 3D modeling tool built from the ground up for AI agents to interact with efficiently via standard protocols.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },

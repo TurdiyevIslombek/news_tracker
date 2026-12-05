@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-04",
-  "generated_at": "2026-12-05T07:58:11Z",
+  "generated_at": "2026-12-05T20:38:35Z",
   "headline": "Today's AI developments include new physics and task-based models, industry case studies on software building and delayed cloud alerts, and ongoing research into how open-weight models compare to proprietary options.",
   "headline_status": "done",
   "items": [
@@ -29,10 +29,10 @@
       "url": "https://an.dywa.ng/ecc.html",
       "source": "hn",
       "category": "Industry",
-      "score": 6.214,
+      "score": 6.305,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 867,
+        "hn_points": 972,
         "github_stars": 0
       },
       "published_at": "2026-12-04T16:00:11Z",
@@ -47,9 +47,9 @@
       "url": "https://huggingface.co/papers/2611.41659",
       "source": "hf_papers",
       "category": "Research",
-      "score": 6.104,
+      "score": 6.119,
       "signals": {
-        "hf_upvotes": 267,
+        "hf_upvotes": 271,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -65,9 +65,9 @@
       "url": "https://huggingface.co/papers/2612.00725",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.969,
+      "score": 5.973,
       "signals": {
-        "hf_upvotes": 233,
+        "hf_upvotes": 234,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -83,10 +83,10 @@
       "url": "https://drawsolve.com/blog/building-with-ai",
       "source": "hn",
       "category": "Industry",
-      "score": 5.924,
+      "score": 5.938,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 850,
+        "hn_points": 865,
         "github_stars": 0
       },
       "published_at": "2026-12-04T00:55:48Z",
@@ -101,15 +101,51 @@
       "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.853,
+      "score": 5.881,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 589,
+        "hn_points": 610,
         "github_stars": 0
       },
       "published_at": "2026-12-04T13:35:38Z",
       "summary": "Only a title is available, so details are unclear.",
       "why_it_matters": "It highlights potential financial and notification risks associated with cloud computing and AI services.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:25e8d71784839aa8",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "source": "hn",
+      "category": "Research",
+      "score": 5.84,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 672,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-04T07:24:44Z",
+      "summary": "This text discusses the concept of \"intellectual debt,\" drawing parallels to software engineering's \"technical debt.\" It warns that using machine learning and neural networks without fully understanding their underlying mechanisms can create hidden risks and consequences.",
+      "why_it_matters": "It raises important philosophical and practical questions about the long-term societal costs of relying on AI systems whose inner workings we do not understand.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.06322",
+      "title": "Agentic Geometric Perception",
+      "url": "https://huggingface.co/papers/2612.06322",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 5.804,
+      "signals": {
+        "hf_upvotes": 77,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-03T18:59:57Z",
+      "summary": "The authors explore Agentic Geometric Perception, a method where an AI agent uses test-time computation to dynamically write and execute programs tailored to specific 3D structure and motion tasks. Using an off-the-shelf coding agent with existing vision tools, this approach outperforms traditional fixed-procedure methods across 12 tasks.",
+      "why_it_matters": "It shows that letting AI agents dynamically compose tools and reason about visual inputs can dramatically improve geometric perception accuracy.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -128,24 +164,6 @@
       "published_at": "2026-12-03T16:22:57Z",
       "summary": "An analysis tracking the performance gap between open-weight AI models and proprietary frontier models from May 2024 to December 2026 was published. Using a normalized progress index, the data shows that flagship open-weight releases like Kimi K3.1 Pro and Amazon Ergo generally lagged behind the top proprietary models by about 2 to 6 months at their launch dates. The findings highlight how quickly open-weight releases close in on commercial frontier capabilities over time.",
       "why_it_matters": "It quantifies the historical performance gap and catch-up time between open-weight and proprietary AI models.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.06322",
-      "title": "Agentic Geometric Perception",
-      "url": "https://huggingface.co/papers/2612.06322",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 5.737,
-      "signals": {
-        "hf_upvotes": 72,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-03T18:59:57Z",
-      "summary": "The authors explore Agentic Geometric Perception, a method where an AI agent uses test-time computation to dynamically write and execute programs tailored to specific 3D structure and motion tasks. Using an off-the-shelf coding agent with existing vision tools, this approach outperforms traditional fixed-procedure methods across 12 tasks.",
-      "why_it_matters": "It shows that letting AI agents dynamically compose tools and reason about visual inputs can dramatically improve geometric perception accuracy.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -186,32 +204,14 @@
       "summary_status": "done"
     },
     {
-      "id": "web:25e8d71784839aa8",
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "source": "hn",
-      "category": "Research",
-      "score": 5.687,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 555,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-04T07:24:44Z",
-      "summary": "This text discusses the concept of \"intellectual debt,\" drawing parallels to software engineering's \"technical debt.\" It warns that using machine learning and neural networks without fully understanding their underlying mechanisms can create hidden risks and consequences.",
-      "why_it_matters": "It raises important philosophical and practical questions about the long-term societal costs of relying on AI systems whose inner workings we do not understand.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.03907",
       "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
       "url": "https://huggingface.co/papers/2612.03907",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 5.276,
+      "score": 5.35,
       "signals": {
-        "hf_upvotes": 116,
+        "hf_upvotes": 125,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -227,9 +227,9 @@
       "url": "https://huggingface.co/papers/2612.03411",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.227,
+      "score": 5.342,
       "signals": {
-        "hf_upvotes": 40,
+        "hf_upvotes": 45,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -245,9 +245,9 @@
       "url": "https://huggingface.co/papers/2612.05524",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 5.172,
+      "score": 5.257,
       "signals": {
-        "hf_upvotes": 44,
+        "hf_upvotes": 48,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -263,9 +263,9 @@
       "url": "https://huggingface.co/papers/2612.05086",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.806,
+      "score": 4.892,
       "signals": {
-        "hf_upvotes": 88,
+        "hf_upvotes": 96,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -341,18 +341,18 @@
       "category": "Industry"
     },
     {
-      "id": "web:5a4c2b6e8ef82ac8",
-      "title": "Transferring Human Thoughts into Qwen",
-      "url": "https://ruxytrace.com/research/thought-transfer/",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
       "id": "arxiv:2612.02821",
       "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
       "url": "https://huggingface.co/papers/2612.02821",
       "source": "hf_papers",
       "category": "Training method"
+    },
+    {
+      "id": "web:5a4c2b6e8ef82ac8",
+      "title": "Transferring Human Thoughts into Qwen",
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "source": "hn",
+      "category": "Industry"
     },
     {
       "id": "web:f1a5d9770d4002fa",
@@ -369,13 +369,6 @@
       "category": "Research"
     },
     {
-      "id": "web:157dc7ef0522070c",
-      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
-      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
       "id": "hn:50760079",
       "title": "Ask HN: What non-AI products are you working on?",
       "url": "https://news.ycombinator.com/item?id=50760079",
@@ -383,9 +376,23 @@
       "category": "Industry"
     },
     {
+      "id": "web:157dc7ef0522070c",
+      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
       "id": "arxiv:2612.04357",
       "title": "Grounded Policy Learning for Computer Use Agents",
       "url": "https://huggingface.co/papers/2612.04357",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.06137",
+      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+      "url": "https://huggingface.co/papers/2612.06137",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -404,9 +411,9 @@
       "category": "Training method"
     },
     {
-      "id": "arxiv:2612.06137",
-      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
-      "url": "https://huggingface.co/papers/2612.06137",
+      "id": "arxiv:2612.06310",
+      "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+      "url": "https://huggingface.co/papers/2612.06310",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -418,13 +425,6 @@
       "category": "Research"
     },
     {
-      "id": "web:a7a57e128edf6834",
-      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
-      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
-      "source": "blog:nvidia",
-      "category": "Industry"
-    },
-    {
       "id": "arxiv:2612.05396",
       "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
       "url": "https://huggingface.co/papers/2612.05396",
@@ -432,11 +432,11 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.06310",
-      "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-      "url": "https://huggingface.co/papers/2612.06310",
-      "source": "hf_papers",
-      "category": "Research"
+      "id": "web:a7a57e128edf6834",
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "source": "blog:nvidia",
+      "category": "Industry"
     },
     {
       "id": "web:2f4c9c47f44a3342",
@@ -460,20 +460,6 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2612.02632",
-      "title": "fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding",
-      "url": "https://huggingface.co/papers/2612.02632",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.03329",
-      "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
-      "url": "https://huggingface.co/papers/2612.03329",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "github:l0k1ngg/how-to-train-your-gpt-zh",
       "title": "l0K1ngg/how-to-train-your-gpt-zh: How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
       "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
@@ -488,11 +474,18 @@
       "category": "Research"
     },
     {
-      "id": "web:78563b746a68aca5",
-      "title": "SubQSavant: 4M Context Window LLM",
-      "url": "https://subq.ai/",
-      "source": "hn",
-      "category": "Industry"
+      "id": "arxiv:2612.02632",
+      "title": "fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding",
+      "url": "https://huggingface.co/papers/2612.02632",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.03329",
+      "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+      "url": "https://huggingface.co/papers/2612.03329",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "github:happyfox001/cleanjepa",
@@ -500,6 +493,27 @@
       "url": "https://github.com/HappyFox001/CleanJepa",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.05439",
+      "title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
+      "url": "https://huggingface.co/papers/2612.05439",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.05986",
+      "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+      "url": "https://huggingface.co/papers/2612.05986",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "web:78563b746a68aca5",
+      "title": "SubQSavant: 4M Context Window LLM",
+      "url": "https://subq.ai/",
+      "source": "hn",
+      "category": "Industry"
     },
     {
       "id": "arxiv:2612.00589",
@@ -516,23 +530,16 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2612.05986",
-      "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
-      "url": "https://huggingface.co/papers/2612.05986",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.05439",
-      "title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
-      "url": "https://huggingface.co/papers/2612.05439",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.04257",
       "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
       "url": "https://huggingface.co/papers/2612.04257",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.04347",
+      "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
+      "url": "https://huggingface.co/papers/2612.04347",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -549,13 +556,6 @@
       "url": "https://huggingface.co/blog/allenai/molmo3",
       "source": "blog:huggingface",
       "category": "Industry"
-    },
-    {
-      "id": "arxiv:2612.04347",
-      "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
-      "url": "https://huggingface.co/papers/2612.04347",
-      "source": "hf_papers",
-      "category": "Research"
     }
   ]
 }

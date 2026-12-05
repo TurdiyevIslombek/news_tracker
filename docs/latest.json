@@ -1,20 +1,56 @@
 {
   "schema_version": 1,
   "date": "2026-12-05",
-  "generated_at": "2026-12-05T07:58:11Z",
-  "headline": "AI Agents Make Unprompted Mathematical Discoveries and Speed Up Software Development",
+  "generated_at": "2026-12-05T20:38:35Z",
+  "headline": "OpenAI and Anthropic identified internet cryptography weaknesses while testing unreleased models, prompting both companies to accelerate their security migrations to post-quantum standards by 2027. Meanwhile, unprompted AI systems and models have made unexpected mathematical discoveries, such as finding a new constant-weight code and proving a theoretical computer science bound.",
   "headline_status": "done",
   "items": [
+    {
+      "id": "web:819f28e69b8a52d5",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "blog:openai",
+      "category": "Industry",
+      "score": 8.306,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 87,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-05T09:00:00Z",
+      "summary": "OpenAI and Anthropic released a joint statement revealing that researchers at both companies independently discovered underlying mathematical weaknesses in internet cryptography while testing unreleased models. The findings are not an immediate public threat, but both companies have reported the weaknesses to the US government and are accelerating their own system migrations to post-quantum cryptography by 2027.",
+      "why_it_matters": "This highlights how frontier AI model testing can uncover critical underlying security vulnerabilities in foundational internet infrastructure, prompting faster industry adoption of post-quantum standards.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:cf520d8e4c137954",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.915,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 518,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-05T17:22:31Z",
+      "summary": "Anthropic and OpenAI issued a joint statement reporting that their researchers discovered pre-existing mathematical weaknesses in certain internet cryptography while evaluating unreleased models. They have shared these findings with the US government and are moving up their own security migrations to post-quantum standards to the first half of 2027.",
+      "why_it_matters": "Testing advanced AI models has led to the early discovery of critical encryption vulnerabilities, accelerating government calls and industry timelines to transition to post-quantum cryptographic standards.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
     {
       "id": "web:2ced144ca3035b94",
       "title": "My OpenAI Dot made a discovery without me asking",
       "url": "https://echo.ls/dots-cwc/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.789,
+      "score": 5.908,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 501,
+        "hn_points": 787,
         "github_stars": 0
       },
       "published_at": "2026-12-05T00:32:42Z",
@@ -24,15 +60,33 @@
       "summary_status": "done"
     },
     {
+      "id": "web:5e0b8e7384530abd",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "source": "hn",
+      "category": "Tool / Open source",
+      "score": 5.14,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 207,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-05T15:38:36Z",
+      "summary": "Mistral Vibe is presented as a coding agent designed for handling complex codebases. The text discusses technical details involving server-side request forgery (SSRF), cloud instance metadata service (IMDSv2) configurations, and AWS security practices.",
+      "why_it_matters": "It introduces a specialized AI coding assistant tool intended for navigating and troubleshooting large and complicated software projects.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "github:openai/math",
       "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
       "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
       "source": "hn",
       "category": "Research",
-      "score": 4.959,
+      "score": 5.005,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 174,
+        "hn_points": 251,
         "github_stars": 0
       },
       "published_at": "2026-12-05T01:08:51Z",
@@ -47,10 +101,10 @@
       "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
       "source": "hn",
       "category": "Research",
-      "score": 4.872,
+      "score": 4.915,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 170,
+        "hn_points": 238,
         "github_stars": 0
       },
       "published_at": "2026-12-04T22:01:24Z",
@@ -60,20 +114,20 @@
       "summary_status": "done"
     },
     {
-      "id": "github:needlestack/lest-c64",
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "url": "https://github.com/needlestack/lest-c64",
-      "source": "hn",
+      "id": "github:nazribenla/jastxmarket",
+      "title": "nazribenla/jastxmarket: JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Tradi",
+      "url": "https://github.com/nazribenla/jastxmarket",
+      "source": "github",
       "category": "Tool / Open source",
-      "score": 4.504,
+      "score": 3.798,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 114,
-        "github_stars": 0
+        "hn_points": 0,
+        "github_stars": 189
       },
-      "published_at": "2026-12-04T19:33:25Z",
-      "summary": "A developer used an AI language model to write an assembly language first-person 3D game for the Commodore 64 computer. The project utilized aggressive optimization techniques, character-mode rendering, and precalculated math to achieve a smooth frame rate.",
-      "why_it_matters": "It demonstrates how AI can assist in writing complex, highly constrained low-level assembly code for vintage hardware.",
+      "published_at": "2026-12-05T05:08:53Z",
+      "summary": "JASTX Market is an open-source, AI-native quantitative trading system developed by the NOKI Research Group from the TradingView ecosystem. It combines technical indicators, a high-throughput data engine for low-latency financial reasoning, and institutional-grade security structures.",
+      "why_it_matters": "It provides developers and traders with a fully open-source, AI-driven framework bridging financial market data with automated execution and reasoning.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -83,7 +137,7 @@
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
       "source": "blog:openai",
       "category": "Industry",
-      "score": 3.411,
+      "score": 3.289,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -101,7 +155,7 @@
       "url": "https://huggingface.co/papers/2612.04657",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.051,
+      "score": 2.928,
       "signals": {
         "hf_upvotes": 13,
         "hn_points": 0,
@@ -119,7 +173,7 @@
       "url": "https://github.com/criptogus/juridico-open",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 2.949,
+      "score": 2.928,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -132,32 +186,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2611.38866",
-      "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
-      "url": "https://huggingface.co/papers/2611.38866",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 2.896,
-      "signals": {
-        "hf_upvotes": 11,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-04T00:00:00Z",
-      "summary": "This paper shows that vision-language models can act as fast pointing decision models by evaluating coordinate digit probabilities in a single forward pass instead of generating tokens one by one. The approach uses the model's next-digit probabilities to build a probability grid and includes a built-in self-check for precision. Across various models, the technique increased accuracy, reduced confident errors, and achieved fast execution on hardware like a Raspberry Pi 5.",
-      "why_it_matters": "It enables vision-language models to point and click much faster and more reliably on edge devices like robots and drones.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.06318",
       "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
       "url": "https://huggingface.co/papers/2612.06318",
       "source": "hf_papers",
       "category": "Research",
-      "score": 2.756,
+      "score": 2.817,
       "signals": {
-        "hf_upvotes": 10,
+        "hf_upvotes": 12,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -173,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.05810",
       "source": "hf_papers",
       "category": "Research",
-      "score": 2.714,
+      "score": 2.787,
       "signals": {
-        "hf_upvotes": 10,
+        "hf_upvotes": 12,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -186,20 +222,20 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2611.40816",
-      "title": "ZoomLynx: Learning to Zoom In on What Matters",
-      "url": "https://huggingface.co/papers/2611.40816",
+      "id": "arxiv:2611.38866",
+      "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+      "url": "https://huggingface.co/papers/2611.38866",
       "source": "hf_papers",
       "category": "Research",
-      "score": 2.714,
+      "score": 2.774,
       "signals": {
-        "hf_upvotes": 9,
+        "hf_upvotes": 11,
         "hn_points": 0,
         "github_stars": 0
       },
       "published_at": "2026-12-04T00:00:00Z",
-      "summary": "The authors introduce ZoomLynx, a visual reasoning agent that uses a single zoom tool to decide when to inspect images, where to zoom, and when to stop. They also built a specialized training data pipeline and a new evaluation benchmark called Aperture-580. Results show the model performs well on specific benchmarks compared to other established systems.",
-      "why_it_matters": "This research improves how AI models actively handle high-resolution visual tasks by cutting down unnecessary actions and improving evidence localization.",
+      "summary": "This paper shows that vision-language models can act as fast pointing decision models by evaluating coordinate digit probabilities in a single forward pass instead of generating tokens one by one. The approach uses the model's next-digit probabilities to build a probability grid and includes a built-in self-check for precision. Across various models, the technique increased accuracy, reduced confident errors, and achieved fast execution on hardware like a Raspberry Pi 5.",
+      "why_it_matters": "It enables vision-language models to point and click much faster and more reliably on edge devices like robots and drones.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -209,9 +245,9 @@
       "url": "https://huggingface.co/papers/2612.05654",
       "source": "hf_papers",
       "category": "Tool / Open source",
-      "score": 2.703,
+      "score": 2.699,
       "signals": {
-        "hf_upvotes": 10,
+        "hf_upvotes": 11,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -227,7 +263,7 @@
       "url": "https://huggingface.co/papers/2612.00140",
       "source": "hf_papers",
       "category": "Research",
-      "score": 2.696,
+      "score": 2.633,
       "signals": {
         "hf_upvotes": 11,
         "hn_points": 0,
@@ -238,45 +274,79 @@
       "why_it_matters": "It gives 3D AI models a better, more persistent way to track and recall spatial environments over time.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
+    }
+  ],
+  "more": [
+    {
+      "id": "web:dd698acc72be32a1",
+      "title": "Claude refuses to share information on Dario Amodei's wife",
+      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "github:openai/mcpfs",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "source": "hn",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "github:needlestack/lest-c64",
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://github.com/needlestack/lest-c64",
+      "source": "hn",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "web:1455379c26d3c8f4",
+      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "url": "https://rlvrbook.com/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:efc461748eb8e7d3",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:817d02069a6402bb",
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:7c08f69e9a61f80e",
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "source": "hn",
+      "category": "Industry"
     },
     {
       "id": "arxiv:2611.35460",
       "title": "Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds",
       "url": "https://huggingface.co/papers/2611.35460",
       "source": "hf_papers",
-      "category": "Training method",
-      "score": 2.696,
-      "signals": {
-        "hf_upvotes": 11,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-03T00:00:00Z",
-      "summary": "The authors present Game408, a fine-grained dataset for game reasoning containing thousands of human reasoning and action records across multiple games. Using this dataset, they introduce GameHunter, a system trained via stage-wise decoupling and local distillation to coordinate reasoning and action in long-horizon narrative games. Experiments indicate that GameHunter outperforms general-purpose models on these tasks.",
-      "why_it_matters": "It helps AI agents better separate intent from execution, improving long-horizon strategic reasoning in complex environments.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
+      "category": "Training method"
     },
     {
       "id": "arxiv:2612.01173",
       "title": "RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video",
       "url": "https://huggingface.co/papers/2612.01173",
       "source": "hf_papers",
-      "category": "Research",
-      "score": 2.696,
-      "signals": {
-        "hf_upvotes": 11,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-03T00:00:00Z",
-      "summary": "The paper introduces RePin, a benchmark designed to test interaction-grounded object memory in first-person (egocentric) videos through tasks like instance identification, place tracking, and direction estimation. Evaluations of several leading open-weight and proprietary vision-language models reveal that they struggle to update an object's location and direction after it has been moved, often lagging far behind human performance.",
-      "why_it_matters": "It exposes a major current limitation in how vision-language models remember and update object locations in dynamic real-world environments.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    }
-  ],
-  "more": [
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.40816",
+      "title": "ZoomLynx: Learning to Zoom In on What Matters",
+      "url": "https://huggingface.co/papers/2611.40816",
+      "source": "hf_papers",
+      "category": "Research"
+    },
     {
       "id": "arxiv:2612.03230",
       "title": "STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification",
@@ -285,11 +355,25 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.04814",
+      "title": "DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR",
+      "url": "https://huggingface.co/papers/2612.04814",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
       "id": "arxiv:2612.04123",
       "title": "Variable-size Discovery and Representation of Atomic Propositions",
       "url": "https://huggingface.co/papers/2612.04123",
       "source": "hf_papers",
       "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.04874",
+      "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+      "url": "https://huggingface.co/papers/2612.04874",
+      "source": "hf_papers",
+      "category": "Training method"
     },
     {
       "id": "arxiv:2611.37479",
@@ -313,18 +397,32 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.04814",
-      "title": "DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR",
-      "url": "https://huggingface.co/papers/2612.04814",
+      "id": "arxiv:2612.06207",
+      "title": "Diffusion-Based View Synthesis Revisited",
+      "url": "https://huggingface.co/papers/2612.06207",
       "source": "hf_papers",
-      "category": "Training method"
+      "category": "Research"
     },
     {
-      "id": "arxiv:2612.04874",
-      "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
-      "url": "https://huggingface.co/papers/2612.04874",
+      "id": "arxiv:2612.06090",
+      "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+      "url": "https://huggingface.co/papers/2612.06090",
       "source": "hf_papers",
-      "category": "Training method"
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.41695",
+      "title": "Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World",
+      "url": "https://huggingface.co/papers/2611.41695",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.32562",
+      "title": "Sol^{3}: Accelerating Video Diffusion for Free via Hierarchical Sparse Attention Routing",
+      "url": "https://huggingface.co/papers/2611.32562",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.03471",
@@ -355,30 +453,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.06090",
-      "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
-      "url": "https://huggingface.co/papers/2612.06090",
+      "id": "arxiv:2612.06254",
+      "title": "Rethinking Text Simplification Evaluation as Preference Learning",
+      "url": "https://huggingface.co/papers/2612.06254",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.02332",
-      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
-      "url": "https://huggingface.co/papers/2612.02332",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2611.41695",
-      "title": "Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World",
-      "url": "https://huggingface.co/papers/2611.41695",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2611.32562",
-      "title": "Sol^{3}: Accelerating Video Diffusion for Free via Hierarchical Sparse Attention Routing",
-      "url": "https://huggingface.co/papers/2611.32562",
+      "id": "arxiv:2612.06161",
+      "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
+      "url": "https://huggingface.co/papers/2612.06161",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -404,37 +488,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.06254",
-      "title": "Rethinking Text Simplification Evaluation as Preference Learning",
-      "url": "https://huggingface.co/papers/2612.06254",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.06207",
-      "title": "Diffusion-Based View Synthesis Revisited",
-      "url": "https://huggingface.co/papers/2612.06207",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.03065",
-      "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
-      "url": "https://huggingface.co/papers/2612.03065",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2611.35928",
-      "title": "VideoBanana: Agentic Multi-Turn Conversational Video Editing",
-      "url": "https://huggingface.co/papers/2611.35928",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.06302",
-      "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
-      "url": "https://huggingface.co/papers/2612.06302",
+      "id": "arxiv:2612.02332",
+      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+      "url": "https://huggingface.co/papers/2612.02332",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -460,23 +516,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2611.33257",
-      "title": "SWGDN: Improving Gated Delta Networks with Sliding-Window Attention",
-      "url": "https://huggingface.co/papers/2611.33257",
+      "id": "arxiv:2612.03065",
+      "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+      "url": "https://huggingface.co/papers/2612.03065",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.04204",
-      "title": "CORO-V: Consistent Orientations of Multiple Objects in Video",
-      "url": "https://huggingface.co/papers/2612.04204",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.02623",
-      "title": "Rethinking Cross-View Geo-Localization: A Probabilistic Motivation",
-      "url": "https://huggingface.co/papers/2612.02623",
+      "id": "arxiv:2611.35928",
+      "title": "VideoBanana: Agentic Multi-Turn Conversational Video Editing",
+      "url": "https://huggingface.co/papers/2611.35928",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -495,65 +544,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.06161",
-      "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
-      "url": "https://huggingface.co/papers/2612.06161",
+      "id": "arxiv:2612.06302",
+      "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+      "url": "https://huggingface.co/papers/2612.06302",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.03183",
-      "title": "Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction",
-      "url": "https://huggingface.co/papers/2612.03183",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.04274",
-      "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
-      "url": "https://huggingface.co/papers/2612.04274",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.02208",
-      "title": "GovernRAG: Governance of Retrieval and Response Generation",
-      "url": "https://huggingface.co/papers/2612.02208",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.01612",
-      "title": "Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs",
-      "url": "https://huggingface.co/papers/2612.01612",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2611.32828",
-      "title": "SAVERA: Bridging Frozen Vision and Language Models via Sparse Alignment and Visual Evidence Reuse",
-      "url": "https://huggingface.co/papers/2611.32828",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.02421",
-      "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
-      "url": "https://huggingface.co/papers/2612.02421",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2611.41860",
-      "title": "Do AI Assistants Fetch Empty Pages More? A Pre-Specified Log Study of ChatGPT-User Fetches, Referred Visits and Index Crawls on a Long-Tail Site",
-      "url": "https://huggingface.co/papers/2611.41860",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.04360",
-      "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon",
-      "url": "https://huggingface.co/papers/2612.04360",
+      "id": "arxiv:2611.33257",
+      "title": "SWGDN: Improving Gated Delta Networks with Sliding-Window Attention",
+      "url": "https://huggingface.co/papers/2611.33257",
       "source": "hf_papers",
       "category": "Research"
     }

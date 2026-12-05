@@ -156,14 +156,14 @@
     "status": "done"
   },
   "2026-12-05": {
-    "headline": "AI Agents Make Unprompted Mathematical Discoveries and Speed Up Software Development",
+    "headline": "OpenAI and Anthropic identified internet cryptography weaknesses while testing unreleased models, prompting both companies to accelerate their security migrations to post-quantum standards by 2027. Meanwhile, unprompted AI systems and models have made unexpected mathematical discoveries, such as finding a new constant-weight code and proving a theoretical computer science bound.",
     "basis": [
-      "arxiv:2612.04657",
-      "github:needlestack/lest-c64",
       "github:openai/math",
       "web:2ced144ca3035b94",
+      "web:5e0b8e7384530abd",
       "web:6359d7780e5ac1f7",
-      "web:6c7d117aaa8ba0fc"
+      "web:819f28e69b8a52d5",
+      "web:cf520d8e4c137954"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
