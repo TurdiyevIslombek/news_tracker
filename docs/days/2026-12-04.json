@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-04",
-  "generated_at": "2026-12-06T07:45:02Z",
+  "generated_at": "2026-12-06T20:39:53Z",
   "headline": "Today's AI developments include new physics and task-based models, industry case studies on software building and delayed cloud alerts, and ongoing research into how open-weight models compare to proprietary options.",
   "headline_status": "done",
   "items": [
@@ -467,6 +467,13 @@
       "category": "Tool / Open source"
     },
     {
+      "id": "github:happyfox001/cleanjepa",
+      "title": "HappyFox001/CleanJepa: Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — ze",
+      "url": "https://github.com/HappyFox001/CleanJepa",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
       "id": "arxiv:2611.34778",
       "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
       "url": "https://huggingface.co/papers/2611.34778",
@@ -486,13 +493,6 @@
       "url": "https://huggingface.co/papers/2612.03329",
       "source": "hf_papers",
       "category": "Research"
-    },
-    {
-      "id": "github:happyfox001/cleanjepa",
-      "title": "HappyFox001/CleanJepa: Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — ze",
-      "url": "https://github.com/HappyFox001/CleanJepa",
-      "source": "github",
-      "category": "Tool / Open source"
     },
     {
       "id": "arxiv:2612.05439",

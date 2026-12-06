@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-05",
-  "generated_at": "2026-12-06T07:45:02Z",
+  "generated_at": "2026-12-06T20:39:53Z",
   "headline": "OpenAI and Anthropic identified internet cryptography weaknesses while testing unreleased models, prompting both companies to accelerate their security migrations to post-quantum standards by 2027. Meanwhile, unprompted AI systems and models have made unexpected mathematical discoveries, such as finding a new constant-weight code and proving a theoretical computer science bound.",
   "headline_status": "done",
   "items": [
@@ -29,10 +29,10 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "hn",
       "category": "Industry",
-      "score": 6.41,
+      "score": 6.511,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1066,
+        "hn_points": 1209,
         "github_stars": 0
       },
       "published_at": "2026-12-05T17:22:31Z",
@@ -47,10 +47,10 @@
       "url": "https://echo.ls/dots-cwc/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.872,
+      "score": 5.881,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 802,
+        "hn_points": 811,
         "github_stars": 0
       },
       "published_at": "2026-12-05T00:32:42Z",
@@ -65,10 +65,10 @@
       "url": "https://mistral.ai/products/vibe/",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.558,
+      "score": 5.727,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 385,
+        "hn_points": 476,
         "github_stars": 0
       },
       "published_at": "2026-12-05T15:38:36Z",
@@ -83,10 +83,10 @@
       "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
       "source": "hn",
       "category": "Research",
-      "score": 4.96,
+      "score": 4.969,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 253,
+        "hn_points": 256,
         "github_stars": 0
       },
       "published_at": "2026-12-05T01:08:51Z",
@@ -119,11 +119,11 @@
       "url": "https://github.com/nazribenla/jastxmarket",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.826,
+      "score": 3.829,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 218
+        "github_stars": 219
       },
       "published_at": "2026-12-05T05:08:53Z",
       "summary": "JASTX Market is an open-source, AI-native quantitative trading system developed by the NOKI Research Group from the TradingView ecosystem. It combines technical indicators, a high-throughput data engine for low-latency financial reasoning, and institutional-grade security structures.",

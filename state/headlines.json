@@ -169,14 +169,14 @@
     "status": "done"
   },
   "2026-12-06": {
-    "headline": "Today's developments feature new research into physical video analysis and 3D scene reconstruction, alongside ongoing discussions about AI safety practices in the industry. Researchers also introduced new tools and benchmarks for controlling drones, generating user interfaces, and evaluating AI agents on video games, while a new open-source speech model focuses on conversational text-to-speech.",
+    "headline": "Today's AI updates cover new developer tools for design and robotics, critiques of industry leadership, and guides on improving AI-generated user interfaces.",
     "basis": [
-      "arxiv:2612.03578",
-      "arxiv:2612.06280",
-      "github:ethanplusai/designtaste",
+      "github:hkuds/game-anything",
       "web:3cf354dfaac52c2a",
       "web:4067f4c7924d40bf",
-      "web:94cee7c0585cfb9d"
+      "web:87d1cf356f2bc1e8",
+      "web:94cee7c0585cfb9d",
+      "web:ee15c5b8f713bdb5"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
