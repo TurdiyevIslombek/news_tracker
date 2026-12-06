@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-04",
-  "generated_at": "2026-12-05T20:38:35Z",
+  "generated_at": "2026-12-06T07:45:02Z",
   "headline": "Today's AI developments include new physics and task-based models, industry case studies on software building and delayed cloud alerts, and ongoing research into how open-weight models compare to proprietary options.",
   "headline_status": "done",
   "items": [
@@ -29,10 +29,10 @@
       "url": "https://an.dywa.ng/ecc.html",
       "source": "hn",
       "category": "Industry",
-      "score": 6.305,
+      "score": 6.317,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 972,
+        "hn_points": 986,
         "github_stars": 0
       },
       "published_at": "2026-12-04T16:00:11Z",
@@ -47,9 +47,9 @@
       "url": "https://huggingface.co/papers/2611.41659",
       "source": "hf_papers",
       "category": "Research",
-      "score": 6.119,
+      "score": 6.123,
       "signals": {
-        "hf_upvotes": 271,
+        "hf_upvotes": 272,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -101,10 +101,10 @@
       "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.881,
+      "score": 5.886,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 610,
+        "hn_points": 614,
         "github_stars": 0
       },
       "published_at": "2026-12-04T13:35:38Z",
@@ -209,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.03907",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 5.35,
+      "score": 5.373,
       "signals": {
-        "hf_upvotes": 125,
+        "hf_upvotes": 128,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -245,9 +245,9 @@
       "url": "https://huggingface.co/papers/2612.05524",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 5.257,
+      "score": 5.277,
       "signals": {
-        "hf_upvotes": 48,
+        "hf_upvotes": 49,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -263,9 +263,9 @@
       "url": "https://huggingface.co/papers/2612.05086",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.892,
+      "score": 4.912,
       "signals": {
-        "hf_upvotes": 96,
+        "hf_upvotes": 98,
         "hn_points": 0,
         "github_stars": 0
       },

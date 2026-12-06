@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-03",
-  "generated_at": "2026-12-05T20:38:35Z",
+  "generated_at": "2026-12-06T07:45:02Z",
   "headline": "Today in AI: Debates over model releases and industry ethics, new open-source tools designed for AI agents, and research into improving agent frameworks and video generation.",
   "headline_status": "done",
   "items": [
@@ -29,11 +29,11 @@
       "url": "https://github.com/wrong-nebula/forma",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 5.932,
+      "score": 5.981,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 9498
+        "github_stars": 10313
       },
       "published_at": "2026-12-02T18:09:07Z",
       "summary": "Forma is a tiny, pure-Rust 3D modeling engine weighing roughly 1.2 MB that is designed specifically for AI agents instead of humans. It replaces heavy software like headless Blender with a declarative pipe language, semantic selectors, and an MCP server. Benchmarks show it runs significantly faster, uses drastically less memory, and achieves higher task pass rates across multiple models.",
@@ -544,18 +544,18 @@
       "category": "Industry"
     },
     {
-      "id": "web:97eeb16efc6f3bb5",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "source": "blog:openai",
-      "category": "Industry"
-    },
-    {
       "id": "github:zellige-ai/basinkv",
       "title": "zellige-ai/basinkv: Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
       "url": "https://github.com/zellige-ai/basinkv",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "web:97eeb16efc6f3bb5",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": "blog:openai",
+      "category": "Industry"
     }
   ]
 }

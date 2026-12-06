@@ -167,5 +167,18 @@
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
+  },
+  "2026-12-06": {
+    "headline": "Today's developments feature new research into physical video analysis and 3D scene reconstruction, alongside ongoing discussions about AI safety practices in the industry. Researchers also introduced new tools and benchmarks for controlling drones, generating user interfaces, and evaluating AI agents on video games, while a new open-source speech model focuses on conversational text-to-speech.",
+    "basis": [
+      "arxiv:2612.03578",
+      "arxiv:2612.06280",
+      "github:ethanplusai/designtaste",
+      "web:3cf354dfaac52c2a",
+      "web:4067f4c7924d40bf",
+      "web:94cee7c0585cfb9d"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
   }
 }

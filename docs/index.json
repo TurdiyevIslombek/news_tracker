@@ -1,25 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T20:39:00Z",
-  "latest": "2026-12-05",
+  "generated_at": "2026-12-06T07:45:51Z",
+  "latest": "2026-12-06",
   "days": [
+    {
+      "date": "2026-12-06",
+      "headline": "Today's developments feature new research into physical video analysis and 3D scene reconstruction, alongside ongoing discussions about AI safety practices in the industry. Researchers also introduced new tools and benchmarks for controlling drones, generating user interfaces, and evaluating AI agents on video games, while a new open-source speech model focuses on conversational text-to-speech.",
+      "item_count": 15,
+      "generated_at": "2026-12-06T07:45:02Z"
+    },
     {
       "date": "2026-12-05",
       "headline": "OpenAI and Anthropic identified internet cryptography weaknesses while testing unreleased models, prompting both companies to accelerate their security migrations to post-quantum standards by 2027. Meanwhile, unprompted AI systems and models have made unexpected mathematical discoveries, such as finding a new constant-weight code and proving a theoretical computer science bound.",
       "item_count": 15,
-      "generated_at": "2026-12-05T20:38:35Z"
+      "generated_at": "2026-12-06T07:45:02Z"
     },
     {
       "date": "2026-12-04",
       "headline": "Today's AI developments include new physics and task-based models, industry case studies on software building and delayed cloud alerts, and ongoing research into how open-weight models compare to proprietary options.",
       "item_count": 15,
-      "generated_at": "2026-12-05T20:38:35Z"
+      "generated_at": "2026-12-06T07:45:02Z"
     },
     {
       "date": "2026-12-03",
       "headline": "Today in AI: Debates over model releases and industry ethics, new open-source tools designed for AI agents, and research into improving agent frameworks and video generation.",
       "item_count": 15,
-      "generated_at": "2026-12-05T20:38:35Z"
+      "generated_at": "2026-12-06T07:45:02Z"
     },
     {
       "date": "2026-12-02",

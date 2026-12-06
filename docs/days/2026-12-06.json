@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T07:45:02Z",
+  "headline": "Today's developments feature new research into physical video analysis and 3D scene reconstruction, alongside ongoing discussions about AI safety practices in the industry. Researchers also introduced new tools and benchmarks for controlling drones, generating user interfaces, and evaluating AI agents on video games, while a new open-source speech model focuses on conversational text-to-speech.",
+  "headline_status": "done",
+  "items": [
+    {
+      "id": "web:3cf354dfaac52c2a",
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.406,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 342,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-05T20:43:01Z",
+      "summary": "An opinion article discusses how Anthropic's public communications and leadership behavior conflict with their warnings about the existential risks of superintelligent AI. The author argues that building technology perceived as a global threat carries an extreme responsibility that current industry practices fail to match.",
+      "why_it_matters": "It highlights the ethical tension between AI companies warning about catastrophic risks while aggressively racing to build advanced systems.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:94cee7c0585cfb9d",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.903,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 179,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-05T21:20:56Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The specific context and implications cannot be determined from the title alone.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:4067f4c7924d40bf",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "source": "hn",
+      "category": "Research",
+      "score": 4.834,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 156,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-05T23:13:03Z",
+      "summary": "An experiment exploring the use of the Claude AI model to control a low-cost drone highlights the potential for autonomous aerial robotics. The author argues that drones require specialized 'aerial intelligence' models to handle strict constraints like millisecond-level latency and edge computing limits.",
+      "why_it_matters": "It examines the practical challenges and use cases of applying general-purpose AI reasoning to real-time physical robotics like drones.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:ethanplusai/designtaste",
+      "title": "ethanplusai/designtaste: Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
+      "url": "https://github.com/ethanplusai/designtaste",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.091,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 136
+      },
+      "published_at": "2026-12-03T08:39:35Z",
+      "summary": "DesignTaste is a curated website design gallery that provides an open, zero-auth Model Context Protocol (MCP) server for AI coding agents. It allows developers to feed real visual references and moodboards directly into tools like Claude Code, Cursor, and ChatGPT to guide UI generation.",
+      "why_it_matters": "It gives AI coding assistants direct access to visual design references, helping prevent them from defaulting to generic website templates.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.03578",
+      "title": "Complete3D: Unified 3D Scene Reconstruction and Completion",
+      "url": "https://huggingface.co/papers/2612.03578",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 1.311,
+      "signals": {
+        "hf_upvotes": 2,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-04T00:00:00Z",
+      "summary": "Researchers introduce Complete3D, a unified framework for 3D scene reconstruction and completion designed to turn partial real-world captures into full environments. The method preserves observed surfaces while using learned priors to fill in unobserved regions without requiring inference-time optimization.",
+      "why_it_matters": "It creates complete, faithful 3D environments from incomplete scans, improving simulation and navigation capabilities for embodied AI and robotics.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.06280",
+      "title": "IPE: Inverse Physics Engine for Video",
+      "url": "https://huggingface.co/papers/2612.06280",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 1.283,
+      "signals": {
+        "hf_upvotes": 2,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-03T18:53:52Z",
+      "summary": "Researchers introduce IPE, a feed-forward network that recovers pixel-aligned dense maps of physical properties directly from real videos without fitting a simulator. It uses Bayesian fusion in a shared latent space and a counterfactual mid-training technique to separate motion from appearance. IPE outperforms the strongest closed-source baseline, GPT-6 Astra, across most real-world video benchmarks.",
+      "why_it_matters": "It enables AI models to directly extract underlying physical properties and motion dynamics from ordinary videos more effectively than previous methods.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.05410",
+      "title": "Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech",
+      "url": "https://huggingface.co/papers/2612.05410",
+      "source": "hf_papers",
+      "category": "Model release",
+      "score": 1.244,
+      "signals": {
+        "hf_upvotes": 2,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-03T10:17:30Z",
+      "summary": "The authors present Caesura, an English text-to-speech model built in two stages starting with conversational speech pretraining. The model learns natural pauses, hesitations, and pitch changes from unstructured speech before fine-tuning on transcribed reading material. The code and weights are released under an Apache-2.0 license.",
+      "why_it_matters": "It creates text-to-speech outputs that sound less rigidly perfect and much closer to natural human conversation.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.05164",
+      "title": "GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games",
+      "url": "https://huggingface.co/papers/2612.05164",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 1.234,
+      "signals": {
+        "hf_upvotes": 2,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-03T07:41:56Z",
+      "summary": "The paper introduces GameStation, a benchmark for evaluating multimodal AI agents on long-horizon tasks across nine modern video games. It features 130 tasks covering puzzle solving, spatial reasoning, strategic planning, and sensorimotor control, backed by an extensible execution harness called GameStationHarness. Tests show that current frontier models still struggle significantly with these extended tasks.",
+      "why_it_matters": "It provides a rigorous way to test and compare how well complex AI agents handle sustained, multi-step decision-making in dynamic environments.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.05100",
+      "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
+      "url": "https://huggingface.co/papers/2612.05100",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 1.231,
+      "signals": {
+        "hf_upvotes": 2,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-03T06:50:09Z",
+      "summary": "The study introduces Intervention-to-Skill (I2S), a method that turns large-model interventions into reusable skills for smaller language models during collaborative tasks. By converting past assistance into persistent procedural knowledge, smaller models improve their performance over time while requiring fewer large-model callouts. Tests across multiple environments show improved task quality and reduced token usage.",
+      "why_it_matters": "It allows small-large language model collaborations to accumulate knowledge and adapt, reducing reliance on expensive models over time.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.05048",
+      "title": "Native Draft Architectures for Speculative Decoding in the Coding Era",
+      "url": "https://huggingface.co/papers/2612.05048",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 1.227,
+      "signals": {
+        "hf_upvotes": 2,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-03T05:53:41Z",
+      "summary": "The authors introduce Spancast, a draft architecture designed to speed up text generation specifically for code-writing AI agents. Spancast uses a non-Transformer design with stateful recurrence and parallel tree decoding to efficiently predict predictable syntax and code structures. It outperforms existing baselines in average acceptance length and lowers inter-token latency.",
+      "why_it_matters": "It accelerates code generation in AI models, helping to reduce the latency bottleneck when agents iteratively write and edit code.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.04936",
+      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "url": "https://huggingface.co/papers/2612.04936",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 1.221,
+      "signals": {
+        "hf_upvotes": 2,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-03T04:01:32Z",
+      "summary": "The paper introduces Copanion, an AI research agent designed to improve trustworthiness in autonomous scientific discovery and machine learning tasks. It follows three core principles: self-improvement, auditability, and human agency, utilizing interactive interfaces and structured evidence tracking. Across various evaluations, Copanion outperformed baselines in reasoning accuracy, evidence completeness, and paper-review scores.",
+      "why_it_matters": "This research provides a framework for more reliable and transparent autonomous AI agents that can collaborate effectively with human researchers.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.04759",
+      "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+      "url": "https://huggingface.co/papers/2612.04759",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 1.209,
+      "signals": {
+        "hf_upvotes": 2,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-03T00:20:18Z",
+      "summary": "Researchers introduce Nostos, a method for streaming video diffusion models that maintains place permanence when users revisit earlier viewpoints in interactive 3D worlds. Nostos retrieves past views and warps them into live camera frames while using a specialized reader to keep static structures consistent without dragging moving actors backward. The approach improves background quality and revisit fidelity across game loops and driving datasets compared to existing models.",
+      "why_it_matters": "This technique helps resolve visual consistency issues in interactive video generation, making virtual environments feel more stable and realistic.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.02599",
+      "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+      "url": "https://huggingface.co/papers/2612.02599",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 0.906,
+      "signals": {
+        "hf_upvotes": 1,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-04T00:00:00Z",
+      "summary": "The paper presents ARC3D, an LLM-based agent that reconstructs complete and decomposable 3D outdoor scenes from multi-view video and LiDAR data. The agent operates in a build-audit-fix loop, using predefined tools to generate parametric object specifications that are converted into separate meshes. This allows the system to recover unobserved parts of objects, such as the roofs of buildings, and correct physical errors through automated checks.",
+      "why_it_matters": "It offers a more complete and modular approach to 3D scene reconstruction from partial observations, which is useful for autonomous driving and virtual environments.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.02295",
+      "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
+      "url": "https://huggingface.co/papers/2612.02295",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 0.906,
+      "signals": {
+        "hf_upvotes": 1,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-04T00:00:00Z",
+      "summary": "The authors introduce SkillVec, a method for extracting composable skill representations from independently trained LoRA parameter adapters. By exploiting the asymmetric structure of LoRA updates and preserving consistent output directions, SkillVec allows different skills to be combined simply through addition. Experiments show this approach outperforms standard model merging baselines while preserving base model performance.",
+      "why_it_matters": "It enables language models to easily combine independently learned capabilities without negative interference or requiring retraining.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.04567",
+      "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
+      "url": "https://huggingface.co/papers/2612.04567",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 0.906,
+      "signals": {
+        "hf_upvotes": 1,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-04T00:00:00Z",
+      "summary": "The paper presents SPRINT, a private vector search framework designed to protect sensitive query information during retrieval-augmented generation and recommendation tasks. SPRINT structures the search into fixed-size steps using a balanced hierarchy, allowing clients to make query-dependent decisions without revealing them to the server. Experiments demonstrate improved accuracy and efficiency compared to prior private search methods.",
+      "why_it_matters": "This framework offers a more scalable and accurate way to perform secure vector searches without exposing user queries or search paths to servers.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    }
+  ],
+  "more": [
+    {
+      "id": "arxiv:2612.04520",
+      "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
+      "url": "https://huggingface.co/papers/2612.04520",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.05462",
+      "title": "A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange",
+      "url": "https://huggingface.co/papers/2612.05462",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.02329",
+      "title": "PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation",
+      "url": "https://huggingface.co/papers/2612.02329",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.28177",
+      "title": "Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores",
+      "url": "https://huggingface.co/papers/2611.28177",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.03383",
+      "title": "D^2RO: Local-Global Dual-Relation Reading Order Prediction in End-to-End Document Layout Analysis",
+      "url": "https://huggingface.co/papers/2612.03383",
+      "source": "hf_papers",
+      "category": "Research"
+    }
+  ]
+}
