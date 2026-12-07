@@ -1,31 +1,37 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T20:40:20Z",
-  "latest": "2026-12-06",
+  "generated_at": "2026-12-07T08:28:52Z",
+  "latest": "2026-12-07",
   "days": [
+    {
+      "date": "2026-12-07",
+      "headline": "Today's updates include new research on improving video generation, virtual world simulation, and visual effects creation using AI. Other developments feature a new training method for image models, an all-in-one AI study platform, and security findings from a decoy language model network. Meanwhile, government and industry reports touch on cryptographic restrictions and bug reporting.",
+      "item_count": 15,
+      "generated_at": "2026-12-07T08:28:16Z"
+    },
     {
       "date": "2026-12-06",
       "headline": "Today's AI updates cover new developer tools for design and robotics, critiques of industry leadership, and guides on improving AI-generated user interfaces.",
       "item_count": 15,
-      "generated_at": "2026-12-06T20:39:53Z"
+      "generated_at": "2026-12-07T08:28:16Z"
     },
     {
       "date": "2026-12-05",
       "headline": "OpenAI and Anthropic identified internet cryptography weaknesses while testing unreleased models, prompting both companies to accelerate their security migrations to post-quantum standards by 2027. Meanwhile, unprompted AI systems and models have made unexpected mathematical discoveries, such as finding a new constant-weight code and proving a theoretical computer science bound.",
       "item_count": 15,
-      "generated_at": "2026-12-06T20:39:53Z"
+      "generated_at": "2026-12-07T08:28:16Z"
     },
     {
       "date": "2026-12-04",
       "headline": "Today's AI developments include new physics and task-based models, industry case studies on software building and delayed cloud alerts, and ongoing research into how open-weight models compare to proprietary options.",
       "item_count": 15,
-      "generated_at": "2026-12-06T20:39:53Z"
+      "generated_at": "2026-12-07T08:28:16Z"
     },
     {
       "date": "2026-12-03",
       "headline": "Today in AI: Debates over model releases and industry ethics, new open-source tools designed for AI agents, and research into improving agent frameworks and video generation.",
       "item_count": 15,
-      "generated_at": "2026-12-06T20:39:53Z"
+      "generated_at": "2026-12-07T08:28:16Z"
     },
     {
       "date": "2026-12-02",
