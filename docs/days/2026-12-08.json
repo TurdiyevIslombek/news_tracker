@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T02:14:20Z",
+  "headline": "Today's developments feature new speech recognition models from Cohere, AI-driven speed optimizations for running language models on NVIDIA hardware, and an ongoing debate in New York City public schools over the use of AI features in student search tools.",
+  "headline_status": "done",
+  "items": [
+    {
+      "id": "web:a309e17eedca08fc",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "source": "hn",
+      "category": "Model release",
+      "score": 5.282,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 258,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-07T19:49:54Z",
+      "summary": "Cohere has released Transcribe 2 and Transcribe 2 Nano, two open-weight speech recognition models under the Apache 2.0 license. The standard model achieves high transcription accuracy across English and multilingual benchmarks, while the 450M-parameter Nano version is designed for on-device and edge use. Both models support word-level timestamps, automatic language detection, and verbatim or clean transcription modes.",
+      "why_it_matters": "It introduces highly accurate, open-weight speech recognition models with efficient options for edge deployment and fast inference serving.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:c23e5b105743bf0c",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "source": "hn",
+      "category": "Research",
+      "score": 4.969,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 238,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-07T07:08:03Z",
+      "summary": "This article examines recent mathematical discoveries made by AI, specifically focusing on sub-n-log-n integer multiplication algorithms. It explains the classic Fast Fourier Transform (FFT) approach used for multiplying integers and explores how AI-generated algorithmic improvements work. The author discusses whether these complex asymptotic runtimes have practical value or if they remain theoretical curiosities.",
+      "why_it_matters": "It sheds light on the nature of complex mathematical algorithms recently discovered by artificial intelligence.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "hn:50796504",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "source": "hn",
+      "category": "Research",
+      "score": 4.926,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 185,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-07T15:39:06Z",
+      "summary": "An individual reflects on workplace sharing sessions regarding AI workflows and concludes that specific 'AI skill' may be largely irrelevant or non-existent. Instead, the author argues that a user's domain knowledge and the underlying model's capability dictate final work quality. While personal workflows help with repetition and convenience, they do not push output quality beyond what the user's expertise and model power allow.",
+      "why_it_matters": "It questions the value of specialized AI prompt engineering and workflows, emphasizing domain knowledge and base model capability instead.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:e5b760226359d8cc",
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.602,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 113,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-07T18:47:02Z",
+      "summary": "New York City public schools have disabled AI features within Google Search on student devices amid a policy disagreement over artificial intelligence in education. School officials are looking into alternative search options because Google stated it will remove search access entirely for schools that prohibit AI tools. The district previously banned student-facing generative AI in elementary and middle schools while heavily restricting it in high schools.",
+      "why_it_matters": "It highlights a major policy clash between a large school district and a major tech company over the presence of AI tools in educational software.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:7dc40c65088a56d9",
+      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+      "source": "hn",
+      "category": "Tool / Open source",
+      "score": 4.349,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 106,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-07T08:28:33Z",
+      "summary": "An engineering team used their code execution model, Maxwell, to optimize the serving of DeepSeek-V4.1-Flash on NVIDIA B200 GPUs. The resulting setup achieved faster end-to-end serving and higher peak throughput compared to standard configurations on vLLM and comparable GB300 setups. The optimization specifically targeted multi-turn agentic workloads, focusing on reducing end-to-end latency and handling concurrent user sessions efficiently.",
+      "why_it_matters": "It demonstrates how specialized code execution models can drastically improve the inference speed and throughput of large language models for agentic tasks.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:aporiafox/ai-xue",
+      "title": "aporiafox/AI-Xue: 《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+      "url": "https://github.com/aporiafox/AI-Xue",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.713,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 429
+      },
+      "published_at": "2026-12-04T04:57:01Z",
+      "summary": "《AI学》是一部面向高中生及零基础读者的开源人工智能通识实验教科书，包含上下两册及高清 PDF。该书采用故事漫画、初等数学和人机协作实战等方式，讲解了Transformer、多模态、智能体和AI法治等主题。",
+      "why_it_matters": "它为初学者提供了一套结合高中数学与当代AI工程原理的免费开源通识教材。",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:40bcf391c440e771",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "blog:huggingface",
+      "category": "Training method",
+      "score": 3.482,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-07T00:00:00Z",
+      "summary": "社区正在训练称为“harness adapters”的小型权重集合，以帮助开源模型更好地适应特定的开发工具和任务。通过冻结基础模型并使用微调方法（如LoRA），这些适配器能够提升模型在各类代理平台上的工具调用效率和任务解决率。",
+      "why_it_matters": "这提供了一种轻量级的方法，使各种开源大模型能够高效无缝地接入现有的开发工具链中。",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:nvlabs/nanolize",
+      "title": "NVlabs/nanolize: Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com",
+      "url": "https://github.com/NVlabs/nanolize",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.333,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 217
+      },
+      "published_at": "2026-12-04T16:03:58Z",
+      "summary": "Nanolize 是一个可以将任何软件代码库重写为精简版本的开源工具，旨在减少代码量和高昂的Token消耗。它通过与现成的编码AI代理配合，在保持选定功能不变的同时大幅削减代码体积。",
+      "why_it_matters": "它通过精简代码库来降低AI代理在读取和编写代码时的计算成本和认知负担。",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:synvia-corp/open-higgsfield",
+      "title": "synvia-corp/Open-Higgsfield: Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling",
+      "url": "https://github.com/synvia-corp/Open-Higgsfield",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.162,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 173
+      },
+      "published_at": "2026-12-04T00:36:38Z",
+      "summary": "Open-Higgsfield 是一个开源的AI图像、视频和音频创作工作室，整合了240多种模型，支持用户自托管或在自己的GPU上运行。它提供网页端、桌面端以及Docker等多种安装方式，不设自带内容过滤器。",
+      "why_it_matters": "它为用户提供了一个无内容限制且支持多模型的开源多媒体AI创作平台。",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.08656",
+      "title": "When FLOP-based Latency Rankings Reverse Across Accelerator Generations",
+      "url": "https://arxiv.org/abs/2612.08656",
+      "source": "arxiv",
+      "category": "Research",
+      "score": 0.157,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-05T07:32:52Z",
+      "summary": "这篇论文探讨了计算量与执行延迟之间的关系，指出模型的运行速度不仅取决于计算操作数（FLOPs），还受到数据传输量的影响。研究人员通过实验发现，在不同的硬件加速器世代（如TPU v5p与TPU v6e）之间，相同任务的延迟排名可能会发生逆转。",
+      "why_it_matters": "该研究展示了传统基于计算量的性能预测在跨硬件世代时可能失效，这对硬件优化具有指导意义。",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.08648",
+      "title": "Retry, Repeat or Quit: What Small Local Agents Do After a Tool Call Fails",
+      "url": "https://arxiv.org/abs/2612.08648",
+      "source": "arxiv",
+      "category": "Research",
+      "score": 0.156,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-05T07:27:30Z",
+      "summary": "Researchers test 15 open-weight models ranging from 0.36B to 8B parameters to see how they handle failed tool calls in agent tasks. They find that keeping error messages in conversation histories often causes models to foolishly repeat the same failed call rather than correct it. The study explores how different model families handle these failures and evaluates modifications to how conversation history is presented.",
+      "why_it_matters": "Understanding how small language models react to tool errors helps developers design more reliable AI agents that avoid getting stuck in repetitive loops.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.08646",
+      "title": "Ad-Hoc Teamwork from Human Demonstrations",
+      "url": "https://arxiv.org/abs/2612.08646",
+      "source": "arxiv",
+      "category": "Research",
+      "score": 0.156,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-05T07:26:25Z",
+      "summary": "Evaluating AI agents in cooperative games is difficult because human demonstration data usually does not label which players or strategies produced specific actions. This paper introduces a pipeline to recover hidden strategy diversity from unlabeled human demonstrations and turn them into playable testing proxies. The authors also provide an offline calibration method to fix sensitivity issues in the reinforcement learning algorithm used during reconstruction.",
+      "why_it_matters": "This approach enables better evaluation of cooperative AI agents by capturing a wider, more realistic range of human strategies.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.08641",
+      "title": "Neural Collapse-Informed Initialization with Perturbation Injection in Classification-based Metric Learning",
+      "url": "https://arxiv.org/abs/2612.08641",
+      "source": "arxiv",
+      "category": "Research",
+      "score": 0.156,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-05T07:20:30Z",
+      "summary": "Deep classifiers often experience a phenomenon called Neural Collapse, where last-layer features align into a structured geometric pattern. Standard fine-tuning usually ignores this, but this paper proposes initializing task-specific classifier heads directly along these pre-existing directions while adding minor noise to help generalization. Experiments show this structural preservation reduces weight drift and improves classification recall.",
+      "why_it_matters": "The method provides a more stable way to fine-tune pretrained models without losing important structural features learned during initial training.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.08640",
+      "title": "Unbind, Edit, Then Rebind: On Adaptive Editing for Composed Image Retrieval",
+      "url": "https://arxiv.org/abs/2612.08640",
+      "source": "arxiv",
+      "category": "Research",
+      "score": 0.156,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-05T07:17:17Z",
+      "summary": "Composed Image Retrieval involves finding a target image using both a reference image and a text modification. The authors introduce REBIND, a pipeline that separates image components from the overall visual space, edits specific parts based on the text prompt, and then recombines them for retrieval. Experiments on standard benchmarks show that this method outperforms existing approaches.",
+      "why_it_matters": "It improves how AI systems handle detailed, component-level edits when searching for images using text and visual cues.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.08639",
+      "title": "A population-scale multimodal atlas reveals the information boundaries of skin imaging",
+      "url": "https://arxiv.org/abs/2612.08639",
+      "source": "arxiv",
+      "category": "Research",
+      "score": 0.156,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-05T07:16:12Z",
+      "summary": "Researchers built a large-scale multimodal skin imaging atlas using multiple image types from over 109,000 individuals to test the information limits of skin photography. They evaluated several machine learning architectures on how well they could reconstruct or predict details across different lighting modalities like UV and polarized light. The findings show that standard RGB images can help estimate certain regional skin features, but directly capturing UV images is still necessary to reliably track specific fluorescent spots.",
+      "why_it_matters": "It clarifies the technical boundaries and limitations of using standard camera images versus specialized lighting to analyze skin features with machine learning models.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    }
+  ],
+  "more": [
+    {
+      "id": "arxiv:2612.08638",
+      "title": "Emergence and Generalization of Neural Representations: From Learning to Unlearning",
+      "url": "https://arxiv.org/abs/2612.08638",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08637",
+      "title": "TeamEgoWAM: A Joint World-Action Model for Egocentric Teams",
+      "url": "https://arxiv.org/abs/2612.08637",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08634",
+      "title": "ChemFlowAgent: Expert-Audited, Skill-Grounded Multi-Agent Generation of Executable IDAES Chemical Process Simulations",
+      "url": "https://arxiv.org/abs/2612.08634",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08633",
+      "title": "Talk Is Not Coordination: Testing LLM-Collusion Detectors Against a Causal Control",
+      "url": "https://arxiv.org/abs/2612.08633",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08630",
+      "title": "FoundationLoc: Decision-Anchored Output-Space Fusion of Heterogeneous Foundations for AI-Text Localization",
+      "url": "https://arxiv.org/abs/2612.08630",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08628",
+      "title": "RAPID-WAM: Rethinking the World-Action Interface for Compact Action Decoding",
+      "url": "https://arxiv.org/abs/2612.08628",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08624",
+      "title": "System 0.5: Learning to Restore Nominal VLA Execution Under Unknown Low-Level Changes",
+      "url": "https://arxiv.org/abs/2612.08624",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08622",
+      "title": "DAPC: Efficient Prompt Compression with Debiased Attention for Long-Context Transformer Inference",
+      "url": "https://arxiv.org/abs/2612.08622",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08621",
+      "title": "DETOX: Runtime Defense for Vision-Language-Action Models under Attack",
+      "url": "https://arxiv.org/abs/2612.08621",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08620",
+      "title": "Physics-guided machine-learning prediction of spontaneous energy localization in a sine-Gordon pendulum ring",
+      "url": "https://arxiv.org/abs/2612.08620",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08619",
+      "title": "Disentangling learning-rate shifts from strategy switches in human reward learning",
+      "url": "https://arxiv.org/abs/2612.08619",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08613",
+      "title": "Parallel Ledgers and Damaged Signs in a Digital Khipu Corpus: Detecting Inter-Museum Paired Khipus and Dark-Dye Breakage Bias Across 711 Records",
+      "url": "https://arxiv.org/abs/2612.08613",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08612",
+      "title": "LIME: LIF Compression and Micro-architecture Design for Efficient SNN-Chiplet Deployment",
+      "url": "https://arxiv.org/abs/2612.08612",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08611",
+      "title": "Vision-Based Punch Evasion and Rapid Stance Recovery for Humanoid Boxing Defense",
+      "url": "https://arxiv.org/abs/2612.08611",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08610",
+      "title": "Latent Recovery in High-Dimensional Gaussian Mixtures: Sparsity and Separation",
+      "url": "https://arxiv.org/abs/2612.08610",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08607",
+      "title": "What-If Weights: Adapting a Frozen World Model to Physical Faults with a Few Dials",
+      "url": "https://arxiv.org/abs/2612.08607",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08604",
+      "title": "The Autonomous Research Compiler for Physics-Verified Device Design",
+      "url": "https://arxiv.org/abs/2612.08604",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08600",
+      "title": "A Two-Trace Criterion for Gyroscopic Stabilization: Orthogonal Compression and Uniform Decay Margins",
+      "url": "https://arxiv.org/abs/2612.08600",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08599",
+      "title": "Mega-Prompt: Declarative Context Assembly",
+      "url": "https://arxiv.org/abs/2612.08599",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08596",
+      "title": "Interpretable Candidate Ranking for Label-Efficient Carotid Ultrasound Annotation Assistance",
+      "url": "https://arxiv.org/abs/2612.08596",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08594",
+      "title": "Tropical Boundary Complexity of Deep ReLU Binary Classifiers",
+      "url": "https://arxiv.org/abs/2612.08594",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08593",
+      "title": "LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?",
+      "url": "https://arxiv.org/abs/2612.08593",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08592",
+      "title": "Evaluating Permission Control in LLM Agents: Definitions, Benchmarks, Measurement Validity, and Metrics",
+      "url": "https://arxiv.org/abs/2612.08592",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08586",
+      "title": "matplotgym: A Benchmark for Reproducing Published Scientific Figures from Their Underlying Data",
+      "url": "https://arxiv.org/abs/2612.08586",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08583",
+      "title": "Who Moved the Robot? Humanoid Datasets Remember Their Operators",
+      "url": "https://arxiv.org/abs/2612.08583",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08581",
+      "title": "EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation",
+      "url": "https://arxiv.org/abs/2612.08581",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08577",
+      "title": "Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory",
+      "url": "https://arxiv.org/abs/2612.08577",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08574",
+      "title": "Dynamic Airspace: A Benchmark for 4D Semantic Occupancy Generation for UAV",
+      "url": "https://arxiv.org/abs/2612.08574",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08573",
+      "title": "PhySpark: Physics-Aligned Post-Training for Video World Models",
+      "url": "https://arxiv.org/abs/2612.08573",
+      "source": "arxiv",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.08570",
+      "title": "Learning to imagine the engagement: a world model for planning asset defense under partial observability",
+      "url": "https://arxiv.org/abs/2612.08570",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08568",
+      "title": "Escaping Policy Contraction: Contraction-Aware PPO (CaPPO) for Stable Language Model Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.08568",
+      "source": "arxiv",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.08567",
+      "title": "KQE-FM: a training-free quantum foundation model for reproducible single-cell discovery",
+      "url": "https://arxiv.org/abs/2612.08567",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08565",
+      "title": "How Do Developers Refactor Agents? Types, Technical Debt, and Effects in LangGraph Systems",
+      "url": "https://arxiv.org/abs/2612.08565",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08561",
+      "title": "PAGORAG: Provenance-Aware Graph RAG with Test-Time Adaptation for Telecommunications",
+      "url": "https://arxiv.org/abs/2612.08561",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08557",
+      "title": "PI-SAE: Aligning Sparse Autoencoders with Shape-Part Concepts for 3D Multimodal Foundation Models",
+      "url": "https://arxiv.org/abs/2612.08557",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08556",
+      "title": "GUI-Geass: Reducing the Cost of GUI Agents via Region-of-Interest Observation",
+      "url": "https://arxiv.org/abs/2612.08556",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08555",
+      "title": "Representing Text for Continuous Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.08555",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08552",
+      "title": "Optimal subsampling with variable selection for single-index models",
+      "url": "https://arxiv.org/abs/2612.08552",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08551",
+      "title": "Transferable Base Learning with Class-generic Representations for Incremental Few-Shot Semantic Segmentation",
+      "url": "https://arxiv.org/abs/2612.08551",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08550",
+      "title": "FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality",
+      "url": "https://arxiv.org/abs/2612.08550",
+      "source": "arxiv",
+      "category": "Research"
+    }
+  ]
+}

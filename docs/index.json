@@ -1,19 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T08:28:52Z",
-  "latest": "2026-12-07",
+  "generated_at": "2026-12-08T02:15:21Z",
+  "latest": "2026-12-08",
   "days": [
+    {
+      "date": "2026-12-08",
+      "headline": "Today's developments feature new speech recognition models from Cohere, AI-driven speed optimizations for running language models on NVIDIA hardware, and an ongoing debate in New York City public schools over the use of AI features in student search tools.",
+      "item_count": 15,
+      "generated_at": "2026-12-08T02:14:20Z"
+    },
     {
       "date": "2026-12-07",
       "headline": "Today's updates include new research on improving video generation, virtual world simulation, and visual effects creation using AI. Other developments feature a new training method for image models, an all-in-one AI study platform, and security findings from a decoy language model network. Meanwhile, government and industry reports touch on cryptographic restrictions and bug reporting.",
       "item_count": 15,
-      "generated_at": "2026-12-07T08:28:16Z"
+      "generated_at": "2026-12-08T02:14:20Z"
     },
     {
       "date": "2026-12-06",
       "headline": "Today's AI updates cover new developer tools for design and robotics, critiques of industry leadership, and guides on improving AI-generated user interfaces.",
       "item_count": 15,
-      "generated_at": "2026-12-07T08:28:16Z"
+      "generated_at": "2026-12-08T02:14:20Z"
     },
     {
       "date": "2026-12-05",
@@ -31,7 +37,7 @@
       "date": "2026-12-03",
       "headline": "Today in AI: Debates over model releases and industry ethics, new open-source tools designed for AI agents, and research into improving agent frameworks and video generation.",
       "item_count": 15,
-      "generated_at": "2026-12-07T08:28:16Z"
+      "generated_at": "2026-12-08T02:14:20Z"
     },
     {
       "date": "2026-12-02",

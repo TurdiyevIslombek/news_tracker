@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T08:28:16Z",
+  "generated_at": "2026-12-08T02:14:20Z",
   "headline": "Today's updates include new research on improving video generation, virtual world simulation, and visual effects creation using AI. Other developments feature a new training method for image models, an all-in-one AI study platform, and security findings from a decoy language model network. Meanwhile, government and industry reports touch on cryptographic restrictions and bug reporting.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://twitter.com/game00dev/status/2129709935953076495",
       "source": "hn",
       "category": "Industry",
-      "score": 5.497,
+      "score": 5.588,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 369,
+        "hn_points": 579,
         "github_stars": 0
       },
       "published_at": "2026-12-06T22:53:09Z",
@@ -29,10 +29,10 @@
       "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.272,
+      "score": 5.393,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 296,
+        "hn_points": 472,
         "github_stars": 0
       },
       "published_at": "2026-12-06T20:29:13Z",
@@ -47,7 +47,7 @@
       "url": "https://huggingface.co/papers/2612.07890",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.642,
+      "score": 4.58,
       "signals": {
         "hf_upvotes": 31,
         "hn_points": 0,
@@ -60,33 +60,15 @@
       "summary_status": "done"
     },
     {
-      "id": "web:2603d008b7aeb304",
-      "title": "StudyBolt – Every AI study tool combined into one platform",
-      "url": "https://studybolt.ai/",
-      "source": "hn",
-      "category": "Tool / Open source",
-      "score": 4.435,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 102,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-06T20:59:31Z",
-      "summary": "StudyBolt is an all-in-one AI study platform that converts PDFs, slides, recordings, and YouTube links into structured notes, flashcards, quizzes, and written tests. It also includes writing assistant features like an essay grader, paraphraser, grammar changer, and translator. Users can interact with the material using a shared context and adjustable AI tutor personalities.",
-      "why_it_matters": "It consolidates various AI-powered study and writing assistance tools into a single workflow platform.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "web:4b3fac51bd36ec78",
       "title": "Learnings from running an LLM honeypot network",
       "url": "https://vectoral.com/blog/llm-honeypot-network",
       "source": "hn",
       "category": "Industry",
-      "score": 4.392,
+      "score": 4.27,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 99,
+        "hn_points": 116,
         "github_stars": 0
       },
       "published_at": "2026-12-06T20:02:17Z",
@@ -96,12 +78,30 @@
       "summary_status": "done"
     },
     {
+      "id": "web:2603d008b7aeb304",
+      "title": "StudyBolt – Every AI study tool combined into one platform",
+      "url": "https://studybolt.ai/",
+      "source": "hn",
+      "category": "Tool / Open source",
+      "score": 4.195,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 104,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-06T20:59:31Z",
+      "summary": "StudyBolt is an all-in-one AI study platform that converts PDFs, slides, recordings, and YouTube links into structured notes, flashcards, quizzes, and written tests. It also includes writing assistant features like an essay grader, paraphraser, grammar changer, and translator. Users can interact with the material using a shared context and adjustable AI tutor personalities.",
+      "why_it_matters": "It consolidates various AI-powered study and writing assistance tools into a single workflow platform.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.05783",
       "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
       "url": "https://huggingface.co/papers/2612.05783",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.275,
+      "score": 3.998,
       "signals": {
         "hf_upvotes": 11,
         "hn_points": 0,
@@ -119,7 +119,7 @@
       "url": "https://huggingface.co/papers/2611.35062",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.086,
+      "score": 3.809,
       "signals": {
         "hf_upvotes": 26,
         "hn_points": 0,
@@ -132,12 +132,30 @@
       "summary_status": "done"
     },
     {
+      "id": "github:d3xvn/pawn",
+      "title": "d3xvn/pawn: A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+      "url": "https://github.com/d3xvn/pawn",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.771,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 296
+      },
+      "published_at": "2026-12-06T10:39:07Z",
+      "summary": "Pawn is a small, 0.94-million-parameter chess transformer that operates entirely without tree search or lookahead, making a single forward pass per move. Trained on a MacBook using public Lichess puzzle data, it solves 74.6% of DeepMind's puzzle benchmark and plays at an estimated Elo strength of around 2100 against Stockfish. The project provides code and logs to demonstrate how a tiny model can achieve strong searchless performance.",
+      "why_it_matters": "It demonstrates that a remarkably small chess model can achieve high-level play and strong puzzle-solving capabilities without using computational tree search.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.03822",
       "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
       "url": "https://huggingface.co/papers/2612.03822",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.926,
+      "score": 3.649,
       "signals": {
         "hf_upvotes": 22,
         "hn_points": 0,
@@ -150,12 +168,30 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.07395",
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "url": "https://huggingface.co/papers/2612.07395",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.596,
+      "signals": {
+        "hf_upvotes": 32,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-04T12:44:38Z",
+      "summary": "The authors introduce MiniMax Sparse Attention 2 (MSA2), a sparse attention mechanism co-designed with modern GPU hardware constraints. It uses a dual-branch structure to elevate arithmetic intensity, lower computation costs, and enable full key-value cache offloading. Deployed in MiniMax-M4, it reduces the per-token memory footprint significantly while greatly increasing processing speed for prefill and decoding.",
+      "why_it_matters": "This hardware-aware design reduces memory overhead and accelerates long-context AI model performance on modern GPUs.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.04464",
       "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
       "url": "https://huggingface.co/papers/2612.04464",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.681,
+      "score": 3.404,
       "signals": {
         "hf_upvotes": 17,
         "hn_points": 0,
@@ -173,7 +209,7 @@
       "url": "https://huggingface.co/papers/2612.05000",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.681,
+      "score": 3.404,
       "signals": {
         "hf_upvotes": 17,
         "hn_points": 0,
@@ -186,48 +222,12 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.07395",
-      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
-      "url": "https://huggingface.co/papers/2612.07395",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 3.649,
-      "signals": {
-        "hf_upvotes": 32,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-04T12:44:38Z",
-      "summary": "The authors introduce MiniMax Sparse Attention 2 (MSA2), a sparse attention mechanism co-designed with modern GPU hardware constraints. It uses a dual-branch structure to elevate arithmetic intensity, lower computation costs, and enable full key-value cache offloading. Deployed in MiniMax-M4, it reduces the per-token memory footprint significantly while greatly increasing processing speed for prefill and decoding.",
-      "why_it_matters": "This hardware-aware design reduces memory overhead and accelerates long-context AI model performance on modern GPUs.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:d3xvn/pawn",
-      "title": "d3xvn/pawn: A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
-      "url": "https://github.com/d3xvn/pawn",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.583,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 157
-      },
-      "published_at": "2026-12-06T10:39:07Z",
-      "summary": "Pawn is a small, 0.94-million-parameter chess transformer that operates entirely without tree search or lookahead, making a single forward pass per move. Trained on a MacBook using public Lichess puzzle data, it solves 74.6% of DeepMind's puzzle benchmark and plays at an estimated Elo strength of around 2100 against Stockfish. The project provides code and logs to demonstrate how a tiny model can achieve strong searchless performance.",
-      "why_it_matters": "It demonstrates that a remarkably small chess model can achieve high-level play and strong puzzle-solving capabilities without using computational tree search.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.05284",
       "title": "Robots Should Not Start Over",
       "url": "https://huggingface.co/papers/2612.05284",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.498,
+      "score": 3.221,
       "signals": {
         "hf_upvotes": 14,
         "hn_points": 0,
@@ -240,61 +240,61 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2611.31397",
-      "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
-      "url": "https://huggingface.co/papers/2611.31397",
+      "id": "arxiv:2612.07271",
+      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+      "url": "https://huggingface.co/papers/2612.07271",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.4,
+      "score": 3.173,
       "signals": {
-        "hf_upvotes": 4,
+        "hf_upvotes": 7,
         "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-07T00:00:00Z",
-      "summary": "CoRe is a new architecture that jointly learns single contextual representations for both images and text from scratch, combining understanding and generation. Instead of relying on pretrained language models or text encoders, it uses continuous flows from Gaussian noise to handle both modalities. Controlled comparisons show that this unified representation improves cross-modal generation, task readouts, and sample ranking compared to traditional contrastive-only baselines.",
-      "why_it_matters": "It shows that a single shared representation can handle both text-image understanding and generation effectively without relying on heavy pretrained components.",
+      "published_at": "2026-12-04T10:52:19Z",
+      "summary": "Researchers introduce MobileWorld-Safety, an interactive benchmark designed to evaluate smartphone-controlling AI agents across 180 tasks and 10 safety challenges. The evaluation tests whether agents can successfully complete tasks while adhering to app rules and exercising proper autonomy. Experiments show that current models struggle with these criteria, though a trained guardrail model improved performance significantly.",
+      "why_it_matters": "It provides a standardized way to test the safety and rule compliance of AI assistants that operate smartphones.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2611.38624",
-      "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
-      "url": "https://huggingface.co/papers/2611.38624",
+      "id": "arxiv:2612.07628",
+      "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+      "url": "https://huggingface.co/papers/2612.07628",
       "source": "hf_papers",
-      "category": "Research",
-      "score": 3.355,
+      "category": "Training method",
+      "score": 3.151,
       "signals": {
-        "hf_upvotes": 12,
+        "hf_upvotes": 20,
         "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-07T00:00:00Z",
-      "summary": "GC-Motion is a framework for streaming text-to-motion generation that handles instructions arriving sequentially without future context. It uses granularity-aware conditioning to learn from motion datasets with mixed temporal annotations, and a contact-guided decoder to fix issues like foot sliding using physical kinematics. Experiments show it improves motion smoothness and text alignment while operating in real time on humanoid robots.",
-      "why_it_matters": "It enables humanoid robots and streaming applications to generate smooth, physically grounded motion in real time from sequential text instructions.",
+      "published_at": "2026-12-04T15:17:18Z",
+      "summary": "This paper explores how video world models handle long-term history and game logic using the Pokémon Emerald game as a testbed. The authors introduce PokéLogic to benchmark long-context consistency and propose a three-stage training recipe called PokéWorld. This method improves the model's ability to recall past choices and maintain story consistency over hours of simulated gameplay.",
+      "why_it_matters": "It addresses a major limitation in video world models, helping them remember past actions over long periods instead of losing track of distant history.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
   ],
   "more": [
     {
+      "id": "arxiv:2611.31397",
+      "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+      "url": "https://huggingface.co/papers/2611.31397",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.38624",
+      "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
+      "url": "https://huggingface.co/papers/2611.38624",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2611.38824",
       "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
       "url": "https://huggingface.co/papers/2611.38824",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.07271",
-      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
-      "url": "https://huggingface.co/papers/2612.07271",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.07628",
-      "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
-      "url": "https://huggingface.co/papers/2612.07628",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -327,6 +327,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.06455",
+      "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+      "url": "https://huggingface.co/papers/2612.06455",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2611.38708",
       "title": "Projective Steering of In Situ-Identified Attention Heads Improves Directional Relation Prediction in Vision-Language Models",
       "url": "https://huggingface.co/papers/2611.38708",
@@ -337,13 +344,6 @@
       "id": "arxiv:2612.03336",
       "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
       "url": "https://huggingface.co/papers/2612.03336",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.06455",
-      "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
-      "url": "https://huggingface.co/papers/2612.06455",
       "source": "hf_papers",
       "category": "Research"
     },

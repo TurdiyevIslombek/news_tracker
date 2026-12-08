@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-03",
-  "generated_at": "2026-12-07T08:28:16Z",
+  "generated_at": "2026-12-08T02:14:20Z",
   "headline": "Today in AI: Debates over model releases and industry ethics, new open-source tools designed for AI agents, and research into improving agent frameworks and video generation.",
   "headline_status": "done",
   "items": [
@@ -11,11 +11,11 @@
       "url": "https://github.com/wrong-nebula/forma",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 6.062,
+      "score": 6.112,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 11806
+        "github_stars": 12827
       },
       "published_at": "2026-12-02T18:09:07Z",
       "summary": "Forma is a tiny, pure-Rust 3D modeling engine weighing roughly 1.2 MB that is designed specifically for AI agents instead of humans. It replaces heavy software like headless Blender with a declarative pipe language, semantic selectors, and an MCP server. Benchmarks show it runs significantly faster, uses drastically less memory, and achieves higher task pass rates across multiple models.",
