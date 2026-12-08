@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-06",
-  "generated_at": "2026-12-08T02:14:20Z",
+  "generated_at": "2026-12-08T18:41:25Z",
   "headline": "Today's AI updates cover new developer tools for design and robotics, critiques of industry leadership, and guides on improving AI-generated user interfaces.",
   "headline_status": "done",
   "items": [
@@ -24,6 +24,24 @@
       "summary_status": "done"
     },
     {
+      "id": "github:hkuds/game-anything",
+      "title": "HKUDS/Game-Anything: Game-Anything: Play Games. Learn Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 5.484,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 3468
+      },
+      "published_at": "2026-12-06T05:12:35Z",
+      "summary": "Game-Anything is an agent-native platform that turns topics you want to learn into interactive browser games using AI coding assistants. Users can learn concepts across science, coding, and the humanities by making decisions inside game environments where the rules encode the underlying knowledge. The platform also serves as an environment for AI agents to train under the same rules.",
+      "why_it_matters": "It offers an interactive way to use AI and game mechanics to transform traditional study material into active learning environments.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:87d1cf356f2bc1e8",
       "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
       "url": "https://twitter.com/ns123abc/status/2128911006709457268",
@@ -38,24 +56,6 @@
       "published_at": "2026-12-06T14:46:23Z",
       "summary": "Only a title is available, so details are unclear.",
       "why_it_matters": "The text is too thin to determine the significance of the claim.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:hkuds/game-anything",
-      "title": "HKUDS/Game-Anything: Game-Anything: Play Games. Learn Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 5.286,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 2492
-      },
-      "published_at": "2026-12-06T05:12:35Z",
-      "summary": "Game-Anything is an agent-native platform that turns topics you want to learn into interactive browser games using AI coding assistants. Users can learn concepts across science, coding, and the humanities by making decisions inside game environments where the rules encode the underlying knowledge. The platform also serves as an environment for AI agents to train under the same rules.",
-      "why_it_matters": "It offers an interactive way to use AI and game mechanics to transform traditional study material into active learning environments.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -119,11 +119,11 @@
       "url": "https://github.com/EL4CTEO/rust-blender-mcp",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.107,
+      "score": 4.25,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 769
+        "github_stars": 976
       },
       "published_at": "2026-12-03T19:33:16Z",
       "summary": "Rust Blender MCP is a tool written in Rust that provides 20 times faster tool calls for integrating Blender with AI clients. It supplies 26 typed tools covering modeling, materials, animation, and rendering, reducing the need for models to write raw Python code. It includes transaction-based safety controls, undo steps, and visual inspection capabilities.",
@@ -137,11 +137,11 @@
       "url": "https://github.com/ethanplusai/designtaste",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.297,
+      "score": 3.399,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 209
+        "github_stars": 248
       },
       "published_at": "2026-12-03T08:39:35Z",
       "summary": "DesignTaste is a curated website design gallery that provides an open, zero-auth Model Context Protocol (MCP) server for AI coding agents. It allows developers to feed real visual references and moodboards directly into tools like Claude Code, Cursor, and ChatGPT to guide UI generation.",

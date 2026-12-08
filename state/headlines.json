@@ -182,11 +182,11 @@
     "status": "done"
   },
   "2026-12-07": {
-    "headline": "Today's updates include new research on improving video generation, virtual world simulation, and visual effects creation using AI. Other developments feature a new training method for image models, an all-in-one AI study platform, and security findings from a decoy language model network. Meanwhile, government and industry reports touch on cryptographic restrictions and bug reporting.",
+    "headline": "Recent AI developments include new benchmarks for testing AI agents as workplace coworkers and a method that uses code-driven tools to improve video generation control. Researchers also explored the security of LLM servers using a decoy network, while other studies introduced improved fine-tuning for image generation and hardware-efficient sparse attention for processing long contexts.",
     "basis": [
+      "arxiv:2612.04464",
       "arxiv:2612.05783",
       "arxiv:2612.07890",
-      "web:2603d008b7aeb304",
       "web:4b3fac51bd36ec78",
       "web:597141b7e5cc75ae",
       "web:af4959d56d607990"
@@ -195,14 +195,14 @@
     "status": "done"
   },
   "2026-12-08": {
-    "headline": "Today's developments feature new speech recognition models from Cohere, AI-driven speed optimizations for running language models on NVIDIA hardware, and an ongoing debate in New York City public schools over the use of AI features in student search tools.",
+    "headline": "Today's AI developments include several new model releases, such as consumer-GPU-compatible Vidu S3 and open-weight speech recognition models from Cohere. Researchers also introduced a six-level framework for measuring robot intelligence and a simulation model that turns real-world streets into programmable driving worlds. Additionally, discussions explored AI's impact on workplace skills, computer science lectures involving AI programming, and political donations tied to AI companies.",
     "basis": [
-      "github:aporiafox/ai-xue",
+      "arxiv:2612.05429",
+      "arxiv:2612.05701",
       "hn:50796504",
-      "web:7dc40c65088a56d9",
-      "web:a309e17eedca08fc",
-      "web:c23e5b105743bf0c",
-      "web:e5b760226359d8cc"
+      "web:5b12e0b013d3e9d9",
+      "web:9381283c90909dc6",
+      "web:a309e17eedca08fc"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"

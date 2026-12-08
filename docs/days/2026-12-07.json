@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "date": "2026-12-07",
-  "generated_at": "2026-12-08T02:14:20Z",
-  "headline": "Today's updates include new research on improving video generation, virtual world simulation, and visual effects creation using AI. Other developments feature a new training method for image models, an all-in-one AI study platform, and security findings from a decoy language model network. Meanwhile, government and industry reports touch on cryptographic restrictions and bug reporting.",
+  "generated_at": "2026-12-08T18:41:25Z",
+  "headline": "Recent AI developments include new benchmarks for testing AI agents as workplace coworkers and a method that uses code-driven tools to improve video generation control. Researchers also explored the security of LLM servers using a decoy network, while other studies introduced improved fine-tuning for image generation and hardware-efficient sparse attention for processing long contexts.",
   "headline_status": "done",
   "items": [
     {
@@ -11,10 +11,10 @@
       "url": "https://twitter.com/game00dev/status/2129709935953076495",
       "source": "hn",
       "category": "Industry",
-      "score": 5.588,
+      "score": 5.617,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 579,
+        "hn_points": 600,
         "github_stars": 0
       },
       "published_at": "2026-12-06T22:53:09Z",
@@ -29,10 +29,10 @@
       "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.393,
+      "score": 5.403,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 472,
+        "hn_points": 478,
         "github_stars": 0
       },
       "published_at": "2026-12-06T20:29:13Z",
@@ -42,14 +42,32 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.04464",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "url": "https://huggingface.co/papers/2612.04464",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.908,
+      "signals": {
+        "hf_upvotes": 80,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-07T00:00:00Z",
+      "summary": "The paper introduces ORGWorld, a benchmark designed to test AI agents as collaborative coworkers inside 56 simulated company environments. Each simulated workday requires an agent to handle routine operations, coordinate with 15 colleagues, and complete cross-department projects while respecting time constraints. Testing across 18 frontier models showed that top models solved between 55% and nearly 70% of workdays, while most models scored below 20%.",
+      "why_it_matters": "It provides a rigorous way to measure whether AI agents can reliably perform complex, unsupervised work routines inside organizations.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.07890",
       "title": "CodeV: Taming Video Generation via Agentic Coding",
       "url": "https://huggingface.co/papers/2612.07890",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.58,
+      "score": 4.852,
       "signals": {
-        "hf_upvotes": 31,
+        "hf_upvotes": 41,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -60,15 +78,33 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.05783",
+      "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
+      "url": "https://huggingface.co/papers/2612.05783",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 4.809,
+      "signals": {
+        "hf_upvotes": 26,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-07T00:00:00Z",
+      "summary": "The authors propose a new fine-tuning method for image generation models called Data-aligned Rollout Distribution Matching (DaRo). Instead of relying on traditional teacher models or intermediate predictions, DaRo uses target images to construct a distribution corridor that supervises sampling states step by step. Tests across several image models show that this approach improves image quality, aligns output distributions with targets, and preserves sample diversity.",
+      "why_it_matters": "It offers a more direct way to train image generators using target data rather than relying on teacher models.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:4b3fac51bd36ec78",
       "title": "Learnings from running an LLM honeypot network",
       "url": "https://vectoral.com/blog/llm-honeypot-network",
       "source": "hn",
       "category": "Industry",
-      "score": 4.27,
+      "score": 4.276,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 116,
+        "hn_points": 117,
         "github_stars": 0
       },
       "published_at": "2026-12-06T20:02:17Z",
@@ -83,10 +119,10 @@
       "url": "https://studybolt.ai/",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 4.195,
+      "score": 4.211,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 104,
+        "hn_points": 106,
         "github_stars": 0
       },
       "published_at": "2026-12-06T20:59:31Z",
@@ -96,86 +132,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.05783",
-      "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
-      "url": "https://huggingface.co/papers/2612.05783",
-      "source": "hf_papers",
-      "category": "Training method",
-      "score": 3.998,
-      "signals": {
-        "hf_upvotes": 11,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-07T00:00:00Z",
-      "summary": "The authors propose a new fine-tuning method for image generation models called Data-aligned Rollout Distribution Matching (DaRo). Instead of relying on traditional teacher models or intermediate predictions, DaRo uses target images to construct a distribution corridor that supervises sampling states step by step. Tests across several image models show that this approach improves image quality, aligns output distributions with targets, and preserves sample diversity.",
-      "why_it_matters": "It offers a more direct way to train image generators using target data rather than relying on teacher models.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2611.35062",
-      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-      "url": "https://huggingface.co/papers/2611.35062",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 3.809,
-      "signals": {
-        "hf_upvotes": 26,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-07T00:00:00Z",
-      "summary": "This paper introduces Zoooo-WM, a step toward social world models that sustain persistent and evolving virtual societies. The system supports long-horizon social evolution, explicit state control, and multi-agent interaction to create stories and playable worlds. It aims to combine emergent storytelling and visual quality for filmmaking, games, and interactive cinema.",
-      "why_it_matters": "It explores how AI can maintain consistent, long-term social interactions and narratives for virtual characters in games and media.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:d3xvn/pawn",
-      "title": "d3xvn/pawn: A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
-      "url": "https://github.com/d3xvn/pawn",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.771,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 296
-      },
-      "published_at": "2026-12-06T10:39:07Z",
-      "summary": "Pawn is a small, 0.94-million-parameter chess transformer that operates entirely without tree search or lookahead, making a single forward pass per move. Trained on a MacBook using public Lichess puzzle data, it solves 74.6% of DeepMind's puzzle benchmark and plays at an estimated Elo strength of around 2100 against Stockfish. The project provides code and logs to demonstrate how a tiny model can achieve strong searchless performance.",
-      "why_it_matters": "It demonstrates that a remarkably small chess model can achieve high-level play and strong puzzle-solving capabilities without using computational tree search.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.03822",
-      "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
-      "url": "https://huggingface.co/papers/2612.03822",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 3.649,
-      "signals": {
-        "hf_upvotes": 22,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-07T00:00:00Z",
-      "summary": "The researchers frame visual effects (VFX) generation as an inverse problem to produce executable effect trees from text descriptions or reference videos. They created a data engine to pair reference videos with effect trees, which are then used to fine-tune an open language model to write structured trees that compile into game engines. They also introduce a new benchmark called VFX-Bench to evaluate the rendered output against specific prompts.",
-      "why_it_matters": "It bridges the gap between text-based generative models and the precise, editable visual effects needed in professional game engines and film production.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.07395",
       "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
       "url": "https://huggingface.co/papers/2612.07395",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.596,
+      "score": 4.159,
       "signals": {
-        "hf_upvotes": 32,
+        "hf_upvotes": 57,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -186,56 +150,20 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.04464",
-      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-      "url": "https://huggingface.co/papers/2612.04464",
+      "id": "arxiv:2611.31397",
+      "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+      "url": "https://huggingface.co/papers/2611.31397",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.404,
+      "score": 4.152,
       "signals": {
-        "hf_upvotes": 17,
+        "hf_upvotes": 13,
         "hn_points": 0,
         "github_stars": 0
       },
       "published_at": "2026-12-07T00:00:00Z",
-      "summary": "The paper introduces ORGWorld, a benchmark designed to test AI agents as collaborative coworkers inside 56 simulated company environments. Each simulated workday requires an agent to handle routine operations, coordinate with 15 colleagues, and complete cross-department projects while respecting time constraints. Testing across 18 frontier models showed that top models solved between 55% and nearly 70% of workdays, while most models scored below 20%.",
-      "why_it_matters": "It provides a rigorous way to measure whether AI agents can reliably perform complex, unsupervised work routines inside organizations.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.05000",
-      "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
-      "url": "https://huggingface.co/papers/2612.05000",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 3.404,
-      "signals": {
-        "hf_upvotes": 17,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-07T00:00:00Z",
-      "summary": "The authors present EasySwitch, a method designed to let streaming avatars switch between different reference subjects while maintaining visual consistency over long periods. The approach separates persistent reference memory from content-dependent usage, storing semantic and appearance features across video chunks. Evaluations on a new benchmark and public datasets demonstrate improved reference fidelity and overall visual quality compared to existing baselines.",
-      "why_it_matters": "It solves consistency issues for real-time streaming avatars, which is useful for applications like e-commerce advertising where characters frequently change.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.05284",
-      "title": "Robots Should Not Start Over",
-      "url": "https://huggingface.co/papers/2612.05284",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 3.221,
-      "signals": {
-        "hf_upvotes": 14,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-07T00:00:00Z",
-      "summary": "The authors present SnowBall, a framework that allows vision-language model-controlled robots to reuse past task executions instead of starting over. A memory agent translates past successes and failures into conditional guidelines, helping the robot adapt its actions in new environments. Tests show that carrying this experience forward improves task success rates and reduces control decisions.",
-      "why_it_matters": "It gives robots a way to learn from past executions and apply those lessons to new tasks, improving overall efficiency and success rates.",
+      "summary": "CoRe is a new architecture that jointly learns single contextual representations for both images and text from scratch, combining understanding and generation. Instead of relying on pretrained language models or text encoders, it uses continuous flows from Gaussian noise to handle both modalities. Controlled comparisons show that this unified representation improves cross-modal generation, task readouts, and sample ranking compared to traditional contrastive-only baselines.",
+      "why_it_matters": "It shows that a single shared representation can handle both text-image understanding and generation effectively without relying on heavy pretrained components.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -245,9 +173,9 @@
       "url": "https://huggingface.co/papers/2612.07271",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.173,
+      "score": 4.09,
       "signals": {
-        "hf_upvotes": 7,
+        "hf_upvotes": 19,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -258,14 +186,68 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2611.35062",
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "url": "https://huggingface.co/papers/2611.35062",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.979,
+      "signals": {
+        "hf_upvotes": 31,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-07T00:00:00Z",
+      "summary": "This paper introduces Zoooo-WM, a step toward social world models that sustain persistent and evolving virtual societies. The system supports long-horizon social evolution, explicit state control, and multi-agent interaction to create stories and playable worlds. It aims to combine emergent storytelling and visual quality for filmmaking, games, and interactive cinema.",
+      "why_it_matters": "It explores how AI can maintain consistent, long-term social interactions and narratives for virtual characters in games and media.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.03822",
+      "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+      "url": "https://huggingface.co/papers/2612.03822",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.846,
+      "signals": {
+        "hf_upvotes": 27,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-07T00:00:00Z",
+      "summary": "The researchers frame visual effects (VFX) generation as an inverse problem to produce executable effect trees from text descriptions or reference videos. They created a data engine to pair reference videos with effect trees, which are then used to fine-tune an open language model to write structured trees that compile into game engines. They also introduce a new benchmark called VFX-Bench to evaluate the rendered output against specific prompts.",
+      "why_it_matters": "It bridges the gap between text-based generative models and the precise, editable visual effects needed in professional game engines and film production.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:d3xvn/pawn",
+      "title": "d3xvn/pawn: A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+      "url": "https://github.com/d3xvn/pawn",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.819,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 321
+      },
+      "published_at": "2026-12-06T10:39:07Z",
+      "summary": "Pawn is a small, 0.94-million-parameter chess transformer that operates entirely without tree search or lookahead, making a single forward pass per move. Trained on a MacBook using public Lichess puzzle data, it solves 74.6% of DeepMind's puzzle benchmark and plays at an estimated Elo strength of around 2100 against Stockfish. The project provides code and logs to demonstrate how a tiny model can achieve strong searchless performance.",
+      "why_it_matters": "It demonstrates that a remarkably small chess model can achieve high-level play and strong puzzle-solving capabilities without using computational tree search.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.07628",
       "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
       "url": "https://huggingface.co/papers/2612.07628",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 3.151,
+      "score": 3.69,
       "signals": {
-        "hf_upvotes": 20,
+        "hf_upvotes": 35,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -274,13 +256,45 @@
       "why_it_matters": "It addresses a major limitation in video world models, helping them remember past actions over long periods instead of losing track of distant history.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.05000",
+      "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
+      "url": "https://huggingface.co/papers/2612.05000",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.509,
+      "signals": {
+        "hf_upvotes": 19,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-07T00:00:00Z",
+      "summary": "The authors present EasySwitch, a method designed to let streaming avatars switch between different reference subjects while maintaining visual consistency over long periods. The approach separates persistent reference memory from content-dependent usage, storing semantic and appearance features across video chunks. Evaluations on a new benchmark and public datasets demonstrate improved reference fidelity and overall visual quality compared to existing baselines.",
+      "why_it_matters": "It solves consistency issues for real-time streaming avatars, which is useful for applications like e-commerce advertising where characters frequently change.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
     }
   ],
   "more": [
     {
-      "id": "arxiv:2611.31397",
-      "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
-      "url": "https://huggingface.co/papers/2611.31397",
+      "id": "arxiv:2612.05284",
+      "title": "Robots Should Not Start Over",
+      "url": "https://huggingface.co/papers/2612.05284",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.40739",
+      "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
+      "url": "https://huggingface.co/papers/2611.40739",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.06392",
+      "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+      "url": "https://huggingface.co/papers/2612.06392",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -306,9 +320,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2611.40739",
-      "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
-      "url": "https://huggingface.co/papers/2611.40739",
+      "id": "arxiv:2611.38708",
+      "title": "Projective Steering of In Situ-Identified Attention Heads Improves Directional Relation Prediction in Vision-Language Models",
+      "url": "https://huggingface.co/papers/2611.38708",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -320,30 +334,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.06392",
-      "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
-      "url": "https://huggingface.co/papers/2612.06392",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.06455",
       "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
       "url": "https://huggingface.co/papers/2612.06455",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2611.38708",
-      "title": "Projective Steering of In Situ-Identified Attention Heads Improves Directional Relation Prediction in Vision-Language Models",
-      "url": "https://huggingface.co/papers/2611.38708",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.03336",
-      "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
-      "url": "https://huggingface.co/papers/2612.03336",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -355,9 +348,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.02063",
-      "title": "Synthetic Triangulation Matting for Translucent Color-Key Assets",
-      "url": "https://huggingface.co/papers/2612.02063",
+      "id": "arxiv:2612.03336",
+      "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+      "url": "https://huggingface.co/papers/2612.03336",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -367,6 +360,13 @@
       "url": "https://huggingface.co/papers/2611.34292",
       "source": "hf_papers",
       "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.02063",
+      "title": "Synthetic Triangulation Matting for Translucent Color-Key Assets",
+      "url": "https://huggingface.co/papers/2612.02063",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.02298",
@@ -383,16 +383,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.00794",
-      "title": "ProxyCam: Extreme-View Video Reshooting with Proxy Representation",
-      "url": "https://huggingface.co/papers/2612.00794",
+      "id": "arxiv:2612.07087",
+      "title": "Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning",
+      "url": "https://huggingface.co/papers/2612.07087",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.07087",
-      "title": "Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning",
-      "url": "https://huggingface.co/papers/2612.07087",
+      "id": "arxiv:2612.00794",
+      "title": "ProxyCam: Extreme-View Video Reshooting with Proxy Representation",
+      "url": "https://huggingface.co/papers/2612.00794",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -404,13 +404,6 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.07985",
-      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
-      "url": "https://arxiv.org/abs/2612.07985",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.07984",
       "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
       "url": "https://arxiv.org/abs/2612.07984",
@@ -418,23 +411,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.07983",
-      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
-      "url": "https://arxiv.org/abs/2612.07983",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.07981",
       "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
       "url": "https://arxiv.org/abs/2612.07981",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.07980",
-      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
-      "url": "https://arxiv.org/abs/2612.07980",
       "source": "arxiv",
       "category": "Research"
     },
@@ -554,6 +533,27 @@
       "id": "arxiv:2612.07896",
       "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
       "url": "https://arxiv.org/abs/2612.07896",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.07894",
+      "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+      "url": "https://arxiv.org/abs/2612.07894",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.07891",
+      "title": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
+      "url": "https://arxiv.org/abs/2612.07891",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.07885",
+      "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+      "url": "https://arxiv.org/abs/2612.07885",
       "source": "arxiv",
       "category": "Research"
     }
