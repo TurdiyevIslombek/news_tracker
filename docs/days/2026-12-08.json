@@ -1,19 +1,73 @@
 {
   "schema_version": 1,
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T18:41:25Z",
-  "headline": "Today's AI developments include several new model releases, such as consumer-GPU-compatible Vidu S3 and open-weight speech recognition models from Cohere. Researchers also introduced a six-level framework for measuring robot intelligence and a simulation model that turns real-world streets into programmable driving worlds. Additionally, discussions explored AI's impact on workplace skills, computer science lectures involving AI programming, and political donations tied to AI companies.",
+  "generated_at": "2026-12-09T11:37:14Z",
+  "headline": "Recent developments in AI highlight autonomous agent growth, new video and robotics models, and discussions around human expertise and local computing.",
   "headline_status": "done",
   "items": [
+    {
+      "id": "web:9381283c90909dc6",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "source": "hn",
+      "category": "Industry",
+      "score": 6.222,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 905,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-08T14:48:53Z",
+      "summary": "Donald Knuth's annual Christmas Lecture focused on Claude and AI programming. The talk explored his historical skepticism toward AI alongside his amusement at modern chatbot hallucinations.",
+      "why_it_matters": "It captures a prominent computer scientist's evolving perspective on large language models.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:5b12e0b013d3e9d9",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.921,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 565,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-08T18:09:27Z",
+      "summary": "An independent researcher found that 19 senators on the Senate Banking Committee who spoke during a hearing with NVIDIA CEO Jensen Huang received over $1.2 million in political contributions tied to Anthropic. These funds came from employees, political action committees, and lobbyists.",
+      "why_it_matters": "It highlights financial connections between lawmakers and an artificial intelligence company around the time of a congressional hearing.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:bb3d53942d34235a",
+      "title": "State of AI 2026 by OpenRouter",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.777,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 488,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-08T17:00:16Z",
+      "summary": "OpenRouter published data showing massive token volume growth through late 2025 and 2026, driven largely by autonomous agents. By late 2026, autonomous agents generated 79% of the platform's traffic, shifting industry focus toward cost efficiency and cached context handling.",
+      "why_it_matters": "It highlights a major industry shift where automated software agents, rather than human users typing in chat windows, have become the primary consumers of AI tokens.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
     {
       "id": "arxiv:2612.05429",
       "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
       "url": "https://huggingface.co/papers/2612.05429",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 5.619,
+      "score": 5.734,
       "signals": {
-        "hf_upvotes": 151,
+        "hf_upvotes": 184,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -24,50 +78,14 @@
       "summary_status": "done"
     },
     {
-      "id": "web:9381283c90909dc6",
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "source": "hn",
-      "category": "Industry",
-      "score": 5.589,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 351,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-08T14:48:53Z",
-      "summary": "Donald Knuth's annual Christmas Lecture focused on Claude and AI programming. The talk explored his historical skepticism toward AI alongside his amusement at modern chatbot hallucinations.",
-      "why_it_matters": "It captures a prominent computer scientist's evolving perspective on large language models.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "hn:50796504",
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "source": "hn",
-      "category": "Research",
-      "score": 5.397,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 471,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-07T15:39:06Z",
-      "summary": "An individual reflects on workplace sharing sessions regarding AI workflows and concludes that specific 'AI skill' may be largely irrelevant or non-existent. Instead, the author argues that a user's domain knowledge and the underlying model's capability dictate final work quality. While personal workflows help with repetition and convenience, they do not push output quality beyond what the user's expertise and model power allow.",
-      "why_it_matters": "It questions the value of specialized AI prompt engineering and workflows, emphasizing domain knowledge and base model capability instead.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.05701",
       "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
       "url": "https://huggingface.co/papers/2612.05701",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.383,
+      "score": 5.55,
       "signals": {
-        "hf_upvotes": 119,
+        "hf_upvotes": 153,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -78,38 +96,38 @@
       "summary_status": "done"
     },
     {
-      "id": "web:a309e17eedca08fc",
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "url": "https://cohere.com/blog/transcribe-2",
+      "id": "web:1df66038322e2d1f",
+      "title": "Local LLM Development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
       "source": "hn",
-      "category": "Model release",
-      "score": 5.37,
+      "category": "Industry",
+      "score": 5.49,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 423,
+        "hn_points": 392,
         "github_stars": 0
       },
-      "published_at": "2026-12-07T19:49:54Z",
-      "summary": "Cohere has released Transcribe 2 and Transcribe 2 Nano, two open-weight speech recognition models under the Apache 2.0 license. The standard model achieves high transcription accuracy across English and multilingual benchmarks, while the 450M-parameter Nano version is designed for on-device and edge use. Both models support word-level timestamps, automatic language detection, and verbatim or clean transcription modes.",
-      "why_it_matters": "It introduces highly accurate, open-weight speech recognition models with efficient options for edge deployment and fast inference serving.",
+      "published_at": "2026-12-08T11:43:29Z",
+      "summary": "A developer experiments with running smaller, open models locally on their machine to save money compared to commercial API subscriptions. They test the newly released Qwen4 35B model against standard paid cloud setups for coding tasks.",
+      "why_it_matters": "It reflects the ongoing developer trend of evaluating local, smaller AI models to reduce high monthly subscription and API costs.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
     {
-      "id": "web:5b12e0b013d3e9d9",
-      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-      "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+      "id": "hn:50796504",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
       "source": "hn",
-      "category": "Industry",
-      "score": 5.117,
+      "category": "Research",
+      "score": 5.359,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 174,
+        "hn_points": 487,
         "github_stars": 0
       },
-      "published_at": "2026-12-08T18:09:27Z",
-      "summary": "An independent researcher found that 19 senators on the Senate Banking Committee who spoke during a hearing with NVIDIA CEO Jensen Huang received over $1.2 million in political contributions tied to Anthropic. These funds came from employees, political action committees, and lobbyists.",
-      "why_it_matters": "It highlights financial connections between lawmakers and an artificial intelligence company around the time of a congressional hearing.",
+      "published_at": "2026-12-07T15:39:06Z",
+      "summary": "An individual reflects on workplace sharing sessions regarding AI workflows and concludes that specific 'AI skill' may be largely irrelevant or non-existent. Instead, the author argues that a user's domain knowledge and the underlying model's capability dictate final work quality. While personal workflows help with repetition and convenience, they do not push output quality beyond what the user's expertise and model power allow.",
+      "why_it_matters": "It questions the value of specialized AI prompt engineering and workflows, emphasizing domain knowledge and base model capability instead.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -119,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.11222",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.096,
+      "score": 5.143,
       "signals": {
-        "hf_upvotes": 102,
+        "hf_upvotes": 114,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -132,20 +150,20 @@
       "summary_status": "done"
     },
     {
-      "id": "web:c23e5b105743bf0c",
-      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "source": "hn",
-      "category": "Research",
-      "score": 4.815,
+      "id": "arxiv:2612.11702",
+      "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+      "url": "https://huggingface.co/papers/2612.11702",
+      "source": "hf_papers",
+      "category": "Tool / Open source",
+      "score": 4.777,
       "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 257,
+        "hf_upvotes": 75,
+        "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-07T07:08:03Z",
-      "summary": "This article examines recent mathematical discoveries made by AI, specifically focusing on sub-n-log-n integer multiplication algorithms. It explains the classic Fast Fourier Transform (FFT) approach used for multiplying integers and explores how AI-generated algorithmic improvements work. The author discusses whether these complex asymptotic runtimes have practical value or if they remain theoretical curiosities.",
-      "why_it_matters": "It sheds light on the nature of complex mathematical algorithms recently discovered by artificial intelligence.",
+      "published_at": "2026-12-07T18:57:21Z",
+      "summary": "Researchers introduce WorldRender, a large dataset designed to help interactive video world models maintain visual consistency over long sequences and repeated visits. They also propose a geometry-guided memory mechanism that improves how models retrieve past views during generation.",
+      "why_it_matters": "It provides the data and techniques needed to fix long-horizon consistency issues in AI-generated video and interactive worlds.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -155,9 +173,9 @@
       "url": "https://huggingface.co/papers/2612.11533",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.622,
+      "score": 4.661,
       "signals": {
-        "hf_upvotes": 61,
+        "hf_upvotes": 68,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -168,32 +186,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.10935",
-      "title": "ManyUp: Multi-View Any Feature Upsampling",
-      "url": "https://huggingface.co/papers/2612.10935",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.402,
-      "signals": {
-        "hf_upvotes": 44,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-08T00:00:00Z",
-      "summary": "The authors present ManyUp, a framework that upsamples and aggregates 2D features from visual foundation models onto 3D geometry. It uses 3D pointmaps as a geometric bridge across views to improve open-world 3D scene understanding.",
-      "why_it_matters": "It improves how AI models translate 2D visual data into 3D scenes for tasks like robotics and segmentation.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.10884",
       "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
       "url": "https://huggingface.co/papers/2612.10884",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.368,
+      "score": 4.543,
       "signals": {
-        "hf_upvotes": 18,
+        "hf_upvotes": 23,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -204,14 +204,32 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.10935",
+      "title": "ManyUp: Multi-View Any Feature Upsampling",
+      "url": "https://huggingface.co/papers/2612.10935",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.405,
+      "signals": {
+        "hf_upvotes": 48,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-08T00:00:00Z",
+      "summary": "The authors present ManyUp, a framework that upsamples and aggregates 2D features from visual foundation models onto 3D geometry. It uses 3D pointmaps as a geometric bridge across views to improve open-world 3D scene understanding.",
+      "why_it_matters": "It improves how AI models translate 2D visual data into 3D scenes for tasks like robotics and segmentation.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.10354",
       "title": "Nanolize Code with Agents",
       "url": "https://huggingface.co/papers/2612.10354",
       "source": "hf_papers",
       "category": "Tool / Open source",
-      "score": 4.243,
+      "score": 4.3,
       "signals": {
-        "hf_upvotes": 17,
+        "hf_upvotes": 19,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -222,32 +240,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.07585",
-      "title": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",
-      "url": "https://huggingface.co/papers/2612.07585",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.15,
-      "signals": {
-        "hf_upvotes": 34,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-08T00:00:00Z",
-      "summary": "This paper presents UniGaussianGPT, a unified autoregressive framework for building 3D Gaussian scenes step by step. It adds object-level semantic predictions and attribute supervision to generate complete and recognizable 3D environments.",
-      "why_it_matters": "It advances how generative AI models construct detailed and semantically meaningful 3D scenes.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.08340",
       "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
       "url": "https://huggingface.co/papers/2612.08340",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.121,
+      "score": 4.275,
       "signals": {
-        "hf_upvotes": 33,
+        "hf_upvotes": 42,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -263,11 +263,11 @@
       "url": "https://github.com/aporiafox/AI-Xue",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.967,
+      "score": 4.021,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 686
+        "github_stars": 759
       },
       "published_at": "2026-12-04T04:57:01Z",
       "summary": "《AI学》是一部面向高中生及零基础读者的开源人工智能通识实验教科书，包含上下两册及高清 PDF。该书采用故事漫画、初等数学和人机协作实战等方式，讲解了Transformer、多模态、智能体和AI法治等主题。",
@@ -277,6 +277,27 @@
     }
   ],
   "more": [
+    {
+      "id": "web:a309e17eedca08fc",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "source": "hn",
+      "category": "Model release"
+    },
+    {
+      "id": "web:d61bc9572509c08d",
+      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:c23e5b105743bf0c",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "source": "hn",
+      "category": "Research"
+    },
     {
       "id": "web:efa3365731973796",
       "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
@@ -292,20 +313,6 @@
       "category": "Industry"
     },
     {
-      "id": "web:d61bc9572509c08d",
-      "title": "Anthropic makes first payment in record £1.1B settlement",
-      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
-      "id": "web:1df66038322e2d1f",
-      "title": "Local LLM Development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
       "id": "web:e5b760226359d8cc",
       "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
       "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
@@ -313,11 +320,11 @@
       "category": "Industry"
     },
     {
-      "id": "web:bb3d53942d34235a",
-      "title": "State of AI 2026 by OpenRouter",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "source": "hn",
-      "category": "Industry"
+      "id": "arxiv:2612.06732",
+      "title": "Unified Continuous Diffusion for Multimodal Modeling",
+      "url": "https://huggingface.co/papers/2612.06732",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "web:7dc40c65088a56d9",
@@ -327,9 +334,9 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.06732",
-      "title": "Unified Continuous Diffusion for Multimodal Modeling",
-      "url": "https://huggingface.co/papers/2612.06732",
+      "id": "arxiv:2612.07585",
+      "title": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",
+      "url": "https://huggingface.co/papers/2612.07585",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -346,6 +353,13 @@
       "url": "https://huggingface.co/papers/2612.02290",
       "source": "hf_papers",
       "category": "Research"
+    },
+    {
+      "id": "github:nvlabs/nanolize",
+      "title": "NVlabs/nanolize: Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com",
+      "url": "https://github.com/NVlabs/nanolize",
+      "source": "github",
+      "category": "Tool / Open source"
     },
     {
       "id": "web:dae8af6d855396c0",
@@ -369,13 +383,6 @@
       "category": "Industry"
     },
     {
-      "id": "github:nvlabs/nanolize",
-      "title": "NVlabs/nanolize: Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com",
-      "url": "https://github.com/NVlabs/nanolize",
-      "source": "github",
-      "category": "Tool / Open source"
-    },
-    {
       "id": "web:58b934a41ffdc688",
       "title": "Post-quantum SSH on the Hub",
       "url": "https://huggingface.co/blog/ssh-post-quantum",
@@ -383,23 +390,16 @@
       "category": "Industry"
     },
     {
+      "id": "arxiv:2612.11709",
+      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+      "url": "https://huggingface.co/papers/2612.11709",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2611.33165",
       "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
       "url": "https://huggingface.co/papers/2611.33165",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.05684",
-      "title": "Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection",
-      "url": "https://huggingface.co/papers/2612.05684",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.10531",
-      "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
-      "url": "https://huggingface.co/papers/2612.10531",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -411,11 +411,46 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2611.39809",
+      "title": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
+      "url": "https://huggingface.co/papers/2611.39809",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.10531",
+      "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
+      "url": "https://huggingface.co/papers/2612.10531",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.05684",
+      "title": "Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection",
+      "url": "https://huggingface.co/papers/2612.05684",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.04855",
       "title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
       "url": "https://huggingface.co/papers/2612.04855",
       "source": "hf_papers",
       "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.05662",
+      "title": "CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting",
+      "url": "https://huggingface.co/papers/2612.05662",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "github:synvia-corp/open-higgsfield",
+      "title": "synvia-corp/Open-Higgsfield: Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling",
+      "url": "https://github.com/synvia-corp/Open-Higgsfield",
+      "source": "github",
+      "category": "Tool / Open source"
     },
     {
       "id": "web:40bcf391c440e771",
@@ -425,16 +460,16 @@
       "category": "Training method"
     },
     {
-      "id": "arxiv:2611.39809",
-      "title": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
-      "url": "https://huggingface.co/papers/2611.39809",
+      "id": "arxiv:2612.06330",
+      "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
+      "url": "https://huggingface.co/papers/2612.06330",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.05662",
-      "title": "CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting",
-      "url": "https://huggingface.co/papers/2612.05662",
+      "id": "arxiv:2612.07983",
+      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+      "url": "https://huggingface.co/papers/2612.07983",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -453,30 +488,9 @@
       "category": "Training method"
     },
     {
-      "id": "github:synvia-corp/open-higgsfield",
-      "title": "synvia-corp/Open-Higgsfield: Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling",
-      "url": "https://github.com/synvia-corp/Open-Higgsfield",
-      "source": "github",
-      "category": "Tool / Open source"
-    },
-    {
-      "id": "arxiv:2612.06330",
-      "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
-      "url": "https://huggingface.co/papers/2612.06330",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.11709",
-      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
-      "url": "https://huggingface.co/papers/2612.11709",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.07983",
-      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
-      "url": "https://huggingface.co/papers/2612.07983",
+      "id": "arxiv:2612.10424",
+      "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+      "url": "https://huggingface.co/papers/2612.10424",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -488,9 +502,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.10424",
-      "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
-      "url": "https://huggingface.co/papers/2612.10424",
+      "id": "arxiv:2612.00957",
+      "title": "RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?",
+      "url": "https://huggingface.co/papers/2612.00957",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.11484",
+      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+      "url": "https://huggingface.co/papers/2612.11484",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -505,13 +526,6 @@
       "id": "arxiv:2611.02509",
       "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open",
       "url": "https://huggingface.co/papers/2611.02509",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.00957",
-      "title": "RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?",
-      "url": "https://huggingface.co/papers/2612.00957",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -540,20 +554,6 @@
       "id": "arxiv:2612.05699",
       "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
       "url": "https://huggingface.co/papers/2612.05699",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.07385",
-      "title": "Scaling Enables Generalist Brain MRI Foundation Models",
-      "url": "https://huggingface.co/papers/2612.07385",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2611.36923",
-      "title": "Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes",
-      "url": "https://huggingface.co/papers/2611.36923",
       "source": "hf_papers",
       "category": "Research"
     }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-07",
-  "generated_at": "2026-12-08T18:41:25Z",
+  "generated_at": "2026-12-09T11:37:14Z",
   "headline": "Recent AI developments include new benchmarks for testing AI agents as workplace coworkers and a method that uses code-driven tools to improve video generation control. Researchers also explored the security of LLM servers using a decoy network, while other studies introduced improved fine-tuning for image generation and hardware-efficient sparse attention for processing long contexts.",
   "headline_status": "done",
   "items": [
@@ -47,9 +47,9 @@
       "url": "https://huggingface.co/papers/2612.04464",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.908,
+      "score": 4.92,
       "signals": {
-        "hf_upvotes": 80,
+        "hf_upvotes": 81,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -83,9 +83,9 @@
       "url": "https://huggingface.co/papers/2612.05783",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.809,
+      "score": 4.846,
       "signals": {
-        "hf_upvotes": 26,
+        "hf_upvotes": 27,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -114,6 +114,24 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2611.31397",
+      "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+      "url": "https://huggingface.co/papers/2611.31397",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.221,
+      "signals": {
+        "hf_upvotes": 14,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-07T00:00:00Z",
+      "summary": "CoRe is a new architecture that jointly learns single contextual representations for both images and text from scratch, combining understanding and generation. Instead of relying on pretrained language models or text encoders, it uses continuous flows from Gaussian noise to handle both modalities. Controlled comparisons show that this unified representation improves cross-modal generation, task readouts, and sample ranking compared to traditional contrastive-only baselines.",
+      "why_it_matters": "It shows that a single shared representation can handle both text-image understanding and generation effectively without relying on heavy pretrained components.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:2603d008b7aeb304",
       "title": "StudyBolt – Every AI study tool combined into one platform",
       "url": "https://studybolt.ai/",
@@ -137,33 +155,15 @@
       "url": "https://huggingface.co/papers/2612.07395",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.159,
+      "score": 4.177,
       "signals": {
-        "hf_upvotes": 57,
+        "hf_upvotes": 58,
         "hn_points": 0,
         "github_stars": 0
       },
       "published_at": "2026-12-04T12:44:38Z",
       "summary": "The authors introduce MiniMax Sparse Attention 2 (MSA2), a sparse attention mechanism co-designed with modern GPU hardware constraints. It uses a dual-branch structure to elevate arithmetic intensity, lower computation costs, and enable full key-value cache offloading. Deployed in MiniMax-M4, it reduces the per-token memory footprint significantly while greatly increasing processing speed for prefill and decoding.",
       "why_it_matters": "This hardware-aware design reduces memory overhead and accelerates long-context AI model performance on modern GPUs.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2611.31397",
-      "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
-      "url": "https://huggingface.co/papers/2611.31397",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.152,
-      "signals": {
-        "hf_upvotes": 13,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-07T00:00:00Z",
-      "summary": "CoRe is a new architecture that jointly learns single contextual representations for both images and text from scratch, combining understanding and generation. Instead of relying on pretrained language models or text encoders, it uses continuous flows from Gaussian noise to handle both modalities. Controlled comparisons show that this unified representation improves cross-modal generation, task readouts, and sample ranking compared to traditional contrastive-only baselines.",
-      "why_it_matters": "It shows that a single shared representation can handle both text-image understanding and generation effectively without relying on heavy pretrained components.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -204,6 +204,24 @@
       "summary_status": "done"
     },
     {
+      "id": "github:d3xvn/pawn",
+      "title": "d3xvn/pawn: A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+      "url": "https://github.com/d3xvn/pawn",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.85,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 338
+      },
+      "published_at": "2026-12-06T10:39:07Z",
+      "summary": "Pawn is a small, 0.94-million-parameter chess transformer that operates entirely without tree search or lookahead, making a single forward pass per move. Trained on a MacBook using public Lichess puzzle data, it solves 74.6% of DeepMind's puzzle benchmark and plays at an estimated Elo strength of around 2100 against Stockfish. The project provides code and logs to demonstrate how a tiny model can achieve strong searchless performance.",
+      "why_it_matters": "It demonstrates that a remarkably small chess model can achieve high-level play and strong puzzle-solving capabilities without using computational tree search.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.03822",
       "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
       "url": "https://huggingface.co/papers/2612.03822",
@@ -222,32 +240,14 @@
       "summary_status": "done"
     },
     {
-      "id": "github:d3xvn/pawn",
-      "title": "d3xvn/pawn: A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
-      "url": "https://github.com/d3xvn/pawn",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.819,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 321
-      },
-      "published_at": "2026-12-06T10:39:07Z",
-      "summary": "Pawn is a small, 0.94-million-parameter chess transformer that operates entirely without tree search or lookahead, making a single forward pass per move. Trained on a MacBook using public Lichess puzzle data, it solves 74.6% of DeepMind's puzzle benchmark and plays at an estimated Elo strength of around 2100 against Stockfish. The project provides code and logs to demonstrate how a tiny model can achieve strong searchless performance.",
-      "why_it_matters": "It demonstrates that a remarkably small chess model can achieve high-level play and strong puzzle-solving capabilities without using computational tree search.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.07628",
       "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
       "url": "https://huggingface.co/papers/2612.07628",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 3.69,
+      "score": 3.744,
       "signals": {
-        "hf_upvotes": 35,
+        "hf_upvotes": 37,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -362,6 +362,13 @@
       "category": "Training method"
     },
     {
+      "id": "arxiv:2612.01730",
+      "title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
+      "url": "https://huggingface.co/papers/2612.01730",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.02063",
       "title": "Synthetic Triangulation Matting for Translucent Color-Key Assets",
       "url": "https://huggingface.co/papers/2612.02063",
@@ -372,13 +379,6 @@
       "id": "arxiv:2612.02298",
       "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
       "url": "https://huggingface.co/papers/2612.02298",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.01730",
-      "title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
-      "url": "https://huggingface.co/papers/2612.01730",
       "source": "hf_papers",
       "category": "Research"
     },

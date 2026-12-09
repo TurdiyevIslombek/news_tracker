@@ -1,25 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T18:42:30Z",
-  "latest": "2026-12-08",
+  "generated_at": "2026-12-09T11:38:07Z",
+  "latest": "2026-12-09",
   "days": [
     {
-      "date": "2026-12-08",
-      "headline": "Today's AI developments include several new model releases, such as consumer-GPU-compatible Vidu S3 and open-weight speech recognition models from Cohere. Researchers also introduced a six-level framework for measuring robot intelligence and a simulation model that turns real-world streets into programmable driving worlds. Additionally, discussions explored AI's impact on workplace skills, computer science lectures involving AI programming, and political donations tied to AI companies.",
+      "date": "2026-12-09",
+      "headline": "New developments in AI span security restrictions, efficiency techniques, and advanced coding and voice models. In the industry, restrictions on using large language models for cryptography research are drawing criticism, while GitHub introduced Copilot Fusion to dynamically manage coding tasks and reduce costs. Researchers also released new models and training methods to improve 3D program generation from images, real-time voice interactions, and model training efficiency.",
       "item_count": 15,
-      "generated_at": "2026-12-08T18:41:25Z"
+      "generated_at": "2026-12-09T11:37:14Z"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "Recent developments in AI highlight autonomous agent growth, new video and robotics models, and discussions around human expertise and local computing.",
+      "item_count": 15,
+      "generated_at": "2026-12-09T11:37:14Z"
     },
     {
       "date": "2026-12-07",
       "headline": "Recent AI developments include new benchmarks for testing AI agents as workplace coworkers and a method that uses code-driven tools to improve video generation control. Researchers also explored the security of LLM servers using a decoy network, while other studies introduced improved fine-tuning for image generation and hardware-efficient sparse attention for processing long contexts.",
       "item_count": 15,
-      "generated_at": "2026-12-08T18:41:25Z"
+      "generated_at": "2026-12-09T11:37:14Z"
     },
     {
       "date": "2026-12-06",
       "headline": "Today's AI updates cover new developer tools for design and robotics, critiques of industry leadership, and guides on improving AI-generated user interfaces.",
       "item_count": 15,
-      "generated_at": "2026-12-08T18:41:25Z"
+      "generated_at": "2026-12-09T11:37:14Z"
     },
     {
       "date": "2026-12-05",
