@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-09",
-  "generated_at": "2026-12-10T03:16:39Z",
+  "generated_at": "2026-12-10T22:59:33Z",
   "headline": "Today in AI: new methods for optimizing AI model efficiency, updates in coding tools like GitHub's Copilot Fusion, and policy debates surrounding restrictions on AI use in cryptography research.",
   "headline_status": "done",
   "items": [
@@ -47,15 +47,33 @@
       "url": "https://huggingface.co/papers/2612.00568",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.124,
+      "score": 5.177,
       "signals": {
-        "hf_upvotes": 36,
+        "hf_upvotes": 38,
         "hn_points": 0,
         "github_stars": 0
       },
       "published_at": "2026-12-09T00:00:00Z",
       "summary": "Quantization makes neural networks more efficient, but current optimization methods like the Straight-Through Estimator suffer from forward-backward mismatches. To fix this, the authors introduce Rotated Fourier Surrogate (RFS), a principled gradient estimator that reflects quantization structure while remaining stable and efficient. Experiments show that RFS consistently improves performance across various model architectures and quantization paradigms.",
       "why_it_matters": "RFS offers a mathematically grounded alternative to standard quantization estimators, improving the performance of compressed neural networks across diverse applications.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.09674",
+      "title": "Fuxi: Conflict-Aware Tri-Level Coordination for Unified Multimodal Understanding and Generation",
+      "url": "https://huggingface.co/papers/2612.09674",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.979,
+      "signals": {
+        "hf_upvotes": 31,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-09T00:00:00Z",
+      "summary": "Unified multimodal models often struggle because understanding visual content and generating it place competing demands on a shared network's depth and capacity. To solve this, researchers introduced Fuxi, a model that uses separate pathways, specialized expert networks, and a shared latent space to handle both tasks within a single backbone. This approach balances the differing needs of perception and synthesis without conflicting optimization directions.",
+      "why_it_matters": "It demonstrates a way to combine visual understanding and generation in one network efficiently, improving performance across various benchmarks.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -78,32 +96,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.09674",
-      "title": "Fuxi: Conflict-Aware Tri-Level Coordination for Unified Multimodal Understanding and Generation",
-      "url": "https://huggingface.co/papers/2612.09674",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.881,
-      "signals": {
-        "hf_upvotes": 28,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-09T00:00:00Z",
-      "summary": "Unified multimodal models often struggle because understanding visual content and generating it place competing demands on a shared network's depth and capacity. To solve this, researchers introduced Fuxi, a model that uses separate pathways, specialized expert networks, and a shared latent space to handle both tasks within a single backbone. This approach balances the differing needs of perception and synthesis without conflicting optimization directions.",
-      "why_it_matters": "It demonstrates a way to combine visual understanding and generation in one network efficiently, improving performance across various benchmarks.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.09708",
       "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
       "url": "https://huggingface.co/papers/2612.09708",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.831,
+      "score": 4.895,
       "signals": {
-        "hf_upvotes": 74,
+        "hf_upvotes": 79,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -155,9 +155,9 @@
       "url": "https://huggingface.co/papers/2612.12838",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.638,
+      "score": 4.691,
       "signals": {
-        "hf_upvotes": 72,
+        "hf_upvotes": 76,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -173,9 +173,9 @@
       "url": "https://huggingface.co/papers/2612.11712",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.445,
+      "score": 4.556,
       "signals": {
-        "hf_upvotes": 50,
+        "hf_upvotes": 56,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -186,20 +186,56 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.13700",
+      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+      "url": "https://huggingface.co/papers/2612.13700",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.436,
+      "signals": {
+        "hf_upvotes": 53,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-08T18:59:55Z",
+      "summary": "Researchers introduce WearAct, a streaming framework for virtual clothing try-ons that accounts for how users interact with garments like opening jackets or lifting hoods. The system uses a specialized training pipeline, a multi-task learning approach, and a reinforcement learning method to handle user-garment interactions smoothly over time.",
+      "why_it_matters": "It improves video-based virtual try-on technology by making garment rendering more realistic during interactive movements.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:3c2921f4ee4072a0",
       "title": "AI made me quit my developer career",
       "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
       "source": "hn",
       "category": "Industry",
-      "score": 4.31,
+      "score": 4.358,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 113,
+        "hn_points": 120,
         "github_stars": 0
       },
       "published_at": "2026-12-09T00:33:18Z",
       "summary": "A software developer shares their personal experience of losing passion for programming and ultimately leaving the industry due to the pervasive influence of AI tools. They describe how technical discussions have shifted from human debate and deep architectural sharing to simply pasting generated answers. This dynamic led to daily dread, reduced productivity despite automation, and a feeling of being left behind.",
       "why_it_matters": "It highlights the psychological strain and cultural shifts experienced by some traditional software engineers as AI tools alter everyday work.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:erkamyaman/sleepytoken",
+      "title": "erkamyaman/sleepytoken: Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 4.311,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 724
+      },
+      "published_at": "2026-12-08T11:07:44Z",
+      "summary": "Sleepytoken is an open-source tool that uses leftover daily AI subscription tokens overnight to turn notes and unfulfilled ideas into finished projects. It reads user notes and agent sessions, picks viable tasks, and lets coding agents build them while the user sleeps.",
+      "why_it_matters": "It automates the use of unspent AI token allowances to progress coding projects overnight.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -218,42 +254,6 @@
       "published_at": "2026-12-08T05:43:01Z",
       "summary": "The authors present Sophon-Realtime v2, a 27B full-duplex audio-language model that divides labor between a private reasoning process and a spoken anchor interface. Inspired by live broadcasting, the model uses an executive producer component to think through complex answers while a commitment policy ensures the speaking component only states verified conclusions. This architecture significantly raises accuracy, reduces retractions, and speaks faster than models that require thinking before answering.",
       "why_it_matters": "It demonstrates a responsive voice assistant design that balances low-latency conversational flow with deep reasoning.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:erkamyaman/sleepytoken",
-      "title": "erkamyaman/sleepytoken: Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "url": "https://github.com/erkamyaman/sleepytoken",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 4.164,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 567
-      },
-      "published_at": "2026-12-08T11:07:44Z",
-      "summary": "Sleepytoken is an open-source tool that uses leftover daily AI subscription tokens overnight to turn notes and unfulfilled ideas into finished projects. It reads user notes and agent sessions, picks viable tasks, and lets coding agents build them while the user sleeps.",
-      "why_it_matters": "It automates the use of unspent AI token allowances to progress coding projects overnight.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.13005",
-      "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
-      "url": "https://huggingface.co/papers/2612.13005",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.127,
-      "signals": {
-        "hf_upvotes": 42,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-08T11:48:11Z",
-      "summary": "MetroMesh is a new approach for generating textured city meshes from sparse aerial views using geometry-anchored masked voxel completion. It creates the city in overlapping chunks by recovering unobserved voxel regions behind tall buildings and conditioning on point clouds and image features.",
-      "why_it_matters": "It improves 3D city reconstruction from sparse aerial imagery, outperforming existing baselines.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -278,6 +278,13 @@
   ],
   "more": [
     {
+      "id": "arxiv:2612.13005",
+      "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+      "url": "https://huggingface.co/papers/2612.13005",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.11333",
       "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
       "url": "https://huggingface.co/papers/2612.11333",
@@ -299,18 +306,18 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.13700",
-      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
-      "url": "https://huggingface.co/papers/2612.13700",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.11698",
       "title": "Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps",
       "url": "https://huggingface.co/papers/2612.11698",
       "source": "hf_papers",
       "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.11322",
+      "title": "Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation",
+      "url": "https://huggingface.co/papers/2612.11322",
+      "source": "hf_papers",
+      "category": "Training method"
     },
     {
       "id": "github:machina-exm/machinas-ugc-studio",
@@ -320,6 +327,13 @@
       "category": "Tool / Open source"
     },
     {
+      "id": "arxiv:2612.12225",
+      "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
+      "url": "https://huggingface.co/papers/2612.12225",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "web:7f54199f24ceec73",
       "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
       "url": "https://huggingface.co/blog/allenai/specter3",
@@ -327,9 +341,23 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2612.11322",
-      "title": "Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation",
-      "url": "https://huggingface.co/papers/2612.11322",
+      "id": "arxiv:2612.06285",
+      "title": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+      "url": "https://huggingface.co/papers/2612.06285",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.10395",
+      "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
+      "url": "https://huggingface.co/papers/2612.10395",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.13675",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "url": "https://huggingface.co/papers/2612.13675",
       "source": "hf_papers",
       "category": "Training method"
     },
@@ -355,23 +383,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.06285",
-      "title": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
-      "url": "https://huggingface.co/papers/2612.06285",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.13675",
-      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-      "url": "https://huggingface.co/papers/2612.13675",
-      "source": "hf_papers",
-      "category": "Training method"
-    },
-    {
-      "id": "arxiv:2612.12225",
-      "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
-      "url": "https://huggingface.co/papers/2612.12225",
+      "id": "arxiv:2612.13684",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "url": "https://huggingface.co/papers/2612.13684",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -404,9 +418,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.13684",
-      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-      "url": "https://huggingface.co/papers/2612.13684",
+      "id": "arxiv:2612.09934",
+      "title": "MiniMax-H3 on Ascend NPUs: Comprehensive Optimization for Efficient Deployment",
+      "url": "https://huggingface.co/papers/2612.09934",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -418,13 +432,6 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.09934",
-      "title": "MiniMax-H3 on Ascend NPUs: Comprehensive Optimization for Efficient Deployment",
-      "url": "https://huggingface.co/papers/2612.09934",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.06757",
       "title": "Learning at and Beyond the Competence Boundary for On-Policy Post-Training",
       "url": "https://huggingface.co/papers/2612.06757",
@@ -432,9 +439,23 @@
       "category": "Training method"
     },
     {
+      "id": "arxiv:2612.13637",
+      "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+      "url": "https://huggingface.co/papers/2612.13637",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.05042",
       "title": "Objects Have Consequences: Effect-Aware Image Layered Decomposition for Object Removal and Insertion",
       "url": "https://huggingface.co/papers/2612.05042",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.13428",
+      "title": "Improving Hybrid Attention for Efficient Autoregressive Video Generation",
+      "url": "https://huggingface.co/papers/2612.13428",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -453,13 +474,6 @@
       "category": "Training method"
     },
     {
-      "id": "arxiv:2612.13428",
-      "title": "Improving Hybrid Attention for Efficient Autoregressive Video Generation",
-      "url": "https://huggingface.co/papers/2612.13428",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.08204",
       "title": "Be Precise: Enriching Pretrained Generators with Structured Attribute Control",
       "url": "https://huggingface.co/papers/2612.08204",
@@ -467,9 +481,16 @@
       "category": "Training method"
     },
     {
-      "id": "arxiv:2612.13637",
-      "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
-      "url": "https://huggingface.co/papers/2612.13637",
+      "id": "arxiv:2612.05657",
+      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "url": "https://huggingface.co/papers/2612.05657",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.13564",
+      "title": "Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation",
+      "url": "https://huggingface.co/papers/2612.13564",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -477,13 +498,6 @@
       "id": "arxiv:2611.38753",
       "title": "GauBlend: Dynamic Gaussian Blending Bases via One-Step Diffusion for One-Shot Animatable Head Avatars",
       "url": "https://huggingface.co/papers/2611.38753",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.05657",
-      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
-      "url": "https://huggingface.co/papers/2612.05657",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -500,13 +514,6 @@
       "url": "https://huggingface.co/papers/2612.00324",
       "source": "hf_papers",
       "category": "Training method"
-    },
-    {
-      "id": "arxiv:2612.10395",
-      "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
-      "url": "https://huggingface.co/papers/2612.10395",
-      "source": "hf_papers",
-      "category": "Research"
     },
     {
       "id": "arxiv:2612.08857",
@@ -530,9 +537,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.13564",
-      "title": "Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation",
-      "url": "https://huggingface.co/papers/2612.13564",
+      "id": "arxiv:2612.13444",
+      "title": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
+      "url": "https://huggingface.co/papers/2612.13444",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -547,13 +554,6 @@
       "id": "arxiv:2612.10066",
       "title": "MoTIF: Motion, Trajectory, and Identity Factorization for Multi-Subject Video Generation",
       "url": "https://huggingface.co/papers/2612.10066",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.11792",
-      "title": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
-      "url": "https://huggingface.co/papers/2612.11792",
       "source": "hf_papers",
       "category": "Research"
     }

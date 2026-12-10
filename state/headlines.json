@@ -221,14 +221,14 @@
     "status": "done"
   },
   "2026-12-10": {
-    "headline": "Today, AI developments cover new industry resource reports, security policies, and technical model updates. OpenAI published a study on the water and electricity consumed by ChatGPT and Codex queries, while Anthropic updated its usage policies to prevent its models from being used to crack security systems. In research and model releases, a new foundation model called Theta was introduced to encode open-weight models directly, and testing showed that Moonshot AI's Kimi K3.1 Pro performs comparably to Claude Mythos 5 on offensive cyber tasks.",
+    "headline": "Today's updates include new model releases from Google and research groups, an industry report on AI resource consumption, and reports of a major upcoming valuation target.",
     "basis": [
+      "arxiv:2612.11463",
+      "arxiv:2612.11844",
+      "github:qwenlm/qwen-svg",
       "hn:50822944",
-      "web:0a885c8962149ef2",
-      "web:46b36d30aa792d6c",
-      "web:ca703b2957d0a663",
-      "web:e76431827bf285ba",
-      "web:ea44eb69e4ac62f2"
+      "web:943cb21e642c292e",
+      "web:e76431827bf285ba"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"

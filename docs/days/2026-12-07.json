@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-07",
-  "generated_at": "2026-12-10T03:16:39Z",
+  "generated_at": "2026-12-10T22:59:33Z",
   "headline": "Recent AI developments include new benchmarks for testing AI agents as workplace coworkers and a method that uses code-driven tools to improve video generation control. Researchers also explored the security of LLM servers using a decoy network, while other studies introduced improved fine-tuning for image generation and hardware-efficient sparse attention for processing long contexts.",
   "headline_status": "done",
   "items": [
@@ -209,11 +209,11 @@
       "url": "https://github.com/d3xvn/pawn",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.871,
+      "score": 3.884,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 350
+        "github_stars": 358
       },
       "published_at": "2026-12-06T10:39:07Z",
       "summary": "Pawn is a small, 0.94-million-parameter chess transformer that operates entirely without tree search or lookahead, making a single forward pass per move. Trained on a MacBook using public Lichess puzzle data, it solves 74.6% of DeepMind's puzzle benchmark and plays at an estimated Elo strength of around 2100 against Stockfish. The project provides code and logs to demonstrate how a tiny model can achieve strong searchless performance.",

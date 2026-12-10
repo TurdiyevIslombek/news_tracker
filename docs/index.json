@@ -1,37 +1,37 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T03:17:24Z",
+  "generated_at": "2026-12-10T23:00:13Z",
   "latest": "2026-12-10",
   "days": [
     {
       "date": "2026-12-10",
-      "headline": "Today, AI developments cover new industry resource reports, security policies, and technical model updates. OpenAI published a study on the water and electricity consumed by ChatGPT and Codex queries, while Anthropic updated its usage policies to prevent its models from being used to crack security systems. In research and model releases, a new foundation model called Theta was introduced to encode open-weight models directly, and testing showed that Moonshot AI's Kimi K3.1 Pro performs comparably to Claude Mythos 5 on offensive cyber tasks.",
+      "headline": "Today's updates include new model releases from Google and research groups, an industry report on AI resource consumption, and reports of a major upcoming valuation target.",
       "item_count": 15,
-      "generated_at": "2026-12-10T03:16:39Z"
+      "generated_at": "2026-12-10T22:59:33Z"
     },
     {
       "date": "2026-12-09",
       "headline": "Today in AI: new methods for optimizing AI model efficiency, updates in coding tools like GitHub's Copilot Fusion, and policy debates surrounding restrictions on AI use in cryptography research.",
       "item_count": 15,
-      "generated_at": "2026-12-10T03:16:39Z"
+      "generated_at": "2026-12-10T22:59:33Z"
     },
     {
       "date": "2026-12-08",
       "headline": "Recent developments in AI highlight autonomous agent growth, new video and robotics models, and discussions around human expertise and local computing.",
       "item_count": 15,
-      "generated_at": "2026-12-10T03:16:39Z"
+      "generated_at": "2026-12-10T22:59:33Z"
     },
     {
       "date": "2026-12-07",
       "headline": "Recent AI developments include new benchmarks for testing AI agents as workplace coworkers and a method that uses code-driven tools to improve video generation control. Researchers also explored the security of LLM servers using a decoy network, while other studies introduced improved fine-tuning for image generation and hardware-efficient sparse attention for processing long contexts.",
       "item_count": 15,
-      "generated_at": "2026-12-10T03:16:39Z"
+      "generated_at": "2026-12-10T22:59:33Z"
     },
     {
       "date": "2026-12-06",
       "headline": "Today's AI updates cover new developer tools for design and robotics, critiques of industry leadership, and guides on improving AI-generated user interfaces.",
       "item_count": 15,
-      "generated_at": "2026-12-10T03:16:39Z"
+      "generated_at": "2026-12-10T22:59:33Z"
     },
     {
       "date": "2026-12-05",

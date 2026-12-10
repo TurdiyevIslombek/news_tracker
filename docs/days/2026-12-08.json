@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-08",
-  "generated_at": "2026-12-10T03:16:39Z",
+  "generated_at": "2026-12-10T22:59:33Z",
   "headline": "Recent developments in AI highlight autonomous agent growth, new video and robotics models, and discussions around human expertise and local computing.",
   "headline_status": "done",
   "items": [
@@ -258,20 +258,20 @@
       "summary_status": "done"
     },
     {
-      "id": "github:aporiafox/ai-xue",
-      "title": "aporiafox/AI-Xue: 《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
-      "url": "https://github.com/aporiafox/AI-Xue",
+      "id": "github:nvlabs/nanolize",
+      "title": "NVlabs/nanolize: Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com",
+      "url": "https://github.com/NVlabs/nanolize",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.034,
+      "score": 4.106,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 776
+        "github_stars": 853
       },
-      "published_at": "2026-12-04T04:57:01Z",
-      "summary": "《AI学》是一部面向高中生及零基础读者的开源人工智能通识实验教科书，包含上下两册及高清 PDF。该书采用故事漫画、初等数学和人机协作实战等方式，讲解了Transformer、多模态、智能体和AI法治等主题。",
-      "why_it_matters": "它为初学者提供了一套结合高中数学与当代AI工程原理的免费开源通识教材。",
+      "published_at": "2026-12-04T16:03:58Z",
+      "summary": "Nanolize 是一个可以将任何软件代码库重写为精简版本的开源工具，旨在减少代码量和高昂的Token消耗。它通过与现成的编码AI代理配合，在保持选定功能不变的同时大幅削减代码体积。",
+      "why_it_matters": "它通过精简代码库来降低AI代理在读取和编写代码时的计算成本和认知负担。",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
@@ -348,18 +348,18 @@
       "category": "Tool / Open source"
     },
     {
+      "id": "github:aporiafox/ai-xue",
+      "title": "aporiafox/AI-Xue: 《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+      "url": "https://github.com/aporiafox/AI-Xue",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
       "id": "arxiv:2612.02290",
       "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
       "url": "https://huggingface.co/papers/2612.02290",
       "source": "hf_papers",
       "category": "Research"
-    },
-    {
-      "id": "github:nvlabs/nanolize",
-      "title": "NVlabs/nanolize: Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com",
-      "url": "https://github.com/NVlabs/nanolize",
-      "source": "github",
-      "category": "Tool / Open source"
     },
     {
       "id": "web:dae8af6d855396c0",
@@ -425,18 +425,18 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.05684",
-      "title": "Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection",
-      "url": "https://huggingface.co/papers/2612.05684",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "github:synvia-corp/open-higgsfield",
       "title": "synvia-corp/Open-Higgsfield: Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling",
       "url": "https://github.com/synvia-corp/Open-Higgsfield",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.05684",
+      "title": "Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection",
+      "url": "https://huggingface.co/papers/2612.05684",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.04855",
