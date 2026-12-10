@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T03:16:39Z",
+  "headline": "Today, AI developments cover new industry resource reports, security policies, and technical model updates. OpenAI published a study on the water and electricity consumed by ChatGPT and Codex queries, while Anthropic updated its usage policies to prevent its models from being used to crack security systems. In research and model releases, a new foundation model called Theta was introduced to encode open-weight models directly, and testing showed that Moonshot AI's Kimi K3.1 Pro performs comparably to Claude Mythos 5 on offensive cyber tasks.",
+  "headline_status": "done",
+  "items": [
+    {
+      "id": "web:e76431827bf285ba",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "blog:openai",
+      "category": "Industry",
+      "score": 8.828,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 196,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-09T09:00:00Z",
+      "summary": "OpenAI published an industry study estimating the water and electricity consumed to answer queries in ChatGPT and Codex in July 2026. The report measures both direct data center use and indirect generation resources, providing median, average, and 90th percentile figures depending on the complexity of the query.",
+      "why_it_matters": "It provides detailed, transparent data on the environmental resource costs of handling varying types of AI queries.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "hn:50822944",
+      "title": "Why are we taking AI executives seriously?",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.997,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 751,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-09T14:23:33Z",
+      "summary": "A short post questions why people take AI corporate executives seriously, suggesting that calls from capital owners for government regulation are actually a strategy for regulatory capture. The author notes that the copy-pasted text was cut off due to posting hastily.",
+      "why_it_matters": "It highlights skepticism around corporate motivations regarding government oversight in the AI industry.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:ca703b2957d0a663",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "source": "hn",
+      "category": "Model release",
+      "score": 5.679,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 497,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-09T14:59:58Z",
+      "summary": "Theta is a new 3B-parameter foundation model trained directly on neural network weights rather than text or pixels. It acts as a variational autoencoder, encoding open-weight models into a smooth latent space where they can be compressed, reconstructed, and optimized.",
+      "why_it_matters": "It introduces a new paradigm of treating neural network weights as a data modality to manipulate and train models directly.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:ea44eb69e4ac62f2",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "source": "hn",
+      "category": "Research",
+      "score": 5.472,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 351,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-09T18:24:12Z",
+      "summary": "The AISI tracked the performance gap between open-weight models and closed-weight frontier models on offensive cyber tasks. Testing revealed that Moonshot AI's Kimi K3.1 Pro performs comparably to Anthropic's Claude Mythos 5 on new, hardened cyber ranges.",
+      "why_it_matters": "It shows that openly available models are keeping pace with closed frontier models in offensive cybersecurity capabilities.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:46b36d30aa792d6c",
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.047,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 213,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-09T17:06:21Z",
+      "summary": "Anthropic has introduced new safety measures and updated its usage policies to prevent its Claude models from being used to crack digital security systems and cryptography. The announcement follows recent warnings from tech giants and the NSA regarding the potential misuse of advanced AI capabilities.",
+      "why_it_matters": "It highlights ongoing industry efforts to mitigate the risks of AI models being exploited for offensive cyber operations.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:0a885c8962149ef2",
+      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+      "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.519,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 117,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-09T14:33:33Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The available text is too thin to determine the significance of the poll results.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.13496",
+      "title": "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions",
+      "url": "https://huggingface.co/papers/2612.13496",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.024,
+      "signals": {
+        "hf_upvotes": 13,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-08T16:56:08Z",
+      "summary": "Researchers introduce Sample&Fuse, a method that improves feed-forward 3D Gaussian Splatting renders by sampling input views at multiple depths using compositing weights. This single-pass enhancer increases render quality and transfers zero-shot to new datasets without retraining.",
+      "why_it_matters": "It significantly improves the fine details and overall quality of 3D scene reconstructions from limited images.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.11879",
+      "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
+      "url": "https://huggingface.co/papers/2612.11879",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 3.954,
+      "signals": {
+        "hf_upvotes": 11,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-09T00:00:00Z",
+      "summary": "This paper explores task vector reuse as a cheaper alternative to full supervised fine-tuning evaluations across different pre-training checkpoints. The authors find that transferring task vectors can provide checkpoints with post-training capabilities, and they propose correction and continued fine-tuning strategies to reduce compute costs.",
+      "why_it_matters": "It offers a way to predict and accelerate post-training evaluation while saving significant training compute.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:4fd2cc89ad01d2aa",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "blog:huggingface",
+      "category": "Industry",
+      "score": 3.8,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-09T19:14:53Z",
+      "summary": "A startup called Dharma-AI tested small language models over a 24-hour hackathon using a Lenovo ThinkStation PGX powered by an NVIDIA GB10 chip. They trained, quantized, and served multiple models simultaneously while addressing data privacy concerns for regulated industries.",
+      "why_it_matters": "It highlights how advanced desktop hardware can be used by enterprises to run and update custom language models locally without sending sensitive data to third-party APIs.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:550e879ddd76b94f",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "blog:openai",
+      "category": "Industry",
+      "score": 3.773,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-09T18:00:00Z",
+      "summary": "OpenAI has partnered with Moonshot to introduce new safety interventions in ChatGPT aimed at preventing violence-related harm. The updates include automated in-chat warnings, ending concerning conversations, and temporarily pausing account access when users show persistent interest in violence.",
+      "why_it_matters": "These product changes establish earlier intervention strategies to handle potential safety risks before they escalate to severe violations.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:ea9365aaf40a5383",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "blog:huggingface",
+      "category": "Industry",
+      "score": 3.753,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-09T17:04:49Z",
+      "summary": "IBM's open-source agent harness, CUGA, has been updated with new event triggers and chat channel integrations so that AI agents can operate autonomously on a schedule rather than only responding to manual prompts. As an example, a GitHub Watcher agent monitors code repositories and posts updates directly to team messaging apps like Discord without being asked.",
+      "why_it_matters": "This allows enterprise AI agents to initiate actions and proactively update teams based on system events or schedules, shifting agents from passive responders to active participants.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:cb517d005a384349",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "blog:openai",
+      "category": "Industry",
+      "score": 3.731,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-09T16:00:00Z",
+      "summary": "OpenAI and Mazda collaborated to use an AI model named Astra to assist automotive engineers with physical design challenges like crash safety and aerodynamics. Astra autonomously iterated on the shape of a bumper crash component through dozens of simulations, resulting in a design that absorbed more energy while weighing less.",
+      "why_it_matters": "It demonstrates how advanced AI models can be integrated into physical engineering workflows to autonomously design and optimize real-world mechanical parts.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.00978",
+      "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+      "url": "https://huggingface.co/papers/2612.00978",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.552,
+      "signals": {
+        "hf_upvotes": 13,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-10T00:00:00Z",
+      "summary": "Researchers introduce Kairos 3.2, a foundation world-action model designed to improve the physical task execution of embodied AI agents. By scaling egocentric pretraining to 200,000 hours and using hierarchical instruction trees, the model achieves higher success rates on robot manipulation benchmarks.",
+      "why_it_matters": "It improves the reliability and adaptability of physical robots by scaling up pretraining data and aligning model behaviors across multiple levels of instructions.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:26005cd2c688a9cc",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "source": "blog:huggingface",
+      "category": "Tool / Open source",
+      "score": 3.469,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-09T00:00:00Z",
+      "summary": "A new benchmark dataset called recall-eval has been released to measure how effectively memory tools find answers in coding-agent transcripts. It contains 676 questions across multiple languages derived from real coding sessions, along with a zero-dependency scorer and baseline tool.",
+      "why_it_matters": "It provides developers with a standardized way to evaluate and improve the memory retention capabilities of AI coding assistants between sessions.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.13699",
+      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+      "url": "https://huggingface.co/papers/2612.13699",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.452,
+      "signals": {
+        "hf_upvotes": 20,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-08T18:59:53Z",
+      "summary": "TWMI-Bench is a new benchmark designed to evaluate multimodal AI models on active visual tasks that involve coordinating operations across multiple images using tools or code. Testing ten representative models revealed a large capability gap, with the top model reaching only 62.86% accuracy and showing that multi-image tool coordination remains a significant hurdle.",
+      "why_it_matters": "It exposes current limitations in multimodal AI agents when handling complex, multi-image visual tasks and provides a standardized way to measure future progress.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    }
+  ],
+  "more": [
+    {
+      "id": "web:3251a18237ffb394",
+      "title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
+      "url": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:14fd495f21ac0df8",
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:7f620094f3e091db",
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:a12e08a19c6f7515",
+      "title": "Why I worry about superhuman AI persuasion",
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "github:mingzi206-gh/gembridge",
+      "title": "mingzi206-gh/GemBridge: Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1",
+      "url": "https://github.com/mingzi206-gh/GemBridge",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "github:michaelheina/threejs-cinematic-skill-for-agents",
+      "title": "michaelheina/threejs-cinematic-skill-for-agents: Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Cla",
+      "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.13082",
+      "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+      "url": "https://huggingface.co/papers/2612.13082",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.11416",
+      "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+      "url": "https://huggingface.co/papers/2612.11416",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.07966",
+      "title": "A Simple World Action Model",
+      "url": "https://huggingface.co/papers/2612.07966",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.12528",
+      "title": "Exploring Visual Representations for World-Action Models",
+      "url": "https://huggingface.co/papers/2612.12528",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.13678",
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "url": "https://huggingface.co/papers/2612.13678",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.40052",
+      "title": "Interactive Monitoring: Can Questioning Mitigate Misbehavior?",
+      "url": "https://huggingface.co/papers/2611.40052",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.13358",
+      "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
+      "url": "https://huggingface.co/papers/2612.13358",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.12957",
+      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+      "url": "https://huggingface.co/papers/2612.12957",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.14021",
+      "title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
+      "url": "https://huggingface.co/papers/2612.14021",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14317",
+      "title": "Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets",
+      "url": "https://huggingface.co/papers/2612.14317",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14271",
+      "title": "FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models",
+      "url": "https://huggingface.co/papers/2612.14271",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2610.37599",
+      "title": "MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices",
+      "url": "https://huggingface.co/papers/2610.37599",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.11710",
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "url": "https://huggingface.co/papers/2612.11710",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.04778",
+      "title": "Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning",
+      "url": "https://huggingface.co/papers/2612.04778",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.10013",
+      "title": "RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning",
+      "url": "https://huggingface.co/papers/2612.10013",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.08354",
+      "title": "What Do Converging Representations Share? A Channel-Theoretic Content Decomposition of Cross-Modal Alignment",
+      "url": "https://huggingface.co/papers/2612.08354",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.11691",
+      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "url": "https://huggingface.co/papers/2612.11691",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.03308",
+      "title": "CHARM: Compressible Hilbert Order Autoregressive Model for Image Generation",
+      "url": "https://huggingface.co/papers/2612.03308",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.35389",
+      "title": "CarryQ: Temporal Error Compensation for Robot Action Tokenization",
+      "url": "https://huggingface.co/papers/2611.35389",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.09015",
+      "title": "JELLO: Learning to Loop Diffusion Transformers for Reward Alignment",
+      "url": "https://huggingface.co/papers/2612.09015",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.32548",
+      "title": "SetCon: Setup-Conditioned IMU-Language Learning from 3D Human Motion",
+      "url": "https://huggingface.co/papers/2611.32548",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14811",
+      "title": "The Shelf Life of LLM Findings",
+      "url": "https://arxiv.org/abs/2612.14811",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14809",
+      "title": "Model Averaging for Density-Convoluted Support Vector Machines",
+      "url": "https://arxiv.org/abs/2612.14809",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14792",
+      "title": "Trust-Region Guided Selective Representation Transfer for Prompt-Based Continual Learning",
+      "url": "https://arxiv.org/abs/2612.14792",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14787",
+      "title": "Posterior concentration for Poisson BCART models",
+      "url": "https://arxiv.org/abs/2612.14787",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14777",
+      "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+      "url": "https://arxiv.org/abs/2612.14777",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14774",
+      "title": "Locating and Editing Factual Associations in Graph Transformers",
+      "url": "https://arxiv.org/abs/2612.14774",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14773",
+      "title": "A2SI: Designing Agent-to-Software Interfaces",
+      "url": "https://arxiv.org/abs/2612.14773",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14768",
+      "title": "Collaborative Degradation Removal and Anatomical Preservation for Fundus Image Restoration",
+      "url": "https://arxiv.org/abs/2612.14768",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14764",
+      "title": "Expert-Inversion Priors: Where Frozen Flow-Matching Policies Should Begin",
+      "url": "https://arxiv.org/abs/2612.14764",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14758",
+      "title": "Variogram-based probabilistic forecast with mixed moving average fields",
+      "url": "https://arxiv.org/abs/2612.14758",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14756",
+      "title": "Data-Driven Diagnosis Model Learning through Discretization and Dependency Extraction",
+      "url": "https://arxiv.org/abs/2612.14756",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14753",
+      "title": "Bridging Representation and Optimization in Physics-Informed Neural Networks via Spectrum-Aware Feasible Manifold Learning",
+      "url": "https://arxiv.org/abs/2612.14753",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14752",
+      "title": "Topology-Aware Hidden-Branch Beliefs and Counterfactual Active Perception for Risk-Constrained UAV Navigation in Dense Forests",
+      "url": "https://arxiv.org/abs/2612.14752",
+      "source": "arxiv",
+      "category": "Research"
+    }
+  ]
+}

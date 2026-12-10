@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-08",
-  "generated_at": "2026-12-09T11:37:14Z",
+  "generated_at": "2026-12-10T03:16:39Z",
   "headline": "Recent developments in AI highlight autonomous agent growth, new video and robotics models, and discussions around human expertise and local computing.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "source": "hn",
       "category": "Industry",
-      "score": 6.222,
+      "score": 6.364,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 905,
+        "hn_points": 1081,
         "github_stars": 0
       },
       "published_at": "2026-12-08T14:48:53Z",
@@ -24,33 +24,15 @@
       "summary_status": "done"
     },
     {
-      "id": "web:5b12e0b013d3e9d9",
-      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-      "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
-      "source": "hn",
-      "category": "Industry",
-      "score": 5.921,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 565,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-08T18:09:27Z",
-      "summary": "An independent researcher found that 19 senators on the Senate Banking Committee who spoke during a hearing with NVIDIA CEO Jensen Huang received over $1.2 million in political contributions tied to Anthropic. These funds came from employees, political action committees, and lobbyists.",
-      "why_it_matters": "It highlights financial connections between lawmakers and an artificial intelligence company around the time of a congressional hearing.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "web:bb3d53942d34235a",
       "title": "State of AI 2026 by OpenRouter",
       "url": "https://openrouter.ai/state-of-ai/2026",
       "source": "hn",
       "category": "Industry",
-      "score": 5.777,
+      "score": 5.958,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 488,
+        "hn_points": 612,
         "github_stars": 0
       },
       "published_at": "2026-12-08T17:00:16Z",
@@ -60,20 +42,56 @@
       "summary_status": "done"
     },
     {
+      "id": "web:5b12e0b013d3e9d9",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.953,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 588,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-08T18:09:27Z",
+      "summary": "An independent researcher found that 19 senators on the Senate Banking Committee who spoke during a hearing with NVIDIA CEO Jensen Huang received over $1.2 million in political contributions tied to Anthropic. These funds came from employees, political action committees, and lobbyists.",
+      "why_it_matters": "It highlights financial connections between lawmakers and an artificial intelligence company around the time of a congressional hearing.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.05429",
       "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
       "url": "https://huggingface.co/papers/2612.05429",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 5.734,
+      "score": 5.879,
       "signals": {
-        "hf_upvotes": 184,
+        "hf_upvotes": 213,
         "hn_points": 0,
         "github_stars": 0
       },
       "published_at": "2026-12-08T00:00:00Z",
       "summary": "Vidu S3 is a family of models capable of real-time character interaction, video editing, and code-driven gaming. The models run on consumer GPUs and can generate 1080p video, edit incoming video streams, and turn game descriptions into playable worlds. Weights and code will be available on Hugging Face and GitHub starting December 7, 2026.",
       "why_it_matters": "It introduces a versatile set of real-time video generation and editing models that run on standard consumer hardware.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:1df66038322e2d1f",
+      "title": "Local LLM Development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.68,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 497,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-08T11:43:29Z",
+      "summary": "A developer experiments with running smaller, open models locally on their machine to save money compared to commercial API subscriptions. They test the newly released Qwen4 35B model against standard paid cloud setups for coding tasks.",
+      "why_it_matters": "It reflects the ongoing developer trend of evaluating local, smaller AI models to reduce high monthly subscription and API costs.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -92,24 +110,6 @@
       "published_at": "2026-12-08T00:00:00Z",
       "summary": "The authors introduce a six-level framework called Levels of Embodied Intelligence to measure how deployed robotic systems acquire and retain capabilities over time. An audit of 24 public robotic systems found that none yet meet the full criteria for sustained autonomous improvement. The paper also outlines a roadmap of experiments to compare in-service learning with offline training.",
       "why_it_matters": "It provides a structured way to evaluate the learning autonomy and skill retention of modern robotics.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:1df66038322e2d1f",
-      "title": "Local LLM Development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "source": "hn",
-      "category": "Industry",
-      "score": 5.49,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 392,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-08T11:43:29Z",
-      "summary": "A developer experiments with running smaller, open models locally on their machine to save money compared to commercial API subscriptions. They test the newly released Qwen4 35B model against standard paid cloud setups for coding tasks.",
-      "why_it_matters": "It reflects the ongoing developer trend of evaluating local, smaller AI models to reduce high monthly subscription and API costs.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -137,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.11222",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.143,
+      "score": 5.16,
       "signals": {
-        "hf_upvotes": 114,
+        "hf_upvotes": 116,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -155,9 +155,9 @@
       "url": "https://huggingface.co/papers/2612.11702",
       "source": "hf_papers",
       "category": "Tool / Open source",
-      "score": 4.777,
+      "score": 4.841,
       "signals": {
-        "hf_upvotes": 75,
+        "hf_upvotes": 80,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -173,9 +173,9 @@
       "url": "https://huggingface.co/papers/2612.11533",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.661,
+      "score": 4.69,
       "signals": {
-        "hf_upvotes": 68,
+        "hf_upvotes": 70,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -191,9 +191,9 @@
       "url": "https://huggingface.co/papers/2612.10884",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.543,
+      "score": 4.623,
       "signals": {
-        "hf_upvotes": 23,
+        "hf_upvotes": 25,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -209,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.10935",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.405,
+      "score": 4.445,
       "signals": {
-        "hf_upvotes": 48,
+        "hf_upvotes": 50,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -227,9 +227,9 @@
       "url": "https://huggingface.co/papers/2612.10354",
       "source": "hf_papers",
       "category": "Tool / Open source",
-      "score": 4.3,
+      "score": 4.395,
       "signals": {
-        "hf_upvotes": 19,
+        "hf_upvotes": 21,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -245,9 +245,9 @@
       "url": "https://huggingface.co/papers/2612.08340",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.275,
+      "score": 4.298,
       "signals": {
-        "hf_upvotes": 42,
+        "hf_upvotes": 43,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -263,11 +263,11 @@
       "url": "https://github.com/aporiafox/AI-Xue",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.021,
+      "score": 4.034,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 759
+        "github_stars": 776
       },
       "published_at": "2026-12-04T04:57:01Z",
       "summary": "《AI学》是一部面向高中生及零基础读者的开源人工智能通识实验教科书，包含上下两册及高清 PDF。该书采用故事漫画、初等数学和人机协作实战等方式，讲解了Transformer、多模态、智能体和AI法治等主题。",
@@ -292,18 +292,18 @@
       "category": "Industry"
     },
     {
-      "id": "web:c23e5b105743bf0c",
-      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "source": "hn",
-      "category": "Research"
-    },
-    {
       "id": "web:efa3365731973796",
       "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
       "url": "https://carol-lyh.github.io/Jeveration/",
       "source": "hn",
       "category": "Industry"
+    },
+    {
+      "id": "web:c23e5b105743bf0c",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "source": "hn",
+      "category": "Research"
     },
     {
       "id": "web:36b582f52c6c2bd3",
@@ -327,13 +327,6 @@
       "category": "Research"
     },
     {
-      "id": "web:7dc40c65088a56d9",
-      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-      "source": "hn",
-      "category": "Tool / Open source"
-    },
-    {
       "id": "arxiv:2612.07585",
       "title": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",
       "url": "https://huggingface.co/papers/2612.07585",
@@ -346,6 +339,13 @@
       "url": "https://huggingface.co/papers/2612.11007",
       "source": "hf_papers",
       "category": "Research"
+    },
+    {
+      "id": "web:7dc40c65088a56d9",
+      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+      "source": "hn",
+      "category": "Tool / Open source"
     },
     {
       "id": "arxiv:2612.02290",
@@ -390,6 +390,13 @@
       "category": "Industry"
     },
     {
+      "id": "arxiv:2611.39809",
+      "title": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
+      "url": "https://huggingface.co/papers/2611.39809",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.11709",
       "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
       "url": "https://huggingface.co/papers/2612.11709",
@@ -411,13 +418,6 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2611.39809",
-      "title": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
-      "url": "https://huggingface.co/papers/2611.39809",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.10531",
       "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
       "url": "https://huggingface.co/papers/2612.10531",
@@ -430,6 +430,13 @@
       "url": "https://huggingface.co/papers/2612.05684",
       "source": "hf_papers",
       "category": "Research"
+    },
+    {
+      "id": "github:synvia-corp/open-higgsfield",
+      "title": "synvia-corp/Open-Higgsfield: Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling",
+      "url": "https://github.com/synvia-corp/Open-Higgsfield",
+      "source": "github",
+      "category": "Tool / Open source"
     },
     {
       "id": "arxiv:2612.04855",
@@ -446,13 +453,6 @@
       "category": "Research"
     },
     {
-      "id": "github:synvia-corp/open-higgsfield",
-      "title": "synvia-corp/Open-Higgsfield: Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling",
-      "url": "https://github.com/synvia-corp/Open-Higgsfield",
-      "source": "github",
-      "category": "Tool / Open source"
-    },
-    {
       "id": "web:40bcf391c440e771",
       "title": "Harness Adapters for All, Now!",
       "url": "https://huggingface.co/blog/harness-adapters-for-all",
@@ -460,9 +460,23 @@
       "category": "Training method"
     },
     {
+      "id": "arxiv:2612.09775",
+      "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
+      "url": "https://huggingface.co/papers/2612.09775",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.06330",
       "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
       "url": "https://huggingface.co/papers/2612.06330",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.10424",
+      "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+      "url": "https://huggingface.co/papers/2612.10424",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -474,13 +488,6 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.09775",
-      "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
-      "url": "https://huggingface.co/papers/2612.09775",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2611.34397",
       "title": "Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists",
       "url": "https://huggingface.co/papers/2611.34397",
@@ -488,9 +495,9 @@
       "category": "Training method"
     },
     {
-      "id": "arxiv:2612.10424",
-      "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
-      "url": "https://huggingface.co/papers/2612.10424",
+      "id": "arxiv:2612.11484",
+      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+      "url": "https://huggingface.co/papers/2612.11484",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -505,13 +512,6 @@
       "id": "arxiv:2612.00957",
       "title": "RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?",
       "url": "https://huggingface.co/papers/2612.00957",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.11484",
-      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
-      "url": "https://huggingface.co/papers/2612.11484",
       "source": "hf_papers",
       "category": "Research"
     },

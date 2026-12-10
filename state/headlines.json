@@ -208,14 +208,27 @@
     "status": "done"
   },
   "2026-12-09": {
-    "headline": "New developments in AI span security restrictions, efficiency techniques, and advanced coding and voice models. In the industry, restrictions on using large language models for cryptography research are drawing criticism, while GitHub introduced Copilot Fusion to dynamically manage coding tasks and reduce costs. Researchers also released new models and training methods to improve 3D program generation from images, real-time voice interactions, and model training efficiency.",
+    "headline": "Today in AI: new methods for optimizing AI model efficiency, updates in coding tools like GitHub's Copilot Fusion, and policy debates surrounding restrictions on AI use in cryptography research.",
     "basis": [
       "arxiv:2612.00568",
       "arxiv:2612.09310",
+      "arxiv:2612.09674",
       "arxiv:2612.09708",
-      "web:2f9ccdae5d651ab7",
       "web:6130e30c0c4d5575",
       "web:c4d12c020c937e9f"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
+  },
+  "2026-12-10": {
+    "headline": "Today, AI developments cover new industry resource reports, security policies, and technical model updates. OpenAI published a study on the water and electricity consumed by ChatGPT and Codex queries, while Anthropic updated its usage policies to prevent its models from being used to crack security systems. In research and model releases, a new foundation model called Theta was introduced to encode open-weight models directly, and testing showed that Moonshot AI's Kimi K3.1 Pro performs comparably to Claude Mythos 5 on offensive cyber tasks.",
+    "basis": [
+      "hn:50822944",
+      "web:0a885c8962149ef2",
+      "web:46b36d30aa792d6c",
+      "web:ca703b2957d0a663",
+      "web:e76431827bf285ba",
+      "web:ea44eb69e4ac62f2"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"

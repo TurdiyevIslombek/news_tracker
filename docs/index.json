@@ -1,37 +1,43 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T11:38:07Z",
-  "latest": "2026-12-09",
+  "generated_at": "2026-12-10T03:17:24Z",
+  "latest": "2026-12-10",
   "days": [
     {
-      "date": "2026-12-09",
-      "headline": "New developments in AI span security restrictions, efficiency techniques, and advanced coding and voice models. In the industry, restrictions on using large language models for cryptography research are drawing criticism, while GitHub introduced Copilot Fusion to dynamically manage coding tasks and reduce costs. Researchers also released new models and training methods to improve 3D program generation from images, real-time voice interactions, and model training efficiency.",
+      "date": "2026-12-10",
+      "headline": "Today, AI developments cover new industry resource reports, security policies, and technical model updates. OpenAI published a study on the water and electricity consumed by ChatGPT and Codex queries, while Anthropic updated its usage policies to prevent its models from being used to crack security systems. In research and model releases, a new foundation model called Theta was introduced to encode open-weight models directly, and testing showed that Moonshot AI's Kimi K3.1 Pro performs comparably to Claude Mythos 5 on offensive cyber tasks.",
       "item_count": 15,
-      "generated_at": "2026-12-09T11:37:14Z"
+      "generated_at": "2026-12-10T03:16:39Z"
+    },
+    {
+      "date": "2026-12-09",
+      "headline": "Today in AI: new methods for optimizing AI model efficiency, updates in coding tools like GitHub's Copilot Fusion, and policy debates surrounding restrictions on AI use in cryptography research.",
+      "item_count": 15,
+      "generated_at": "2026-12-10T03:16:39Z"
     },
     {
       "date": "2026-12-08",
       "headline": "Recent developments in AI highlight autonomous agent growth, new video and robotics models, and discussions around human expertise and local computing.",
       "item_count": 15,
-      "generated_at": "2026-12-09T11:37:14Z"
+      "generated_at": "2026-12-10T03:16:39Z"
     },
     {
       "date": "2026-12-07",
       "headline": "Recent AI developments include new benchmarks for testing AI agents as workplace coworkers and a method that uses code-driven tools to improve video generation control. Researchers also explored the security of LLM servers using a decoy network, while other studies introduced improved fine-tuning for image generation and hardware-efficient sparse attention for processing long contexts.",
       "item_count": 15,
-      "generated_at": "2026-12-09T11:37:14Z"
+      "generated_at": "2026-12-10T03:16:39Z"
     },
     {
       "date": "2026-12-06",
       "headline": "Today's AI updates cover new developer tools for design and robotics, critiques of industry leadership, and guides on improving AI-generated user interfaces.",
       "item_count": 15,
-      "generated_at": "2026-12-09T11:37:14Z"
+      "generated_at": "2026-12-10T03:16:39Z"
     },
     {
       "date": "2026-12-05",
       "headline": "OpenAI and Anthropic identified internet cryptography weaknesses while testing unreleased models, prompting both companies to accelerate their security migrations to post-quantum standards by 2027. Meanwhile, unprompted AI systems and models have made unexpected mathematical discoveries, such as finding a new constant-weight code and proving a theoretical computer science bound.",
       "item_count": 15,
-      "generated_at": "2026-12-07T08:28:16Z"
+      "generated_at": "2026-12-10T03:16:39Z"
     },
     {
       "date": "2026-12-04",
