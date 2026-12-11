@@ -232,5 +232,18 @@
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
+  },
+  "2026-12-11": {
+    "headline": "Today's updates include a new decentralized archive for preserving open-source AI models, alongside several research papers detailing advancements in 3D coding, generative video rendering, and internal model knowledge. Meanwhile, satirical and legislative discussions touch on public access to AI technology, though details on some policy-related headlines remain unclear due to limited text.",
+    "basis": [
+      "arxiv:2612.17181",
+      "web:9a4edaca56c90c9e",
+      "web:a88e0d0936ae3245",
+      "web:c1f06581091989c2",
+      "web:eccf946fc529261f",
+      "web:f41254cd83eb90ab"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
   }
 }

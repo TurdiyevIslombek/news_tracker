@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T22:59:33Z",
+  "generated_at": "2026-12-11T15:19:21Z",
   "headline": "Today's updates include new model releases from Google and research groups, an industry report on AI resource consumption, and reports of a major upcoming valuation target.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
       "source": "blog:openai",
       "category": "Industry",
-      "score": 8.797,
+      "score": 8.79,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 259,
+        "hn_points": 260,
         "github_stars": 0
       },
       "published_at": "2026-12-09T09:00:00Z",
@@ -29,10 +29,10 @@
       "url": "https://github.com/QwenLM/Qwen-SVG",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.869,
+      "score": 6.019,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 597,
+        "hn_points": 739,
         "github_stars": 0
       },
       "published_at": "2026-12-10T12:50:21Z",
@@ -42,12 +42,30 @@
       "summary_status": "done"
     },
     {
+      "id": "web:943cb21e642c292e",
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source": "hn",
+      "category": "Model release",
+      "score": 5.89,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 557,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-10T17:17:34Z",
+      "summary": "Google has launched Gemini Transcribe Live 1 and Gemini Transcribe 1, two new speech-to-text models designed for real-time streaming and long-form audio. They improve transcription accuracy, handle background noise, and support custom vocabulary terms.",
+      "why_it_matters": "These models improve real-time voice agents and batch audio transcription across dozens of languages.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "hn:50822944",
       "title": "Why are we taking AI executives seriously?",
       "url": "https://news.ycombinator.com/item?id=50822944",
       "source": "hn",
       "category": "Industry",
-      "score": 5.79,
+      "score": 5.779,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 838,
@@ -60,50 +78,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.11463",
-      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
-      "url": "https://huggingface.co/papers/2612.11463",
-      "source": "hf_papers",
-      "category": "Model release",
-      "score": 5.565,
-      "signals": {
-        "hf_upvotes": 153,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-10T00:00:00Z",
-      "summary": "CausalViT is a native causal vision encoder that scales to millions of visual tokens using a hybrid spatiotemporal backbone. It is paired with a sparse token selector to reduce downstream processing costs while maintaining high accuracy on video and image benchmarks.",
-      "why_it_matters": "It acts as a scalable, drop-in causal vision backbone that speeds up large language model prefill times and improves long-video reasoning.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:943cb21e642c292e",
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "source": "hn",
-      "category": "Model release",
-      "score": 5.54,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 349,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-10T17:17:34Z",
-      "summary": "Google has launched Gemini Transcribe Live 1 and Gemini Transcribe 1, two new speech-to-text models designed for real-time streaming and long-form audio. They improve transcription accuracy, handle background noise, and support custom vocabulary terms.",
-      "why_it_matters": "These models improve real-time voice agents and batch audio transcription across dozens of languages.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.11844",
       "title": "Coding2Anything",
       "url": "https://huggingface.co/papers/2612.11844",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.532,
+      "score": 5.766,
       "signals": {
-        "hf_upvotes": 148,
+        "hf_upvotes": 190,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -114,12 +96,48 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.11463",
+      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+      "url": "https://huggingface.co/papers/2612.11463",
+      "source": "hf_papers",
+      "category": "Model release",
+      "score": 5.589,
+      "signals": {
+        "hf_upvotes": 159,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-10T00:00:00Z",
+      "summary": "CausalViT is a native causal vision encoder that scales to millions of visual tokens using a hybrid spatiotemporal backbone. It is paired with a sparse token selector to reduce downstream processing costs while maintaining high accuracy on video and image benchmarks.",
+      "why_it_matters": "It acts as a scalable, drop-in causal vision backbone that speeds up large language model prefill times and improves long-video reasoning.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:5912efee0aac1a46",
+      "title": "Grafana introduces open-weight models for Observability",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.53,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 331,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-10T19:37:37Z",
+      "summary": "Only a title is available, so details are unclear. The title mentions that Grafana is introducing open-weight models for observability.",
+      "why_it_matters": "It suggests the company is moving into AI models for monitoring data, though specifics are currently missing.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:ca703b2957d0a663",
       "title": "Theta – A foundation model trained on neural network weights directly",
       "url": "https://weightspacelabs.ai/theta/",
       "source": "hn",
       "category": "Model release",
-      "score": 5.525,
+      "score": 5.513,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 596,
@@ -132,32 +150,14 @@
       "summary_status": "done"
     },
     {
-      "id": "web:5aae65ec66046d48",
-      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-      "source": "hn",
-      "category": "Industry",
-      "score": 5.51,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 317,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-10T19:11:45Z",
-      "summary": "DeepSeek is reportedly seeking a valuation of roughly $250 billion in an upcoming initial public offering in Shanghai. The company aims to file its listing application by February 2027 and start trading around mid-2027.",
-      "why_it_matters": "This highlights major financial developments and valuation shifts for a prominent AI company following prior funding rounds.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.15097",
       "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
       "url": "https://huggingface.co/papers/2612.15097",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 5.361,
+      "score": 5.493,
       "signals": {
-        "hf_upvotes": 51,
+        "hf_upvotes": 59,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -173,7 +173,7 @@
       "url": "https://huggingface.co/papers/2612.13820",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.998,
+      "score": 4.991,
       "signals": {
         "hf_upvotes": 116,
         "hn_points": 0,
@@ -191,9 +191,9 @@
       "url": "https://huggingface.co/papers/2612.13496",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.267,
+      "score": 4.352,
       "signals": {
-        "hf_upvotes": 20,
+        "hf_upvotes": 22,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -209,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.13254",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.083,
+      "score": 4.124,
       "signals": {
-        "hf_upvotes": 34,
+        "hf_upvotes": 36,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -227,9 +227,9 @@
       "url": "https://huggingface.co/papers/2612.13082",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.004,
+      "score": 4.063,
       "signals": {
-        "hf_upvotes": 44,
+        "hf_upvotes": 47,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -245,9 +245,9 @@
       "url": "https://huggingface.co/papers/2612.11116",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.929,
+      "score": 4.04,
       "signals": {
-        "hf_upvotes": 29,
+        "hf_upvotes": 33,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -258,25 +258,32 @@
       "summary_status": "done"
     },
     {
-      "id": "web:d144f5d457deb607",
-      "title": "The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "source": "blog:huggingface",
-      "category": "Tool / Open source",
-      "score": 3.901,
+      "id": "arxiv:2612.00978",
+      "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+      "url": "https://huggingface.co/papers/2612.00978",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.915,
       "signals": {
-        "hf_upvotes": 0,
+        "hf_upvotes": 29,
         "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-10T19:15:09Z",
-      "summary": "Nvidia has released the pretraining and post-training datasets behind its Nemotron 3 and 3.5 model families on Hugging Face. The release includes 72 public datasets used across seven models, created using synthetic data generation, curation, and verification. Independent evaluations note that Nemotron stands out for providing training data access compared to other open model families.",
-      "why_it_matters": "Making these training datasets publicly available offers developers unprecedented transparency into how these open models were built.",
+      "published_at": "2026-12-10T00:00:00Z",
+      "summary": "Researchers introduce Kairos 3.2, a foundation world-action model designed to improve the physical task execution of embodied AI agents. By scaling egocentric pretraining to 200,000 hours and using hierarchical instruction trees, the model achieves higher success rates on robot manipulation benchmarks.",
+      "why_it_matters": "It improves the reliability and adaptability of physical robots by scaling up pretraining data and aligning model behaviors across multiple levels of instructions.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
   ],
   "more": [
+    {
+      "id": "web:5aae65ec66046d48",
+      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+      "source": "hn",
+      "category": "Industry"
+    },
     {
       "id": "web:1eeca6e0621d7e85",
       "title": "A bill to provide for federal oversight of frontier AI [pdf]",
@@ -327,13 +334,6 @@
       "category": "Industry"
     },
     {
-      "id": "web:5912efee0aac1a46",
-      "title": "Grafana introduces open-weight models for Observability",
-      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-      "source": "hn",
-      "category": "Model release"
-    },
-    {
       "id": "web:7f620094f3e091db",
       "title": "Anthropic announces Explore, a Claude artifacts app store",
       "url": "https://claude.com/resources/articles/explore-artifacts",
@@ -341,16 +341,16 @@
       "category": "Industry"
     },
     {
-      "id": "web:dbc27f8f3e6de42a",
-      "title": "What 490k people told Anthropic they want from AI",
-      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+      "id": "web:4bb1d7c27d1fa745",
+      "title": "Claude likes to silently change your contracts",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
       "source": "hn",
       "category": "Industry"
     },
     {
-      "id": "web:4bb1d7c27d1fa745",
-      "title": "Claude likes to silently change your contracts",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+      "id": "web:dbc27f8f3e6de42a",
+      "title": "What 490k people told Anthropic they want from AI",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
       "source": "hn",
       "category": "Industry"
     },
@@ -390,16 +390,30 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.00978",
-      "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
-      "url": "https://huggingface.co/papers/2612.00978",
+      "id": "arxiv:2612.11879",
+      "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
+      "url": "https://huggingface.co/papers/2612.11879",
       "source": "hf_papers",
-      "category": "Research"
+      "category": "Training method"
+    },
+    {
+      "id": "web:d144f5d457deb607",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "blog:huggingface",
+      "category": "Tool / Open source"
     },
     {
       "id": "arxiv:2612.14240",
       "title": "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale",
       "url": "https://huggingface.co/papers/2612.14240",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.13699",
+      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+      "url": "https://huggingface.co/papers/2612.13699",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -411,11 +425,11 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.11879",
-      "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
-      "url": "https://huggingface.co/papers/2612.11879",
+      "id": "arxiv:2612.15486",
+      "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+      "url": "https://huggingface.co/papers/2612.15486",
       "source": "hf_papers",
-      "category": "Training method"
+      "category": "Research"
     },
     {
       "id": "web:cf110853a2fa5f53",
@@ -432,20 +446,6 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2612.13699",
-      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
-      "url": "https://huggingface.co/papers/2612.13699",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.15486",
-      "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
-      "url": "https://huggingface.co/papers/2612.15486",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "web:26704865ba4f1c54",
       "title": "Honoring human rights defenders",
       "url": "https://openai.com/index/honoring-human-rights-defenders",
@@ -460,18 +460,18 @@
       "category": "Research"
     },
     {
-      "id": "web:869e6acd58c424da",
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "source": "blog:openai",
-      "category": "Industry"
-    },
-    {
       "id": "arxiv:2612.05870",
       "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
       "url": "https://huggingface.co/papers/2612.05870",
       "source": "hf_papers",
       "category": "Research"
+    },
+    {
+      "id": "web:869e6acd58c424da",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": "blog:openai",
+      "category": "Industry"
     },
     {
       "id": "web:2a964702e794a8be",
@@ -488,6 +488,13 @@
       "category": "Industry"
     },
     {
+      "id": "github:mingzi206-gh/gembridge",
+      "title": "mingzi206-gh/GemBridge: Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1",
+      "url": "https://github.com/mingzi206-gh/GemBridge",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
       "id": "arxiv:2612.15485",
       "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
       "url": "https://huggingface.co/papers/2612.15485",
@@ -495,11 +502,11 @@
       "category": "Research"
     },
     {
-      "id": "github:mingzi206-gh/gembridge",
-      "title": "mingzi206-gh/GemBridge: Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1",
-      "url": "https://github.com/mingzi206-gh/GemBridge",
-      "source": "github",
-      "category": "Tool / Open source"
+      "id": "web:a12e08a19c6f7515",
+      "title": "Why I worry about superhuman AI persuasion",
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "source": "hn",
+      "category": "Industry"
     },
     {
       "id": "web:349bca1a08ccae47",
@@ -523,11 +530,11 @@
       "category": "Industry"
     },
     {
-      "id": "web:a12e08a19c6f7515",
-      "title": "Why I worry about superhuman AI persuasion",
-      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
-      "source": "hn",
-      "category": "Industry"
+      "id": "arxiv:2612.12528",
+      "title": "Exploring Visual Representations for World-Action Models",
+      "url": "https://huggingface.co/papers/2612.12528",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "web:4fd2cc89ad01d2aa",
@@ -548,13 +555,6 @@
       "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
       "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
       "source": "blog:huggingface",
-      "category": "Industry"
-    },
-    {
-      "id": "web:cb517d005a384349",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "source": "blog:openai",
       "category": "Industry"
     }
   ]

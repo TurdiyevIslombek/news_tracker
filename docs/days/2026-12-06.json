@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-06",
-  "generated_at": "2026-12-10T22:59:33Z",
+  "generated_at": "2026-12-11T15:19:21Z",
   "headline": "Today's AI updates cover new developer tools for design and robotics, critiques of industry leadership, and guides on improving AI-generated user interfaces.",
   "headline_status": "done",
   "items": [
@@ -29,11 +29,11 @@
       "url": "https://github.com/HKUDS/Game-Anything",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 5.789,
+      "score": 5.826,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 5762
+        "github_stars": 6133
       },
       "published_at": "2026-12-06T05:12:35Z",
       "summary": "Game-Anything is an agent-native platform that turns topics you want to learn into interactive browser games using AI coding assistants. Users can learn concepts across science, coding, and the humanities by making decisions inside game environments where the rules encode the underlying knowledge. The platform also serves as an environment for AI agents to train under the same rules.",
