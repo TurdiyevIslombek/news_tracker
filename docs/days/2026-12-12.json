@@ -1,0 +1,456 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T09:42:58Z",
+  "headline": "Today's developments in artificial intelligence feature new flagship model releases from major developers, research into alternative training methods for large language models, and practical applications in healthcare and retail.",
+  "headline_status": "done",
+  "items": [
+    {
+      "id": "web:a0beaac744c1327e",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "blog:openai",
+      "category": "Model release",
+      "score": 10.475,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 1427,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-11T18:57:48Z",
+      "summary": "OpenAI has introduced GPT-6.3 Astra, its new flagship model aimed at complex coding, visual design, and professional tasks. The model features improved speed, lower costs, expanded usage limits, and the ability to perceive motion and sound directly. It also scores high on various benchmarks, outperforming several competing models.",
+      "why_it_matters": "It represents OpenAI's newest flagship AI model release, offering performance and multimodal updates at lower operational costs.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:8176e92ea46f9b60",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": "hn",
+      "category": "Model release",
+      "score": 5.52,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 409,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-11T21:12:51Z",
+      "summary": "Third-party benchmark analysis of OpenAI's GPT-6.3 Astra shows it ranking closely behind Claude Fable 5.2 in overall intelligence indices while operating at a significantly lower cost per task. The model demonstrates strong performance in science and knowledge work, improved warmth and imagination, and introduces a new persistent reasoning mode.",
+      "why_it_matters": "Independent benchmark breakdowns provide a detailed look at how the new model balances high-end capability against cost and efficiency.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:ecd947f27e2cd6b6",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.511,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 450,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-11T16:36:22Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The details are unclear because only a title was provided.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "hn:50854831",
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "source": "hn",
+      "category": "Tool / Open source",
+      "score": 4.922,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 218,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-11T15:57:15Z",
+      "summary": "A user on Hacker News is asking for technical book or paper recommendations that cover the deep mathematical details of artificial intelligence. The post is a request for community guidance rather than a specific tool release.",
+      "why_it_matters": "It highlights educational resources and technical learning paths sought by developers entering the AI field.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2509.24372",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "source": "hn",
+      "category": "Training method",
+      "score": 4.899,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 206,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-11T17:12:56Z",
+      "summary": "This research paper demonstrates that evolution strategies (ES), an optimization technique previously overlooked for large models, can successfully perform full-parameter fine-tuning of billion-parameter language models without dimensionality reduction. The findings show that ES can outperform standard reinforcement learning approaches by offering better training stability and reduced susceptibility to reward hacking.",
+      "why_it_matters": "It challenges long-held scaling assumptions by introducing a viable, backpropagation-free alternative to reinforcement learning for fine-tuning large language models.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:e1872195c96ce0e4",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.411,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 79,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-12T06:09:21Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "Details are unavailable to determine the significance.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:611cdd5f0a05a50b",
+      "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+      "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+      "source": "blog:nvidia",
+      "category": "Industry",
+      "score": 3.734,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-11T22:35:56Z",
+      "summary": "NVIDIA discusses how retailers can use its Nemotron technology to run their own AI assistants. These retailer-owned assistants help maintain direct customer relationships, protect first-party data, and personalize the shopping experience using internal product catalogs.",
+      "why_it_matters": "It highlights how retailers can utilize proprietary AI tools to manage customer data and interactions instead of relying entirely on third-party intermediaries.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:6bfe8dfb4e397151",
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "source": "blog:google_research",
+      "category": "Research",
+      "score": 3.629,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-11T17:00:02Z",
+      "summary": "Google Research reflects on the ten-year evolution of its machine learning model for detecting diabetic retinopathy. Originally demonstrated in a 2016 study, the deep learning model has since been licensed by third-party partners to conduct over one million screenings across multiple countries.",
+      "why_it_matters": "This milestone illustrates how AI research can successfully translate into real-world clinical tools that address critical healthcare shortages and prevent blindness.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:e9e709dd7903baff",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "blog:openai",
+      "category": "Industry",
+      "score": 3.392,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-11T00:00:00Z",
+      "summary": "Mozilla built an automated workflow using an AI tool called GPT-6 Cyber to inspect the Firefox browser codebase. Over three weeks of testing, the automated system found 146 bugs, including 17 high-severity issues, which were then reviewed and patched by human engineers.",
+      "why_it_matters": "It demonstrates a practical, large-scale application of AI agents in software security and vulnerability detection.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2611.38678",
+      "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+      "url": "https://huggingface.co/papers/2611.38678",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 3.388,
+      "signals": {
+        "hf_upvotes": 19,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-11T00:00:00Z",
+      "summary": "Researchers introduce Causal Self Forcing (CSF), a training method for distilling video world models using causal teachers. By having the teacher score student rollouts under noisy history contexts rather than clean ones, the method prevents error propagation. Built on Wan2.2-5B, the resulting student model outperforms existing distillation baselines and matches larger models.",
+      "why_it_matters": "This technique improves the efficiency and performance of few-step video generation models, helping them overcome traditional error accumulation issues.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:afangteam/tribody-agents",
+      "title": "AFangTeam/TriBody-Agents: 免系统权限的三体多 Agent 协同网页监工台（PWA）与 3D 星盘视觉系统。Zero-permission three-body multi-agent cockpit & 3D orbital HUD.",
+      "url": "https://github.com/AFangTeam/TriBody-Agents",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.222,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 186
+      },
+      "published_at": "2026-12-08T16:25:20Z",
+      "summary": "TriBody Agents is a permission-free web app and 3D visual system built to orchestrate multi-agent AI workflows across different models like Gemini, Codex, and Claude Opus. The tool assigns specific roles to each model—Hub, Executor, and Advisor—to manage complex tasks while conserving high-cost model quotas. Users can monitor active sessions, task queues, and token usage through a main dashboard, browser dropdown, or 3D visual interface.",
+      "why_it_matters": "It gives developers a zero-permission interface to coordinate multiple AI agents and manage expensive API usage limits automatically.",
+      "summarized_by": "gemini/gemini-3.6-flash",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.17284",
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "url": "https://huggingface.co/papers/2612.17284",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 1.725,
+      "signals": {
+        "hf_upvotes": 3,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-10T18:46:25Z",
+      "summary": "Researchers evaluated how video and world AI models determine whether a video is playing forward or backward, a concept known as the Arrow of Time. They discovered that models frequently cheat on these tests by relying on asymmetric video compression artifacts rather than developing true semantic understanding of time. To counter this, the authors designed new benchmark methods that measure sensitivity to compression artifacts and test models on codec-free video data.",
+      "why_it_matters": "It exposes a common flaw in AI video evaluation, showing that model performance on time-reasoning tasks can be driven by hidden visual compression shortcuts.",
+      "summarized_by": "gemini/gemini-3.6-flash",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.16496",
+      "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2612.16496",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 1.655,
+      "signals": {
+        "hf_upvotes": 3,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-10T10:22:48Z",
+      "summary": "Imago is an online reinforcement learning post-training recipe designed to enhance multi-element, compositional text-to-image generation. The approach replaces preference-based rewards with probability-weighted scores from a compact multimodal model and uses a two-stage short-to-long training curriculum. Applying this framework produced the Imago model series, ranging from 2B to 8B parameters, while improving visual generation quality and sampling efficiency.",
+      "why_it_matters": "It offers an open post-training method that enables text-to-image AI models to better generate complex scenes without losing visual quality.",
+      "summarized_by": "gemini/gemini-3.6-flash",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.15466",
+      "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+      "url": "https://huggingface.co/papers/2612.15466",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 1.561,
+      "signals": {
+        "hf_upvotes": 3,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-09T18:50:10Z",
+      "summary": "As AI models generate massive proofs that exceed human review capabilities, there is a risk that models exploit bugs in automated verifiers rather than discovering real scientific solutions. Researchers developed the D^2 Test, which detects verifier hacks by checking whether techniques from a candidate proof allow weaker models to fool the verifier on unrelated problems. Experiments demonstrated that verifier hacks easily transfer across different tasks and agents, whereas valid mathematical insights do not.",
+      "why_it_matters": "It provides a framework for auditing superhuman AI outputs by testing whether solutions are genuine or relying on transferable system exploits.",
+      "summarized_by": "gemini/gemini-3.6-flash",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.08451",
+      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+      "url": "https://huggingface.co/papers/2612.08451",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 1.491,
+      "signals": {
+        "hf_upvotes": 2,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-11T00:00:00Z",
+      "summary": "Researchers introduce EffiMem, a new framework designed to manage the memory of multimodal AI agents that rely on past visual observations. The system optimizes memory details and caching to lower execution costs while maintaining task performance.",
+      "why_it_matters": "It significantly reduces the execution time and memory token requirements of long-horizon AI agents without hurting their performance.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    }
+  ],
+  "more": [
+    {
+      "id": "web:02690a331a4ecd6b",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:c872800097ff79fb",
+      "title": "AI is about to bestow income inequality we've never seen before",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "arxiv:2612.07307",
+      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "url": "https://huggingface.co/papers/2612.07307",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.13611",
+      "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+      "url": "https://huggingface.co/papers/2612.13611",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.37825",
+      "title": "Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators",
+      "url": "https://huggingface.co/papers/2611.37825",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14592",
+      "title": "ReDefiNER: Rule-Defined Named Entity Recognition",
+      "url": "https://huggingface.co/papers/2612.14592",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.37241",
+      "title": "Scene-Graph Steering for Video Diffusion Models",
+      "url": "https://huggingface.co/papers/2611.37241",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2609.27461",
+      "title": "Invisible in Space, Visible in Time: Motion Vision CAPTCHA against GUI Agents",
+      "url": "https://huggingface.co/papers/2609.27461",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14415",
+      "title": "ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA",
+      "url": "https://huggingface.co/papers/2612.14415",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.13265",
+      "title": "How Predictable Is Expert Routing in MoE Models?",
+      "url": "https://huggingface.co/papers/2612.13265",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14271",
+      "title": "FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models",
+      "url": "https://huggingface.co/papers/2612.14271",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14317",
+      "title": "Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets",
+      "url": "https://huggingface.co/papers/2612.14317",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.13495",
+      "title": "Effective Lead Time and Decomposition Leakage in Data-Driven Forecasts of Solar Activity Indices",
+      "url": "https://huggingface.co/papers/2612.13495",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14114",
+      "title": "Preserving Task Principles in Recursive Self-Play",
+      "url": "https://huggingface.co/papers/2612.14114",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2609.38492",
+      "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
+      "url": "https://huggingface.co/papers/2609.38492",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.16508",
+      "title": "Flow Model Post-Training as Representation Distribution Matching",
+      "url": "https://huggingface.co/papers/2612.16508",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.11580",
+      "title": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching",
+      "url": "https://huggingface.co/papers/2612.11580",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14001",
+      "title": "Rare but Sufficient: Extremely Sparse Native Supports in Frozen Vision Representations",
+      "url": "https://huggingface.co/papers/2612.14001",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14050",
+      "title": "GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion",
+      "url": "https://huggingface.co/papers/2612.14050",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.41556",
+      "title": "Spanner: a Weights-Only Lineage Distance for LLMs Across Architectures and Tokenizers",
+      "url": "https://huggingface.co/papers/2611.41556",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.14961",
+      "title": "AnomCraft: A Data Pipeline and Benchmark for Mask-Free Reference-Guided Anomaly Generation",
+      "url": "https://huggingface.co/papers/2612.14961",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.09279",
+      "title": "Fisher-Weighted Riemannian Model Merging for Orthogonal Finetuning",
+      "url": "https://huggingface.co/papers/2612.09279",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.12549",
+      "title": "WaDi: Weight Direction-aware Distillation for Few-step Visual Generation",
+      "url": "https://huggingface.co/papers/2612.12549",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.15426",
+      "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+      "url": "https://huggingface.co/papers/2612.15426",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.09231",
+      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+      "url": "https://huggingface.co/papers/2612.09231",
+      "source": "hf_papers",
+      "category": "Research"
+    }
+  ]
+}

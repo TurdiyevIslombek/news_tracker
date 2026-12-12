@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-10",
-  "generated_at": "2026-12-11T15:19:21Z",
+  "generated_at": "2026-12-12T09:42:58Z",
   "headline": "Today's updates include new model releases from Google and research groups, an industry report on AI resource consumption, and reports of a major upcoming valuation target.",
   "headline_status": "done",
   "items": [
@@ -29,10 +29,10 @@
       "url": "https://github.com/QwenLM/Qwen-SVG",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 6.019,
+      "score": 6.033,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 739,
+        "hn_points": 752,
         "github_stars": 0
       },
       "published_at": "2026-12-10T12:50:21Z",
@@ -47,10 +47,10 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
       "source": "hn",
       "category": "Model release",
-      "score": 5.89,
+      "score": 5.926,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 557,
+        "hn_points": 583,
         "github_stars": 0
       },
       "published_at": "2026-12-10T17:17:34Z",
@@ -119,10 +119,10 @@
       "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.53,
+      "score": 5.574,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 331,
+        "hn_points": 350,
         "github_stars": 0
       },
       "published_at": "2026-12-10T19:37:37Z",
@@ -227,9 +227,9 @@
       "url": "https://huggingface.co/papers/2612.13082",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.063,
+      "score": 4.084,
       "signals": {
-        "hf_upvotes": 47,
+        "hf_upvotes": 48,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -245,9 +245,9 @@
       "url": "https://huggingface.co/papers/2612.11116",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.04,
+      "score": 4.069,
       "signals": {
-        "hf_upvotes": 33,
+        "hf_upvotes": 34,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -313,16 +313,16 @@
       "category": "Industry"
     },
     {
-      "id": "web:46b36d30aa792d6c",
-      "title": "Anthropic tries to block Claude from being used to crack security systems",
-      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "id": "hn:50840177",
+      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+      "url": "https://news.ycombinator.com/item?id=50840177",
       "source": "hn",
       "category": "Industry"
     },
     {
-      "id": "hn:50840177",
-      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-      "url": "https://news.ycombinator.com/item?id=50840177",
+      "id": "web:46b36d30aa792d6c",
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
       "source": "hn",
       "category": "Industry"
     },
@@ -418,17 +418,17 @@
       "category": "Research"
     },
     {
-      "id": "web:2ec9060bd9533f2e",
-      "title": "Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "source": "blog:deepmind",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.15486",
       "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
       "url": "https://huggingface.co/papers/2612.15486",
       "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "web:2ec9060bd9533f2e",
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "source": "blog:deepmind",
       "category": "Research"
     },
     {
@@ -481,18 +481,18 @@
       "category": "Industry"
     },
     {
-      "id": "web:f21ee4ef23ad2b69",
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "source": "blog:openai",
-      "category": "Industry"
-    },
-    {
       "id": "github:mingzi206-gh/gembridge",
       "title": "mingzi206-gh/GemBridge: Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1",
       "url": "https://github.com/mingzi206-gh/GemBridge",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "web:f21ee4ef23ad2b69",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "blog:openai",
+      "category": "Industry"
     },
     {
       "id": "arxiv:2612.15485",

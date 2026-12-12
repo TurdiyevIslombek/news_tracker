@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T15:19:21Z",
+  "generated_at": "2026-12-12T09:42:58Z",
   "headline": "Today's updates include a new decentralized archive for preserving open-source AI models, alongside several research papers detailing advancements in 3D coding, generative video rendering, and internal model knowledge. Meanwhile, satirical and legislative discussions touch on public access to AI technology, though details on some policy-related headlines remain unclear due to limited text.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "source": "hn",
       "category": "Industry",
-      "score": 6.463,
+      "score": 6.8,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1015,
+        "hn_points": 1983,
         "github_stars": 0
       },
       "published_at": "2026-12-11T12:28:05Z",
@@ -29,10 +29,10 @@
       "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "source": "hn",
       "category": "Industry",
-      "score": 6.074,
+      "score": 6.206,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 775,
+        "hn_points": 1118,
         "github_stars": 0
       },
       "published_at": "2026-12-11T05:00:21Z",
@@ -42,15 +42,33 @@
       "summary_status": "done"
     },
     {
+      "id": "web:9a4edaca56c90c9e",
+      "title": "OpenFace – a permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "source": "hn",
+      "category": "Tool / Open source",
+      "score": 6.149,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 956,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-11T08:57:01Z",
+      "summary": "OpenFace is an MIT-licensed open-source archive and peer-to-peer network designed to permanently store open AI models and datasets. It uses BitTorrent swarms, web seeds, and decentralized volunteer nodes to automatically replicate and preserve endangered models without central hosting.",
+      "why_it_matters": "It provides a decentralized, community-driven infrastructure to ensure open-source AI weights and datasets remain permanently accessible.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:eccf946fc529261f",
       "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
       "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
       "source": "hn",
       "category": "Industry",
-      "score": 6.066,
+      "score": 6.038,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 814,
+        "hn_points": 949,
         "github_stars": 0
       },
       "published_at": "2026-12-11T02:39:54Z",
@@ -65,10 +83,10 @@
       "url": "https://twitter.com/echinaceous/status/2130878499208724658",
       "source": "hn",
       "category": "Research",
-      "score": 5.432,
+      "score": 5.555,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 374,
+        "hn_points": 525,
         "github_stars": 0
       },
       "published_at": "2026-12-11T01:58:35Z",
@@ -83,9 +101,9 @@
       "url": "https://huggingface.co/papers/2612.17181",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.186,
+      "score": 5.358,
       "signals": {
-        "hf_upvotes": 92,
+        "hf_upvotes": 126,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -96,20 +114,20 @@
       "summary_status": "done"
     },
     {
-      "id": "web:9a4edaca56c90c9e",
-      "title": "OpenFace – a permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "source": "hn",
-      "category": "Tool / Open source",
-      "score": 5.156,
+      "id": "arxiv:2612.15631",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "url": "https://huggingface.co/papers/2612.15631",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 5.158,
       "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 220,
+        "hf_upvotes": 50,
+        "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-11T08:57:01Z",
-      "summary": "OpenFace is an MIT-licensed open-source archive and peer-to-peer network designed to permanently store open AI models and datasets. It uses BitTorrent swarms, web seeds, and decentralized volunteer nodes to automatically replicate and preserve endangered models without central hosting.",
-      "why_it_matters": "It provides a decentralized, community-driven infrastructure to ensure open-source AI weights and datasets remain permanently accessible.",
+      "published_at": "2026-12-09T18:28:08Z",
+      "summary": "The authors propose using executable code as a shared representation to unify text, images, videos, and audio generation into a single code-generation task. They introduce Qwen-SVG, which formats multilingual text, visual graphics, motion descriptions, and audio waveforms (via cosine coefficients) into code documents. Tested across nine tasks, this approach bridges the semantic gap between different multimodal data types.",
+      "why_it_matters": "It demonstrates a unified method for generating multiple modalities—text, vision, and audio—using pure code representation rather than complex multi-stage pipelines.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -119,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.14777",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.084,
+      "score": 5.013,
       "signals": {
-        "hf_upvotes": 83,
+        "hf_upvotes": 89,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -137,9 +155,9 @@
       "url": "https://huggingface.co/papers/2612.17246",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.954,
+      "score": 4.917,
       "signals": {
-        "hf_upvotes": 80,
+        "hf_upvotes": 87,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -150,32 +168,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.15631",
-      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "url": "https://huggingface.co/papers/2612.15631",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.951,
-      "signals": {
-        "hf_upvotes": 38,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-09T18:28:08Z",
-      "summary": "The authors propose using executable code as a shared representation to unify text, images, videos, and audio generation into a single code-generation task. They introduce Qwen-SVG, which formats multilingual text, visual graphics, motion descriptions, and audio waveforms (via cosine coefficients) into code documents. Tested across nine tasks, this approach bridges the semantic gap between different multimodal data types.",
-      "why_it_matters": "It demonstrates a unified method for generating multiple modalities—text, vision, and audio—using pure code representation rather than complex multi-stage pipelines.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.17172",
       "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
       "url": "https://huggingface.co/papers/2612.17172",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.504,
+      "score": 4.465,
       "signals": {
-        "hf_upvotes": 46,
+        "hf_upvotes": 51,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -186,14 +186,32 @@
       "summary_status": "done"
     },
     {
+      "id": "github:warpdotdev/open-factory-spec",
+      "title": "warpdotdev/open-factory-spec: Open Factory Spec is an open, declarative specification for building software factories.",
+      "url": "https://github.com/warpdotdev/open-factory-spec",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 4.293,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 842
+      },
+      "published_at": "2026-12-09T22:12:08Z",
+      "summary": "Open Factory Spec is a declarative, version-controlled specification designed for defining software factories as code. It provides a shared framework for engineering teams to coordinate multiple specialist agents, workflows, execution environments, and evaluation loops. The specification uses structured Markdown and YAML files to encode how organizations build and measure software outputs.",
+      "why_it_matters": "It establishes a standardized configuration format to move from isolated AI coding prompts to coordinated, multi-agent engineering workflows.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.15230",
       "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
       "url": "https://huggingface.co/papers/2612.15230",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.055,
+      "score": 4.04,
       "signals": {
-        "hf_upvotes": 29,
+        "hf_upvotes": 33,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -204,50 +222,14 @@
       "summary_status": "done"
     },
     {
-      "id": "github:warpdotdev/open-factory-spec",
-      "title": "warpdotdev/open-factory-spec: Open Factory Spec is an open, declarative specification for building software factories.",
-      "url": "https://github.com/warpdotdev/open-factory-spec",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 4.036,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 489
-      },
-      "published_at": "2026-12-09T22:12:08Z",
-      "summary": "Open Factory Spec is a declarative, version-controlled specification designed for defining software factories as code. It provides a shared framework for engineering teams to coordinate multiple specialist agents, workflows, execution environments, and evaluation loops. The specification uses structured Markdown and YAML files to encode how organizations build and measure software outputs.",
-      "why_it_matters": "It establishes a standardized configuration format to move from isolated AI coding prompts to coordinated, multi-agent engineering workflows.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.15016",
-      "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
-      "url": "https://huggingface.co/papers/2612.15016",
-      "source": "hf_papers",
-      "category": "Training method",
-      "score": 4.024,
-      "signals": {
-        "hf_upvotes": 39,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-10T00:00:00Z",
-      "summary": "MintZero is an asynchronous multi-LoRA training system that removes the need for communication barriers and synchronization across GPUs during concurrent fine-tuning. By letting each GPU compute independent tenant sessions and offload compact gradients asynchronously, it avoids pipeline bubbles and blocked hardware. In testing, MintZero substantially outperforms existing frameworks like FSDP2 in concurrent throughput and maintains high active GPU utilization.",
-      "why_it_matters": "This method dramatically speeds up concurrent fine-tuning of multiple AI model adapters by eliminating the synchronization bottlenecks that normally slow down multi-GPU clusters.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.16918",
       "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
       "url": "https://huggingface.co/papers/2612.16918",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.011,
+      "score": 3.988,
       "signals": {
-        "hf_upvotes": 32,
+        "hf_upvotes": 35,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -258,20 +240,38 @@
       "summary_status": "done"
     },
     {
-      "id": "web:dd771960aa9cfc89",
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "blog:deepmind",
-      "category": "Industry",
-      "score": 3.991,
+      "id": "arxiv:2612.15016",
+      "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
+      "url": "https://huggingface.co/papers/2612.15016",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 3.977,
       "signals": {
-        "hf_upvotes": 0,
+        "hf_upvotes": 40,
         "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-11T14:59:34Z",
-      "summary": "Google DeepMind has introduced two machine learning models, CANOS-PST and CANOS-Switch, designed to help power grid operators relieve electrical congestion in milliseconds. The models find faster, smarter ways to route electricity around bottlenecks using phase-shifting transformers and topology switches, avoiding the need for costly last-minute power generation changes. This approach aims to address the multi-billion-dollar problem of grid congestion and support more reliable energy distribution.",
-      "why_it_matters": "The models apply machine learning to solve complex infrastructure routing problems rapidly, potentially saving billions in energy management costs.",
+      "published_at": "2026-12-10T00:00:00Z",
+      "summary": "MintZero is an asynchronous multi-LoRA training system that removes the need for communication barriers and synchronization across GPUs during concurrent fine-tuning. By letting each GPU compute independent tenant sessions and offload compact gradients asynchronously, it avoids pipeline bubbles and blocked hardware. In testing, MintZero substantially outperforms existing frameworks like FSDP2 in concurrent throughput and maintains high active GPU utilization.",
+      "why_it_matters": "This method dramatically speeds up concurrent fine-tuning of multiple AI model adapters by eliminating the synchronization bottlenecks that normally slow down multi-GPU clusters.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.17346",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "url": "https://huggingface.co/papers/2612.17346",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.943,
+      "signals": {
+        "hf_upvotes": 32,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-10T18:59:58Z",
+      "summary": "The authors introduce Code as Pixels, a training-free framework that combines precise programming code with image diffusion models to improve image generation and editing. The approach allows a coding agent to inspect and edit pixels at an intermediate step before re-encoding and continuing the denoising process. This method enables frozen text-to-image models to perform precise layout control and multi-turn editing without requiring additional fine-tuning.",
+      "why_it_matters": "It offers a way to gain precise spatial and text control over image generation models without needing to retrain them.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
@@ -320,23 +320,16 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.15910",
+      "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+      "url": "https://huggingface.co/papers/2612.15910",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.16984",
       "title": "Can Coding Agents Build Search Engines?",
       "url": "https://huggingface.co/papers/2612.16984",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.17335",
-      "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
-      "url": "https://huggingface.co/papers/2612.17335",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.17346",
-      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-      "url": "https://huggingface.co/papers/2612.17346",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -355,25 +348,32 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.17335",
+      "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+      "url": "https://huggingface.co/papers/2612.17335",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "web:dd771960aa9cfc89",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "blog:deepmind",
+      "category": "Industry"
+    },
+    {
+      "id": "arxiv:2612.15464",
+      "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+      "url": "https://huggingface.co/papers/2612.15464",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.17336",
       "title": "Agentic Video Motion Editing with Point Tracks",
       "url": "https://huggingface.co/papers/2612.17336",
       "source": "hf_papers",
       "category": "Research"
-    },
-    {
-      "id": "web:51f2b3cffcab07e4",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "source": "blog:huggingface",
-      "category": "Industry"
-    },
-    {
-      "id": "web:347d71f1c41d10e8",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "source": "blog:huggingface",
-      "category": "Industry"
     },
     {
       "id": "arxiv:2612.01299",
@@ -390,9 +390,30 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.15464",
-      "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
-      "url": "https://huggingface.co/papers/2612.15464",
+      "id": "github:thinkoffapp/tensorfold-iphone",
+      "title": "ThinkOffApp/tensorfold-iphone: TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AG",
+      "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "web:51f2b3cffcab07e4",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "blog:huggingface",
+      "category": "Industry"
+    },
+    {
+      "id": "web:347d71f1c41d10e8",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "blog:huggingface",
+      "category": "Industry"
+    },
+    {
+      "id": "arxiv:2612.15683",
+      "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+      "url": "https://huggingface.co/papers/2612.15683",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -404,11 +425,11 @@
       "category": "Research"
     },
     {
-      "id": "github:thinkoffapp/tensorfold-iphone",
-      "title": "ThinkOffApp/tensorfold-iphone: TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AG",
-      "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
-      "source": "github",
-      "category": "Tool / Open source"
+      "id": "arxiv:2612.16310",
+      "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+      "url": "https://huggingface.co/papers/2612.16310",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.13730",
@@ -418,23 +439,9 @@
       "category": "Training method"
     },
     {
-      "id": "arxiv:2612.16310",
-      "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
-      "url": "https://huggingface.co/papers/2612.16310",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.15910",
-      "title": "StruC: Structured SVG Generation via Contour Latent Flow",
-      "url": "https://huggingface.co/papers/2612.15910",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.09618",
-      "title": "Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors",
-      "url": "https://huggingface.co/papers/2612.09618",
+      "id": "arxiv:2612.16424",
+      "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
+      "url": "https://huggingface.co/papers/2612.16424",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -453,6 +460,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.09618",
+      "title": "Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors",
+      "url": "https://huggingface.co/papers/2612.09618",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "github:eas00000n/persona-loop",
       "title": "Eas00000n/persona-loop: 把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.",
       "url": "https://github.com/Eas00000n/persona-loop",
@@ -467,9 +481,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.16424",
-      "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
-      "url": "https://huggingface.co/papers/2612.16424",
+      "id": "arxiv:2611.40627",
+      "title": "Palimpsest: Spatial Belief Improvement through Self-Evolving Agents",
+      "url": "https://huggingface.co/papers/2611.40627",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -481,9 +495,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.15683",
-      "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
-      "url": "https://huggingface.co/papers/2612.15683",
+      "id": "arxiv:2612.14234",
+      "title": "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back",
+      "url": "https://huggingface.co/papers/2612.14234",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -495,9 +509,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.14234",
-      "title": "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back",
-      "url": "https://huggingface.co/papers/2612.14234",
+      "id": "arxiv:2612.14607",
+      "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+      "url": "https://huggingface.co/papers/2612.14607",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -516,6 +530,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.15931",
+      "title": "How to Train a Frontier LLM-based ASR Model",
+      "url": "https://huggingface.co/papers/2612.15931",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.14085",
       "title": "ReCAST: Long-Horizon Multi-Turn Image Editing via Sequential Resampling",
       "url": "https://huggingface.co/papers/2612.14085",
@@ -523,9 +544,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.14607",
-      "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
-      "url": "https://huggingface.co/papers/2612.14607",
+      "id": "arxiv:2611.40844",
+      "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+      "url": "https://huggingface.co/papers/2611.40844",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -533,27 +554,6 @@
       "id": "arxiv:2612.11425",
       "title": "Code2LiveDeck: Agentic Generation of Dynamic Presentations",
       "url": "https://huggingface.co/papers/2612.11425",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.13194",
-      "title": "TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation",
-      "url": "https://huggingface.co/papers/2612.13194",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.17119",
-      "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
-      "url": "https://huggingface.co/papers/2612.17119",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.09588",
-      "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
-      "url": "https://huggingface.co/papers/2612.09588",
       "source": "hf_papers",
       "category": "Research"
     }

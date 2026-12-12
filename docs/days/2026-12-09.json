@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-09",
-  "generated_at": "2026-12-11T15:19:21Z",
+  "generated_at": "2026-12-12T09:42:58Z",
   "headline": "Today in AI: new methods for optimizing AI model efficiency, updates in coding tools like GitHub's Copilot Fusion, and policy debates surrounding restrictions on AI use in cryptography research.",
   "headline_status": "done",
   "items": [
@@ -209,11 +209,11 @@
       "url": "https://github.com/erkamyaman/sleepytoken",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.37,
+      "score": 4.496,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 799
+        "github_stars": 987
       },
       "published_at": "2026-12-08T11:07:44Z",
       "summary": "Sleepytoken is an open-source tool that uses leftover daily AI subscription tokens overnight to turn notes and unfulfilled ideas into finished projects. It reads user notes and agent sessions, picks viable tasks, and lets coding agents build them while the user sleeps.",
@@ -263,11 +263,11 @@
       "url": "https://github.com/machina-exm/machinas-ugc-studio",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.496,
+      "score": 3.516,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 237
+        "github_stars": 245
       },
       "published_at": "2026-12-07T16:15:18Z",
       "summary": "Machina's UGC Studio is an open-source, local-first production tool designed for creating user-generated content ads. It features a dashboard covering six production stages from research to final video editing, alongside four open-source agent skills for tasks like ad analysis, scriptwriting, and video assembly.",
