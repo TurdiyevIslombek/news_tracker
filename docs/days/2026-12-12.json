@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-12",
-  "generated_at": "2026-12-13T04:37:14Z",
+  "generated_at": "2026-12-13T21:51:52Z",
   "headline": "Today's developments in artificial intelligence feature new flagship model releases from major developers, research into alternative training methods for large language models, and practical applications in healthcare and retail.",
   "headline_status": "done",
   "items": [
@@ -29,10 +29,10 @@
       "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.867,
+      "score": 5.915,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 714,
+        "hn_points": 758,
         "github_stars": 0
       },
       "published_at": "2026-12-12T06:09:21Z",
@@ -168,6 +168,24 @@
       "summary_status": "done"
     },
     {
+      "id": "github:afangteam/tribody-agents",
+      "title": "AFangTeam/TriBody-Agents: 免系统权限的三体多 Agent 协同网页监工台（PWA）与 3D 星盘视觉系统。Zero-permission three-body multi-agent cockpit & 3D orbital HUD.",
+      "url": "https://github.com/AFangTeam/TriBody-Agents",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.301,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 222
+      },
+      "published_at": "2026-12-08T16:25:20Z",
+      "summary": "TriBody Agents is a permission-free web app and 3D visual system built to orchestrate multi-agent AI workflows across different models like Gemini, Codex, and Claude Opus. The tool assigns specific roles to each model—Hub, Executor, and Advisor—to manage complex tasks while conserving high-cost model quotas. Users can monitor active sessions, task queues, and token usage through a main dashboard, browser dropdown, or 3D visual interface.",
+      "why_it_matters": "It gives developers a zero-permission interface to coordinate multiple AI agents and manage expensive API usage limits automatically.",
+      "summarized_by": "gemini/gemini-3.6-flash",
+      "summary_status": "done"
+    },
+    {
       "id": "web:e9e709dd7903baff",
       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
@@ -183,24 +201,6 @@
       "summary": "Mozilla built an automated workflow using an AI tool called GPT-6 Cyber to inspect the Firefox browser codebase. Over three weeks of testing, the automated system found 146 bugs, including 17 high-severity issues, which were then reviewed and patched by human engineers.",
       "why_it_matters": "It demonstrates a practical, large-scale application of AI agents in software security and vulnerability detection.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:afangteam/tribody-agents",
-      "title": "AFangTeam/TriBody-Agents: 免系统权限的三体多 Agent 协同网页监工台（PWA）与 3D 星盘视觉系统。Zero-permission three-body multi-agent cockpit & 3D orbital HUD.",
-      "url": "https://github.com/AFangTeam/TriBody-Agents",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.235,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 199
-      },
-      "published_at": "2026-12-08T16:25:20Z",
-      "summary": "TriBody Agents is a permission-free web app and 3D visual system built to orchestrate multi-agent AI workflows across different models like Gemini, Codex, and Claude Opus. The tool assigns specific roles to each model—Hub, Executor, and Advisor—to manage complex tasks while conserving high-cost model quotas. Users can monitor active sessions, task queues, and token usage through a main dashboard, browser dropdown, or 3D visual interface.",
-      "why_it_matters": "It gives developers a zero-permission interface to coordinate multiple AI agents and manage expensive API usage limits automatically.",
-      "summarized_by": "gemini/gemini-3.6-flash",
       "summary_status": "done"
     },
     {

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-11",
-  "generated_at": "2026-12-13T04:37:14Z",
+  "generated_at": "2026-12-13T21:51:52Z",
   "headline": "Today's updates include a new decentralized archive for preserving open-source AI models, alongside several research papers detailing advancements in 3D coding, generative video rendering, and internal model knowledge. Meanwhile, satirical and legislative discussions touch on public access to AI technology, though details on some policy-related headlines remain unclear due to limited text.",
   "headline_status": "done",
   "items": [
@@ -168,6 +168,24 @@
       "summary_status": "done"
     },
     {
+      "id": "github:warpdotdev/open-factory-spec",
+      "title": "warpdotdev/open-factory-spec: Open Factory Spec is an open, declarative specification for building software factories.",
+      "url": "https://github.com/warpdotdev/open-factory-spec",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 4.521,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 1232
+      },
+      "published_at": "2026-12-09T22:12:08Z",
+      "summary": "Open Factory Spec is a declarative, version-controlled specification designed for defining software factories as code. It provides a shared framework for engineering teams to coordinate multiple specialist agents, workflows, execution environments, and evaluation loops. The specification uses structured Markdown and YAML files to encode how organizations build and measure software outputs.",
+      "why_it_matters": "It establishes a standardized configuration format to move from isolated AI coding prompts to coordinated, multi-agent engineering workflows.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.17172",
       "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
       "url": "https://huggingface.co/papers/2612.17172",
@@ -182,24 +200,6 @@
       "published_at": "2026-12-11T00:00:00Z",
       "summary": "Researchers introduce PyRUA-Coder 1.0, an open 27B robot-use agent that uses executable code as a shared representation for action, reasoning, and memory. By pairing code with line-level semantic annotations called Residual Contextual Reasoning, the agent avoids redundant text-based reasoning steps while improving execution speed. It achieves fast, real-time performance and strong zero-shot generalization across simulation and physical robot benchmarks.",
       "why_it_matters": "It offers a more efficient and expressive way for robots to interpret tasks and execute actions in real time without heavy token consumption.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:warpdotdev/open-factory-spec",
-      "title": "warpdotdev/open-factory-spec: Open Factory Spec is an open, declarative specification for building software factories.",
-      "url": "https://github.com/warpdotdev/open-factory-spec",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 4.45,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 1094
-      },
-      "published_at": "2026-12-09T22:12:08Z",
-      "summary": "Open Factory Spec is a declarative, version-controlled specification designed for defining software factories as code. It provides a shared framework for engineering teams to coordinate multiple specialist agents, workflows, execution environments, and evaluation loops. The specification uses structured Markdown and YAML files to encode how organizations build and measure software outputs.",
-      "why_it_matters": "It establishes a standardized configuration format to move from isolated AI coding prompts to coordinated, multi-agent engineering workflows.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -369,18 +369,18 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2612.17336",
-      "title": "Agentic Video Motion Editing with Point Tracks",
-      "url": "https://huggingface.co/papers/2612.17336",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "github:thinkoffapp/tensorfold-iphone",
       "title": "ThinkOffApp/tensorfold-iphone: TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AG",
       "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.17336",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "url": "https://huggingface.co/papers/2612.17336",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.01299",
