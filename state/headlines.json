@@ -258,5 +258,18 @@
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
+  },
+  "2026-12-13": {
+    "headline": "OpenAI verifies advanced math proofs using automated tools, while AI lab employees invest in secluded real estate and new research introduces improved robotics models.",
+    "basis": [
+      "arxiv:2612.15277",
+      "github:thinkoffapp/tensorfold-android",
+      "hn:50859956",
+      "web:0aae29b487e7a843",
+      "web:1195a2b09fa1f518",
+      "web:9bb58167b7f28530"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
   }
 }

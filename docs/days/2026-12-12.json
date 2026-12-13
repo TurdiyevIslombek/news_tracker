@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T09:42:58Z",
+  "generated_at": "2026-12-13T04:37:14Z",
   "headline": "Today's developments in artificial intelligence feature new flagship model releases from major developers, research into alternative training methods for large language models, and practical applications in healthcare and retail.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "source": "blog:openai",
       "category": "Model release",
-      "score": 10.475,
+      "score": 10.407,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1427,
+        "hn_points": 1720,
         "github_stars": 0
       },
       "published_at": "2026-12-11T18:57:48Z",
@@ -24,15 +24,33 @@
       "summary_status": "done"
     },
     {
+      "id": "web:e1872195c96ce0e4",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.867,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 714,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-12T06:09:21Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "Details are unavailable to determine the significance.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:8176e92ea46f9b60",
       "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
       "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
       "source": "hn",
       "category": "Model release",
-      "score": 5.52,
+      "score": 5.458,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 409,
+        "hn_points": 506,
         "github_stars": 0
       },
       "published_at": "2026-12-11T21:12:51Z",
@@ -47,10 +65,10 @@
       "url": "https://twitter.com/jcenters/status/2131159012800626885",
       "source": "hn",
       "category": "Industry",
-      "score": 5.511,
+      "score": 5.415,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 450,
+        "hn_points": 515,
         "github_stars": 0
       },
       "published_at": "2026-12-11T16:36:22Z",
@@ -65,10 +83,10 @@
       "url": "https://news.ycombinator.com/item?id=50854831",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 4.922,
+      "score": 5.113,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 218,
+        "hn_points": 356,
         "github_stars": 0
       },
       "published_at": "2026-12-11T15:57:15Z",
@@ -83,10 +101,10 @@
       "url": "https://arxiv.org/abs/2509.24372",
       "source": "hn",
       "category": "Training method",
-      "score": 4.899,
+      "score": 4.755,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 206,
+        "hn_points": 223,
         "github_stars": 0
       },
       "published_at": "2026-12-11T17:12:56Z",
@@ -96,20 +114,20 @@
       "summary_status": "done"
     },
     {
-      "id": "web:e1872195c96ce0e4",
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "source": "hn",
-      "category": "Industry",
-      "score": 4.411,
+      "id": "arxiv:2611.38678",
+      "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+      "url": "https://huggingface.co/papers/2611.38678",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 3.665,
       "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 79,
+        "hf_upvotes": 29,
+        "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-12T06:09:21Z",
-      "summary": "Only a title is available, so details are unclear.",
-      "why_it_matters": "Details are unavailable to determine the significance.",
+      "published_at": "2026-12-11T00:00:00Z",
+      "summary": "Researchers introduce Causal Self Forcing (CSF), a training method for distilling video world models using causal teachers. By having the teacher score student rollouts under noisy history contexts rather than clean ones, the method prevents error propagation. Built on Wan2.2-5B, the resulting student model outperforms existing distillation baselines and matches larger models.",
+      "why_it_matters": "This technique improves the efficiency and performance of few-step video generation models, helping them overcome traditional error accumulation issues.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -119,7 +137,7 @@
       "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
       "source": "blog:nvidia",
       "category": "Industry",
-      "score": 3.734,
+      "score": 3.494,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -137,7 +155,7 @@
       "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
       "source": "blog:google_research",
       "category": "Research",
-      "score": 3.629,
+      "score": 3.423,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -155,7 +173,7 @@
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "source": "blog:openai",
       "category": "Industry",
-      "score": 3.392,
+      "score": 3.264,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -168,34 +186,16 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2611.38678",
-      "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
-      "url": "https://huggingface.co/papers/2611.38678",
-      "source": "hf_papers",
-      "category": "Training method",
-      "score": 3.388,
-      "signals": {
-        "hf_upvotes": 19,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-11T00:00:00Z",
-      "summary": "Researchers introduce Causal Self Forcing (CSF), a training method for distilling video world models using causal teachers. By having the teacher score student rollouts under noisy history contexts rather than clean ones, the method prevents error propagation. Built on Wan2.2-5B, the resulting student model outperforms existing distillation baselines and matches larger models.",
-      "why_it_matters": "This technique improves the efficiency and performance of few-step video generation models, helping them overcome traditional error accumulation issues.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "github:afangteam/tribody-agents",
       "title": "AFangTeam/TriBody-Agents: 免系统权限的三体多 Agent 协同网页监工台（PWA）与 3D 星盘视觉系统。Zero-permission three-body multi-agent cockpit & 3D orbital HUD.",
       "url": "https://github.com/AFangTeam/TriBody-Agents",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.222,
+      "score": 3.235,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 186
+        "github_stars": 199
       },
       "published_at": "2026-12-08T16:25:20Z",
       "summary": "TriBody Agents is a permission-free web app and 3D visual system built to orchestrate multi-agent AI workflows across different models like Gemini, Codex, and Claude Opus. The tool assigns specific roles to each model—Hub, Executor, and Advisor—to manage complex tasks while conserving high-cost model quotas. Users can monitor active sessions, task queues, and token usage through a main dashboard, browser dropdown, or 3D visual interface.",
@@ -204,39 +204,21 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.17284",
-      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
-      "url": "https://huggingface.co/papers/2612.17284",
+      "id": "arxiv:2612.07307",
+      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "url": "https://huggingface.co/papers/2612.07307",
       "source": "hf_papers",
       "category": "Research",
-      "score": 1.725,
+      "score": 1.873,
       "signals": {
-        "hf_upvotes": 3,
+        "hf_upvotes": 4,
         "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-10T18:46:25Z",
-      "summary": "Researchers evaluated how video and world AI models determine whether a video is playing forward or backward, a concept known as the Arrow of Time. They discovered that models frequently cheat on these tests by relying on asymmetric video compression artifacts rather than developing true semantic understanding of time. To counter this, the authors designed new benchmark methods that measure sensitivity to compression artifacts and test models on codec-free video data.",
-      "why_it_matters": "It exposes a common flaw in AI video evaluation, showing that model performance on time-reasoning tasks can be driven by hidden visual compression shortcuts.",
-      "summarized_by": "gemini/gemini-3.6-flash",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.16496",
-      "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
-      "url": "https://huggingface.co/papers/2612.16496",
-      "source": "hf_papers",
-      "category": "Training method",
-      "score": 1.655,
-      "signals": {
-        "hf_upvotes": 3,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-10T10:22:48Z",
-      "summary": "Imago is an online reinforcement learning post-training recipe designed to enhance multi-element, compositional text-to-image generation. The approach replaces preference-based rewards with probability-weighted scores from a compact multimodal model and uses a two-stage short-to-long training curriculum. Applying this framework produced the Imago model series, ranging from 2B to 8B parameters, while improving visual generation quality and sampling efficiency.",
-      "why_it_matters": "It offers an open post-training method that enables text-to-image AI models to better generate complex scenes without losing visual quality.",
-      "summarized_by": "gemini/gemini-3.6-flash",
+      "published_at": "2026-12-11T00:00:00Z",
+      "summary": "GoodCodeBench is a new benchmark designed to evaluate whether AI coding models can write maintainable code, rather than just code that passes tests. While 90% of tested model patches compiled and kept tests passing, over half failed maintainability reviews due to issues like partial migrations or complex logic. Only a fraction of runs earned unanimous approval from three AI judges, with Claude Fable 5.2 and GPT-6.1 Terra leading the group.",
+      "why_it_matters": "It shows that passing automated tests is not enough to ensure AI-written code is clean and maintainable for real-world software engineering.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
     {
@@ -245,9 +227,9 @@
       "url": "https://huggingface.co/papers/2612.15466",
       "source": "hf_papers",
       "category": "Research",
-      "score": 1.561,
+      "score": 1.727,
       "signals": {
-        "hf_upvotes": 3,
+        "hf_upvotes": 4,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -258,21 +240,39 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.08451",
-      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
-      "url": "https://huggingface.co/papers/2612.08451",
+      "id": "arxiv:2612.13611",
+      "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+      "url": "https://huggingface.co/papers/2612.13611",
       "source": "hf_papers",
       "category": "Research",
-      "score": 1.491,
+      "score": 1.65,
       "signals": {
-        "hf_upvotes": 2,
+        "hf_upvotes": 3,
         "hn_points": 0,
         "github_stars": 0
       },
       "published_at": "2026-12-11T00:00:00Z",
-      "summary": "Researchers introduce EffiMem, a new framework designed to manage the memory of multimodal AI agents that rely on past visual observations. The system optimizes memory details and caching to lower execution costs while maintaining task performance.",
-      "why_it_matters": "It significantly reduces the execution time and memory token requirements of long-horizon AI agents without hurting their performance.",
+      "summary": "Researchers introduce Visual Action-Grounded subtask Annotation (VAGA) to provide temporally aligned subtask annotations for robot training data. Most existing robot datasets only provide overall instructions, lacking the details needed to supervise high-level planning. VAGA detects changes in robot motion patterns to localize action events and guide vision-language models in breaking tasks down into subtasks.",
+      "why_it_matters": "This method improves training data quality for robot foundation models, helping them better plan and execute complex physical tasks.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.17284",
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "url": "https://huggingface.co/papers/2612.17284",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 1.614,
+      "signals": {
+        "hf_upvotes": 3,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-10T18:46:25Z",
+      "summary": "Researchers evaluated how video and world AI models determine whether a video is playing forward or backward, a concept known as the Arrow of Time. They discovered that models frequently cheat on these tests by relying on asymmetric video compression artifacts rather than developing true semantic understanding of time. To counter this, the authors designed new benchmark methods that measure sensitivity to compression artifacts and test models on codec-free video data.",
+      "why_it_matters": "It exposes a common flaw in AI video evaluation, showing that model performance on time-reasoning tasks can be driven by hidden visual compression shortcuts.",
+      "summarized_by": "gemini/gemini-3.6-flash",
       "summary_status": "done"
     }
   ],
@@ -292,18 +292,25 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2612.07307",
-      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
-      "url": "https://huggingface.co/papers/2612.07307",
+      "id": "arxiv:2612.16496",
+      "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2612.16496",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.08451",
+      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+      "url": "https://huggingface.co/papers/2612.08451",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.13611",
-      "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
-      "url": "https://huggingface.co/papers/2612.13611",
+      "id": "arxiv:2612.14114",
+      "title": "Preserving Task Principles in Recursive Self-Play",
+      "url": "https://huggingface.co/papers/2612.14114",
       "source": "hf_papers",
-      "category": "Research"
+      "category": "Training method"
     },
     {
       "id": "arxiv:2611.37825",
@@ -367,13 +374,6 @@
       "url": "https://huggingface.co/papers/2612.13495",
       "source": "hf_papers",
       "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.14114",
-      "title": "Preserving Task Principles in Recursive Self-Play",
-      "url": "https://huggingface.co/papers/2612.14114",
-      "source": "hf_papers",
-      "category": "Training method"
     },
     {
       "id": "arxiv:2609.38492",

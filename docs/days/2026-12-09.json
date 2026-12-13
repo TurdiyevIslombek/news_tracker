@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-09",
-  "generated_at": "2026-12-12T09:42:58Z",
+  "generated_at": "2026-12-13T04:37:14Z",
   "headline": "Today in AI: new methods for optimizing AI model efficiency, updates in coding tools like GitHub's Copilot Fusion, and policy debates surrounding restrictions on AI use in cryptography research.",
   "headline_status": "done",
   "items": [
@@ -186,6 +186,24 @@
       "summary_status": "done"
     },
     {
+      "id": "github:erkamyaman/sleepytoken",
+      "title": "erkamyaman/sleepytoken: Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 4.558,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 1093
+      },
+      "published_at": "2026-12-08T11:07:44Z",
+      "summary": "Sleepytoken is an open-source tool that uses leftover daily AI subscription tokens overnight to turn notes and unfulfilled ideas into finished projects. It reads user notes and agent sessions, picks viable tasks, and lets coding agents build them while the user sleeps.",
+      "why_it_matters": "It automates the use of unspent AI token allowances to progress coding projects overnight.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.11712",
       "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
       "url": "https://huggingface.co/papers/2612.11712",
@@ -200,24 +218,6 @@
       "published_at": "2026-12-09T00:00:00Z",
       "summary": "This work introduces Code-Any-Shape, a vision-language model that generates structured, editable 3D programs from a single input image in one forward pass. The researchers developed a unified geometry language called GeoFunc and a large dataset of 617K image-3D-code triplets to train the model. Experiments show that it outperforms frontier proprietary models in geometric accuracy while running significantly faster and cheaper than iterative agent-based methods.",
       "why_it_matters": "It offers an efficient, single-pass way to generate editable 3D code from images without expensive iterative loops.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:erkamyaman/sleepytoken",
-      "title": "erkamyaman/sleepytoken: Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "url": "https://github.com/erkamyaman/sleepytoken",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 4.496,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 987
-      },
-      "published_at": "2026-12-08T11:07:44Z",
-      "summary": "Sleepytoken is an open-source tool that uses leftover daily AI subscription tokens overnight to turn notes and unfulfilled ideas into finished projects. It reads user notes and agent sessions, picks viable tasks, and lets coding agents build them while the user sleeps.",
-      "why_it_matters": "It automates the use of unspent AI token allowances to progress coding projects overnight.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -263,11 +263,11 @@
       "url": "https://github.com/machina-exm/machinas-ugc-studio",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.516,
+      "score": 3.523,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 245
+        "github_stars": 248
       },
       "published_at": "2026-12-07T16:15:18Z",
       "summary": "Machina's UGC Studio is an open-source, local-first production tool designed for creating user-generated content ads. It features a dashboard covering six production stages from research to final video editing, alongside four open-source agent skills for tasks like ad analysis, scriptwriting, and video assembly.",

@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T04:37:14Z",
+  "headline": "OpenAI verifies advanced math proofs using automated tools, while AI lab employees invest in secluded real estate and new research introduces improved robotics models.",
+  "headline_status": "done",
+  "items": [
+    {
+      "id": "web:9bb58167b7f28530",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "source": "hn",
+      "category": "Research",
+      "score": 5.259,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 246,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-12T22:48:46Z",
+      "summary": "OpenAI has published formal math proofs related to the Extended Riemann Hypothesis and other advanced mathematical functions. These proofs were checked using Lean, a software tool used to verify mathematical proofs automatically. The checks ran on a powerful AWS server and successfully passed all verification tests.",
+      "why_it_matters": "Automated proof assistants help ensure complex, multi-thousand-line mathematical proofs are logically sound without human error.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:1195a2b09fa1f518",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.807,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 147,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-12T21:00:02Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The provided text is too thin to determine the significance of the reported revenue slowdown.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:0aae29b487e7a843",
+      "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+      "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.123,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 66,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-12T18:43:23Z",
+      "summary": "Following recent financial events in the tech sector, some employees at artificial intelligence companies like Anthropic and OpenAI are purchasing secluded real estate to build fortified compounds. Real estate agents note that frontier AI lab staff are increasingly seeking secure properties equipped with amenities and bunkers. This trend mirrors investments made by other prominent tech executives.",
+      "why_it_matters": "It highlights a niche real estate trend among newly wealthy employees in the booming AI sector.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "hn:50859956",
+      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.045,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 91,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-11T22:04:24Z",
+      "summary": "A discussion post on Hacker News questions why Anthropic has not released a dedicated software factory subscription or collaborative tool for engineering teams. The author suggests that building on top of Claude Code data could allow Anthropic to easily upsell automated engineering workflows to enterprises and startups.",
+      "why_it_matters": "It reflects user demand for integrated, collaborative AI coding environments from major model providers.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:thinkoffapp/tensorfold-android",
+      "title": "ThinkOffApp/tensorfold-android: Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold",
+      "url": "https://github.com/ThinkOffApp/tensorfold-android",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 2.951,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 127
+      },
+      "published_at": "2026-12-08T08:49:38Z",
+      "summary": "An open-source Android application called LocalFrontier allows users to run a 35-billion-parameter language model entirely on a smartphone device. Using the TensorFold engine and Vulkan graphics processing, it provides offline voice and text chat features locally without cloud calls.",
+      "why_it_matters": "It demonstrates the growing feasibility of running quite large artificial intelligence models directly on mobile hardware.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.15277",
+      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+      "url": "https://huggingface.co/papers/2612.15277",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 1.925,
+      "signals": {
+        "hf_upvotes": 1,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-11T00:00:00Z",
+      "summary": "Researchers introduce Steer-S1, a steerable world-action model designed to combine the task-level reasoning of vision-language models with the efficient execution of robot action models. The approach uses a pretraining method on a large robotics dataset and a technique called Guidance Progress Modeling to predict actions and future visual states. Tests in simulation and the real world show improved success rates and efficiency compared to standard methods.",
+      "why_it_matters": "It demonstrates a more efficient and capable way to combine high-level robot reasoning with precise physical control.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    }
+  ],
+  "more": []
+}
