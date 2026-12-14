@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-11",
-  "generated_at": "2026-12-13T21:51:52Z",
+  "generated_at": "2026-12-14T14:24:12Z",
   "headline": "Today's updates include a new decentralized archive for preserving open-source AI models, alongside several research papers detailing advancements in 3D coding, generative video rendering, and internal model knowledge. Meanwhile, satirical and legislative discussions touch on public access to AI technology, though details on some policy-related headlines remain unclear due to limited text.",
   "headline_status": "done",
   "items": [
@@ -173,11 +173,11 @@
       "url": "https://github.com/warpdotdev/open-factory-spec",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.521,
+      "score": 4.549,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 1232
+        "github_stars": 1291
       },
       "published_at": "2026-12-09T22:12:08Z",
       "summary": "Open Factory Spec is a declarative, version-controlled specification designed for defining software factories as code. It provides a shared framework for engineering teams to coordinate multiple specialist agents, workflows, execution environments, and evaluation loops. The specification uses structured Markdown and YAML files to encode how organizations build and measure software outputs.",
@@ -446,18 +446,18 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.17345",
-      "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
-      "url": "https://huggingface.co/papers/2612.17345",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "github:eh-bitcoin/true-story-video",
       "title": "EH-bitcoin/true-story-video: An agent skill for turning primary sources into short documentaries. Includes a playable example and a local FF",
       "url": "https://github.com/EH-bitcoin/true-story-video",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.17345",
+      "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+      "url": "https://huggingface.co/papers/2612.17345",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.09618",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-12",
-  "generated_at": "2026-12-13T21:51:52Z",
+  "generated_at": "2026-12-14T14:24:12Z",
   "headline": "Today's developments in artificial intelligence feature new flagship model releases from major developers, research into alternative training methods for large language models, and practical applications in healthcare and retail.",
   "headline_status": "done",
   "items": [
@@ -173,11 +173,11 @@
       "url": "https://github.com/AFangTeam/TriBody-Agents",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.301,
+      "score": 3.35,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 222
+        "github_stars": 241
       },
       "published_at": "2026-12-08T16:25:20Z",
       "summary": "TriBody Agents is a permission-free web app and 3D visual system built to orchestrate multi-agent AI workflows across different models like Gemini, Codex, and Claude Opus. The tool assigns specific roles to each model—Hub, Executor, and Advisor—to manage complex tasks while conserving high-cost model quotas. Users can monitor active sessions, task queues, and token usage through a main dashboard, browser dropdown, or 3D visual interface.",

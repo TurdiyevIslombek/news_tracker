@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T21:51:52Z",
+  "generated_at": "2026-12-14T14:24:12Z",
   "headline": "Recent AI developments include research tracking massive text generation rates by large language models, OpenAI's verification of formal math proofs, and the detection of a malicious software campaign targeting AI agents. Additionally, new tools and subscription updates have emerged for open-weight models and Anthropic's Claude, while other industry reports note a revenue slowdown and an HDMI encryption exploit.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://www.sid.ai/research/llm-output-vs-human-text",
       "source": "hn",
       "category": "Research",
-      "score": 5.234,
+      "score": 5.713,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 217,
+        "hn_points": 423,
         "github_stars": 0
       },
       "published_at": "2026-12-13T19:06:06Z",
@@ -24,15 +24,33 @@
       "summary_status": "done"
     },
     {
+      "id": "web:ed455fa4563c1beb",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.677,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 665,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-12T21:18:38Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The available text is too thin to determine the item's significance.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "github:pirateface/pirateface_cli",
       "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
       "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.076,
+      "score": 5.374,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 205,
+        "hn_points": 316,
         "github_stars": 0
       },
       "published_at": "2026-12-13T14:26:20Z",
@@ -47,7 +65,7 @@
       "url": "https://math.mit.edu/~drew/erh/",
       "source": "hn",
       "category": "Research",
-      "score": 4.935,
+      "score": 4.904,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 246,
@@ -65,10 +83,10 @@
       "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
       "source": "hn",
       "category": "Industry",
-      "score": 4.756,
+      "score": 4.761,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 203,
+        "hn_points": 212,
         "github_stars": 0
       },
       "published_at": "2026-12-12T21:00:02Z",
@@ -78,33 +96,15 @@
       "summary_status": "done"
     },
     {
-      "id": "web:ed455fa4563c1beb",
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "source": "hn",
-      "category": "Industry",
-      "score": 4.736,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 197,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-12T21:18:38Z",
-      "summary": "Only a title is available, so details are unclear.",
-      "why_it_matters": "The available text is too thin to determine the item's significance.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "web:146a1428f8039ee8",
       "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
       "url": "https://www.air.security/blog-posts/ai-hulud",
       "source": "hn",
       "category": "Industry",
-      "score": 4.444,
+      "score": 4.581,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 81,
+        "hn_points": 103,
         "github_stars": 0
       },
       "published_at": "2026-12-13T18:47:49Z",
@@ -114,12 +114,30 @@
       "summary_status": "done"
     },
     {
+      "id": "github:o2eg/prompt-and-agent-engineering",
+      "title": "O2eg/prompt-and-agent-engineering: A practical guide to prompt engineering and agentic software development, from writing and evaluating pro",
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.988,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 622
+      },
+      "published_at": "2026-12-10T21:52:25Z",
+      "summary": "This repository provides a practical guide and reference manual focused on prompt engineering and building agentic software development workflows. It covers topics like writing prompts, setting up project rules for coding agents, and conducting code reviews.",
+      "why_it_matters": "It offers teams a structured approach to integrating coding agents into software development while minimizing costly mistakes and rework.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "hn:50859956",
       "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
       "url": "https://news.ycombinator.com/item?id=50859956",
       "source": "hn",
       "category": "Industry",
-      "score": 3.981,
+      "score": 3.965,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 103,
@@ -137,10 +155,10 @@
       "url": "https://claude.com/pricing",
       "source": "hn",
       "category": "Industry",
-      "score": 3.891,
+      "score": 3.874,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 68,
+        "hn_points": 69,
         "github_stars": 0
       },
       "published_at": "2026-12-12T21:12:15Z",
@@ -155,7 +173,7 @@
       "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
       "source": "hn",
       "category": "Industry",
-      "score": 3.881,
+      "score": 3.854,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 70,
@@ -168,20 +186,20 @@
       "summary_status": "done"
     },
     {
-      "id": "github:o2eg/prompt-and-agent-engineering",
-      "title": "O2eg/prompt-and-agent-engineering: A practical guide to prompt engineering and agentic software development, from writing and evaluating pro",
-      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "id": "github:hyunseob/droidpod",
+      "title": "HyunSeob/droidpod: Standalone Android Remote MCP server with embedded Tailscale Funnel, OAuth 2.0, Accessibility tree, and Notification Remo",
+      "url": "https://github.com/HyunSeob/droidpod",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.813,
+      "score": 3.352,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 458
+        "github_stars": 234
       },
-      "published_at": "2026-12-10T21:52:25Z",
-      "summary": "This repository provides a practical guide and reference manual focused on prompt engineering and building agentic software development workflows. It covers topics like writing prompts, setting up project rules for coding agents, and conducting code reviews.",
-      "why_it_matters": "It offers teams a structured approach to integrating coding agents into software development while minimizing costly mistakes and rework.",
+      "published_at": "2026-12-10T03:10:12Z",
+      "summary": "DroidPod is a standalone Android app that turns a spare phone into a remote Model Context Protocol server. This allows AI agents to interact directly with native Android apps, read screens, and reply to notifications without needing a connected computer.",
+      "why_it_matters": "It gives AI agents physical-device integration capabilities, enabling them to automate phone tasks remotely.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -191,33 +209,15 @@
       "url": "https://github.com/priyankavergadia/fde-cookbook",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.094,
+      "score": 3.296,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 129
+        "github_stars": 184
       },
       "published_at": "2026-12-11T06:53:10Z",
       "summary": "The FDE Cookbook is a 30-day series providing AI system design recipes and runnable applications, along with customer-facing soft skills and interview preparation. Each recipe addresses a specific engineering challenge, such as designing search tools over millions of documents or building coding agents.",
       "why_it_matters": "It shares practical, real-world blueprints for building and deploying production-grade AI systems.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:hyunseob/droidpod",
-      "title": "HyunSeob/droidpod: Standalone Android Remote MCP server with embedded Tailscale Funnel, OAuth 2.0, Accessibility tree, and Notification Remo",
-      "url": "https://github.com/HyunSeob/droidpod",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.079,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 147
-      },
-      "published_at": "2026-12-10T03:10:12Z",
-      "summary": "DroidPod is a standalone Android app that turns a spare phone into a remote Model Context Protocol server. This allows AI agents to interact directly with native Android apps, read screens, and reply to notifications without needing a connected computer.",
-      "why_it_matters": "It gives AI agents physical-device integration capabilities, enabling them to automate phone tasks remotely.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -227,11 +227,11 @@
       "url": "https://github.com/ThinkOffApp/tensorfold-android",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 2.99,
+      "score": 3.03,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 139
+        "github_stars": 149
       },
       "published_at": "2026-12-08T08:49:38Z",
       "summary": "An open-source Android application called LocalFrontier allows users to run a 35-billion-parameter language model entirely on a smartphone device. Using the TensorFold engine and Vulkan graphics processing, it provides offline voice and text chat features locally without cloud calls.",
@@ -245,7 +245,7 @@
       "url": "https://huggingface.co/papers/2612.15277",
       "source": "hf_papers",
       "category": "Research",
-      "score": 1.837,
+      "score": 1.828,
       "signals": {
         "hf_upvotes": 1,
         "hn_points": 0,

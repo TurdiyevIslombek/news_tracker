@@ -271,5 +271,18 @@
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
+  },
+  "2026-12-14": {
+    "headline": "Recent artificial intelligence updates include new model releases focused on coding, medicine, and image generation, alongside several advancements in robotics research.",
+    "basis": [
+      "arxiv:2612.16318",
+      "arxiv:2612.17072",
+      "arxiv:2612.18627",
+      "arxiv:2612.18943",
+      "web:aa1b61e8b5e62ce3",
+      "web:cf9e7f8b7e085ae9"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
   }
 }
