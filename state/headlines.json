@@ -284,5 +284,18 @@
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
+  },
+  "2026-12-15": {
+    "headline": "New AI tools for 3D modeling and task automation have been released, alongside a new benchmark for physics research. Google introduced a proactive Gemini agent for managing daily tasks, while developers released an open-source macOS assistant that works with multiple AI models. Additionally, researchers found that AI agents using the new OpenPhysics-Bench were able to generate 35 new scientific results.",
+    "basis": [
+      "arxiv:2612.18501",
+      "github:walidboulanouar/freefall",
+      "hn:50890747",
+      "web:7887a50cfe26f2fc",
+      "web:d56d88630d630d24",
+      "web:ee9a46c1cdcaac1c"
+    ],
+    "by": "gemini/gemini-3.1-flash-lite",
+    "status": "done"
   }
 }

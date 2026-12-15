@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T14:24:12Z",
+  "generated_at": "2026-12-15T14:04:56Z",
   "headline": "Recent artificial intelligence updates include new model releases focused on coding, medicine, and image generation, alongside several advancements in robotics research.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "source": "hn",
       "category": "Model release",
-      "score": 5.804,
+      "score": 6.906,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 429,
+        "hn_points": 2251,
         "github_stars": 0
       },
       "published_at": "2026-12-14T12:40:17Z",
@@ -29,10 +29,10 @@
       "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.73,
+      "score": 5.626,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 536,
+        "hn_points": 578,
         "github_stars": 0
       },
       "published_at": "2026-12-14T01:37:28Z",
@@ -47,9 +47,9 @@
       "url": "https://huggingface.co/papers/2612.16318",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 5.362,
+      "score": 5.293,
       "signals": {
-        "hf_upvotes": 108,
+        "hf_upvotes": 118,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -65,9 +65,9 @@
       "url": "https://huggingface.co/papers/2612.17072",
       "source": "hf_papers",
       "category": "Tool / Open source",
-      "score": 4.781,
+      "score": 4.831,
       "signals": {
-        "hf_upvotes": 60,
+        "hf_upvotes": 74,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -78,32 +78,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.18627",
-      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
-      "url": "https://huggingface.co/papers/2612.18627",
-      "source": "hf_papers",
-      "category": "Model release",
-      "score": 4.602,
-      "signals": {
-        "hf_upvotes": 50,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-14T00:00:00Z",
-      "summary": "Researchers introduced Lento 1.0, an open-weight robot-use agent built on a 27-billion-parameter model that achieves real-time control through a minimal-complete agent-robot interface. Trained entirely on simulated trajectories without reinforcement learning, it approaches the performance of proprietary models while running significantly faster.",
-      "why_it_matters": "It presents a faster, highly capable open-weight robot control agent that operates with very low latency on physical and simulated hardware.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.18943",
       "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
       "url": "https://huggingface.co/papers/2612.18943",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.378,
+      "score": 4.691,
       "signals": {
-        "hf_upvotes": 14,
+        "hf_upvotes": 23,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -114,14 +96,32 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.18627",
+      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "url": "https://huggingface.co/papers/2612.18627",
+      "source": "hf_papers",
+      "category": "Model release",
+      "score": 4.539,
+      "signals": {
+        "hf_upvotes": 55,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-14T00:00:00Z",
+      "summary": "Researchers introduced Lento 1.0, an open-weight robot-use agent built on a 27-billion-parameter model that achieves real-time control through a minimal-complete agent-robot interface. Trained entirely on simulated trajectories without reinforcement learning, it approaches the performance of proprietary models while running significantly faster.",
+      "why_it_matters": "It presents a faster, highly capable open-weight robot control agent that operates with very low latency on physical and simulated hardware.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.17541",
       "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
       "url": "https://huggingface.co/papers/2612.17541",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.334,
+      "score": 4.342,
       "signals": {
-        "hf_upvotes": 38,
+        "hf_upvotes": 45,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -132,32 +132,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.18985",
-      "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
-      "url": "https://huggingface.co/papers/2612.18985",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.167,
-      "signals": {
-        "hf_upvotes": 32,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-14T00:00:00Z",
-      "summary": "The authors present Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views with synchronized end-effector targets. By generating video clips paired with commanded actions, the platform improves aesthetic quality and motion evaluation compared to existing baselines. Scaling the training data windows successfully reduces held-out action loss and enhances task fine-tuning performance.",
-      "why_it_matters": "It demonstrates that a single video world model can effectively serve as a data platform for both pretraining and task fine-tuning in robotics.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.13193",
       "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
       "url": "https://huggingface.co/papers/2612.13193",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 3.973,
+      "score": 4.221,
       "signals": {
-        "hf_upvotes": 9,
+        "hf_upvotes": 14,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -168,14 +150,50 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.18985",
+      "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+      "url": "https://huggingface.co/papers/2612.18985",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.202,
+      "signals": {
+        "hf_upvotes": 39,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-14T00:00:00Z",
+      "summary": "The authors present Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views with synchronized end-effector targets. By generating video clips paired with commanded actions, the platform improves aesthetic quality and motion evaluation compared to existing baselines. Scaling the training data windows successfully reduces held-out action loss and enhances task fine-tuning performance.",
+      "why_it_matters": "It demonstrates that a single video world model can effectively serve as a data platform for both pretraining and task fine-tuning in robotics.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:future-agi/omega",
+      "title": "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "url": "https://github.com/future-agi/omega",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.906,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 623
+      },
+      "published_at": "2026-12-10T07:24:56Z",
+      "summary": "Omega is a TypeScript framework designed for building long-running, proactive, and self-improving autonomous AI agents and agent teams. It supports features like goal-driven autonomy, durable workflows that survive crashes, true multi-agent team collaboration, and a native memory system. The project includes open-source connectors, execution tools, and a Python client interface.",
+      "why_it_matters": "It offers developers a complete open-source infrastructure stack for managing continuous, multi-agent AI workflows that span hours or days.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.10413",
       "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
       "url": "https://huggingface.co/papers/2612.10413",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.848,
+      "score": 3.881,
       "signals": {
-        "hf_upvotes": 23,
+        "hf_upvotes": 28,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -191,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.15490",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.806,
+      "score": 3.772,
       "signals": {
-        "hf_upvotes": 22,
+        "hf_upvotes": 25,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -209,9 +227,9 @@
       "url": "https://huggingface.co/papers/2612.18226",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 3.666,
+      "score": 3.649,
       "signals": {
-        "hf_upvotes": 19,
+        "hf_upvotes": 22,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -227,9 +245,9 @@
       "url": "https://huggingface.co/papers/2612.18769",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.443,
+      "score": 3.458,
       "signals": {
-        "hf_upvotes": 15,
+        "hf_upvotes": 18,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -240,49 +258,31 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.18324",
-      "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
-      "url": "https://huggingface.co/papers/2612.18324",
+      "id": "arxiv:2612.09384",
+      "title": "SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow",
+      "url": "https://huggingface.co/papers/2612.09384",
       "source": "hf_papers",
-      "category": "Training method",
-      "score": 3.378,
+      "category": "Model release",
+      "score": 3.347,
       "signals": {
-        "hf_upvotes": 14,
+        "hf_upvotes": 16,
         "hn_points": 0,
         "github_stars": 0
       },
       "published_at": "2026-12-14T00:00:00Z",
-      "summary": "WaveRL is a reinforcement learning framework that distills expressive speech generation from specialized text-to-speech teachers into Large Audio Language Models. By using waveforms as a common interface, it avoids the need for shared speech vocabularies or explicit token alignment between different models. Experiments show that it improves acoustic expressiveness while preserving general speech understanding capabilities.",
-      "why_it_matters": "It provides a way to transfer expressive speech capabilities to audio-language models without requiring compatible tokenizers.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:future-agi/omega",
-      "title": "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "url": "https://github.com/future-agi/omega",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.323,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 230
-      },
-      "published_at": "2026-12-10T07:24:56Z",
-      "summary": "Omega is a TypeScript framework designed for building long-running, proactive, and self-improving autonomous AI agents and agent teams. It supports features like goal-driven autonomy, durable workflows that survive crashes, true multi-agent team collaboration, and a native memory system. The project includes open-source connectors, execution tools, and a Python client interface.",
-      "why_it_matters": "It offers developers a complete open-source infrastructure stack for managing continuous, multi-agent AI workflows that span hours or days.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary": "SiliconCoder is a 27-billion parameter language model designed specifically for semiconductor engineering tasks, such as writing hardware description languages and design scripts. The researchers used a specialized training process that organizes industrial software functions into a knowledge tree to guide data collection and model improvement. The model outperformed its base model and several larger industry models across ten technical benchmarks.",
+      "why_it_matters": "This model demonstrates that domain-specific training can allow smaller models to outperform much larger, general-purpose models in highly technical fields like semiconductor design.",
+      "summarized_by": "gemini/gemini-3.1-flash-lite",
       "summary_status": "done"
     }
   ],
   "more": [
     {
-      "id": "arxiv:2612.09384",
-      "title": "SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow",
-      "url": "https://huggingface.co/papers/2612.09384",
+      "id": "arxiv:2612.18324",
+      "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+      "url": "https://huggingface.co/papers/2612.18324",
       "source": "hf_papers",
-      "category": "Research"
+      "category": "Training method"
     },
     {
       "id": "arxiv:2612.16368",
@@ -313,16 +313,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.12662",
-      "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",
-      "url": "https://huggingface.co/papers/2612.12662",
+      "id": "arxiv:2612.03355",
+      "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+      "url": "https://huggingface.co/papers/2612.03355",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.03355",
-      "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
-      "url": "https://huggingface.co/papers/2612.03355",
+      "id": "arxiv:2612.12662",
+      "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",
+      "url": "https://huggingface.co/papers/2612.12662",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -334,9 +334,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.18396",
-      "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
-      "url": "https://huggingface.co/papers/2612.18396",
+      "id": "arxiv:2612.14829",
+      "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents",
+      "url": "https://huggingface.co/papers/2612.14829",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -348,9 +348,30 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.14829",
-      "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents",
-      "url": "https://huggingface.co/papers/2612.14829",
+      "id": "arxiv:2612.13771",
+      "title": "Async Attention",
+      "url": "https://huggingface.co/papers/2612.13771",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.18396",
+      "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+      "url": "https://huggingface.co/papers/2612.18396",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.12443",
+      "title": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
+      "url": "https://huggingface.co/papers/2612.12443",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.17741",
+      "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+      "url": "https://huggingface.co/papers/2612.17741",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -369,23 +390,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.12443",
-      "title": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
-      "url": "https://huggingface.co/papers/2612.12443",
-      "source": "hf_papers",
-      "category": "Training method"
-    },
-    {
       "id": "arxiv:2612.17323",
       "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
       "url": "https://huggingface.co/papers/2612.17323",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.17741",
-      "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
-      "url": "https://huggingface.co/papers/2612.17741",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -400,20 +407,6 @@
       "id": "arxiv:2612.14598",
       "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
       "url": "https://huggingface.co/papers/2612.14598",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.13924",
-      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
-      "url": "https://huggingface.co/papers/2612.13924",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.13771",
-      "title": "Async Attention",
-      "url": "https://huggingface.co/papers/2612.13771",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -437,6 +430,13 @@
       "url": "https://huggingface.co/papers/2612.17179",
       "source": "hf_papers",
       "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.13924",
+      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+      "url": "https://huggingface.co/papers/2612.13924",
+      "source": "hf_papers",
+      "category": "Research"
     }
   ]
 }
