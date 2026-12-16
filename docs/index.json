@@ -1,25 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T14:10:25Z",
-  "latest": "2026-12-15",
+  "generated_at": "2026-12-16T08:41:16Z",
+  "latest": "2026-12-16",
   "days": [
     {
-      "date": "2026-12-15",
-      "headline": "New AI tools for 3D modeling and task automation have been released, alongside a new benchmark for physics research. Google introduced a proactive Gemini agent for managing daily tasks, while developers released an open-source macOS assistant that works with multiple AI models. Additionally, researchers found that AI agents using the new OpenPhysics-Bench were able to generate 35 new scientific results.",
+      "date": "2026-12-16",
+      "headline": "Today's AI updates include an open letter to U.S. lawmakers urging the protection of open-source artificial intelligence, Google's release of a new multimodal decision model, and new research into generating interactive visual worlds on demand.",
       "item_count": 15,
-      "generated_at": "2026-12-15T14:04:56Z"
+      "generated_at": "2026-12-16T08:40:20Z"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Today's updates include new desktop and mobile AI agents from Google and open-source developers, a new OpenAI model focused on video and 3D animation, and research advancements in physics and model training efficiency.",
+      "item_count": 15,
+      "generated_at": "2026-12-16T08:40:20Z"
     },
     {
       "date": "2026-12-14",
       "headline": "Recent artificial intelligence updates include new model releases focused on coding, medicine, and image generation, alongside several advancements in robotics research.",
       "item_count": 15,
-      "generated_at": "2026-12-15T14:04:56Z"
+      "generated_at": "2026-12-16T08:40:20Z"
     },
     {
       "date": "2026-12-13",
       "headline": "Recent AI developments include research tracking massive text generation rates by large language models, OpenAI's verification of formal math proofs, and the detection of a malicious software campaign targeting AI agents. Additionally, new tools and subscription updates have emerged for open-weight models and Anthropic's Claude, while other industry reports note a revenue slowdown and an HDMI encryption exploit.",
       "item_count": 14,
-      "generated_at": "2026-12-15T14:04:56Z"
+      "generated_at": "2026-12-16T08:40:20Z"
     },
     {
       "date": "2026-12-12",

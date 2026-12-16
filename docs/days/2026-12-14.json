@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-14",
-  "generated_at": "2026-12-15T14:04:56Z",
+  "generated_at": "2026-12-16T08:40:20Z",
   "headline": "Recent artificial intelligence updates include new model releases focused on coding, medicine, and image generation, alongside several advancements in robotics research.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "source": "hn",
       "category": "Model release",
-      "score": 6.906,
+      "score": 6.936,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 2251,
+        "hn_points": 2337,
         "github_stars": 0
       },
       "published_at": "2026-12-14T12:40:17Z",
@@ -65,9 +65,9 @@
       "url": "https://huggingface.co/papers/2612.17072",
       "source": "hf_papers",
       "category": "Tool / Open source",
-      "score": 4.831,
+      "score": 4.844,
       "signals": {
-        "hf_upvotes": 74,
+        "hf_upvotes": 75,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -101,9 +101,9 @@
       "url": "https://huggingface.co/papers/2612.18627",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.539,
+      "score": 4.574,
       "signals": {
-        "hf_upvotes": 55,
+        "hf_upvotes": 57,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -137,15 +137,33 @@
       "url": "https://huggingface.co/papers/2612.13193",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.221,
+      "score": 4.286,
       "signals": {
-        "hf_upvotes": 14,
+        "hf_upvotes": 15,
         "hn_points": 0,
         "github_stars": 0
       },
       "published_at": "2026-12-14T00:00:00Z",
       "summary": "Robota-RSI is a method that automates the recursive self-improvement of robot-use harnesses by letting coding agents revise instructions and tools using execution feedback while model weights stay fixed. The framework packages tool compositions and recovery skills into native tools, significantly boosting success rates across multiple testing environments like RoboDojo and LIBERO-Long. Furthermore, the trained harnesses transfer successfully to different underlying models and real-world robot cells.",
       "why_it_matters": "It automates the enhancement of robot-use agents through self-improvement, leading to faster execution, lower model costs, and strong transferability.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:future-agi/omega",
+      "title": "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "url": "https://github.com/future-agi/omega",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 4.213,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 1041
+      },
+      "published_at": "2026-12-10T07:24:56Z",
+      "summary": "Omega is a TypeScript framework designed for building long-running, proactive, and self-improving autonomous AI agents and agent teams. It supports features like goal-driven autonomy, durable workflows that survive crashes, true multi-agent team collaboration, and a native memory system. The project includes open-source connectors, execution tools, and a Python client interface.",
+      "why_it_matters": "It offers developers a complete open-source infrastructure stack for managing continuous, multi-agent AI workflows that span hours or days.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -168,32 +186,14 @@
       "summary_status": "done"
     },
     {
-      "id": "github:future-agi/omega",
-      "title": "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "url": "https://github.com/future-agi/omega",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.906,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 623
-      },
-      "published_at": "2026-12-10T07:24:56Z",
-      "summary": "Omega is a TypeScript framework designed for building long-running, proactive, and self-improving autonomous AI agents and agent teams. It supports features like goal-driven autonomy, durable workflows that survive crashes, true multi-agent team collaboration, and a native memory system. The project includes open-source connectors, execution tools, and a Python client interface.",
-      "why_it_matters": "It offers developers a complete open-source infrastructure stack for managing continuous, multi-agent AI workflows that span hours or days.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.10413",
       "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
       "url": "https://huggingface.co/papers/2612.10413",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.881,
+      "score": 3.915,
       "signals": {
-        "hf_upvotes": 28,
+        "hf_upvotes": 29,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -245,9 +245,9 @@
       "url": "https://huggingface.co/papers/2612.18769",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.458,
+      "score": 3.509,
       "signals": {
-        "hf_upvotes": 18,
+        "hf_upvotes": 19,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -348,6 +348,20 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.15773",
+      "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
+      "url": "https://huggingface.co/papers/2612.15773",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.12443",
+      "title": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
+      "url": "https://huggingface.co/papers/2612.12443",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
       "id": "arxiv:2612.13771",
       "title": "Async Attention",
       "url": "https://huggingface.co/papers/2612.13771",
@@ -360,13 +374,6 @@
       "url": "https://huggingface.co/papers/2612.18396",
       "source": "hf_papers",
       "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.12443",
-      "title": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
-      "url": "https://huggingface.co/papers/2612.12443",
-      "source": "hf_papers",
-      "category": "Training method"
     },
     {
       "id": "arxiv:2612.17741",
@@ -383,16 +390,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.15773",
-      "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
-      "url": "https://huggingface.co/papers/2612.15773",
+      "id": "arxiv:2612.17323",
+      "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+      "url": "https://huggingface.co/papers/2612.17323",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.17323",
-      "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
-      "url": "https://huggingface.co/papers/2612.17323",
+      "id": "arxiv:2612.12697",
+      "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
+      "url": "https://huggingface.co/papers/2612.12697",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -411,9 +418,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.12697",
-      "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
-      "url": "https://huggingface.co/papers/2612.12697",
+      "id": "arxiv:2612.13924",
+      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+      "url": "https://huggingface.co/papers/2612.13924",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -430,13 +437,6 @@
       "url": "https://huggingface.co/papers/2612.17179",
       "source": "hf_papers",
       "category": "Training method"
-    },
-    {
-      "id": "arxiv:2612.13924",
-      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
-      "url": "https://huggingface.co/papers/2612.13924",
-      "source": "hf_papers",
-      "category": "Research"
     }
   ]
 }

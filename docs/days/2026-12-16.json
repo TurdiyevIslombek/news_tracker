@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T08:40:20Z",
+  "headline": "Today's AI updates include an open letter to U.S. lawmakers urging the protection of open-source artificial intelligence, Google's release of a new multimodal decision model, and new research into generating interactive visual worlds on demand.",
+  "headline_status": "done",
+  "items": [
+    {
+      "id": "web:99279744a8b41a7f",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 6.089,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 743,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-16T00:36:57Z",
+      "summary": "An open letter and public petition addressed to the U.S. Congress calls for the protection of open-source and open-weight artificial intelligence. The signatories argue that recent and proposed AI legislation, export restrictions, and compliance rules threaten scientific freedom and constitutional rights.",
+      "why_it_matters": "This petition highlights a growing policy clash between government efforts to regulate artificial intelligence and the open-source community's push for unrestricted access to models and code.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:e04ac360ed233e06",
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "hn",
+      "category": "Model release",
+      "score": 5.521,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 390,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-15T22:07:20Z",
+      "summary": "Google is releasing Gemini Decision 2, a new decision model that supports native text, image, audio, video, and PDF inputs. Instead of generating text word-by-word, it evaluates inputs against fixed questions to return probability scores in one step. It is available via Google AI Studio and Gemini for business at $0.10 per 1 million input tokens.",
+      "why_it_matters": "This model offers a faster, specialized alternative to traditional generative AI for tasks like document compliance checking, video frame judging, and rubric scoring.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.22573",
+      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "url": "https://huggingface.co/papers/2612.22573",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 5.459,
+      "signals": {
+        "hf_upvotes": 106,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-16T00:00:00Z",
+      "summary": "Researchers introduce 360°-JEPA, a method that adapts visual encoders to 360-degree panoramic geometry using latent prediction alone. By leveraging camera rotation rays without needing scene depth or task priors, the approach improves semantic retention and depth accuracy across various model sizes. The authors also release a new dataset, PanoEnhance-10K, and an evaluation benchmark named 360RepBench.",
+      "why_it_matters": "This training technique enhances how standard computer vision models handle panoramic and rotated visual data efficiently without heavy architectural changes.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:9f04a7b7eb00a2b3",
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.047,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 216,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-15T21:57:34Z",
+      "summary": "This article examines the evolution of consumer pricing and usage limits for major AI services like ChatGPT, Claude, and Gemini over the past four years. It highlights how consumer tools that started as free or low-cost trials have increasingly restrictive usage caps as professional reliance on them grows.",
+      "why_it_matters": "It illustrates the shifting economic reality of consumer AI products as companies manage the high costs of running advanced models under fixed subscription fees.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:69aa693c4a92cd92",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.037,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 183,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-16T03:26:39Z",
+      "summary": "Easy-to-use AI cyberattack platforms, such as the autonomous penetration testing tool ARTEX, are being used by cybercriminals to cause data breaches and tech outages. These platforms allow attackers with little technical skill to use natural language instructions and AI agents to exploit system misconfigurations and weaknesses. Security experts note that these tools aggressively probe targets by automating tasks like brute-force password attacks and searching for leaked API keys.",
+      "why_it_matters": "The proliferation of AI-driven cyberattack platforms highlights growing security vulnerabilities as automated tools make sophisticated network intrusions much easier to execute.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:8929de08e238cd1a",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "source": "hn",
+      "category": "Tool / Open source",
+      "score": 4.916,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 210,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-15T16:19:24Z",
+      "summary": "A developer discovered that integrating the Anthropic and OpenAI software development kits (SDKs) added 75 MB to their compiled Go project binary. The author discusses why Go's dead-code elimination fails to remove the unused code due to the use of runtime reflection in these libraries.",
+      "why_it_matters": "It highlights software bloat issues caused by large generated SDKs when building simple applications with large language model APIs.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.22951",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "url": "https://huggingface.co/papers/2612.22951",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.718,
+      "signals": {
+        "hf_upvotes": 50,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-16T00:00:00Z",
+      "summary": "Researchers introduce JiT-World, an agentic world model that combines coding agents and a streaming video model to generate interactive environments on demand. The coding agents specify object-level spatial intent using 2D and 3D boxes, while the video model generates realistic visual clips from those specifications. This approach avoids the need for expensive 3D annotations and allows users to explore and interact with continuously evolving worlds.",
+      "why_it_matters": "This method bridges the gap between coding agents and video models to create continuously explorable interactive worlds without requiring costly 3D training data.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.11004",
+      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+      "url": "https://huggingface.co/papers/2612.11004",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.312,
+      "signals": {
+        "hf_upvotes": 33,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-16T00:00:00Z",
+      "summary": "The paper introduces AV-DuplexBench, a new benchmark designed to evaluate full-duplex audio-visual interaction in human-AI dialogue systems. The benchmark tests systems across eight combinations of assistant states, cue modalities, and expected behavioral responses using curated audio-video clips. Evaluations reveal that current real-time interaction models struggle to properly ground decisions in continuous visual streams while speaking.",
+      "why_it_matters": "The new benchmark exposes major performance gaps in current audio-visual assistants, helping guide the development of more natural conversational AI systems.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.22396",
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "url": "https://huggingface.co/papers/2612.22396",
+      "source": "hf_papers",
+      "category": "Model release",
+      "score": 4.275,
+      "signals": {
+        "hf_upvotes": 47,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-15T00:00:00Z",
+      "summary": "The authors introduce the HiDream Video model series, featuring HiDream-O1-Video for native audiovisual generation and HiDream-A1 for interactive, programmable worlds. HiDream-O1-Video uses multi-level causal binding and diffusion reinforcement learning to achieve strong performance on video benchmarks. Meanwhile, HiDream-A1 uses coding agents to construct executable environments that maintain visual continuity and physical consistency.",
+      "why_it_matters": "These new video models advance physical and causal intelligence in generation, improving both visual fidelity and interactive world-building capabilities.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.15996",
+      "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+      "url": "https://huggingface.co/papers/2612.15996",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 4.271,
+      "signals": {
+        "hf_upvotes": 11,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-16T00:00:00Z",
+      "summary": "The paper presents Edge-Expert VLA (EE-VLA), an efficient framework for processing multiple camera views in Vision-Language-Action robotics models. Instead of passing all camera feeds through the large vision-language model, EE-VLA assigns lightweight visual experts to additional cameras to extract compact action-conditioning tokens. Experiments show that this approach significantly reduces training costs and inference latency while maintaining or improving task success rates.",
+      "why_it_matters": "EE-VLA dramatically lowers the computational overhead of multi-camera robotic systems, making it much more practical to scale robot perception.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.21257",
+      "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+      "url": "https://huggingface.co/papers/2612.21257",
+      "source": "hf_papers",
+      "category": "Model release",
+      "score": 4.187,
+      "signals": {
+        "hf_upvotes": 29,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-16T00:00:00Z",
+      "summary": "Researchers introduced InnovatorVL-v2, a 9-billion-parameter multimodal AI model built on Qwen3.5-9B-Base to improve scientific and general reasoning. The training process uses recursive self-improvement, failure-guided instruction synthesis, and a new reinforcement learning method that redistributes sequence-level advantages across tokens using visual evidence. In tests across 22 benchmarks, the model outperformed baseline models in general, scientific, and spatial understanding categories.",
+      "why_it_matters": "It demonstrates how combining targeted synthetic data curation and visual-evidence reinforcement learning can significantly boost a model's performance on complex scientific tasks.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.13532",
+      "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+      "url": "https://huggingface.co/papers/2612.13532",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.005,
+      "signals": {
+        "hf_upvotes": 24,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-16T00:00:00Z",
+      "summary": "This paper presents TouchAtlas, a large dataset of vision, tactile, and action trajectories, and TouchCompass, a hierarchical framework for contact-rich robotic manipulation. TouchCompass integrates tactile feedback across three timescales to predict future signals, correct current actions in real-time, and modulate ongoing tasks. In real-world experiments, the approach outperformed baseline methods and showed resilience to unexpected contact changes.",
+      "why_it_matters": "It improves how robots handle physical tasks that require precise touch and real-time adjustments.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.24800",
+      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+      "url": "https://huggingface.co/papers/2612.24800",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 3.894,
+      "signals": {
+        "hf_upvotes": 25,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-15T16:22:24Z",
+      "summary": "The authors introduce Sage Evolve, an open-source framework that pairs model optimization with a dynamic evaluation component called Sage Atlas to prevent overfitting and test leakage. The system uses isolated dynamic item banks and causal consistency checks to steer training priorities. Applied to a 35-parameter mixture-of-experts model, the framework improved performance on long-context and instruction-following benchmarks.",
+      "why_it_matters": "It provides a new way to continually evaluate and train AI models using dynamic tests instead of static benchmarks that models can easily memorize.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:5bdd54ba688651ec",
+      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+      "source": "blog:google_research",
+      "category": "Industry",
+      "score": 3.723,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-15T20:59:02Z",
+      "summary": "Google Research recapped its 2026 milestones in artificial intelligence, quantum computing, and scientific tools. Highlights include agentic AI systems like Co-Scientist and Empirical Research Assistance, which help scientists formulate hypotheses and write software. The organization also worked on privacy, security, and enterprise tools.",
+      "why_it_matters": "It highlights how major technology labs are shifting foundational AI research into practical applications for science and enterprise.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:ae32fbd774cb5e7f",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "blog:deepmind",
+      "category": "Model release",
+      "score": 3.666,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-15T18:01:30Z",
+      "summary": "Google introduced Lyria 4, a music generation model designed to function as a collaborative studio partner rather than a single-prompt generator. The model analyzes existing audio tracks into structured, timestamped sections, allowing users to modify specific instruments, lyrics, or sections without starting over. It is rolling out across several Google developer and consumer platforms.",
+      "why_it_matters": "It moves AI music generation closer to traditional music production by enabling fine-grained, conversational editing of existing audio.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    }
+  ],
+  "more": [
+    {
+      "id": "web:1137d186a2f031a3",
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:cb6abc3bd12f0986",
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:c287a31354987b33",
+      "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:27b7def14c07eedb",
+      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:0eed3d618a97cbf6",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "blog:huggingface",
+      "category": "Industry"
+    },
+    {
+      "id": "web:3234257a61f6ade9",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "blog:openai",
+      "category": "Industry"
+    },
+    {
+      "id": "web:4474ad40f1555cd4",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "blog:openai",
+      "category": "Industry"
+    },
+    {
+      "id": "web:175c6ba53705d9e3",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "blog:deepmind",
+      "category": "Research"
+    },
+    {
+      "id": "web:5bd7598fafbdec31",
+      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "source": "blog:nvidia",
+      "category": "Industry"
+    },
+    {
+      "id": "web:ba2aeecae33d96a7",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "blog:huggingface",
+      "category": "Industry"
+    },
+    {
+      "id": "web:7b1a45eb0a6a905c",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "blog:huggingface",
+      "category": "Industry"
+    },
+    {
+      "id": "web:547eb3e54a832c10",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": "blog:deepmind",
+      "category": "Research"
+    },
+    {
+      "id": "web:b998739adf02806a",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "blog:openai",
+      "category": "Industry"
+    },
+    {
+      "id": "web:6276ecf02783ca15",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "blog:openai",
+      "category": "Industry"
+    },
+    {
+      "id": "web:1c1029e3ac6adc66",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "blog:huggingface",
+      "category": "Model release"
+    },
+    {
+      "id": "web:a914997cff1f97cb",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "source": "blog:huggingface",
+      "category": "Industry"
+    },
+    {
+      "id": "github:linus-ma/cryptoperpml",
+      "title": "Linus-Ma/CryptoPerpML: Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTo",
+      "url": "https://github.com/Linus-Ma/CryptoPerpML",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.23625",
+      "title": "Finding scientific opportunities for artificial intelligence",
+      "url": "https://huggingface.co/papers/2612.23625",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.24999",
+      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+      "url": "https://huggingface.co/papers/2612.24999",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "github:hg552/magpie-armor",
+      "title": "hg552/magpie-armor: Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
+      "url": "https://github.com/hg552/magpie-armor",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "github:sakanaai/sakanacode",
+      "title": "SakanaAI/SakanaCode: Sakana Code: An open-source, extensible coding agent from Sakana AI. It includes Sakana Code CLI, a frontend-agnostic R",
+      "url": "https://github.com/SakanaAI/SakanaCode",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.20844",
+      "title": "Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling",
+      "url": "https://huggingface.co/papers/2612.20844",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.21700",
+      "title": "Connecting the Dots: Turning Video Collections into Illustrated Learning Reports",
+      "url": "https://huggingface.co/papers/2612.21700",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.24835",
+      "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+      "url": "https://huggingface.co/papers/2612.24835",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.24271",
+      "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
+      "url": "https://huggingface.co/papers/2612.24271",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.24370",
+      "title": "AstroWM: Recursive World Modeling for Astronomical Transient Forecasting",
+      "url": "https://huggingface.co/papers/2612.24370",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.24780",
+      "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+      "url": "https://huggingface.co/papers/2612.24780",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.21000",
+      "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
+      "url": "https://huggingface.co/papers/2612.21000",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.24932",
+      "title": "Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory",
+      "url": "https://huggingface.co/papers/2612.24932",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.10446",
+      "title": "Coarse-to-Sparse Diffusion for Efficient Image and Video Generation",
+      "url": "https://huggingface.co/papers/2612.10446",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.22806",
+      "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+      "url": "https://huggingface.co/papers/2612.22806",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.06975",
+      "title": "How Far Can We Compress? On the Limits of KV Caching for Vision-and-Language Navigation",
+      "url": "https://huggingface.co/papers/2612.06975",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2607.27955",
+      "title": "SciSchema.org: A Multidisciplinary Collection of Schemas for Structured Scientific Process Descriptions",
+      "url": "https://huggingface.co/papers/2607.27955",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.24625",
+      "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+      "url": "https://huggingface.co/papers/2612.24625",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.24280",
+      "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+      "url": "https://huggingface.co/papers/2612.24280",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.18291",
+      "title": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL",
+      "url": "https://huggingface.co/papers/2612.18291",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.04027",
+      "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
+      "url": "https://huggingface.co/papers/2612.04027",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.20086",
+      "title": "HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?",
+      "url": "https://huggingface.co/papers/2612.20086",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.18270",
+      "title": "Continual Facial Deepfake Detection Using Relative Representations",
+      "url": "https://huggingface.co/papers/2612.18270",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.21727",
+      "title": "Dual Stream Visual Perception for High-Frame-Rate Video Understanding",
+      "url": "https://huggingface.co/papers/2612.21727",
+      "source": "hf_papers",
+      "category": "Research"
+    }
+  ]
+}

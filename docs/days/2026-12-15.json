@@ -1,20 +1,38 @@
 {
   "schema_version": 1,
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T14:04:56Z",
-  "headline": "New AI tools for 3D modeling and task automation have been released, alongside a new benchmark for physics research. Google introduced a proactive Gemini agent for managing daily tasks, while developers released an open-source macOS assistant that works with multiple AI models. Additionally, researchers found that AI agents using the new OpenPhysics-Bench were able to generate 35 new scientific results.",
+  "generated_at": "2026-12-16T08:40:20Z",
+  "headline": "Today's updates include new desktop and mobile AI agents from Google and open-source developers, a new OpenAI model focused on video and 3D animation, and research advancements in physics and model training efficiency.",
   "headline_status": "done",
   "items": [
+    {
+      "id": "github:walidboulanouar/freefall",
+      "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with ",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 6.12,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 11412
+      },
+      "published_at": "2026-12-15T00:03:35Z",
+      "summary": "Freefall is an open-source macOS agent that uses voice and screen capture to perform tasks. It is designed to work with various AI models, including those from OpenAI, Anthropic, Google, or local models via Ollama and other providers.",
+      "why_it_matters": "It provides a flexible, vendor-neutral interface for users to run autonomous AI agents on their own hardware.",
+      "summarized_by": "gemini/gemini-3.1-flash-lite",
+      "summary_status": "done"
+    },
     {
       "id": "web:ee9a46c1cdcaac1c",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "source": "hn",
       "category": "Model release",
-      "score": 5.97,
+      "score": 5.983,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 735,
+        "hn_points": 919,
         "github_stars": 0
       },
       "published_at": "2026-12-15T00:41:50Z",
@@ -29,10 +47,10 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "source": "hn",
       "category": "Industry",
-      "score": 5.698,
+      "score": 5.605,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 643,
+        "hn_points": 670,
         "github_stars": 0
       },
       "published_at": "2026-12-14T14:50:12Z",
@@ -47,10 +65,10 @@
       "url": "https://gemini.google/overview/agent/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.652,
+      "score": 5.577,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 580,
+        "hn_points": 625,
         "github_stars": 0
       },
       "published_at": "2026-12-14T17:12:31Z",
@@ -60,32 +78,14 @@
       "summary_status": "done"
     },
     {
-      "id": "github:walidboulanouar/freefall",
-      "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with ",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 5.405,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 2640
-      },
-      "published_at": "2026-12-15T00:03:35Z",
-      "summary": "Freefall is an open-source macOS agent that uses voice and screen capture to perform tasks. It is designed to work with various AI models, including those from OpenAI, Anthropic, Google, or local models via Ollama and other providers.",
-      "why_it_matters": "It provides a flexible, vendor-neutral interface for users to run autonomous AI agents on their own hardware.",
-      "summarized_by": "gemini/gemini-3.1-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.18501",
       "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
       "url": "https://huggingface.co/papers/2612.18501",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.131,
+      "score": 5.483,
       "signals": {
-        "hf_upvotes": 85,
+        "hf_upvotes": 143,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -96,15 +96,51 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.21487",
+      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+      "url": "https://huggingface.co/papers/2612.21487",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 5.465,
+      "signals": {
+        "hf_upvotes": 51,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-15T00:00:00Z",
+      "summary": "Researchers studied how to combine independent and sequential sampling to improve test-time search in large language models. They introduced Failure Logit Extrapolation (FLEx), a training-free algorithm that uses the difference between independent and sequential token predictions. Across multiple benchmarks, FLEx improved accuracy and answer diversity compared to using either method alone.",
+      "why_it_matters": "This approach helps language models generate better and more diverse solutions by learning from their own past failed attempts during inference.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.20313",
+      "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+      "url": "https://huggingface.co/papers/2612.20313",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 5.088,
+      "signals": {
+        "hf_upvotes": 96,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-15T00:00:00Z",
+      "summary": "NexTron is a new training engine that reduces reliance on GPU memory by using host RAM to store persistent model states. This approach allows for training larger models with longer context lengths while increasing computational efficiency across different hardware, including NVIDIA and AMD GPUs.",
+      "why_it_matters": "It enables the training of massive models, such as those with 2.8 trillion parameters, more efficiently within existing hardware budgets.",
+      "summarized_by": "gemini/gemini-3.1-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:d56d88630d630d24",
       "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
       "url": "https://twitter.com/paulg/status/2132515722815316160",
       "source": "hn",
       "category": "Industry",
-      "score": 4.974,
+      "score": 5.077,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 242,
+        "hn_points": 328,
         "github_stars": 0
       },
       "published_at": "2026-12-14T18:25:33Z",
@@ -119,9 +155,9 @@
       "url": "https://huggingface.co/papers/2612.19038",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.835,
+      "score": 4.804,
       "signals": {
-        "hf_upvotes": 63,
+        "hf_upvotes": 72,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -137,10 +173,10 @@
       "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "source": "hn",
       "category": "Model release",
-      "score": 4.671,
+      "score": 4.578,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 180,
+        "hn_points": 187,
         "github_stars": 0
       },
       "published_at": "2026-12-14T13:59:18Z",
@@ -155,9 +191,9 @@
       "url": "https://huggingface.co/papers/2612.21728",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.437,
+      "score": 4.364,
       "signals": {
-        "hf_upvotes": 42,
+        "hf_upvotes": 46,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -173,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.19433",
       "source": "hf_papers",
       "category": "Tool / Open source",
-      "score": 4.232,
+      "score": 4.251,
       "signals": {
-        "hf_upvotes": 34,
+        "hf_upvotes": 41,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -186,32 +222,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.20313",
-      "title": "NexTron: Next-Generation Training Engine for Frontier Models",
-      "url": "https://huggingface.co/papers/2612.20313",
-      "source": "hf_papers",
-      "category": "Training method",
-      "score": 4.142,
-      "signals": {
-        "hf_upvotes": 31,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-15T00:00:00Z",
-      "summary": "NexTron is a new training engine that reduces reliance on GPU memory by using host RAM to store persistent model states. This approach allows for training larger models with longer context lengths while increasing computational efficiency across different hardware, including NVIDIA and AMD GPUs.",
-      "why_it_matters": "It enables the training of massive models, such as those with 2.8 trillion parameters, more efficiently within existing hardware budgets.",
-      "summarized_by": "gemini/gemini-3.1-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.18082",
       "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
       "url": "https://huggingface.co/papers/2612.18082",
       "source": "hf_papers",
       "category": "Tool / Open source",
-      "score": 4.044,
+      "score": 4.151,
       "signals": {
-        "hf_upvotes": 28,
+        "hf_upvotes": 37,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -222,34 +240,16 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.20551",
-      "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
-      "url": "https://huggingface.co/papers/2612.20551",
-      "source": "hf_papers",
-      "category": "Training method",
-      "score": 3.972,
-      "signals": {
-        "hf_upvotes": 26,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-15T00:00:00Z",
-      "summary": "SENS is a method for LLMs to improve themselves by generating their own training data rather than relying on static datasets. The model identifies its own capability gaps, synthesizes new problems to address them, and uses reinforcement learning to refine its performance.",
-      "why_it_matters": "It demonstrates a way for models to continue improving their reasoning and coding abilities without needing human-provided training data.",
-      "summarized_by": "gemini/gemini-3.1-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "github:ds-kimi/keytremor",
       "title": "ds-kimi/keytremor: Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A brow",
       "url": "https://github.com/ds-kimi/keytremor",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.968,
+      "score": 4.095,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 381
+        "github_stars": 553
       },
       "published_at": "2026-12-14T05:09:41Z",
       "summary": "Keytremor is a project demonstrating that a small neural network can identify keystrokes on a MacBook by analyzing vibrations captured by the laptop's built-in motion sensors. The tool includes a demonstration, evaluation methods, and potential defenses against this type of side-channel attack.",
@@ -258,21 +258,21 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.16507",
-      "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
-      "url": "https://huggingface.co/papers/2612.16507",
+      "id": "arxiv:2612.22942",
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "url": "https://huggingface.co/papers/2612.22942",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.812,
+      "score": 4.01,
       "signals": {
-        "hf_upvotes": 22,
+        "hf_upvotes": 32,
         "hn_points": 0,
         "github_stars": 0
       },
       "published_at": "2026-12-15T00:00:00Z",
-      "summary": "This research shows that decision-making models adapted from the same base model share vulnerabilities to adversarial attacks. By crafting attacks on a public 'sibling' model, researchers can successfully compromise private models that share the same lineage.",
-      "why_it_matters": "It reveals a security risk for companies that build private AI tools by fine-tuning public models, suggesting a need for better defense strategies.",
-      "summarized_by": "gemini/gemini-3.1-flash-lite",
+      "summary": "The Track Action Model (TAM) repurposes a pretrained 3D point tracking system into a generalizable robotic manipulation policy. Taking an image and an instruction, it forecasts 3D scene motion to predict robot movements and gripper commands. Trained solely on synthetic data, TAM successfully transfers to real-world tasks and adapts quickly with only a few demonstrations.",
+      "why_it_matters": "It demonstrates a practical way to train robots using synthetic data so they can operate reliably in complex real-world environments.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
   ],
@@ -299,6 +299,13 @@
       "category": "Industry"
     },
     {
+      "id": "web:f41a806832c346b4",
+      "title": "3M open-weight models, and what's inside one",
+      "url": "https://ngrok.com/blog/open-weight-models",
+      "source": "hn",
+      "category": "Model release"
+    },
+    {
       "id": "web:e192fd476aff7231",
       "title": "How AI is impacting Math 55 at Harvard",
       "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
@@ -306,11 +313,18 @@
       "category": "Industry"
     },
     {
-      "id": "web:f41a806832c346b4",
-      "title": "3M open-weight models, and what's inside one",
-      "url": "https://ngrok.com/blog/open-weight-models",
-      "source": "hn",
-      "category": "Model release"
+      "id": "arxiv:2612.20551",
+      "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+      "url": "https://huggingface.co/papers/2612.20551",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.18192",
+      "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
+      "url": "https://huggingface.co/papers/2612.18192",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "web:6dd2adaed7878f54",
@@ -327,16 +341,23 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2612.22942",
-      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
-      "url": "https://huggingface.co/papers/2612.22942",
+      "id": "arxiv:2612.16507",
+      "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+      "url": "https://huggingface.co/papers/2612.16507",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.21487",
-      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
-      "url": "https://huggingface.co/papers/2612.21487",
+      "id": "arxiv:2612.21970",
+      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+      "url": "https://huggingface.co/papers/2612.21970",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.18693",
+      "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+      "url": "https://huggingface.co/papers/2612.18693",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -390,6 +411,13 @@
       "category": "Industry"
     },
     {
+      "id": "arxiv:2612.21946",
+      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+      "url": "https://huggingface.co/papers/2612.21946",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "web:763f7b94f11864e5",
       "title": "Preserving human understanding in the age of superintelligence",
       "url": "https://openai.com/index/preserving-human-understanding",
@@ -397,16 +425,9 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2612.18693",
-      "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
-      "url": "https://huggingface.co/papers/2612.18693",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.18192",
-      "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
-      "url": "https://huggingface.co/papers/2612.18192",
+      "id": "arxiv:2612.17324",
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "url": "https://huggingface.co/papers/2612.17324",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -432,20 +453,6 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2612.17324",
-      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
-      "url": "https://huggingface.co/papers/2612.17324",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.20721",
-      "title": "BiSeek: Repurposing Generative Video--Language Models for Fine-Grained Perception",
-      "url": "https://huggingface.co/papers/2612.20721",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.20174",
       "title": "MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing",
       "url": "https://huggingface.co/papers/2612.20174",
@@ -456,6 +463,13 @@
       "id": "arxiv:2612.20507",
       "title": "LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity",
       "url": "https://huggingface.co/papers/2612.20507",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.20721",
+      "title": "BiSeek: Repurposing Generative Video--Language Models for Fine-Grained Perception",
+      "url": "https://huggingface.co/papers/2612.20721",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -495,51 +509,9 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.21970",
-      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
-      "url": "https://huggingface.co/papers/2612.21970",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.22658",
-      "title": "ScaleMore: Scaling Object Motion Representations for Robotic Manipulation",
-      "url": "https://huggingface.co/papers/2612.22658",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.17597",
-      "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
-      "url": "https://huggingface.co/papers/2612.17597",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.18003",
-      "title": "Self-Awareness in Frontier Language Models",
-      "url": "https://huggingface.co/papers/2612.18003",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.19976",
-      "title": "Valen-Decision-1.5 Technical Report",
-      "url": "https://huggingface.co/papers/2612.19976",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.21234",
       "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
       "url": "https://huggingface.co/papers/2612.21234",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.20074",
-      "title": "Self-Shot In-Context Learning for Robot-Use Agents",
-      "url": "https://huggingface.co/papers/2612.20074",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -551,9 +523,37 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.15199",
-      "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
-      "url": "https://huggingface.co/papers/2612.15199",
+      "id": "arxiv:2612.17597",
+      "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
+      "url": "https://huggingface.co/papers/2612.17597",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.22658",
+      "title": "ScaleMore: Scaling Object Motion Representations for Robotic Manipulation",
+      "url": "https://huggingface.co/papers/2612.22658",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.19976",
+      "title": "Valen-Decision-1.5 Technical Report",
+      "url": "https://huggingface.co/papers/2612.19976",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.18003",
+      "title": "Self-Awareness in Frontier Language Models",
+      "url": "https://huggingface.co/papers/2612.18003",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.20074",
+      "title": "Self-Shot In-Context Learning for Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.20074",
       "source": "hf_papers",
       "category": "Research"
     }
