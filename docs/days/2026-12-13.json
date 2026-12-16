@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-13",
-  "generated_at": "2026-12-16T08:40:20Z",
+  "generated_at": "2026-12-16T21:11:25Z",
   "headline": "Recent AI developments include research tracking massive text generation rates by large language models, OpenAI's verification of formal math proofs, and the detection of a malicious software campaign targeting AI agents. Additionally, new tools and subscription updates have emerged for open-weight models and Anthropic's Claude, while other industry reports note a revenue slowdown and an HDMI encryption exploit.",
   "headline_status": "done",
   "items": [
@@ -119,11 +119,11 @@
       "url": "https://github.com/O2eg/prompt-and-agent-engineering",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.14,
+      "score": 4.18,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 801
+        "github_stars": 857
       },
       "published_at": "2026-12-10T21:52:25Z",
       "summary": "This repository provides a practical guide and reference manual focused on prompt engineering and building agentic software development workflows. It covers topics like writing prompts, setting up project rules for coding agents, and conducting code reviews.",
@@ -191,11 +191,11 @@
       "url": "https://github.com/HyunSeob/droidpod",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.686,
+      "score": 3.743,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 409
+        "github_stars": 450
       },
       "published_at": "2026-12-10T03:10:12Z",
       "summary": "DroidPod is a standalone Android app that turns a spare phone into a remote Model Context Protocol server. This allows AI agents to interact directly with native Android apps, read screens, and reply to notifications without needing a connected computer.",
@@ -209,11 +209,11 @@
       "url": "https://github.com/priyankavergadia/fde-cookbook",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.612,
+      "score": 3.623,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 312
+        "github_stars": 318
       },
       "published_at": "2026-12-11T06:53:10Z",
       "summary": "The FDE Cookbook is a 30-day series providing AI system design recipes and runnable applications, along with customer-facing soft skills and interview preparation. Each recipe addresses a specific engineering challenge, such as designing search tools over millions of documents or building coding agents.",

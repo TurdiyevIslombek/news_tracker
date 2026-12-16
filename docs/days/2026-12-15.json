@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-15",
-  "generated_at": "2026-12-16T08:40:20Z",
+  "generated_at": "2026-12-16T21:11:25Z",
   "headline": "Today's updates include new desktop and mobile AI agents from Google and open-source developers, a new OpenAI model focused on video and 3D animation, and research advancements in physics and model training efficiency.",
   "headline_status": "done",
   "items": [
@@ -11,11 +11,11 @@
       "url": "https://github.com/walidboulanouar/freefall",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 6.12,
+      "score": 6.379,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 11412
+        "github_stars": 17590
       },
       "published_at": "2026-12-15T00:03:35Z",
       "summary": "Freefall is an open-source macOS agent that uses voice and screen capture to perform tasks. It is designed to work with various AI models, including those from OpenAI, Anthropic, Google, or local models via Ollama and other providers.",
@@ -29,10 +29,10 @@
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "source": "hn",
       "category": "Model release",
-      "score": 5.983,
+      "score": 6.0,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 919,
+        "hn_points": 939,
         "github_stars": 0
       },
       "published_at": "2026-12-15T00:41:50Z",
@@ -78,32 +78,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.18501",
-      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-      "url": "https://huggingface.co/papers/2612.18501",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 5.483,
-      "signals": {
-        "hf_upvotes": 143,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-15T00:00:00Z",
-      "summary": "Researchers introduced OpenPhysics-Bench, a new benchmark consisting of 50 physics research tasks, including 41 open problems. Testing showed that AI agents could advance existing research through proofs and computations, leading to 35 new scientific results.",
-      "why_it_matters": "This benchmark provides a standardized way to measure the ability of autonomous AI agents to contribute to genuine scientific discovery.",
-      "summarized_by": "gemini/gemini-3.1-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.21487",
       "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
       "url": "https://huggingface.co/papers/2612.21487",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.465,
+      "score": 5.521,
       "signals": {
-        "hf_upvotes": 51,
+        "hf_upvotes": 54,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -114,14 +96,32 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.18501",
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "url": "https://huggingface.co/papers/2612.18501",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 5.517,
+      "signals": {
+        "hf_upvotes": 148,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-15T00:00:00Z",
+      "summary": "Researchers introduced OpenPhysics-Bench, a new benchmark consisting of 50 physics research tasks, including 41 open problems. Testing showed that AI agents could advance existing research through proofs and computations, leading to 35 new scientific results.",
+      "why_it_matters": "This benchmark provides a standardized way to measure the ability of autonomous AI agents to contribute to genuine scientific discovery.",
+      "summarized_by": "gemini/gemini-3.1-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.20313",
       "title": "NexTron: Next-Generation Training Engine for Frontier Models",
       "url": "https://huggingface.co/papers/2612.20313",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 5.088,
+      "score": 5.119,
       "signals": {
-        "hf_upvotes": 96,
+        "hf_upvotes": 99,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -191,9 +191,9 @@
       "url": "https://huggingface.co/papers/2612.21728",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.364,
+      "score": 4.405,
       "signals": {
-        "hf_upvotes": 46,
+        "hf_upvotes": 48,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -227,9 +227,9 @@
       "url": "https://huggingface.co/papers/2612.18082",
       "source": "hf_papers",
       "category": "Tool / Open source",
-      "score": 4.151,
+      "score": 4.202,
       "signals": {
-        "hf_upvotes": 37,
+        "hf_upvotes": 39,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -245,11 +245,11 @@
       "url": "https://github.com/ds-kimi/keytremor",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.095,
+      "score": 4.148,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 553
+        "github_stars": 605
       },
       "published_at": "2026-12-14T05:09:41Z",
       "summary": "Keytremor is a project demonstrating that a small neural network can identify keystrokes on a MacBook by analyzing vibrations captured by the laptop's built-in motion sensors. The tool includes a demonstration, evaluation methods, and potential defenses against this type of side-channel attack.",
@@ -263,9 +263,9 @@
       "url": "https://huggingface.co/papers/2612.22942",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.01,
+      "score": 4.124,
       "signals": {
-        "hf_upvotes": 32,
+        "hf_upvotes": 36,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -348,6 +348,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.18693",
+      "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+      "url": "https://huggingface.co/papers/2612.18693",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.21970",
       "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
       "url": "https://huggingface.co/papers/2612.21970",
@@ -355,9 +362,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.18693",
-      "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
-      "url": "https://huggingface.co/papers/2612.18693",
+      "id": "arxiv:2612.21946",
+      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+      "url": "https://huggingface.co/papers/2612.21946",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -409,13 +416,6 @@
       "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
       "source": "blog:nvidia",
       "category": "Industry"
-    },
-    {
-      "id": "arxiv:2612.21946",
-      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
-      "url": "https://huggingface.co/papers/2612.21946",
-      "source": "hf_papers",
-      "category": "Research"
     },
     {
       "id": "web:763f7b94f11864e5",
@@ -523,6 +523,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.22746",
+      "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
+      "url": "https://huggingface.co/papers/2612.22746",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.17597",
       "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
       "url": "https://huggingface.co/papers/2612.17597",
@@ -547,13 +554,6 @@
       "id": "arxiv:2612.18003",
       "title": "Self-Awareness in Frontier Language Models",
       "url": "https://huggingface.co/papers/2612.18003",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.20074",
-      "title": "Self-Shot In-Context Learning for Robot-Use Agents",
-      "url": "https://huggingface.co/papers/2612.20074",
       "source": "hf_papers",
       "category": "Research"
     }

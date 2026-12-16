@@ -299,14 +299,14 @@
     "status": "done"
   },
   "2026-12-16": {
-    "headline": "Today's AI updates include an open letter to U.S. lawmakers urging the protection of open-source artificial intelligence, Google's release of a new multimodal decision model, and new research into generating interactive visual worlds on demand.",
+    "headline": "Today's developments feature new model releases for cybersecurity and video generation, alongside research showing current AI limitations in interpreting full medical CT reports. Additionally, an open letter asks the U.S. Congress to protect open-source AI, while details on an FTC settlement involving Google remain unclear.",
     "basis": [
       "arxiv:2612.22573",
-      "web:69aa693c4a92cd92",
-      "web:8929de08e238cd1a",
+      "web:6d1aade10c4ed9f3",
+      "web:9416cef38355a076",
       "web:99279744a8b41a7f",
-      "web:9f04a7b7eb00a2b3",
-      "web:e04ac360ed233e06"
+      "web:e04ac360ed233e06",
+      "web:ec9656834597b088"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"

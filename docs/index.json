@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T08:41:16Z",
+  "generated_at": "2026-12-16T21:11:55Z",
   "latest": "2026-12-16",
   "days": [
     {
       "date": "2026-12-16",
-      "headline": "Today's AI updates include an open letter to U.S. lawmakers urging the protection of open-source artificial intelligence, Google's release of a new multimodal decision model, and new research into generating interactive visual worlds on demand.",
+      "headline": "Today's developments feature new model releases for cybersecurity and video generation, alongside research showing current AI limitations in interpreting full medical CT reports. Additionally, an open letter asks the U.S. Congress to protect open-source AI, while details on an FTC settlement involving Google remain unclear.",
       "item_count": 15,
-      "generated_at": "2026-12-16T08:40:20Z"
+      "generated_at": "2026-12-16T21:11:25Z"
     },
     {
       "date": "2026-12-15",
       "headline": "Today's updates include new desktop and mobile AI agents from Google and open-source developers, a new OpenAI model focused on video and 3D animation, and research advancements in physics and model training efficiency.",
       "item_count": 15,
-      "generated_at": "2026-12-16T08:40:20Z"
+      "generated_at": "2026-12-16T21:11:25Z"
     },
     {
       "date": "2026-12-14",
       "headline": "Recent artificial intelligence updates include new model releases focused on coding, medicine, and image generation, alongside several advancements in robotics research.",
       "item_count": 15,
-      "generated_at": "2026-12-16T08:40:20Z"
+      "generated_at": "2026-12-16T21:11:25Z"
     },
     {
       "date": "2026-12-13",
       "headline": "Recent AI developments include research tracking massive text generation rates by large language models, OpenAI's verification of formal math proofs, and the detection of a malicious software campaign targeting AI agents. Additionally, new tools and subscription updates have emerged for open-weight models and Anthropic's Claude, while other industry reports note a revenue slowdown and an HDMI encryption exploit.",
       "item_count": 14,
-      "generated_at": "2026-12-16T08:40:20Z"
+      "generated_at": "2026-12-16T21:11:25Z"
     },
     {
       "date": "2026-12-12",

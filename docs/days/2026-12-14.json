@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-14",
-  "generated_at": "2026-12-16T08:40:20Z",
+  "generated_at": "2026-12-16T21:11:25Z",
   "headline": "Recent artificial intelligence updates include new model releases focused on coding, medicine, and image generation, alongside several advancements in robotics research.",
   "headline_status": "done",
   "items": [
@@ -114,6 +114,24 @@
       "summary_status": "done"
     },
     {
+      "id": "github:future-agi/omega",
+      "title": "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "url": "https://github.com/future-agi/omega",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 4.407,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 1439
+      },
+      "published_at": "2026-12-10T07:24:56Z",
+      "summary": "Omega is a TypeScript framework designed for building long-running, proactive, and self-improving autonomous AI agents and agent teams. It supports features like goal-driven autonomy, durable workflows that survive crashes, true multi-agent team collaboration, and a native memory system. The project includes open-source connectors, execution tools, and a Python client interface.",
+      "why_it_matters": "It offers developers a complete open-source infrastructure stack for managing continuous, multi-agent AI workflows that span hours or days.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.17541",
       "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
       "url": "https://huggingface.co/papers/2612.17541",
@@ -146,24 +164,6 @@
       "published_at": "2026-12-14T00:00:00Z",
       "summary": "Robota-RSI is a method that automates the recursive self-improvement of robot-use harnesses by letting coding agents revise instructions and tools using execution feedback while model weights stay fixed. The framework packages tool compositions and recovery skills into native tools, significantly boosting success rates across multiple testing environments like RoboDojo and LIBERO-Long. Furthermore, the trained harnesses transfer successfully to different underlying models and real-world robot cells.",
       "why_it_matters": "It automates the enhancement of robot-use agents through self-improvement, leading to faster execution, lower model costs, and strong transferability.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:future-agi/omega",
-      "title": "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "url": "https://github.com/future-agi/omega",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 4.213,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 1041
-      },
-      "published_at": "2026-12-10T07:24:56Z",
-      "summary": "Omega is a TypeScript framework designed for building long-running, proactive, and self-improving autonomous AI agents and agent teams. It supports features like goal-driven autonomy, durable workflows that survive crashes, true multi-agent team collaboration, and a native memory system. The project includes open-source connectors, execution tools, and a Python client interface.",
-      "why_it_matters": "It offers developers a complete open-source infrastructure stack for managing continuous, multi-agent AI workflows that span hours or days.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
