@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-16",
-  "generated_at": "2026-12-17T13:21:00Z",
+  "generated_at": "2026-12-17T22:12:57Z",
   "headline": "Today in AI developments, Google DeepMind introduced a cybersecurity model called Gemini Titanium, while researchers and open-source advocates released new panoramic vision tools, desktop agents, and interactive world models. Meanwhile, an open letter urged the U.S. Congress to protect open-source AI from restrictive legislation and export rules.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://openintelligence.foundation/protect-open-models/",
       "source": "hn",
       "category": "Industry",
-      "score": 6.192,
+      "score": 6.207,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1196,
+        "hn_points": 1218,
         "github_stars": 0
       },
       "published_at": "2026-12-16T00:36:57Z",
@@ -29,10 +29,10 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "hn",
       "category": "Model release",
-      "score": 6.067,
+      "score": 6.083,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 720,
+        "hn_points": 735,
         "github_stars": 0
       },
       "published_at": "2026-12-16T16:03:28Z",
@@ -47,9 +47,9 @@
       "url": "https://huggingface.co/papers/2612.22573",
       "source": "hf_papers",
       "category": "Research",
-      "score": 6.055,
+      "score": 6.066,
       "signals": {
-        "hf_upvotes": 254,
+        "hf_upvotes": 257,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -65,10 +65,10 @@
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.919,
+      "score": 5.94,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 601,
+        "hn_points": 617,
         "github_stars": 0
       },
       "published_at": "2026-12-16T15:54:59Z",
@@ -83,10 +83,10 @@
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
       "source": "hn",
       "category": "Research",
-      "score": 5.847,
+      "score": 5.938,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 542,
+        "hn_points": 607,
         "github_stars": 0
       },
       "published_at": "2026-12-16T16:23:17Z",
@@ -101,10 +101,10 @@
       "url": "https://github.com/saadkamal/opensky",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.826,
+      "score": 5.891,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 544,
+        "hn_points": 590,
         "github_stars": 0
       },
       "published_at": "2026-12-16T15:19:06Z",
@@ -137,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.22951",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.817,
+      "score": 4.857,
       "signals": {
-        "hf_upvotes": 73,
+        "hf_upvotes": 76,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -173,11 +173,11 @@
       "url": "https://github.com/nexu-io/opendesign-tv",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.256,
+      "score": 4.362,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 841
+        "github_stars": 1003
       },
       "published_at": "2026-12-14T16:35:31Z",
       "summary": "OpenDesign TV is an open-source, local-first alternative to platforms like Higgsfield and LibTV designed for creating short dramas and motion comics. It offers over 200 remixable templates, integrates with various coding agents and models, and aims to reduce video production costs significantly.",
@@ -209,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.21257",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.177,
+      "score": 4.202,
       "signals": {
-        "hf_upvotes": 38,
+        "hf_upvotes": 39,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -240,6 +240,24 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.13532",
+      "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+      "url": "https://huggingface.co/papers/2612.13532",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.947,
+      "signals": {
+        "hf_upvotes": 30,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-16T00:00:00Z",
+      "summary": "This paper presents TouchAtlas, a large dataset of vision, tactile, and action trajectories, and TouchCompass, a hierarchical framework for contact-rich robotic manipulation. TouchCompass integrates tactile feedback across three timescales to predict future signals, correct current actions in real-time, and modulate ongoing tasks. In real-world experiments, the approach outperformed baseline methods and showed resilience to unexpected contact changes.",
+      "why_it_matters": "It improves how robots handle physical tasks that require precise touch and real-time adjustments.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:057414f2b5dcbfa7",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -254,24 +272,6 @@
       "published_at": "2026-12-16T20:03:38Z",
       "summary": "Google DeepMind announced Gemini Live 1 and Gemini Live Duplex 1, two new models built for real-time audio and video conversations. Gemini Live Duplex 1 is a full-duplex model that can see, listen, and speak at the same time, while Gemini Live 1 is an upgraded production engine for global-scale voice agents.",
       "why_it_matters": "These models enable more natural, interruption-friendly spoken interactions and real-time visual collaboration through mobile apps and APIs.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.13532",
-      "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
-      "url": "https://huggingface.co/papers/2612.13532",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 3.881,
-      "signals": {
-        "hf_upvotes": 28,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-16T00:00:00Z",
-      "summary": "This paper presents TouchAtlas, a large dataset of vision, tactile, and action trajectories, and TouchCompass, a hierarchical framework for contact-rich robotic manipulation. TouchCompass integrates tactile feedback across three timescales to predict future signals, correct current actions in real-time, and modulate ongoing tasks. In real-world experiments, the approach outperformed baseline methods and showed resilience to unexpected contact changes.",
-      "why_it_matters": "It improves how robots handle physical tasks that require precise touch and real-time adjustments.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
@@ -299,16 +299,16 @@
       "category": "Model release"
     },
     {
-      "id": "web:69aa693c4a92cd92",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "id": "web:46a107ca0988dae4",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "source": "hn",
       "category": "Industry"
     },
     {
-      "id": "web:46a107ca0988dae4",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "id": "web:69aa693c4a92cd92",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "hn",
       "category": "Industry"
     },
@@ -355,16 +355,16 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "web:87cedf3ae512a1c4",
-      "title": "Why I believe Anthropic is not trustworthy",
-      "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+      "id": "web:1137d186a2f031a3",
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "source": "hn",
       "category": "Industry"
     },
     {
-      "id": "web:1137d186a2f031a3",
-      "title": "Way faster lossless compression with LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "id": "web:87cedf3ae512a1c4",
+      "title": "Why I believe Anthropic is not trustworthy",
+      "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
       "source": "hn",
       "category": "Industry"
     },

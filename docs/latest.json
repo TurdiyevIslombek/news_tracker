@@ -1,20 +1,38 @@
 {
   "schema_version": 1,
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T13:21:00Z",
-  "headline": "Recent developments in artificial intelligence include new safety benchmarks for embodied AI, a video generation model called PixVerse-Omni that produces 90-second clips, and an 80-year-old Zen practitioner's release of an AI-powered wisdom playground. Meanwhile, researchers are addressing communication issues like attention misalignment in AI assistants, and industry discussions continue around unedited text outputs and the release of machine-generated code proofs.",
+  "generated_at": "2026-12-17T22:12:57Z",
+  "headline": "Mistral releases new AI models developed with NVIDIA, while researchers introduce tools to evaluate safety and generate scientific discoveries using AI agents.",
   "headline_status": "done",
   "items": [
+    {
+      "id": "web:329aa057841bfb64",
+      "title": "Mistral 5. Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "blog:mistral",
+      "category": "Model release",
+      "score": 9.936,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 650,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-17T12:00:06Z",
+      "summary": "Mistral AI has introduced two new open models, Mistral 5 Nano and Flash, developed in partnership with NVIDIA. Nano features 95B parameters (7B active) designed for efficient local or API deployment, while Flash features 422B parameters (24B active) to match top-tier open models at a smaller scale.",
+      "why_it_matters": "These models offer high efficiency and strong performance at smaller sizes, providing competitive open-weight alternatives for various AI workloads.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
     {
       "id": "hn:50927814",
       "title": "I don't want your goddamn Claude output",
       "url": "https://news.ycombinator.com/item?id=50927814",
       "source": "hn",
       "category": "Industry",
-      "score": 6.601,
+      "score": 6.522,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1637,
+        "hn_points": 1785,
         "github_stars": 0
       },
       "published_at": "2026-12-16T23:28:40Z",
@@ -29,9 +47,9 @@
       "url": "https://huggingface.co/papers/2612.21936",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.921,
+      "score": 5.802,
       "signals": {
-        "hf_upvotes": 186,
+        "hf_upvotes": 192,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -42,15 +60,51 @@
       "summary_status": "done"
     },
     {
+      "id": "web:50a40c75ee0d86bc",
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "hn",
+      "category": "Research",
+      "score": 5.646,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 392,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-17T17:05:34Z",
+      "summary": "Researchers used Claude agents to analyze public scientific data, uncovering tens of thousands of candidate biology discoveries now shared in an open catalog called Claude Conjectures. A grant program providing up to $100 million in funding is being launched to help scientists test these ideas.",
+      "why_it_matters": "This initiative demonstrates how AI agents can assist molecular biology research by generating testable scientific hypotheses at scale.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:773bfe3304b7d92f",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.59,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 369,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-17T16:45:43Z",
+      "summary": "A developer's Google Cloud project powering small business voice agents was abruptly suspended over a suspected violation of AI terms. After the user posted about the issue online, a human at Google restored the project hours later, though the exact cause remained unclear.",
+      "why_it_matters": "It highlights the business risks developers face when automated safety systems abruptly shut down cloud infrastructure without explanation.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:7ae2946bb0aa9f2e",
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "url": "https://wisdomtable.ai/",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.363,
+      "score": 5.451,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 351,
+        "hn_points": 471,
         "github_stars": 0
       },
       "published_at": "2026-12-16T23:02:25Z",
@@ -60,20 +114,20 @@
       "summary_status": "done"
     },
     {
-      "id": "web:c0c6a768336802f1",
-      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "id": "web:4f282129605c245a",
+      "title": "Mistral 5 Flash and Nano",
+      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
       "source": "hn",
-      "category": "Industry",
-      "score": 5.284,
+      "category": "Model release",
+      "score": 5.422,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 278,
+        "hn_points": 305,
         "github_stars": 0
       },
-      "published_at": "2026-12-17T04:20:49Z",
-      "summary": "A mathematics professor has published an open letter criticizing Anthropic and its employee Levent Alpöge for alleged anti-scientific behavior and unprofessional conduct. The complaint focuses on the release of millions of lines of machine-generated Lean code proofs in a heavily obfuscated format that requires AI tools to interpret.",
-      "why_it_matters": "It underscores tensions between traditional academic communities and major AI labs regarding transparency, attribution, and research standards.",
+      "published_at": "2026-12-17T16:05:10Z",
+      "summary": "Mistral AI added mistral-5-0-flash and mistral-5-0-nano to its API with a 1-million-token context window, tool use, and image input capabilities. The Flash model has 422B parameters (24B active) and Nano has 95B parameters (7B active), and both utilize specific quantization techniques.",
+      "why_it_matters": "The release expands access to Mistral's latest efficient model family with very large context windows through its platform.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -83,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.11568",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.244,
+      "score": 5.135,
       "signals": {
-        "hf_upvotes": 94,
+        "hf_upvotes": 98,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -101,9 +155,9 @@
       "url": "https://huggingface.co/papers/2612.23913",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 5.091,
+      "score": 5.005,
       "signals": {
-        "hf_upvotes": 29,
+        "hf_upvotes": 31,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -119,9 +173,9 @@
       "url": "https://huggingface.co/papers/2612.25958",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.389,
+      "score": 4.335,
       "signals": {
-        "hf_upvotes": 52,
+        "hf_upvotes": 54,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -137,9 +191,9 @@
       "url": "https://huggingface.co/papers/2612.21769",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.301,
+      "score": 4.203,
       "signals": {
-        "hf_upvotes": 36,
+        "hf_upvotes": 38,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -150,74 +204,20 @@
       "summary_status": "done"
     },
     {
-      "id": "github:kaicianflone/loomnano",
-      "title": "LoomNano: Three tiny transformers you can train from scratch",
-      "url": "https://github.com/kaicianflone/LoomNano",
-      "source": "hn",
-      "category": "Tool / Open source",
-      "score": 4.263,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 99,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-16T17:40:07Z",
-      "summary": "LoomNano is a collection of three tiny, open-source Transformer models based on the Llama architecture that users can run and train from scratch at home. The package includes a browser-based digit solver and text predictors trained on Sherlock Holmes stories, designed to help developers test and debug locally.",
-      "why_it_matters": "It provides developers and learners with ultra-small models that make experimenting with training loops and inference engines fast and inexpensive.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.26075",
-      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
-      "url": "https://huggingface.co/papers/2612.26075",
+      "id": "arxiv:2612.27215",
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "url": "https://huggingface.co/papers/2612.27215",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.153,
+      "score": 4.177,
       "signals": {
-        "hf_upvotes": 40,
+        "hf_upvotes": 14,
         "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-16T07:46:03Z",
-      "summary": "The paper addresses the challenge of streaming video understanding in multimodal models, where balancing historical memory and real-time perception is difficult. It introduces StreamDuo, a self-distillation framework that separates past event semantics (handled by a history teacher using compact captions) from present visual cues (handled by a realtime teacher using recent frames). Experiments show this approach outperforms existing streaming memory models and video agents.",
-      "why_it_matters": "It provides a more effective way for AI models to process continuous video streams without losing fine-grained immediate details or long-term context.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.26709",
-      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-      "url": "https://huggingface.co/papers/2612.26709",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.032,
-      "signals": {
-        "hf_upvotes": 32,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-16T14:52:08Z",
-      "summary": "The authors introduce AuraWorld, an agent harness for code-driven world models where coding agents iteratively build, review, and refine executable programs that guide a video diffusion model. By placing the agent at the center of world creation, the harness optimizes a dedicated renderer for each environment based on task feedback. Evaluations show it improves control fidelity and consistency over existing interactive video world models.",
-      "why_it_matters": "It advances how AI agents can autonomously generate and refine consistent, interactive virtual worlds from simple visual references.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2611.09218",
-      "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
-      "url": "https://huggingface.co/papers/2611.09218",
-      "source": "hf_papers",
-      "category": "Tool / Open source",
-      "score": 3.909,
-      "signals": {
-        "hf_upvotes": 24,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-17T00:00:00Z",
-      "summary": "The paper introduces PerfRace, a benchmark for long-running software optimization tasks, and BOXBOX, a tool that enables AI agents to recursively improve their own harnesses during an ongoing task. BOXBOX uses agent-triggered harness revision and hot reloading to adapt to newly encountered difficulties under fixed test-time budgets. Testing shows it achieves higher performance speedups and more efficient resource use than baseline approaches.",
-      "why_it_matters": "It enables AI agents to dynamically improve their own problem-solving frameworks during extended, open-ended technical tasks.",
+      "published_at": "2026-12-16T18:58:10Z",
+      "summary": "Researchers introduced Causal Parallel Decoding Distillation, a single-stage distillation framework for autoregressive video generation that improves quality and sample diversity. The method uses a learnable key-value compressor and selector to maintain long-horizon consistency in real time without excessive attention costs.",
+      "why_it_matters": "This approach enables low-latency, high-quality streaming video generation over longer time horizons.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -227,9 +227,9 @@
       "url": "https://huggingface.co/papers/2612.14252",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.839,
+      "score": 4.11,
       "signals": {
-        "hf_upvotes": 11,
+        "hf_upvotes": 16,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -240,55 +240,167 @@
       "summary_status": "done"
     },
     {
-      "id": "web:5a24afdabc98c83a",
-      "title": "A Framework for Anonymizing Unstructured Data",
-      "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
-      "source": "blog:meta",
-      "category": "Industry",
-      "score": 3.7,
+      "id": "arxiv:2612.27220",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "url": "https://huggingface.co/papers/2612.27220",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.108,
       "signals": {
-        "hf_upvotes": 0,
+        "hf_upvotes": 13,
         "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-17T00:30:37Z",
-      "summary": "Meta outlines its framework for anonymizing unstructured text data to protect user privacy before using it to train generative AI models. The company developed data transformation techniques over two years to reduce the identifiability of personal information in posts. This allows models to learn useful language patterns without exposing private user details.",
-      "why_it_matters": "It addresses privacy concerns by ensuring personal information is scrubbed from unstructured datasets before AI training.",
+      "published_at": "2026-12-16T18:59:00Z",
+      "summary": "Researchers introduce DeFormer, a music source separation model designed to split a stereo recording into 12 individual instrument tracks rather than the standard four stems. The model uses a specialized architecture and training approach to handle the fine distinctions needed for more granular instrument separation. In tests and human evaluations with audio experts, DeFormer outperformed baseline models on both objective metrics and subjective sound quality.",
+      "why_it_matters": "It advances audio processing technology by allowing automated tools to isolate a much wider range of individual instruments from a mixed music recording.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
     {
-      "id": "web:3bf7f4bcfffbb288",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "source": "blog:openai",
-      "category": "Industry",
-      "score": 3.69,
+      "id": "arxiv:2612.26075",
+      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+      "url": "https://huggingface.co/papers/2612.26075",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 4.081,
       "signals": {
-        "hf_upvotes": 0,
+        "hf_upvotes": 41,
         "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-17T00:00:00Z",
-      "summary": "Matcha brand PerfectTed is integrating OpenAI tools across its business operations, from conceptualizing custom 3D-printed event displays using ChatGPT to automating routine workflows. The company employs a dedicated Head of AI and internal automation champions to train staff and scale these capabilities as it expands globally. Co-founder Marisa Poster used ChatGPT to quickly design a physical product display, demonstrating how the technology supports daily business tasks.",
-      "why_it_matters": "It offers a practical look at how a growing consumer goods company adopts and internalizes generative AI tools across various departments.",
+      "published_at": "2026-12-16T07:46:03Z",
+      "summary": "The paper addresses the challenge of streaming video understanding in multimodal models, where balancing historical memory and real-time perception is difficult. It introduces StreamDuo, a self-distillation framework that separates past event semantics (handled by a history teacher using compact captions) from present visual cues (handled by a realtime teacher using recent frames). Experiments show this approach outperforms existing streaming memory models and video agents.",
+      "why_it_matters": "It provides a more effective way for AI models to process continuous video streams without losing fine-grained immediate details or long-term context.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
   ],
   "more": [
     {
-      "id": "arxiv:2612.27215",
-      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-      "url": "https://huggingface.co/papers/2612.27215",
-      "source": "hf_papers",
-      "category": "Training method"
+      "id": "web:c0c6a768336802f1",
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "source": "hn",
+      "category": "Industry"
     },
     {
-      "id": "web:fa3cb8f4cc193f30",
-      "title": "Building planetary resilience against disease outbreaks",
-      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
-      "source": "blog:google_research",
+      "id": "web:ed2ff309407ae54c",
+      "title": "New Mistral Model",
+      "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:e621cbb3e635ef59",
+      "title": "Mistral 5 Flash",
+      "url": "https://docs.mistral.ai/models/mistral-5-flash",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:4838cb784b65f50a",
+      "title": "If AI takes all the jobs, what will people do all day?",
+      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "github:kaicianflone/loomnano",
+      "title": "LoomNano: Three tiny transformers you can train from scratch",
+      "url": "https://github.com/kaicianflone/LoomNano",
+      "source": "hn",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.26709",
+      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "url": "https://huggingface.co/papers/2612.26709",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "web:826ff95d406e8277",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "blog:huggingface",
+      "category": "Industry"
+    },
+    {
+      "id": "web:bb6f3f5d47770d45",
+      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+      "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+      "source": "blog:nvidia",
+      "category": "Industry"
+    },
+    {
+      "id": "web:f4110be563fa6a85",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "blog:huggingface",
+      "category": "Industry"
+    },
+    {
+      "id": "web:7379159793efdd5e",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "blog:openai",
+      "category": "Industry"
+    },
+    {
+      "id": "web:beb6613493e0a01c",
+      "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+      "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+      "source": "blog:nvidia",
+      "category": "Industry"
+    },
+    {
+      "id": "web:f15986585cb49ebb",
+      "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+      "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
+      "source": "blog:nvidia",
+      "category": "Industry"
+    },
+    {
+      "id": "web:d1914c6140c3ffe0",
+      "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+      "source": "blog:nvidia",
+      "category": "Industry"
+    },
+    {
+      "id": "arxiv:2611.09218",
+      "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+      "url": "https://huggingface.co/papers/2611.09218",
+      "source": "hf_papers",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "web:5a24afdabc98c83a",
+      "title": "A Framework for Anonymizing Unstructured Data",
+      "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+      "source": "blog:meta",
+      "category": "Industry"
+    },
+    {
+      "id": "web:3bf7f4bcfffbb288",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "blog:openai",
+      "category": "Industry"
+    },
+    {
+      "id": "web:2521eacaea280db2",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "blog:huggingface",
+      "category": "Industry"
+    },
+    {
+      "id": "web:824bc9422260b81c",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "blog:huggingface",
       "category": "Industry"
     },
     {
@@ -299,9 +411,16 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.27231",
-      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-      "url": "https://huggingface.co/papers/2612.27231",
+      "id": "web:fa3cb8f4cc193f30",
+      "title": "Building planetary resilience against disease outbreaks",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+      "source": "blog:google_research",
+      "category": "Industry"
+    },
+    {
+      "id": "arxiv:2612.25282",
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "url": "https://huggingface.co/papers/2612.25282",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -309,6 +428,13 @@
       "id": "arxiv:2612.23105",
       "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
       "url": "https://huggingface.co/papers/2612.23105",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.27231",
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "url": "https://huggingface.co/papers/2612.27231",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -348,16 +474,16 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.24998",
-      "title": "Grounding Dexterous World Action Models in Physical Representations",
-      "url": "https://huggingface.co/papers/2612.24998",
+      "id": "arxiv:2612.26249",
+      "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
+      "url": "https://huggingface.co/papers/2612.26249",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.26249",
-      "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
-      "url": "https://huggingface.co/papers/2612.26249",
+      "id": "arxiv:2612.24998",
+      "title": "Grounding Dexterous World Action Models in Physical Representations",
+      "url": "https://huggingface.co/papers/2612.24998",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -369,9 +495,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.27220",
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "url": "https://huggingface.co/papers/2612.27220",
+      "id": "arxiv:2612.25636",
+      "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+      "url": "https://huggingface.co/papers/2612.25636",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.26601",
+      "title": "Implicit Neural Tokenizers",
+      "url": "https://huggingface.co/papers/2612.26601",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -390,13 +523,6 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.26255",
-      "title": "JevAgent: Bringing Decision Models into Agent Systems",
-      "url": "https://huggingface.co/papers/2612.26255",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.26213",
       "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
       "url": "https://huggingface.co/papers/2612.26213",
@@ -411,30 +537,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.19947",
-      "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
-      "url": "https://huggingface.co/papers/2612.19947",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.25075",
-      "title": "Theta: A Foundation Model of Neural Networks",
-      "url": "https://huggingface.co/papers/2612.25075",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.07945",
-      "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
-      "url": "https://huggingface.co/papers/2612.07945",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.24195",
-      "title": "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body",
-      "url": "https://huggingface.co/papers/2612.24195",
+      "id": "arxiv:2612.26255",
+      "title": "JevAgent: Bringing Decision Models into Agent Systems",
+      "url": "https://huggingface.co/papers/2612.26255",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -446,114 +551,9 @@
       "category": "Training method"
     },
     {
-      "id": "arxiv:2612.25078",
-      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
-      "url": "https://huggingface.co/papers/2612.25078",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.25016",
-      "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
-      "url": "https://huggingface.co/papers/2612.25016",
-      "source": "hf_papers",
-      "category": "Training method"
-    },
-    {
-      "id": "arxiv:2612.26601",
-      "title": "Implicit Neural Tokenizers",
-      "url": "https://huggingface.co/papers/2612.26601",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.10446",
-      "title": "Coarse-to-Sparse Diffusion for Efficient Image and Video Generation",
-      "url": "https://huggingface.co/papers/2612.10446",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.22806",
-      "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
-      "url": "https://huggingface.co/papers/2612.22806",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2607.27955",
-      "title": "SciSchema.org: A Multidisciplinary Collection of Schemas for Structured Scientific Process Descriptions",
-      "url": "https://huggingface.co/papers/2607.27955",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.25663",
-      "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
-      "url": "https://huggingface.co/papers/2612.25663",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.22969",
-      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-      "url": "https://huggingface.co/papers/2612.22969",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.12963",
-      "title": "WildTrack3D: Metric 3D Tracking in the Wild",
-      "url": "https://huggingface.co/papers/2612.12963",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.20218",
-      "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
-      "url": "https://huggingface.co/papers/2612.20218",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.00919",
-      "title": "Residual Ordered Action Tokenization",
-      "url": "https://huggingface.co/papers/2612.00919",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.25095",
-      "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
-      "url": "https://huggingface.co/papers/2612.25095",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.09835",
-      "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
-      "url": "https://huggingface.co/papers/2612.09835",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.07094",
-      "title": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
-      "url": "https://huggingface.co/papers/2612.07094",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.27229",
-      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
-      "url": "https://huggingface.co/papers/2612.27229",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.27224",
-      "title": "NanoRelive: Interactive Video Replay in Real Time",
-      "url": "https://huggingface.co/papers/2612.27224",
+      "id": "arxiv:2612.25388",
+      "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
+      "url": "https://huggingface.co/papers/2612.25388",
       "source": "hf_papers",
       "category": "Research"
     }

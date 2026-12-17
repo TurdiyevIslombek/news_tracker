@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T13:21:47Z",
+  "generated_at": "2026-12-17T22:13:36Z",
   "latest": "2026-12-17",
   "days": [
     {
       "date": "2026-12-17",
-      "headline": "Recent developments in artificial intelligence include new safety benchmarks for embodied AI, a video generation model called PixVerse-Omni that produces 90-second clips, and an 80-year-old Zen practitioner's release of an AI-powered wisdom playground. Meanwhile, researchers are addressing communication issues like attention misalignment in AI assistants, and industry discussions continue around unedited text outputs and the release of machine-generated code proofs.",
+      "headline": "Mistral releases new AI models developed with NVIDIA, while researchers introduce tools to evaluate safety and generate scientific discoveries using AI agents.",
       "item_count": 15,
-      "generated_at": "2026-12-17T13:21:00Z"
+      "generated_at": "2026-12-17T22:12:57Z"
     },
     {
       "date": "2026-12-16",
       "headline": "Today in AI developments, Google DeepMind introduced a cybersecurity model called Gemini Titanium, while researchers and open-source advocates released new panoramic vision tools, desktop agents, and interactive world models. Meanwhile, an open letter urged the U.S. Congress to protect open-source AI from restrictive legislation and export rules.",
       "item_count": 15,
-      "generated_at": "2026-12-17T13:21:00Z"
+      "generated_at": "2026-12-17T22:12:57Z"
     },
     {
       "date": "2026-12-15",
       "headline": "Today's updates include new desktop and mobile AI agents from Google and open-source developers, a new OpenAI model focused on video and 3D animation, and research advancements in physics and model training efficiency.",
       "item_count": 15,
-      "generated_at": "2026-12-17T13:21:00Z"
+      "generated_at": "2026-12-17T22:12:57Z"
     },
     {
       "date": "2026-12-14",
@@ -31,7 +31,7 @@
       "date": "2026-12-13",
       "headline": "Recent AI developments include research tracking massive text generation rates by large language models, OpenAI's verification of formal math proofs, and the detection of a malicious software campaign targeting AI agents. Additionally, new tools and subscription updates have emerged for open-weight models and Anthropic's Claude, while other industry reports note a revenue slowdown and an HDMI encryption exploit.",
       "item_count": 14,
-      "generated_at": "2026-12-17T13:21:00Z"
+      "generated_at": "2026-12-17T22:12:57Z"
     },
     {
       "date": "2026-12-12",

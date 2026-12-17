@@ -312,14 +312,14 @@
     "status": "done"
   },
   "2026-12-17": {
-    "headline": "Recent developments in artificial intelligence include new safety benchmarks for embodied AI, a video generation model called PixVerse-Omni that produces 90-second clips, and an 80-year-old Zen practitioner's release of an AI-powered wisdom playground. Meanwhile, researchers are addressing communication issues like attention misalignment in AI assistants, and industry discussions continue around unedited text outputs and the release of machine-generated code proofs.",
+    "headline": "Mistral releases new AI models developed with NVIDIA, while researchers introduce tools to evaluate safety and generate scientific discoveries using AI agents.",
     "basis": [
-      "arxiv:2612.11568",
       "arxiv:2612.21936",
-      "arxiv:2612.23913",
       "hn:50927814",
-      "web:7ae2946bb0aa9f2e",
-      "web:c0c6a768336802f1"
+      "web:329aa057841bfb64",
+      "web:50a40c75ee0d86bc",
+      "web:773bfe3304b7d92f",
+      "web:7ae2946bb0aa9f2e"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
