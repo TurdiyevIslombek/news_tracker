@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T06:02:55Z",
+  "generated_at": "2026-12-17T13:21:47Z",
   "latest": "2026-12-17",
   "days": [
     {
       "date": "2026-12-17",
-      "headline": "Today's developments in artificial intelligence include new research into safety benchmarks for embodied AI and human-AI communication friction, alongside open-source releases like tiny trainable models and a historical discussion web app. Industry updates also feature Meta's new framework for anonymizing text data for training, a critique of Anthropic's release of machine-generated code proofs, and broader discussions regarding unedited AI text sharing.",
+      "headline": "Recent developments in artificial intelligence include new safety benchmarks for embodied AI, a video generation model called PixVerse-Omni that produces 90-second clips, and an 80-year-old Zen practitioner's release of an AI-powered wisdom playground. Meanwhile, researchers are addressing communication issues like attention misalignment in AI assistants, and industry discussions continue around unedited text outputs and the release of machine-generated code proofs.",
       "item_count": 15,
-      "generated_at": "2026-12-17T06:01:53Z"
+      "generated_at": "2026-12-17T13:21:00Z"
     },
     {
       "date": "2026-12-16",
-      "headline": "Today's AI developments include new cybersecurity and video models, industry concerns over legislation and cyber threats, and research highlighting ongoing challenges in medical imaging.",
+      "headline": "Today in AI developments, Google DeepMind introduced a cybersecurity model called Gemini Titanium, while researchers and open-source advocates released new panoramic vision tools, desktop agents, and interactive world models. Meanwhile, an open letter urged the U.S. Congress to protect open-source AI from restrictive legislation and export rules.",
       "item_count": 15,
-      "generated_at": "2026-12-17T06:01:53Z"
+      "generated_at": "2026-12-17T13:21:00Z"
     },
     {
       "date": "2026-12-15",
       "headline": "Today's updates include new desktop and mobile AI agents from Google and open-source developers, a new OpenAI model focused on video and 3D animation, and research advancements in physics and model training efficiency.",
       "item_count": 15,
-      "generated_at": "2026-12-17T06:01:53Z"
+      "generated_at": "2026-12-17T13:21:00Z"
     },
     {
       "date": "2026-12-14",
@@ -31,7 +31,7 @@
       "date": "2026-12-13",
       "headline": "Recent AI developments include research tracking massive text generation rates by large language models, OpenAI's verification of formal math proofs, and the detection of a malicious software campaign targeting AI agents. Additionally, new tools and subscription updates have emerged for open-weight models and Anthropic's Claude, while other industry reports note a revenue slowdown and an HDMI encryption exploit.",
       "item_count": 14,
-      "generated_at": "2026-12-17T06:01:53Z"
+      "generated_at": "2026-12-17T13:21:00Z"
     },
     {
       "date": "2026-12-12",

@@ -299,24 +299,24 @@
     "status": "done"
   },
   "2026-12-16": {
-    "headline": "Today's AI developments include new cybersecurity and video models, industry concerns over legislation and cyber threats, and research highlighting ongoing challenges in medical imaging.",
+    "headline": "Today in AI developments, Google DeepMind introduced a cybersecurity model called Gemini Titanium, while researchers and open-source advocates released new panoramic vision tools, desktop agents, and interactive world models. Meanwhile, an open letter urged the U.S. Congress to protect open-source AI from restrictive legislation and export rules.",
     "basis": [
       "arxiv:2612.22573",
-      "web:5e50b562eab361bc",
+      "github:saadkamal/opensky",
       "web:6d1aade10c4ed9f3",
+      "web:80bbb0937fe62e44",
       "web:9416cef38355a076",
-      "web:99279744a8b41a7f",
-      "web:ec9656834597b088"
+      "web:99279744a8b41a7f"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
   },
   "2026-12-17": {
-    "headline": "Today's developments in artificial intelligence include new research into safety benchmarks for embodied AI and human-AI communication friction, alongside open-source releases like tiny trainable models and a historical discussion web app. Industry updates also feature Meta's new framework for anonymizing text data for training, a critique of Anthropic's release of machine-generated code proofs, and broader discussions regarding unedited AI text sharing.",
+    "headline": "Recent developments in artificial intelligence include new safety benchmarks for embodied AI, a video generation model called PixVerse-Omni that produces 90-second clips, and an 80-year-old Zen practitioner's release of an AI-powered wisdom playground. Meanwhile, researchers are addressing communication issues like attention misalignment in AI assistants, and industry discussions continue around unedited text outputs and the release of machine-generated code proofs.",
     "basis": [
       "arxiv:2612.11568",
       "arxiv:2612.21936",
-      "github:kaicianflone/loomnano",
+      "arxiv:2612.23913",
       "hn:50927814",
       "web:7ae2946bb0aa9f2e",
       "web:c0c6a768336802f1"

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "date": "2026-12-16",
-  "generated_at": "2026-12-17T06:01:53Z",
-  "headline": "Today's AI developments include new cybersecurity and video models, industry concerns over legislation and cyber threats, and research highlighting ongoing challenges in medical imaging.",
+  "generated_at": "2026-12-17T13:21:00Z",
+  "headline": "Today in AI developments, Google DeepMind introduced a cybersecurity model called Gemini Titanium, while researchers and open-source advocates released new panoramic vision tools, desktop agents, and interactive world models. Meanwhile, an open letter urged the U.S. Congress to protect open-source AI from restrictive legislation and export rules.",
   "headline_status": "done",
   "items": [
     {
@@ -11,10 +11,10 @@
       "url": "https://openintelligence.foundation/protect-open-models/",
       "source": "hn",
       "category": "Industry",
-      "score": 6.182,
+      "score": 6.192,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1180,
+        "hn_points": 1196,
         "github_stars": 0
       },
       "published_at": "2026-12-16T00:36:57Z",
@@ -29,10 +29,10 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "hn",
       "category": "Model release",
-      "score": 6.011,
+      "score": 6.067,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 672,
+        "hn_points": 720,
         "github_stars": 0
       },
       "published_at": "2026-12-16T16:03:28Z",
@@ -47,9 +47,9 @@
       "url": "https://huggingface.co/papers/2612.22573",
       "source": "hf_papers",
       "category": "Research",
-      "score": 6.006,
+      "score": 6.055,
       "signals": {
-        "hf_upvotes": 242,
+        "hf_upvotes": 254,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -65,10 +65,10 @@
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.896,
+      "score": 5.919,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 584,
+        "hn_points": 601,
         "github_stars": 0
       },
       "published_at": "2026-12-16T15:54:59Z",
@@ -78,38 +78,38 @@
       "summary_status": "done"
     },
     {
-      "id": "web:ec9656834597b088",
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "id": "web:80bbb0937fe62e44",
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
       "source": "hn",
       "category": "Research",
-      "score": 5.767,
+      "score": 5.847,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 564,
+        "hn_points": 542,
         "github_stars": 0
       },
-      "published_at": "2026-12-16T11:02:32Z",
-      "summary": "A new independent benchmark called RadAIBench evaluated frontier and medical AI models across 356 scans and found they struggle with full CT clinical reports, failing on 81-93% of them. While these models perform well on narrow checklists or answering non-image questions, interpreting full image scans remains a major challenge.",
-      "why_it_matters": "The study highlights a significant gap between how AI performs on isolated medical tasks versus the complex, unconstrained reporting required in real-world radiology.",
+      "published_at": "2026-12-16T16:23:17Z",
+      "summary": "This essay series discusses how current AI training and usage methods conflict with decades of research on problem solving. The author highlights studies showing that finding and formulating the right problem is more critical to success than simply solving a pre-defined problem with clear constraints.",
+      "why_it_matters": "It highlights a potential mismatch between how humans naturally discover problems and how current AI models are built to generate solutions.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
     {
-      "id": "web:5e50b562eab361bc",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
+      "id": "github:saadkamal/opensky",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
       "source": "hn",
-      "category": "Industry",
-      "score": 5.735,
+      "category": "Tool / Open source",
+      "score": 5.826,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 471,
+        "hn_points": 544,
         "github_stars": 0
       },
-      "published_at": "2026-12-16T16:22:03Z",
-      "summary": "Allstate reports that its systems have faced continuous attacks from AI-driven cyberattack tools over the past several weeks. The company states it has defended against these threats and strengthened its defenses, though the response required temporary operating system outages that affected customer service.",
-      "why_it_matters": "It highlights how major financial institutions are increasingly facing automated cyber threats driven by artificial intelligence.",
+      "published_at": "2026-12-16T15:19:06Z",
+      "summary": "Opensky is a free open-source desktop agent available for macOS, Windows, and Linux that can be controlled via voice or text. It allows users to interact with their computers by opening apps, clicking buttons, scrolling, and typing across windows using various AI options.",
+      "why_it_matters": "It provides a cross-platform, open-source alternative for desktop automation agents that can operate locally or with user-provided API keys.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -137,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.22951",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.804,
+      "score": 4.817,
       "signals": {
-        "hf_upvotes": 72,
+        "hf_upvotes": 73,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -168,6 +168,24 @@
       "summary_status": "done"
     },
     {
+      "id": "github:nexu-io/opendesign-tv",
+      "title": "nexu-io/opendesign-tv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable",
+      "url": "https://github.com/nexu-io/opendesign-tv",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 4.256,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 841
+      },
+      "published_at": "2026-12-14T16:35:31Z",
+      "summary": "OpenDesign TV is an open-source, local-first alternative to platforms like Higgsfield and LibTV designed for creating short dramas and motion comics. It offers over 200 remixable templates, integrates with various coding agents and models, and aims to reduce video production costs significantly.",
+      "why_it_matters": "It provides creators with an open-source toolkit to automate and lower the cost of producing viral short video content using multiple AI models.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.11004",
       "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
       "url": "https://huggingface.co/papers/2612.11004",
@@ -191,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.21257",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.151,
+      "score": 4.177,
       "signals": {
-        "hf_upvotes": 37,
+        "hf_upvotes": 38,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -204,32 +222,14 @@
       "summary_status": "done"
     },
     {
-      "id": "github:nexu-io/opendesign-tv",
-      "title": "nexu-io/opendesign-tv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable",
-      "url": "https://github.com/nexu-io/opendesign-tv",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 4.083,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 630
-      },
-      "published_at": "2026-12-14T16:35:31Z",
-      "summary": "OpenDesign TV is an open-source, local-first alternative to platforms like Higgsfield and LibTV designed for creating short dramas and motion comics. It offers over 200 remixable templates, integrates with various coding agents and models, and aims to reduce video production costs significantly.",
-      "why_it_matters": "It provides creators with an open-source toolkit to automate and lower the cost of producing viral short video content using multiple AI models.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.24800",
       "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
       "url": "https://huggingface.co/papers/2612.24800",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.026,
+      "score": 4.079,
       "signals": {
-        "hf_upvotes": 36,
+        "hf_upvotes": 38,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -278,18 +278,18 @@
   ],
   "more": [
     {
-      "id": "github:saadkamal/opensky",
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
-      "source": "hn",
-      "category": "Tool / Open source"
-    },
-    {
-      "id": "web:80bbb0937fe62e44",
-      "title": "AI undermines decades of research on effective problem solving",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "id": "web:5e50b562eab361bc",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
       "source": "hn",
       "category": "Industry"
+    },
+    {
+      "id": "web:ec9656834597b088",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "source": "hn",
+      "category": "Research"
     },
     {
       "id": "web:e04ac360ed233e06",
@@ -341,13 +341,6 @@
       "category": "Industry"
     },
     {
-      "id": "web:8929de08e238cd1a",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "source": "hn",
-      "category": "Tool / Open source"
-    },
-    {
       "id": "hn:50922488",
       "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
       "url": "https://news.ycombinator.com/item?id=50922488",
@@ -355,16 +348,23 @@
       "category": "Industry"
     },
     {
-      "id": "web:1137d186a2f031a3",
-      "title": "Way faster lossless compression with LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "id": "web:8929de08e238cd1a",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
       "source": "hn",
-      "category": "Industry"
+      "category": "Tool / Open source"
     },
     {
       "id": "web:87cedf3ae512a1c4",
       "title": "Why I believe Anthropic is not trustworthy",
       "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:1137d186a2f031a3",
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "source": "hn",
       "category": "Industry"
     },
@@ -460,6 +460,13 @@
       "category": "Tool / Open source"
     },
     {
+      "id": "arxiv:2612.23625",
+      "title": "Finding scientific opportunities for artificial intelligence",
+      "url": "https://huggingface.co/papers/2612.23625",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "web:3234257a61f6ade9",
       "title": "The judgement bubble",
       "url": "https://openai.com/index/the-judgement-bubble",
@@ -492,13 +499,6 @@
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
       "source": "blog:deepmind",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.23625",
-      "title": "Finding scientific opportunities for artificial intelligence",
-      "url": "https://huggingface.co/papers/2612.23625",
-      "source": "hf_papers",
       "category": "Research"
     },
     {

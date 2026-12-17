@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-13",
-  "generated_at": "2026-12-17T06:01:53Z",
+  "generated_at": "2026-12-17T13:21:00Z",
   "headline": "Recent AI developments include research tracking massive text generation rates by large language models, OpenAI's verification of formal math proofs, and the detection of a malicious software campaign targeting AI agents. Additionally, new tools and subscription updates have emerged for open-weight models and Anthropic's Claude, while other industry reports note a revenue slowdown and an HDMI encryption exploit.",
   "headline_status": "done",
   "items": [
@@ -209,11 +209,11 @@
       "url": "https://github.com/priyankavergadia/fde-cookbook",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.63,
+      "score": 3.636,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 322
+        "github_stars": 325
       },
       "published_at": "2026-12-11T06:53:10Z",
       "summary": "The FDE Cookbook is a 30-day series providing AI system design recipes and runnable applications, along with customer-facing soft skills and interview preparation. Each recipe addresses a specific engineering challenge, such as designing search tools over millions of documents or building coding agents.",
