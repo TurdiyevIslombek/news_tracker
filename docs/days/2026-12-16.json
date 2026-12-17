@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T21:11:25Z",
-  "headline": "Today's developments feature new model releases for cybersecurity and video generation, alongside research showing current AI limitations in interpreting full medical CT reports. Additionally, an open letter asks the U.S. Congress to protect open-source AI, while details on an FTC settlement involving Google remain unclear.",
+  "generated_at": "2026-12-17T06:01:53Z",
+  "headline": "Today's AI developments include new cybersecurity and video models, industry concerns over legislation and cyber threats, and research highlighting ongoing challenges in medical imaging.",
   "headline_status": "done",
   "items": [
     {
@@ -11,10 +11,10 @@
       "url": "https://openintelligence.foundation/protect-open-models/",
       "source": "hn",
       "category": "Industry",
-      "score": 6.196,
+      "score": 6.182,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1140,
+        "hn_points": 1180,
         "github_stars": 0
       },
       "published_at": "2026-12-16T00:36:57Z",
@@ -24,14 +24,32 @@
       "summary_status": "done"
     },
     {
+      "id": "web:6d1aade10c4ed9f3",
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "hn",
+      "category": "Model release",
+      "score": 6.011,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 672,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-16T16:03:28Z",
+      "summary": "Google DeepMind has introduced Gemini Titanium, a frontier cybersecurity model designed for cyber defense and complex security-testing workflows. Available to approved partners through a tightly governed tier, the model demonstrated strong performance in finding vulnerabilities and generating patches during internal tests.",
+      "why_it_matters": "It marks a specialized push by Google to deploy frontier AI models specifically for high-stakes cybersecurity defense and automated vulnerability discovery.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.22573",
       "title": "360°-JEPA: Latent Prediction Is All You Need",
       "url": "https://huggingface.co/papers/2612.22573",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.949,
+      "score": 6.006,
       "signals": {
-        "hf_upvotes": 219,
+        "hf_upvotes": 242,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -42,51 +60,15 @@
       "summary_status": "done"
     },
     {
-      "id": "web:6d1aade10c4ed9f3",
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "hn",
-      "category": "Model release",
-      "score": 5.921,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 553,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-16T16:03:28Z",
-      "summary": "Google DeepMind has introduced Gemini Titanium, a frontier cybersecurity model designed for cyber defense and complex security-testing workflows. Available to approved partners through a tightly governed tier, the model demonstrated strong performance in finding vulnerabilities and generating patches during internal tests.",
-      "why_it_matters": "It marks a specialized push by Google to deploy frontier AI models specifically for high-stakes cybersecurity defense and automated vulnerability discovery.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:ec9656834597b088",
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "source": "hn",
-      "category": "Research",
-      "score": 5.811,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 555,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-16T11:02:32Z",
-      "summary": "A new independent benchmark called RadAIBench evaluated frontier and medical AI models across 356 scans and found they struggle with full CT clinical reports, failing on 81-93% of them. While these models perform well on narrow checklists or answering non-image questions, interpreting full image scans remains a major challenge.",
-      "why_it_matters": "The study highlights a significant gap between how AI performs on isolated medical tasks versus the complex, unconstrained reporting required in real-world radiology.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "web:9416cef38355a076",
       "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.779,
+      "score": 5.896,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 465,
+        "hn_points": 584,
         "github_stars": 0
       },
       "published_at": "2026-12-16T15:54:59Z",
@@ -96,20 +78,38 @@
       "summary_status": "done"
     },
     {
-      "id": "web:e04ac360ed233e06",
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "id": "web:ec9656834597b088",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "source": "hn",
-      "category": "Model release",
-      "score": 5.647,
+      "category": "Research",
+      "score": 5.767,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 601,
+        "hn_points": 564,
         "github_stars": 0
       },
-      "published_at": "2026-12-15T22:07:20Z",
-      "summary": "Google is releasing Gemini Decision 2, a new decision model that supports native text, image, audio, video, and PDF inputs. Instead of generating text word-by-word, it evaluates inputs against fixed questions to return probability scores in one step. It is available via Google AI Studio and Gemini for business at $0.10 per 1 million input tokens.",
-      "why_it_matters": "This model offers a faster, specialized alternative to traditional generative AI for tasks like document compliance checking, video frame judging, and rubric scoring.",
+      "published_at": "2026-12-16T11:02:32Z",
+      "summary": "A new independent benchmark called RadAIBench evaluated frontier and medical AI models across 356 scans and found they struggle with full CT clinical reports, failing on 81-93% of them. While these models perform well on narrow checklists or answering non-image questions, interpreting full image scans remains a major challenge.",
+      "why_it_matters": "The study highlights a significant gap between how AI performs on isolated medical tasks versus the complex, unconstrained reporting required in real-world radiology.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:5e50b562eab361bc",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.735,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 471,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-16T16:22:03Z",
+      "summary": "Allstate reports that its systems have faced continuous attacks from AI-driven cyberattack tools over the past several weeks. The company states it has defended against these threats and strengthened its defenses, though the response required temporary operating system outages that affected customer service.",
+      "why_it_matters": "It highlights how major financial institutions are increasingly facing automated cyber threats driven by artificial intelligence.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -119,9 +119,9 @@
       "url": "https://huggingface.co/papers/2612.22396",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.785,
+      "score": 5.034,
       "signals": {
-        "hf_upvotes": 89,
+        "hf_upvotes": 117,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -137,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.22951",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.682,
+      "score": 4.804,
       "signals": {
-        "hf_upvotes": 61,
+        "hf_upvotes": 72,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -155,9 +155,9 @@
       "url": "https://huggingface.co/papers/2612.15996",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.328,
+      "score": 4.458,
       "signals": {
-        "hf_upvotes": 15,
+        "hf_upvotes": 18,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -173,9 +173,9 @@
       "url": "https://huggingface.co/papers/2612.11004",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.219,
+      "score": 4.251,
       "signals": {
-        "hf_upvotes": 38,
+        "hf_upvotes": 41,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -191,9 +191,9 @@
       "url": "https://huggingface.co/papers/2612.21257",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.139,
+      "score": 4.151,
       "signals": {
-        "hf_upvotes": 35,
+        "hf_upvotes": 37,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -204,14 +204,32 @@
       "summary_status": "done"
     },
     {
+      "id": "github:nexu-io/opendesign-tv",
+      "title": "nexu-io/opendesign-tv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable",
+      "url": "https://github.com/nexu-io/opendesign-tv",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 4.083,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 630
+      },
+      "published_at": "2026-12-14T16:35:31Z",
+      "summary": "OpenDesign TV is an open-source, local-first alternative to platforms like Higgsfield and LibTV designed for creating short dramas and motion comics. It offers over 200 remixable templates, integrates with various coding agents and models, and aims to reduce video production costs significantly.",
+      "why_it_matters": "It provides creators with an open-source toolkit to automate and lower the cost of producing viral short video content using multiple AI models.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.24800",
       "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
       "url": "https://huggingface.co/papers/2612.24800",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 3.975,
+      "score": 4.026,
       "signals": {
-        "hf_upvotes": 33,
+        "hf_upvotes": 36,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -227,7 +245,7 @@
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "source": "blog:deepmind",
       "category": "Model release",
-      "score": 3.969,
+      "score": 3.896,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -240,32 +258,14 @@
       "summary_status": "done"
     },
     {
-      "id": "web:4cbfc223236424ac",
-      "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
-      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
-      "source": "blog:nvidia",
-      "category": "Tool / Open source",
-      "score": 3.89,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-16T17:00:00Z",
-      "summary": "NVIDIA has open-sourced the Agent Package Specification and introduced signed, OCI-packaged skills to make the distribution of agentic artifacts more secure. Enterprises can now retrieve versioned, cryptographically verified skills and plugins from catalogs to ensure coding agents only run approved code.",
-      "why_it_matters": "It establishes a standardized security and verification framework for distributing executable tools and plugins to AI coding agents.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.13532",
       "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
       "url": "https://huggingface.co/papers/2612.13532",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.887,
+      "score": 3.881,
       "signals": {
-        "hf_upvotes": 27,
+        "hf_upvotes": 28,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -278,20 +278,6 @@
   ],
   "more": [
     {
-      "id": "web:69aa693c4a92cd92",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
-      "id": "web:5e50b562eab361bc",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
       "id": "github:saadkamal/opensky",
       "title": "Opensky – Open-source alternative to OpenAI Skydive",
       "url": "https://github.com/saadkamal/opensky",
@@ -299,16 +285,37 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "web:9f04a7b7eb00a2b3",
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "id": "web:80bbb0937fe62e44",
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
       "source": "hn",
       "category": "Industry"
     },
     {
-      "id": "web:80bbb0937fe62e44",
-      "title": "AI undermines decades of research on effective problem solving",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "id": "web:e04ac360ed233e06",
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "hn",
+      "category": "Model release"
+    },
+    {
+      "id": "web:69aa693c4a92cd92",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:46a107ca0988dae4",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:9f04a7b7eb00a2b3",
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "source": "hn",
       "category": "Industry"
     },
@@ -327,6 +334,13 @@
       "category": "Industry"
     },
     {
+      "id": "web:c2d84007833d23a2",
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
       "id": "web:8929de08e238cd1a",
       "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
       "url": "https://jo3-l.dev/posts/chonky-sdk/",
@@ -334,16 +348,16 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "web:1137d186a2f031a3",
-      "title": "Way faster lossless compression with LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "id": "hn:50922488",
+      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+      "url": "https://news.ycombinator.com/item?id=50922488",
       "source": "hn",
       "category": "Industry"
     },
     {
-      "id": "hn:50922488",
-      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
-      "url": "https://news.ycombinator.com/item?id=50922488",
+      "id": "web:1137d186a2f031a3",
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "source": "hn",
       "category": "Industry"
     },
@@ -355,13 +369,6 @@
       "category": "Industry"
     },
     {
-      "id": "web:8bdfbfb95bdb466f",
-      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
       "id": "web:cb6abc3bd12f0986",
       "title": "ChatGPT: Chat, Work and Codex now share usage limits",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
@@ -369,16 +376,9 @@
       "category": "Industry"
     },
     {
-      "id": "web:46a107ca0988dae4",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
-      "id": "web:c2d84007833d23a2",
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "id": "web:8bdfbfb95bdb466f",
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
       "source": "hn",
       "category": "Industry"
     },
@@ -395,6 +395,13 @@
       "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
       "source": "hn",
       "category": "Industry"
+    },
+    {
+      "id": "web:4cbfc223236424ac",
+      "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+      "source": "blog:nvidia",
+      "category": "Tool / Open source"
     },
     {
       "id": "web:23695ecd0b830734",
@@ -416,13 +423,6 @@
       "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
       "source": "blog:huggingface",
       "category": "Industry"
-    },
-    {
-      "id": "github:nexu-io/opendesign-tv",
-      "title": "nexu-io/opendesign-tv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable",
-      "url": "https://github.com/nexu-io/opendesign-tv",
-      "source": "github",
-      "category": "Tool / Open source"
     },
     {
       "id": "web:bab42aca1526c7eb",
@@ -451,6 +451,13 @@
       "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
       "source": "blog:google_research",
       "category": "Industry"
+    },
+    {
+      "id": "github:linus-ma/cryptoperpml",
+      "title": "Linus-Ma/CryptoPerpML: Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTo",
+      "url": "https://github.com/Linus-Ma/CryptoPerpML",
+      "source": "github",
+      "category": "Tool / Open source"
     },
     {
       "id": "web:3234257a61f6ade9",
@@ -485,6 +492,13 @@
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
       "source": "blog:deepmind",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.23625",
+      "title": "Finding scientific opportunities for artificial intelligence",
+      "url": "https://huggingface.co/papers/2612.23625",
+      "source": "hf_papers",
       "category": "Research"
     },
     {
@@ -523,11 +537,11 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2612.23625",
-      "title": "Finding scientific opportunities for artificial intelligence",
-      "url": "https://huggingface.co/papers/2612.23625",
-      "source": "hf_papers",
-      "category": "Research"
+      "id": "github:sakanaai/sakanacode",
+      "title": "SakanaAI/SakanaCode: Sakana Code: An open-source, extensible coding agent from Sakana AI. It includes Sakana Code CLI, a frontend-agnostic R",
+      "url": "https://github.com/SakanaAI/SakanaCode",
+      "source": "github",
+      "category": "Tool / Open source"
     },
     {
       "id": "web:6276ecf02783ca15",
@@ -537,25 +551,11 @@
       "category": "Industry"
     },
     {
-      "id": "github:sakanaai/sakanacode",
-      "title": "SakanaAI/SakanaCode: Sakana Code: An open-source, extensible coding agent from Sakana AI. It includes Sakana Code CLI, a frontend-agnostic R",
-      "url": "https://github.com/SakanaAI/SakanaCode",
-      "source": "github",
-      "category": "Tool / Open source"
-    },
-    {
       "id": "github:drhazemali/well-architected",
       "title": "DrHazemAli/well-architected: Well Architected is a complete architectural framework for mission-critical software: principles, references, d",
       "url": "https://github.com/DrHazemAli/well-architected",
       "source": "github",
       "category": "Tool / Open source"
-    },
-    {
-      "id": "web:1c1029e3ac6adc66",
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "source": "blog:huggingface",
-      "category": "Model release"
     }
   ]
 }

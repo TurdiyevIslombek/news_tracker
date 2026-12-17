@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-15",
-  "generated_at": "2026-12-16T21:11:25Z",
+  "generated_at": "2026-12-17T06:01:53Z",
   "headline": "Today's updates include new desktop and mobile AI agents from Google and open-source developers, a new OpenAI model focused on video and 3D animation, and research advancements in physics and model training efficiency.",
   "headline_status": "done",
   "items": [
@@ -11,11 +11,11 @@
       "url": "https://github.com/walidboulanouar/freefall",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 6.379,
+      "score": 6.474,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 17590
+        "github_stars": 20606
       },
       "published_at": "2026-12-15T00:03:35Z",
       "summary": "Freefall is an open-source macOS agent that uses voice and screen capture to perform tasks. It is designed to work with various AI models, including those from OpenAI, Anthropic, Google, or local models via Ollama and other providers.",
@@ -83,9 +83,9 @@
       "url": "https://huggingface.co/papers/2612.21487",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.521,
+      "score": 5.574,
       "signals": {
-        "hf_upvotes": 54,
+        "hf_upvotes": 57,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -119,9 +119,9 @@
       "url": "https://huggingface.co/papers/2612.20313",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 5.119,
+      "score": 5.129,
       "signals": {
-        "hf_upvotes": 99,
+        "hf_upvotes": 100,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -191,9 +191,9 @@
       "url": "https://huggingface.co/papers/2612.21728",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.405,
+      "score": 4.425,
       "signals": {
-        "hf_upvotes": 48,
+        "hf_upvotes": 49,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -227,9 +227,9 @@
       "url": "https://huggingface.co/papers/2612.18082",
       "source": "hf_papers",
       "category": "Tool / Open source",
-      "score": 4.202,
+      "score": 4.227,
       "signals": {
-        "hf_upvotes": 39,
+        "hf_upvotes": 40,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -245,11 +245,11 @@
       "url": "https://github.com/ds-kimi/keytremor",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.148,
+      "score": 4.178,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 605
+        "github_stars": 636
       },
       "published_at": "2026-12-14T05:09:41Z",
       "summary": "Keytremor is a project demonstrating that a small neural network can identify keystrokes on a MacBook by analyzing vibrations captured by the laptop's built-in motion sensors. The tool includes a demonstration, evaluation methods, and potential defenses against this type of side-channel attack.",
@@ -348,16 +348,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.18693",
-      "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
-      "url": "https://huggingface.co/papers/2612.18693",
+      "id": "arxiv:2612.21970",
+      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+      "url": "https://huggingface.co/papers/2612.21970",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.21970",
-      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
-      "url": "https://huggingface.co/papers/2612.21970",
+      "id": "arxiv:2612.18693",
+      "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+      "url": "https://huggingface.co/papers/2612.18693",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -481,6 +481,20 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.21234",
+      "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
+      "url": "https://huggingface.co/papers/2612.21234",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "github:carm1ne6/jailbreak-every-ai",
+      "title": "Carm1ne6/jailbreak-every-ai: One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does clau",
+      "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
       "id": "arxiv:2612.06439",
       "title": "Flux Learns to Write",
       "url": "https://huggingface.co/papers/2612.06439",
@@ -495,25 +509,11 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "github:carm1ne6/jailbreak-every-ai",
-      "title": "Carm1ne6/jailbreak-every-ai: One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does clau",
-      "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
-      "source": "github",
-      "category": "Tool / Open source"
-    },
-    {
       "id": "github:agricidaniel/prompting-master-brain",
       "title": "AgriciDaniel/prompting-master-brain: Free prompt engineering brain for Claude, Gemini & ChatGPT/Codex. Source-cited playbooks, prompt templa",
       "url": "https://github.com/AgriciDaniel/prompting-master-brain",
       "source": "github",
       "category": "Tool / Open source"
-    },
-    {
-      "id": "arxiv:2612.21234",
-      "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
-      "url": "https://huggingface.co/papers/2612.21234",
-      "source": "hf_papers",
-      "category": "Research"
     },
     {
       "id": "arxiv:2612.16782",
@@ -551,9 +551,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.18003",
-      "title": "Self-Awareness in Frontier Language Models",
-      "url": "https://huggingface.co/papers/2612.18003",
+      "id": "arxiv:2612.20074",
+      "title": "Self-Shot In-Context Learning for Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.20074",
       "source": "hf_papers",
       "category": "Research"
     }

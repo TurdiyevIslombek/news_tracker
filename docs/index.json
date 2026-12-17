@@ -1,19 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T21:11:55Z",
-  "latest": "2026-12-16",
+  "generated_at": "2026-12-17T06:02:55Z",
+  "latest": "2026-12-17",
   "days": [
     {
-      "date": "2026-12-16",
-      "headline": "Today's developments feature new model releases for cybersecurity and video generation, alongside research showing current AI limitations in interpreting full medical CT reports. Additionally, an open letter asks the U.S. Congress to protect open-source AI, while details on an FTC settlement involving Google remain unclear.",
+      "date": "2026-12-17",
+      "headline": "Today's developments in artificial intelligence include new research into safety benchmarks for embodied AI and human-AI communication friction, alongside open-source releases like tiny trainable models and a historical discussion web app. Industry updates also feature Meta's new framework for anonymizing text data for training, a critique of Anthropic's release of machine-generated code proofs, and broader discussions regarding unedited AI text sharing.",
       "item_count": 15,
-      "generated_at": "2026-12-16T21:11:25Z"
+      "generated_at": "2026-12-17T06:01:53Z"
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Today's AI developments include new cybersecurity and video models, industry concerns over legislation and cyber threats, and research highlighting ongoing challenges in medical imaging.",
+      "item_count": 15,
+      "generated_at": "2026-12-17T06:01:53Z"
     },
     {
       "date": "2026-12-15",
       "headline": "Today's updates include new desktop and mobile AI agents from Google and open-source developers, a new OpenAI model focused on video and 3D animation, and research advancements in physics and model training efficiency.",
       "item_count": 15,
-      "generated_at": "2026-12-16T21:11:25Z"
+      "generated_at": "2026-12-17T06:01:53Z"
     },
     {
       "date": "2026-12-14",
@@ -25,7 +31,7 @@
       "date": "2026-12-13",
       "headline": "Recent AI developments include research tracking massive text generation rates by large language models, OpenAI's verification of formal math proofs, and the detection of a malicious software campaign targeting AI agents. Additionally, new tools and subscription updates have emerged for open-weight models and Anthropic's Claude, while other industry reports note a revenue slowdown and an HDMI encryption exploit.",
       "item_count": 14,
-      "generated_at": "2026-12-16T21:11:25Z"
+      "generated_at": "2026-12-17T06:01:53Z"
     },
     {
       "date": "2026-12-12",
