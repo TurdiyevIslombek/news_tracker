@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-16",
-  "generated_at": "2026-12-18T12:56:44Z",
+  "generated_at": "2026-12-18T22:07:52Z",
   "headline": "Today in AI developments, Google DeepMind introduced a cybersecurity model called Gemini Titanium, while researchers and open-source advocates released new panoramic vision tools, desktop agents, and interactive world models. Meanwhile, an open letter urged the U.S. Congress to protect open-source AI from restrictive legislation and export rules.",
   "headline_status": "done",
   "items": [
@@ -155,11 +155,11 @@
       "url": "https://github.com/nexu-io/opendesign-tv",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.532,
+      "score": 4.583,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 1332
+        "github_stars": 1451
       },
       "published_at": "2026-12-14T16:35:31Z",
       "summary": "OpenDesign TV is an open-source, local-first alternative to platforms like Higgsfield and LibTV designed for creating short dramas and motion comics. It offers over 200 remixable templates, integrates with various coding agents and models, and aims to reduce video production costs significantly.",
@@ -530,18 +530,18 @@
       "category": "Research"
     },
     {
-      "id": "web:b998739adf02806a",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "source": "blog:openai",
-      "category": "Industry"
-    },
-    {
       "id": "github:drhazemali/well-architected",
       "title": "DrHazemAli/well-architected: Well Architected is a complete architectural framework for mission-critical software: principles, references, d",
       "url": "https://github.com/DrHazemAli/well-architected",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "web:b998739adf02806a",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "blog:openai",
+      "category": "Industry"
     },
     {
       "id": "github:sakanaai/sakanacode",

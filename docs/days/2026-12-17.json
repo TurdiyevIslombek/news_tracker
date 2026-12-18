@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-17",
-  "generated_at": "2026-12-18T12:56:44Z",
+  "generated_at": "2026-12-18T22:07:52Z",
   "headline": "Mistral releases new AI models developed with NVIDIA, while researchers introduce tools to evaluate safety and generate scientific discoveries using AI agents.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://mistral.ai/news/mistral-5/",
       "source": "blog:mistral",
       "category": "Model release",
-      "score": 10.546,
+      "score": 10.636,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1459,
+        "hn_points": 1634,
         "github_stars": 0
       },
       "published_at": "2026-12-17T12:00:06Z",
@@ -29,10 +29,10 @@
       "url": "https://news.ycombinator.com/item?id=50927814",
       "source": "hn",
       "category": "Industry",
-      "score": 6.524,
+      "score": 6.541,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1847,
+        "hn_points": 1887,
         "github_stars": 0
       },
       "published_at": "2026-12-16T23:28:40Z",
@@ -47,10 +47,10 @@
       "url": "https://www.anthropic.com/conjectures",
       "source": "hn",
       "category": "Research",
-      "score": 5.968,
+      "score": 6.024,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 618,
+        "hn_points": 663,
         "github_stars": 0
       },
       "published_at": "2026-12-17T17:05:34Z",
@@ -83,10 +83,10 @@
       "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
       "source": "hn",
       "category": "Industry",
-      "score": 5.693,
+      "score": 5.711,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 442,
+        "hn_points": 452,
         "github_stars": 0
       },
       "published_at": "2026-12-17T16:45:43Z",
@@ -101,10 +101,10 @@
       "url": "https://wisdomtable.ai/",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.462,
+      "score": 5.476,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 493,
+        "hn_points": 502,
         "github_stars": 0
       },
       "published_at": "2026-12-16T23:02:25Z",
@@ -132,14 +132,32 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.23913",
+      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+      "url": "https://huggingface.co/papers/2612.23913",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 5.151,
+      "signals": {
+        "hf_upvotes": 37,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-17T00:00:00Z",
+      "summary": "This paper presents Cosmos-Latent-Policy, an efficient framework that uses the latent states of a video world model to train robotic action policies without needing to generate full videos. By using a lightweight latent gateway and training a small action expert, the method saves computational resources while achieving high performance across robotic environments. It outperforms several larger world-action models while using fewer resources and lower latency.",
+      "why_it_matters": "It provides a more computationally efficient way to train robotic control policies by bypassing the costly video generation step of world models.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.11568",
       "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
       "url": "https://huggingface.co/papers/2612.11568",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.129,
+      "score": 5.148,
       "signals": {
-        "hf_upvotes": 100,
+        "hf_upvotes": 102,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -150,20 +168,20 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.23913",
-      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
-      "url": "https://huggingface.co/papers/2612.23913",
+      "id": "arxiv:2612.27215",
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "url": "https://huggingface.co/papers/2612.27215",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 5.124,
+      "score": 4.391,
       "signals": {
-        "hf_upvotes": 36,
+        "hf_upvotes": 18,
         "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-17T00:00:00Z",
-      "summary": "This paper presents Cosmos-Latent-Policy, an efficient framework that uses the latent states of a video world model to train robotic action policies without needing to generate full videos. By using a lightweight latent gateway and training a small action expert, the method saves computational resources while achieving high performance across robotic environments. It outperforms several larger world-action models while using fewer resources and lower latency.",
-      "why_it_matters": "It provides a more computationally efficient way to train robotic control policies by bypassing the costly video generation step of world models.",
+      "published_at": "2026-12-16T18:58:10Z",
+      "summary": "Researchers introduced Causal Parallel Decoding Distillation, a single-stage distillation framework for autoregressive video generation that improves quality and sample diversity. The method uses a learnable key-value compressor and selector to maintain long-horizon consistency in real time without excessive attention costs.",
+      "why_it_matters": "This approach enables low-latency, high-quality streaming video generation over longer time horizons.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -186,32 +204,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.27215",
-      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-      "url": "https://huggingface.co/papers/2612.27215",
-      "source": "hf_papers",
-      "category": "Training method",
-      "score": 4.337,
-      "signals": {
-        "hf_upvotes": 17,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-16T18:58:10Z",
-      "summary": "Researchers introduced Causal Parallel Decoding Distillation, a single-stage distillation framework for autoregressive video generation that improves quality and sample diversity. The method uses a learnable key-value compressor and selector to maintain long-horizon consistency in real time without excessive attention costs.",
-      "why_it_matters": "This approach enables low-latency, high-quality streaming video generation over longer time horizons.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.21769",
       "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
       "url": "https://huggingface.co/papers/2612.21769",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.227,
+      "score": 4.251,
       "signals": {
-        "hf_upvotes": 40,
+        "hf_upvotes": 41,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -240,6 +240,24 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.25282",
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "url": "https://huggingface.co/papers/2612.25282",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 4.117,
+      "signals": {
+        "hf_upvotes": 17,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-15T18:31:32Z",
+      "summary": "This paper introduces RoVeRSI, a method for AI agents to recursively improve themselves using everyday, noisy feedback from user and system interactions rather than clean, human-reviewed data. It evaluates proposed agent changes against subsequent tasks to verify their effectiveness, allowing the system to continually evolve over time without separate supervision.",
+      "why_it_matters": "It offers a way for AI systems to keep improving automatically in real-world settings where training feedback is messy and inconsistent.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.14252",
       "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
       "url": "https://huggingface.co/papers/2612.14252",
@@ -254,24 +272,6 @@
       "published_at": "2026-12-16T00:00:00Z",
       "summary": "The authors introduce BEEP, a spatial perception model that estimates the 3D attributes and distributions of scene entities directly from RGB views. A frozen vision-language model uses this spatial belief state as an interface for reasoning, goal navigation, and active exploration. Trained exclusively on 3D annotations, BEEP outperforms previous methods across multiple passive and active spatial benchmarks.",
       "why_it_matters": "It enhances how AI agents perceive 3D environments and manage spatial uncertainty from standard visual inputs.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.26075",
-      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
-      "url": "https://huggingface.co/papers/2612.26075",
-      "source": "hf_papers",
-      "category": "Training method",
-      "score": 4.088,
-      "signals": {
-        "hf_upvotes": 42,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-16T07:46:03Z",
-      "summary": "The paper addresses the challenge of streaming video understanding in multimodal models, where balancing historical memory and real-time perception is difficult. It introduces StreamDuo, a self-distillation framework that separates past event semantics (handled by a history teacher using compact captions) from present visual cues (handled by a realtime teacher using recent frames). Experiments show this approach outperforms existing streaming memory models and video agents.",
-      "why_it_matters": "It provides a more effective way for AI models to process continuous video streams without losing fine-grained immediate details or long-term context.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
@@ -313,11 +313,11 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.25282",
-      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-      "url": "https://huggingface.co/papers/2612.25282",
+      "id": "arxiv:2612.26075",
+      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+      "url": "https://huggingface.co/papers/2612.26075",
       "source": "hf_papers",
-      "category": "Research"
+      "category": "Training method"
     },
     {
       "id": "arxiv:2612.26709",
@@ -467,6 +467,13 @@
       "category": "Tool / Open source"
     },
     {
+      "id": "arxiv:2612.25636",
+      "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+      "url": "https://huggingface.co/papers/2612.25636",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
       "id": "github:n4wmachine/creator-distill",
       "title": "n4wmachine/creator-distill: Distill a YouTube creator's channel into a reusable, updatable Markdown knowledge base for AI agents.",
       "url": "https://github.com/n4wmachine/creator-distill",
@@ -479,13 +486,6 @@
       "url": "https://huggingface.co/papers/2612.10899",
       "source": "hf_papers",
       "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.25636",
-      "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
-      "url": "https://huggingface.co/papers/2612.25636",
-      "source": "hf_papers",
-      "category": "Training method"
     },
     {
       "id": "arxiv:2612.26249",

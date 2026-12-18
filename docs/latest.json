@@ -1,19 +1,37 @@
 {
   "schema_version": 1,
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T12:56:44Z",
-  "headline": "Recent AI developments cover new benchmarks for evaluating deepfakes, world generation, and human-robot collaboration, alongside studies highlighting widespread flaws in public performance tests. In technical updates, researchers introduced tools and frameworks for running massive models locally, improving robot efficiency, and managing desktop AI assistants.",
+  "generated_at": "2026-12-18T22:07:52Z",
+  "headline": "OpenAI and Google released new voice and high-volume models respectively, while researchers introduced new tools to detect speech deepfakes and evaluate AI performance in 3D environments.",
   "headline_status": "done",
   "items": [
+    {
+      "id": "web:3aeade938fbaf241",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "blog:openai",
+      "category": "Model release",
+      "score": 9.359,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 348,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-18T08:00:00Z",
+      "summary": "OpenAI has introduced GPT-Live-1.2, a voice model featuring native support for full-duplex video that lets it listen, speak, and see at the same time. The model enables use cases like live step-by-step guidance, translating street signs, and sharing phone screens. It is rolling out as the default voice model across various ChatGPT plans and is also available via the OpenAI API.",
+      "why_it_matters": "This release expands conversational AI from voice-only to real-time multimodal interaction combining audio and live video.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
     {
       "id": "arxiv:2612.23279",
       "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
       "url": "https://huggingface.co/papers/2612.23279",
       "source": "hf_papers",
       "category": "Research",
-      "score": 6.145,
+      "score": 6.355,
       "signals": {
-        "hf_upvotes": 231,
+        "hf_upvotes": 334,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -24,15 +42,51 @@
       "summary_status": "done"
     },
     {
+      "id": "web:fb9ba942e81c1ff6",
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "hn",
+      "category": "Model release",
+      "score": 5.844,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 509,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-18T16:33:12Z",
+      "summary": "Google has announced Gemini Helium, a new model designed for high-volume workflows, multi-step tasks, and fast coding. Compared to Gemini Hydrogen, it achieves strong performance while using over 40% fewer output tokens and reducing live coding costs. It is now accessible in the Gemini API, Google AI Studio, the Gemini app, and Google Search.",
+      "why_it_matters": "Gemini Helium aims to make complex everyday tasks and automated workflows faster and more cost-effective for developers and users.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:anthropics/rattle",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "source": "hn",
+      "category": "Tool / Open source",
+      "score": 5.768,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 467,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-18T16:15:01Z",
+      "summary": "Anthropic has released a research preview of Rattle, a Rust-like, dependently-typed programming language aimed at end-to-end program verification. Designed for low-level systems programming, it seeks to provide strong correctness guarantees, fast compilation, and fast binaries. The repository includes a verified compiler and is intended to assist with mechanizing proofs as AI model intelligence increases.",
+      "why_it_matters": "It explores formal program verification as a way to ensure software safety and correctness in an era where language models write code.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:1ac17e5a29e6c465",
       "title": "Lies, Damned Lies, and AI Benchmarks",
       "url": "https://hamel.dev/blog/posts/benchmarks/",
       "source": "hn",
       "category": "Research",
-      "score": 4.979,
+      "score": 5.546,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 165,
+        "hn_points": 432,
         "github_stars": 0
       },
       "published_at": "2026-12-18T08:44:07Z",
@@ -47,10 +101,10 @@
       "url": "https://github.com/web-casa/divemakeup",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 4.873,
+      "score": 5.103,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 159,
+        "hn_points": 267,
         "github_stars": 0
       },
       "published_at": "2026-12-18T05:30:04Z",
@@ -60,38 +114,38 @@
       "summary_status": "done"
     },
     {
-      "id": "web:1501d4588131e70c",
-      "title": "AI companies said the quiet part out loud",
-      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "id": "web:a112d738e6869445",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "source": "hn",
       "category": "Industry",
-      "score": 4.594,
+      "score": 4.812,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 137,
+        "hn_points": 123,
         "github_stars": 0
       },
-      "published_at": "2026-12-17T21:33:07Z",
-      "summary": "An opinion piece argues that extreme executive claims about imminent superintelligence and human-level job replacement are masking financial anxieties. Tech companies are spending hundreds of billions on data centers while facing intense price competition and a lack of customer lock-in. Suggesting industry-wide mergers indicates these leaders may be worried their products cannot justify massive valuations.",
-      "why_it_matters": "It offers a critical perspective on the economic pressures and strategic narratives driving major AI investments.",
+      "published_at": "2026-12-18T20:30:37Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The details are missing because only a title was provided.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.29238",
-      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
-      "url": "https://huggingface.co/papers/2612.29238",
+      "id": "arxiv:2612.28817",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "url": "https://huggingface.co/papers/2612.28817",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.538,
+      "score": 4.666,
       "signals": {
-        "hf_upvotes": 51,
+        "hf_upvotes": 69,
         "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-17T17:43:42Z",
-      "summary": "WorldAtlas is a unified benchmark designed to evaluate world generation models, which synthesize persistent environments reacting to camera and action controls. By standardizing tasks across video generation and interactive world models, it measures generative quality, spatiotemporal consistency, and physical plausibility. Evaluations across 44 models revealed a recurring trade-off between strong visual quality and consistent camera control or action accuracy.",
-      "why_it_matters": "It provides a standardized way to measure true world-building consistency in AI models rather than just isolated visual appeal.",
+      "published_at": "2026-12-17T14:40:56Z",
+      "summary": "Researchers introduced ARC-AGI-3D, a physics-based benchmark designed to evaluate how well AI agents execute tasks from abstract goals through visual interaction in simulated 3D environments. The benchmark spans 12 scenes, 5 domains, and 48 tasks, testing rule discovery, planning, memory, and handling emergencies. Evaluations showed that top agents solved 45.8% of independent variants compared to 88.1% for humans.",
+      "why_it_matters": "It provides a standardized way to test the cognitive and visual execution capabilities of AI agents in complex 3D physical spaces.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -101,9 +155,9 @@
       "url": "https://huggingface.co/papers/2612.29160",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.528,
+      "score": 4.574,
       "signals": {
-        "hf_upvotes": 51,
+        "hf_upvotes": 61,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -114,14 +168,32 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.29238",
+      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+      "url": "https://huggingface.co/papers/2612.29238",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.497,
+      "signals": {
+        "hf_upvotes": 56,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-17T17:43:42Z",
+      "summary": "WorldAtlas is a unified benchmark designed to evaluate world generation models, which synthesize persistent environments reacting to camera and action controls. By standardizing tasks across video generation and interactive world models, it measures generative quality, spatiotemporal consistency, and physical plausibility. Evaluations across 44 models revealed a recurring trade-off between strong visual quality and consistent camera control or action accuracy.",
+      "why_it_matters": "It provides a standardized way to measure true world-building consistency in AI models rather than just isolated visual appeal.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.27404",
       "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
       "url": "https://huggingface.co/papers/2612.27404",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.505,
+      "score": 4.412,
       "signals": {
-        "hf_upvotes": 44,
+        "hf_upvotes": 47,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -132,32 +204,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.29072",
-      "title": "PEAR-Go: Learning to Use Robots Efficiently",
-      "url": "https://huggingface.co/papers/2612.29072",
-      "source": "hf_papers",
-      "category": "Training method",
-      "score": 4.336,
-      "signals": {
-        "hf_upvotes": 37,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-18T00:00:00Z",
-      "summary": "Researchers introduce PEAR-Go, a post-training method designed to make robot-use agents more efficient by addressing limitations in binary success rewards. The method splits tasks into short segments for training and rewards concise reasoning, while cutting out unnecessary context at inference time. Experiments showed that PEAR-Go significantly lowered training and token costs while improving success rates.",
-      "why_it_matters": "It provides a way to substantially reduce the high computational and financial costs of training robot-controlling AI models.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.29132",
       "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
       "url": "https://huggingface.co/papers/2612.29132",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.263,
+      "score": 4.295,
       "signals": {
-        "hf_upvotes": 39,
+        "hf_upvotes": 46,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -168,38 +222,20 @@
       "summary_status": "done"
     },
     {
-      "id": "web:c2ba6bfb72c2b889",
-      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "url": "https://lukstei.com/dsh-plugins/",
-      "source": "hn",
-      "category": "Tool / Open source",
-      "score": 4.08,
+      "id": "arxiv:2612.29072",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "url": "https://huggingface.co/papers/2612.29072",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 4.254,
       "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 70,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-17T22:30:17Z",
-      "summary": "A developer has shared plugins for DeepSeek that include Kanban boards, handoff mechanisms, sidecar workspaces, and YAML workflows. The interface allows users to plan tasks, review commits, and monitor agent status directly from a sidebar and pinned tabs. It also supports running background routines and continuing long sessions with a brief summary.",
-      "why_it_matters": "It offers practical tools for managing and monitoring AI coding assistants more effectively.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:e86c773126ef292a",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "blog:huggingface",
-      "category": "Tool / Open source",
-      "score": 3.802,
-      "signals": {
-        "hf_upvotes": 0,
+        "hf_upvotes": 40,
         "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-18T05:00:13Z",
-      "summary": "A test on NVIDIA's Nemotron 3.5 Transcribe model shows that using an Arabic instruction prompt instead of an English one significantly reduces the word error rate for Arabic speech transcription. Follow-up experiments confirmed that both the language and the wording of the prompt contribute to these accuracy improvements. The model uses an instruction-following approach that combines a speech encoder with a language model.",
-      "why_it_matters": "It demonstrates how instruction language choices directly impact the transcription accuracy of multilingual speech models.",
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": "Researchers introduce PEAR-Go, a post-training method designed to make robot-use agents more efficient by addressing limitations in binary success rewards. The method splits tasks into short segments for training and rewards concise reasoning, while cutting out unnecessary context at inference time. Experiments showed that PEAR-Go significantly lowered training and token costs while improving success rates.",
+      "why_it_matters": "It provides a way to substantially reduce the high computational and financial costs of training robot-controlling AI models.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -209,9 +245,9 @@
       "url": "https://huggingface.co/papers/2612.29408",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.784,
+      "score": 4.133,
       "signals": {
-        "hf_upvotes": 23,
+        "hf_upvotes": 38,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -227,9 +263,9 @@
       "url": "https://huggingface.co/papers/2612.29005",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.737,
+      "score": 4.096,
       "signals": {
-        "hf_upvotes": 23,
+        "hf_upvotes": 38,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -238,45 +274,156 @@
       "why_it_matters": "It improves how AI models perceive and interpret nuanced nonverbal communication in human interactions.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.28590",
-      "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
-      "url": "https://huggingface.co/papers/2612.28590",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 3.559,
-      "signals": {
-        "hf_upvotes": 20,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-17T13:00:36Z",
-      "summary": "Researchers present RoboForcing, a video world model trained jointly on human and robot interaction videos to simulate physical environments. By projecting hand and gripper keypoints into 2D trajectories, the model handles different action spaces and camera setups across diverse data sources. A distilled 4-step generator version outperforms its causal teacher and achieves strong results on human and robot video benchmarks.",
-      "why_it_matters": "It provides a unified way for embodied AI systems to learn physical interactions from both human and robot video data.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:kendrekaran/glide",
-      "title": "kendrekaran/glide: Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, G",
-      "url": "https://github.com/kendrekaran/glide",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.06,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 134
-      },
-      "published_at": "2026-12-15T07:32:54Z",
-      "summary": "Glide is an open-source macOS menu-bar application that allows various AI models to control a Mac computer in real time using voice or text instructions. Users can watch the AI click, type, and scroll, and can interrupt, steer, or take over the mouse at any time. It supports a wide range of backend providers and local models through Ollama or LM Studio with no centralized server or account required.",
-      "why_it_matters": "It gives Mac users a flexible, open-source tool to operate their computers via AI models of their choice while keeping interactions private.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
     }
   ],
   "more": [
+    {
+      "id": "web:2955448204d96171",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "github:v3sr/chonk.cpp",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "source": "hn",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "hn:50954030",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:056f282c45abfa79",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:1501d4588131e70c",
+      "title": "AI companies said the quiet part out loud",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:84bf6798836c418d",
+      "title": "Gemini Helium",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:e0581570da590e66",
+      "title": "Using Apple's foundation models in Wolfram Language sessions",
+      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:e9aa80ce53e90afd",
+      "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+      "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:c2ba6bfb72c2b889",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "url": "https://lukstei.com/dsh-plugins/",
+      "source": "hn",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "web:d78bbcf7d262fa9b",
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "source": "blog:google_research",
+      "category": "Research"
+    },
+    {
+      "id": "web:31f53144efefb1cc",
+      "title": "Mathematical proof discovery with Gemini",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "source": "blog:google_research",
+      "category": "Research"
+    },
+    {
+      "id": "web:d956c71f85e932c7",
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "source": "blog:nvidia",
+      "category": "Industry"
+    },
+    {
+      "id": "web:8f6c1dc47e7fdc26",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "source": "blog:google_research",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.27713",
+      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+      "url": "https://huggingface.co/papers/2612.27713",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
+      "id": "web:7937d54a3be5daec",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "blog:openai",
+      "category": "Industry"
+    },
+    {
+      "id": "arxiv:2612.28743",
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "url": "https://arxiv.org/abs/2612.28743",
+      "source": "hn",
+      "category": "Research"
+    },
+    {
+      "id": "web:d7e1ba763c15f50e",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "blog:openai",
+      "category": "Industry"
+    },
+    {
+      "id": "web:e86c773126ef292a",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "blog:huggingface",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "github:ndragun92/gamedev-craft",
+      "title": "ndragun92/gamedev-craft: Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real game",
+      "url": "https://github.com/ndragun92/gamedev-craft",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "web:73dd2a7b8870ab58",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "blog:openai",
+      "category": "Industry"
+    },
+    {
+      "id": "web:2bce7c1a02278a90",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "blog:huggingface",
+      "category": "Industry"
+    },
     {
       "id": "arxiv:2612.22854",
       "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
@@ -285,9 +432,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.21677",
-      "title": "ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models",
-      "url": "https://huggingface.co/papers/2612.21677",
+      "id": "arxiv:2612.28590",
+      "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+      "url": "https://huggingface.co/papers/2612.28590",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -299,9 +446,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.21694",
-      "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing",
-      "url": "https://huggingface.co/papers/2612.21694",
+      "id": "arxiv:2612.29130",
+      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+      "url": "https://huggingface.co/papers/2612.29130",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.21677",
+      "title": "ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models",
+      "url": "https://huggingface.co/papers/2612.21677",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -313,23 +467,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.24235",
-      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
-      "url": "https://huggingface.co/papers/2612.24235",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.27713",
-      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
-      "url": "https://huggingface.co/papers/2612.27713",
-      "source": "hf_papers",
-      "category": "Training method"
-    },
-    {
-      "id": "arxiv:2612.29130",
-      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
-      "url": "https://huggingface.co/papers/2612.29130",
+      "id": "arxiv:2612.29393",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "url": "https://huggingface.co/papers/2612.29393",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -341,51 +481,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.28983",
-      "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
-      "url": "https://huggingface.co/papers/2612.28983",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "github:joker-x-dev/defthand",
-      "title": "Joker-x-dev/DeftHand: An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and ",
-      "url": "https://github.com/Joker-x-dev/DeftHand",
-      "source": "github",
-      "category": "Tool / Open source"
-    },
-    {
-      "id": "arxiv:2612.25719",
-      "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
-      "url": "https://huggingface.co/papers/2612.25719",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.29253",
-      "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
-      "url": "https://huggingface.co/papers/2612.29253",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.28028",
-      "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs",
-      "url": "https://huggingface.co/papers/2612.28028",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.17885",
-      "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
-      "url": "https://huggingface.co/papers/2612.17885",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.29360",
-      "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
-      "url": "https://huggingface.co/papers/2612.29360",
+      "id": "arxiv:2612.21694",
+      "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing",
+      "url": "https://huggingface.co/papers/2612.21694",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -397,163 +495,65 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.17766",
-      "title": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies",
-      "url": "https://huggingface.co/papers/2612.17766",
+      "id": "arxiv:2612.24235",
+      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+      "url": "https://huggingface.co/papers/2612.24235",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.26425",
-      "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
-      "url": "https://huggingface.co/papers/2612.26425",
+      "id": "github:kendrekaran/glide",
+      "title": "kendrekaran/glide: Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, G",
+      "url": "https://github.com/kendrekaran/glide",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.28983",
+      "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+      "url": "https://huggingface.co/papers/2612.28983",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.06836",
-      "title": "Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
-      "url": "https://huggingface.co/papers/2612.06836",
+      "id": "arxiv:2612.25628",
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "url": "https://huggingface.co/papers/2612.25628",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.28044",
-      "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
-      "url": "https://huggingface.co/papers/2612.28044",
+      "id": "github:joker-x-dev/defthand",
+      "title": "Joker-x-dev/DeftHand: An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and ",
+      "url": "https://github.com/Joker-x-dev/DeftHand",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.29445",
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "url": "https://huggingface.co/papers/2612.29445",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.29446",
-      "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
-      "url": "https://huggingface.co/papers/2612.29446",
-      "source": "hf_papers",
-      "category": "Training method"
-    },
-    {
-      "id": "arxiv:2612.27258",
-      "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
-      "url": "https://huggingface.co/papers/2612.27258",
+      "id": "arxiv:2612.29360",
+      "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+      "url": "https://huggingface.co/papers/2612.29360",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.27478",
-      "title": "PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview",
-      "url": "https://huggingface.co/papers/2612.27478",
+      "id": "arxiv:2612.29367",
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "url": "https://huggingface.co/papers/2612.29367",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.09051",
-      "title": "WoodCrafter: Functional Design of Wooden Assemblies through Joinery and Physical Reasoning",
-      "url": "https://huggingface.co/papers/2612.09051",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.24873",
-      "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
-      "url": "https://huggingface.co/papers/2612.24873",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.29437",
-      "title": "Joint Discrete Diffusion",
-      "url": "https://huggingface.co/papers/2612.29437",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.29300",
-      "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
-      "url": "https://huggingface.co/papers/2612.29300",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.28819",
-      "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
-      "url": "https://huggingface.co/papers/2612.28819",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.28238",
-      "title": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
-      "url": "https://huggingface.co/papers/2612.28238",
-      "source": "hf_papers",
-      "category": "Training method"
-    },
-    {
-      "id": "arxiv:2612.25854",
-      "title": "Tensor Restriction and Next-Token Response in Power Law Graph Attention",
-      "url": "https://huggingface.co/papers/2612.25854",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.26861",
-      "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
-      "url": "https://huggingface.co/papers/2612.26861",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.25838",
-      "title": "Joint Hiddenness in Risk-Weighted Compute Permit Enforcement",
-      "url": "https://huggingface.co/papers/2612.25838",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.00919",
-      "title": "Residual Ordered Action Tokenization",
-      "url": "https://huggingface.co/papers/2612.00919",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.27545",
-      "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
-      "url": "https://huggingface.co/papers/2612.27545",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.21511",
-      "title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
-      "url": "https://huggingface.co/papers/2612.21511",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.09152",
-      "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
-      "url": "https://huggingface.co/papers/2612.09152",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.11030",
-      "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
-      "url": "https://huggingface.co/papers/2612.11030",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.14378",
-      "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
-      "url": "https://huggingface.co/papers/2612.14378",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.29449",
-      "title": "AMoMo: The Future as a Query for World Motion Models",
-      "url": "https://huggingface.co/papers/2612.29449",
+      "id": "arxiv:2612.25719",
+      "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
+      "url": "https://huggingface.co/papers/2612.25719",
       "source": "hf_papers",
       "category": "Research"
     }

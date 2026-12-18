@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T12:57:19Z",
+  "generated_at": "2026-12-18T22:08:33Z",
   "latest": "2026-12-18",
   "days": [
     {
       "date": "2026-12-18",
-      "headline": "Recent AI developments cover new benchmarks for evaluating deepfakes, world generation, and human-robot collaboration, alongside studies highlighting widespread flaws in public performance tests. In technical updates, researchers introduced tools and frameworks for running massive models locally, improving robot efficiency, and managing desktop AI assistants.",
+      "headline": "OpenAI and Google released new voice and high-volume models respectively, while researchers introduced new tools to detect speech deepfakes and evaluate AI performance in 3D environments.",
       "item_count": 15,
-      "generated_at": "2026-12-18T12:56:44Z"
+      "generated_at": "2026-12-18T22:07:52Z"
     },
     {
       "date": "2026-12-17",
       "headline": "Mistral releases new AI models developed with NVIDIA, while researchers introduce tools to evaluate safety and generate scientific discoveries using AI agents.",
       "item_count": 15,
-      "generated_at": "2026-12-18T12:56:44Z"
+      "generated_at": "2026-12-18T22:07:52Z"
     },
     {
       "date": "2026-12-16",
       "headline": "Today in AI developments, Google DeepMind introduced a cybersecurity model called Gemini Titanium, while researchers and open-source advocates released new panoramic vision tools, desktop agents, and interactive world models. Meanwhile, an open letter urged the U.S. Congress to protect open-source AI from restrictive legislation and export rules.",
       "item_count": 15,
-      "generated_at": "2026-12-18T12:56:44Z"
+      "generated_at": "2026-12-18T22:07:52Z"
     },
     {
       "date": "2026-12-15",
       "headline": "Today's updates include new desktop and mobile AI agents from Google and open-source developers, a new OpenAI model focused on video and 3D animation, and research advancements in physics and model training efficiency.",
       "item_count": 15,
-      "generated_at": "2026-12-18T12:56:44Z"
+      "generated_at": "2026-12-18T22:07:52Z"
     },
     {
       "date": "2026-12-14",
