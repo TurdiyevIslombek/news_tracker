@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-16",
-  "generated_at": "2026-12-18T05:32:56Z",
+  "generated_at": "2026-12-18T12:56:44Z",
   "headline": "Today in AI developments, Google DeepMind introduced a cybersecurity model called Gemini Titanium, while researchers and open-source advocates released new panoramic vision tools, desktop agents, and interactive world models. Meanwhile, an open letter urged the U.S. Congress to protect open-source AI from restrictive legislation and export rules.",
   "headline_status": "done",
   "items": [
@@ -47,10 +47,10 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "hn",
       "category": "Model release",
-      "score": 6.086,
+      "score": 6.09,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 738,
+        "hn_points": 741,
         "github_stars": 0
       },
       "published_at": "2026-12-16T16:03:28Z",
@@ -65,10 +65,10 @@
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
       "source": "hn",
       "category": "Research",
-      "score": 5.953,
+      "score": 5.956,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 619,
+        "hn_points": 621,
         "github_stars": 0
       },
       "published_at": "2026-12-16T16:23:17Z",
@@ -83,10 +83,10 @@
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.944,
+      "score": 5.945,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 620,
+        "hn_points": 621,
         "github_stars": 0
       },
       "published_at": "2026-12-16T15:54:59Z",
@@ -101,10 +101,10 @@
       "url": "https://github.com/saadkamal/opensky",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.901,
+      "score": 5.905,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 597,
+        "hn_points": 600,
         "github_stars": 0
       },
       "published_at": "2026-12-16T15:19:06Z",
@@ -150,6 +150,24 @@
       "summary_status": "done"
     },
     {
+      "id": "github:nexu-io/opendesign-tv",
+      "title": "nexu-io/opendesign-tv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable",
+      "url": "https://github.com/nexu-io/opendesign-tv",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 4.532,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 1332
+      },
+      "published_at": "2026-12-14T16:35:31Z",
+      "summary": "OpenDesign TV is an open-source, local-first alternative to platforms like Higgsfield and LibTV designed for creating short dramas and motion comics. It offers over 200 remixable templates, integrates with various coding agents and models, and aims to reduce video production costs significantly.",
+      "why_it_matters": "It provides creators with an open-source toolkit to automate and lower the cost of producing viral short video content using multiple AI models.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.15996",
       "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
       "url": "https://huggingface.co/papers/2612.15996",
@@ -164,24 +182,6 @@
       "published_at": "2026-12-16T00:00:00Z",
       "summary": "The paper presents Edge-Expert VLA (EE-VLA), an efficient framework for processing multiple camera views in Vision-Language-Action robotics models. Instead of passing all camera feeds through the large vision-language model, EE-VLA assigns lightweight visual experts to additional cameras to extract compact action-conditioning tokens. Experiments show that this approach significantly reduces training costs and inference latency while maintaining or improving task success rates.",
       "why_it_matters": "EE-VLA dramatically lowers the computational overhead of multi-camera robotic systems, making it much more practical to scale robot perception.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:nexu-io/opendesign-tv",
-      "title": "nexu-io/opendesign-tv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable",
-      "url": "https://github.com/nexu-io/opendesign-tv",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 4.454,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 1171
-      },
-      "published_at": "2026-12-14T16:35:31Z",
-      "summary": "OpenDesign TV is an open-source, local-first alternative to platforms like Higgsfield and LibTV designed for creating short dramas and motion comics. It offers over 200 remixable templates, integrates with various coding agents and models, and aims to reduce video production costs significantly.",
-      "why_it_matters": "It provides creators with an open-source toolkit to automate and lower the cost of producing viral short video content using multiple AI models.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -355,16 +355,16 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "web:1137d186a2f031a3",
-      "title": "Way faster lossless compression with LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "id": "web:87cedf3ae512a1c4",
+      "title": "Why I believe Anthropic is not trustworthy",
+      "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
       "source": "hn",
       "category": "Industry"
     },
     {
-      "id": "web:87cedf3ae512a1c4",
-      "title": "Why I believe Anthropic is not trustworthy",
-      "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+      "id": "web:1137d186a2f031a3",
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "source": "hn",
       "category": "Industry"
     },
@@ -537,16 +537,16 @@
       "category": "Industry"
     },
     {
-      "id": "github:sakanaai/sakanacode",
-      "title": "SakanaAI/SakanaCode: Sakana Code: An open-source, extensible coding agent from Sakana AI. It includes Sakana Code CLI, a frontend-agnostic R",
-      "url": "https://github.com/SakanaAI/SakanaCode",
+      "id": "github:drhazemali/well-architected",
+      "title": "DrHazemAli/well-architected: Well Architected is a complete architectural framework for mission-critical software: principles, references, d",
+      "url": "https://github.com/DrHazemAli/well-architected",
       "source": "github",
       "category": "Tool / Open source"
     },
     {
-      "id": "github:drhazemali/well-architected",
-      "title": "DrHazemAli/well-architected: Well Architected is a complete architectural framework for mission-critical software: principles, references, d",
-      "url": "https://github.com/DrHazemAli/well-architected",
+      "id": "github:sakanaai/sakanacode",
+      "title": "SakanaAI/SakanaCode: Sakana Code: An open-source, extensible coding agent from Sakana AI. It includes Sakana Code CLI, a frontend-agnostic R",
+      "url": "https://github.com/SakanaAI/SakanaCode",
       "source": "github",
       "category": "Tool / Open source"
     },

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-17",
-  "generated_at": "2026-12-18T05:32:56Z",
+  "generated_at": "2026-12-18T12:56:44Z",
   "headline": "Mistral releases new AI models developed with NVIDIA, while researchers introduce tools to evaluate safety and generate scientific discoveries using AI agents.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://mistral.ai/news/mistral-5/",
       "source": "blog:mistral",
       "category": "Model release",
-      "score": 10.351,
+      "score": 10.546,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1144,
+        "hn_points": 1459,
         "github_stars": 0
       },
       "published_at": "2026-12-17T12:00:06Z",
@@ -29,10 +29,10 @@
       "url": "https://news.ycombinator.com/item?id=50927814",
       "source": "hn",
       "category": "Industry",
-      "score": 6.51,
+      "score": 6.524,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1817,
+        "hn_points": 1847,
         "github_stars": 0
       },
       "published_at": "2026-12-16T23:28:40Z",
@@ -47,10 +47,10 @@
       "url": "https://www.anthropic.com/conjectures",
       "source": "hn",
       "category": "Research",
-      "score": 5.869,
+      "score": 5.968,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 546,
+        "hn_points": 618,
         "github_stars": 0
       },
       "published_at": "2026-12-17T17:05:34Z",
@@ -83,10 +83,10 @@
       "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
       "source": "hn",
       "category": "Industry",
-      "score": 5.654,
+      "score": 5.693,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 421,
+        "hn_points": 442,
         "github_stars": 0
       },
       "published_at": "2026-12-17T16:45:43Z",
@@ -101,10 +101,10 @@
       "url": "https://wisdomtable.ai/",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.447,
+      "score": 5.462,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 484,
+        "hn_points": 493,
         "github_stars": 0
       },
       "published_at": "2026-12-16T23:02:25Z",
@@ -119,15 +119,33 @@
       "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
       "source": "hn",
       "category": "Model release",
-      "score": 5.387,
+      "score": 5.392,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 307,
+        "hn_points": 309,
         "github_stars": 0
       },
       "published_at": "2026-12-17T16:05:10Z",
       "summary": "Mistral AI added mistral-5-0-flash and mistral-5-0-nano to its API with a 1-million-token context window, tool use, and image input capabilities. The Flash model has 422B parameters (24B active) and Nano has 95B parameters (7B active), and both utilize specific quantization techniques.",
       "why_it_matters": "The release expands access to Mistral's latest efficient model family with very large context windows through its platform.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.11568",
+      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+      "url": "https://huggingface.co/papers/2612.11568",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 5.129,
+      "signals": {
+        "hf_upvotes": 100,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-17T00:00:00Z",
+      "summary": "Researchers explore 'attention misalignment,' a problem where AI assistants include extraneous content outside a user's immediate focus, causing communication friction. They introduce a new benchmark and find that current large language models struggle to accurately predict user focus mid-response, scoring below 46% in top-1 hit rate.",
+      "why_it_matters": "Understanding and fixing attention misalignment is crucial for making interactive AI assistants more efficient and less frustrating to use.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -150,32 +168,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.11568",
-      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
-      "url": "https://huggingface.co/papers/2612.11568",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 5.119,
-      "signals": {
-        "hf_upvotes": 99,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-17T00:00:00Z",
-      "summary": "Researchers explore 'attention misalignment,' a problem where AI assistants include extraneous content outside a user's immediate focus, causing communication friction. They introduce a new benchmark and find that current large language models struggle to accurately predict user focus mid-response, scoring below 46% in top-1 hit rate.",
-      "why_it_matters": "Understanding and fixing attention misalignment is crucial for making interactive AI assistants more efficient and less frustrating to use.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.25958",
       "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
       "url": "https://huggingface.co/papers/2612.25958",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.355,
+      "score": 4.372,
       "signals": {
-        "hf_upvotes": 56,
+        "hf_upvotes": 57,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -285,16 +285,16 @@
       "category": "Industry"
     },
     {
-      "id": "web:ed2ff309407ae54c",
-      "title": "New Mistral Model",
-      "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+      "id": "web:4838cb784b65f50a",
+      "title": "If AI takes all the jobs, what will people do all day?",
+      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "source": "hn",
       "category": "Industry"
     },
     {
-      "id": "web:4838cb784b65f50a",
-      "title": "If AI takes all the jobs, what will people do all day?",
-      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "id": "web:ed2ff309407ae54c",
+      "title": "New Mistral Model",
+      "url": "https://twitter.com/MistralAI/status/2133584867233268201",
       "source": "hn",
       "category": "Industry"
     },
@@ -397,6 +397,13 @@
       "category": "Tool / Open source"
     },
     {
+      "id": "arxiv:2612.23105",
+      "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+      "url": "https://huggingface.co/papers/2612.23105",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "web:5a24afdabc98c83a",
       "title": "A Framework for Anonymizing Unstructured Data",
       "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
@@ -425,13 +432,6 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2612.23105",
-      "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
-      "url": "https://huggingface.co/papers/2612.23105",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "web:fa3cb8f4cc193f30",
       "title": "Building planetary resilience against disease outbreaks",
       "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
@@ -453,18 +453,18 @@
       "category": "Training method"
     },
     {
-      "id": "github:tianyucodings/nanoskydive",
-      "title": "TianyuCodings/NanoSkydive: A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a ",
-      "url": "https://github.com/TianyuCodings/NanoSkydive",
-      "source": "github",
-      "category": "Tool / Open source"
-    },
-    {
       "id": "arxiv:2612.26079",
       "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
       "url": "https://huggingface.co/papers/2612.26079",
       "source": "hf_papers",
       "category": "Research"
+    },
+    {
+      "id": "github:tianyucodings/nanoskydive",
+      "title": "TianyuCodings/NanoSkydive: A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a ",
+      "url": "https://github.com/TianyuCodings/NanoSkydive",
+      "source": "github",
+      "category": "Tool / Open source"
     },
     {
       "id": "github:n4wmachine/creator-distill",
@@ -495,6 +495,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.26601",
+      "title": "Implicit Neural Tokenizers",
+      "url": "https://huggingface.co/papers/2612.26601",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.24998",
       "title": "Grounding Dexterous World Action Models in Physical Representations",
       "url": "https://huggingface.co/papers/2612.24998",
@@ -509,16 +516,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.26601",
-      "title": "Implicit Neural Tokenizers",
-      "url": "https://huggingface.co/papers/2612.26601",
+      "id": "arxiv:2612.26255",
+      "title": "JevAgent: Bringing Decision Models into Agent Systems",
+      "url": "https://huggingface.co/papers/2612.26255",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.26255",
-      "title": "JevAgent: Bringing Decision Models into Agent Systems",
-      "url": "https://huggingface.co/papers/2612.26255",
+      "id": "arxiv:2612.26213",
+      "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+      "url": "https://huggingface.co/papers/2612.26213",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -540,13 +547,6 @@
       "id": "arxiv:2612.19034",
       "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
       "url": "https://huggingface.co/papers/2612.19034",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.26213",
-      "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
-      "url": "https://huggingface.co/papers/2612.26213",
       "source": "hf_papers",
       "category": "Research"
     },

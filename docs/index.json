@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T05:33:42Z",
+  "generated_at": "2026-12-18T12:57:19Z",
   "latest": "2026-12-18",
   "days": [
     {
       "date": "2026-12-18",
-      "headline": "Recent AI developments highlight industry financial pressures, new benchmarks for human-robot collaboration, and improvements in training and speech-to-text models.",
+      "headline": "Recent AI developments cover new benchmarks for evaluating deepfakes, world generation, and human-robot collaboration, alongside studies highlighting widespread flaws in public performance tests. In technical updates, researchers introduced tools and frameworks for running massive models locally, improving robot efficiency, and managing desktop AI assistants.",
       "item_count": 15,
-      "generated_at": "2026-12-18T05:32:56Z"
+      "generated_at": "2026-12-18T12:56:44Z"
     },
     {
       "date": "2026-12-17",
       "headline": "Mistral releases new AI models developed with NVIDIA, while researchers introduce tools to evaluate safety and generate scientific discoveries using AI agents.",
       "item_count": 15,
-      "generated_at": "2026-12-18T05:32:56Z"
+      "generated_at": "2026-12-18T12:56:44Z"
     },
     {
       "date": "2026-12-16",
       "headline": "Today in AI developments, Google DeepMind introduced a cybersecurity model called Gemini Titanium, while researchers and open-source advocates released new panoramic vision tools, desktop agents, and interactive world models. Meanwhile, an open letter urged the U.S. Congress to protect open-source AI from restrictive legislation and export rules.",
       "item_count": 15,
-      "generated_at": "2026-12-18T05:32:56Z"
+      "generated_at": "2026-12-18T12:56:44Z"
     },
     {
       "date": "2026-12-15",
       "headline": "Today's updates include new desktop and mobile AI agents from Google and open-source developers, a new OpenAI model focused on video and 3D animation, and research advancements in physics and model training efficiency.",
       "item_count": 15,
-      "generated_at": "2026-12-18T05:32:56Z"
+      "generated_at": "2026-12-18T12:56:44Z"
     },
     {
       "date": "2026-12-14",
