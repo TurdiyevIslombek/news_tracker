@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-16",
-  "generated_at": "2026-12-17T22:12:57Z",
+  "generated_at": "2026-12-18T05:32:56Z",
   "headline": "Today in AI developments, Google DeepMind introduced a cybersecurity model called Gemini Titanium, while researchers and open-source advocates released new panoramic vision tools, desktop agents, and interactive world models. Meanwhile, an open letter urged the U.S. Congress to protect open-source AI from restrictive legislation and export rules.",
   "headline_status": "done",
   "items": [
@@ -24,32 +24,14 @@
       "summary_status": "done"
     },
     {
-      "id": "web:6d1aade10c4ed9f3",
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "hn",
-      "category": "Model release",
-      "score": 6.083,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 735,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-16T16:03:28Z",
-      "summary": "Google DeepMind has introduced Gemini Titanium, a frontier cybersecurity model designed for cyber defense and complex security-testing workflows. Available to approved partners through a tightly governed tier, the model demonstrated strong performance in finding vulnerabilities and generating patches during internal tests.",
-      "why_it_matters": "It marks a specialized push by Google to deploy frontier AI models specifically for high-stakes cybersecurity defense and automated vulnerability discovery.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.22573",
       "title": "360°-JEPA: Latent Prediction Is All You Need",
       "url": "https://huggingface.co/papers/2612.22573",
       "source": "hf_papers",
       "category": "Research",
-      "score": 6.066,
+      "score": 6.127,
       "signals": {
-        "hf_upvotes": 257,
+        "hf_upvotes": 273,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -60,20 +42,20 @@
       "summary_status": "done"
     },
     {
-      "id": "web:9416cef38355a076",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "id": "web:6d1aade10c4ed9f3",
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "hn",
-      "category": "Industry",
-      "score": 5.94,
+      "category": "Model release",
+      "score": 6.086,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 617,
+        "hn_points": 738,
         "github_stars": 0
       },
-      "published_at": "2026-12-16T15:54:59Z",
-      "summary": "Only a title is available, so details are unclear.",
-      "why_it_matters": "Details are unavailable because only a title was provided.",
+      "published_at": "2026-12-16T16:03:28Z",
+      "summary": "Google DeepMind has introduced Gemini Titanium, a frontier cybersecurity model designed for cyber defense and complex security-testing workflows. Available to approved partners through a tightly governed tier, the model demonstrated strong performance in finding vulnerabilities and generating patches during internal tests.",
+      "why_it_matters": "It marks a specialized push by Google to deploy frontier AI models specifically for high-stakes cybersecurity defense and automated vulnerability discovery.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -83,10 +65,10 @@
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
       "source": "hn",
       "category": "Research",
-      "score": 5.938,
+      "score": 5.953,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 607,
+        "hn_points": 619,
         "github_stars": 0
       },
       "published_at": "2026-12-16T16:23:17Z",
@@ -96,15 +78,33 @@
       "summary_status": "done"
     },
     {
+      "id": "web:9416cef38355a076",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.944,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 620,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-16T15:54:59Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "Details are unavailable because only a title was provided.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "github:saadkamal/opensky",
       "title": "Opensky – Open-source alternative to OpenAI Skydive",
       "url": "https://github.com/saadkamal/opensky",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.891,
+      "score": 5.901,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 590,
+        "hn_points": 597,
         "github_stars": 0
       },
       "published_at": "2026-12-16T15:19:06Z",
@@ -173,11 +173,11 @@
       "url": "https://github.com/nexu-io/opendesign-tv",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.362,
+      "score": 4.454,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 1003
+        "github_stars": 1171
       },
       "published_at": "2026-12-14T16:35:31Z",
       "summary": "OpenDesign TV is an open-source, local-first alternative to platforms like Higgsfield and LibTV designed for creating short dramas and motion comics. It offers over 200 remixable templates, integrates with various coding agents and models, and aims to reduce video production costs significantly.",
@@ -191,9 +191,9 @@
       "url": "https://huggingface.co/papers/2612.11004",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.251,
+      "score": 4.275,
       "signals": {
-        "hf_upvotes": 41,
+        "hf_upvotes": 42,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -209,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.21257",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.202,
+      "score": 4.227,
       "signals": {
-        "hf_upvotes": 39,
+        "hf_upvotes": 40,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -425,6 +425,13 @@
       "category": "Industry"
     },
     {
+      "id": "github:linus-ma/cryptoperpml",
+      "title": "Linus-Ma/CryptoPerpML: Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTo",
+      "url": "https://github.com/Linus-Ma/CryptoPerpML",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
       "id": "web:bab42aca1526c7eb",
       "title": "How Deutsche Telekom turns conversation into connection",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -451,13 +458,6 @@
       "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
       "source": "blog:google_research",
       "category": "Industry"
-    },
-    {
-      "id": "github:linus-ma/cryptoperpml",
-      "title": "Linus-Ma/CryptoPerpML: Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTo",
-      "url": "https://github.com/Linus-Ma/CryptoPerpML",
-      "source": "github",
-      "category": "Tool / Open source"
     },
     {
       "id": "arxiv:2612.23625",
@@ -544,18 +544,18 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "web:6276ecf02783ca15",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "source": "blog:openai",
-      "category": "Industry"
-    },
-    {
       "id": "github:drhazemali/well-architected",
       "title": "DrHazemAli/well-architected: Well Architected is a complete architectural framework for mission-critical software: principles, references, d",
       "url": "https://github.com/DrHazemAli/well-architected",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "web:6276ecf02783ca15",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "blog:openai",
+      "category": "Industry"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T22:12:57Z",
+  "generated_at": "2026-12-18T05:32:56Z",
   "headline": "Mistral releases new AI models developed with NVIDIA, while researchers introduce tools to evaluate safety and generate scientific discoveries using AI agents.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://mistral.ai/news/mistral-5/",
       "source": "blog:mistral",
       "category": "Model release",
-      "score": 9.936,
+      "score": 10.351,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 650,
+        "hn_points": 1144,
         "github_stars": 0
       },
       "published_at": "2026-12-17T12:00:06Z",
@@ -29,10 +29,10 @@
       "url": "https://news.ycombinator.com/item?id=50927814",
       "source": "hn",
       "category": "Industry",
-      "score": 6.522,
+      "score": 6.51,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1785,
+        "hn_points": 1817,
         "github_stars": 0
       },
       "published_at": "2026-12-16T23:28:40Z",
@@ -42,14 +42,32 @@
       "summary_status": "done"
     },
     {
+      "id": "web:50a40c75ee0d86bc",
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "hn",
+      "category": "Research",
+      "score": 5.869,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 546,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-17T17:05:34Z",
+      "summary": "Researchers used Claude agents to analyze public scientific data, uncovering tens of thousands of candidate biology discoveries now shared in an open catalog called Claude Conjectures. A grant program providing up to $100 million in funding is being launched to help scientists test these ideas.",
+      "why_it_matters": "This initiative demonstrates how AI agents can assist molecular biology research by generating testable scientific hypotheses at scale.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.21936",
       "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
       "url": "https://huggingface.co/papers/2612.21936",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.802,
+      "score": 5.781,
       "signals": {
-        "hf_upvotes": 192,
+        "hf_upvotes": 193,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -60,33 +78,15 @@
       "summary_status": "done"
     },
     {
-      "id": "web:50a40c75ee0d86bc",
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "source": "hn",
-      "category": "Research",
-      "score": 5.646,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 392,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-17T17:05:34Z",
-      "summary": "Researchers used Claude agents to analyze public scientific data, uncovering tens of thousands of candidate biology discoveries now shared in an open catalog called Claude Conjectures. A grant program providing up to $100 million in funding is being launched to help scientists test these ideas.",
-      "why_it_matters": "This initiative demonstrates how AI agents can assist molecular biology research by generating testable scientific hypotheses at scale.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "web:773bfe3304b7d92f",
       "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
       "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
       "source": "hn",
       "category": "Industry",
-      "score": 5.59,
+      "score": 5.654,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 369,
+        "hn_points": 421,
         "github_stars": 0
       },
       "published_at": "2026-12-17T16:45:43Z",
@@ -101,10 +101,10 @@
       "url": "https://wisdomtable.ai/",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.451,
+      "score": 5.447,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 471,
+        "hn_points": 484,
         "github_stars": 0
       },
       "published_at": "2026-12-16T23:02:25Z",
@@ -119,10 +119,10 @@
       "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
       "source": "hn",
       "category": "Model release",
-      "score": 5.422,
+      "score": 5.387,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 305,
+        "hn_points": 307,
         "github_stars": 0
       },
       "published_at": "2026-12-17T16:05:10Z",
@@ -132,32 +132,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.11568",
-      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
-      "url": "https://huggingface.co/papers/2612.11568",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 5.135,
-      "signals": {
-        "hf_upvotes": 98,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-17T00:00:00Z",
-      "summary": "Researchers explore 'attention misalignment,' a problem where AI assistants include extraneous content outside a user's immediate focus, causing communication friction. They introduce a new benchmark and find that current large language models struggle to accurately predict user focus mid-response, scoring below 46% in top-1 hit rate.",
-      "why_it_matters": "Understanding and fixing attention misalignment is crucial for making interactive AI assistants more efficient and less frustrating to use.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.23913",
       "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
       "url": "https://huggingface.co/papers/2612.23913",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 5.005,
+      "score": 5.124,
       "signals": {
-        "hf_upvotes": 31,
+        "hf_upvotes": 36,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -168,14 +150,32 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.11568",
+      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+      "url": "https://huggingface.co/papers/2612.11568",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 5.119,
+      "signals": {
+        "hf_upvotes": 99,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-17T00:00:00Z",
+      "summary": "Researchers explore 'attention misalignment,' a problem where AI assistants include extraneous content outside a user's immediate focus, causing communication friction. They introduce a new benchmark and find that current large language models struggle to accurately predict user focus mid-response, scoring below 46% in top-1 hit rate.",
+      "why_it_matters": "Understanding and fixing attention misalignment is crucial for making interactive AI assistants more efficient and less frustrating to use.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.25958",
       "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
       "url": "https://huggingface.co/papers/2612.25958",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.335,
+      "score": 4.355,
       "signals": {
-        "hf_upvotes": 54,
+        "hf_upvotes": 56,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -186,32 +186,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.21769",
-      "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
-      "url": "https://huggingface.co/papers/2612.21769",
-      "source": "hf_papers",
-      "category": "Training method",
-      "score": 4.203,
-      "signals": {
-        "hf_upvotes": 38,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-17T00:00:00Z",
-      "summary": "This paper introduces Pull-Push Vector Quantization (PPVQ), a method for training image tokenizer codebooks without relying on auxiliary losses. By passing reconstruction gradients to every code through a Gaussian kernel based on its distance to the encoder feature, PPVQ pulls helpful codes closer and pushes others away. Experiments show that this approach improves reconstruction and generation performance compared to prior tokenization methods.",
-      "why_it_matters": "It simplifies the training of vector-quantized image tokenizers by using reconstruction loss as the sole training signal.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.27215",
       "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
       "url": "https://huggingface.co/papers/2612.27215",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.177,
+      "score": 4.337,
       "signals": {
-        "hf_upvotes": 14,
+        "hf_upvotes": 17,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -222,12 +204,48 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.21769",
+      "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+      "url": "https://huggingface.co/papers/2612.21769",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 4.227,
+      "signals": {
+        "hf_upvotes": 40,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-17T00:00:00Z",
+      "summary": "This paper introduces Pull-Push Vector Quantization (PPVQ), a method for training image tokenizer codebooks without relying on auxiliary losses. By passing reconstruction gradients to every code through a Gaussian kernel based on its distance to the encoder feature, PPVQ pulls helpful codes closer and pushes others away. Experiments show that this approach improves reconstruction and generation performance compared to prior tokenization methods.",
+      "why_it_matters": "It simplifies the training of vector-quantized image tokenizers by using reconstruction loss as the sole training signal.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.27220",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "url": "https://huggingface.co/papers/2612.27220",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.219,
+      "signals": {
+        "hf_upvotes": 15,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-16T18:59:00Z",
+      "summary": "Researchers introduce DeFormer, a music source separation model designed to split a stereo recording into 12 individual instrument tracks rather than the standard four stems. The model uses a specialized architecture and training approach to handle the fine distinctions needed for more granular instrument separation. In tests and human evaluations with audio experts, DeFormer outperformed baseline models on both objective metrics and subjective sound quality.",
+      "why_it_matters": "It advances audio processing technology by allowing automated tools to isolate a much wider range of individual instruments from a mixed music recording.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.14252",
       "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
       "url": "https://huggingface.co/papers/2612.14252",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.11,
+      "score": 4.097,
       "signals": {
         "hf_upvotes": 16,
         "hn_points": 0,
@@ -240,32 +258,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.27220",
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "url": "https://huggingface.co/papers/2612.27220",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.108,
-      "signals": {
-        "hf_upvotes": 13,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-16T18:59:00Z",
-      "summary": "Researchers introduce DeFormer, a music source separation model designed to split a stereo recording into 12 individual instrument tracks rather than the standard four stems. The model uses a specialized architecture and training approach to handle the fine distinctions needed for more granular instrument separation. In tests and human evaluations with audio experts, DeFormer outperformed baseline models on both objective metrics and subjective sound quality.",
-      "why_it_matters": "It advances audio processing technology by allowing automated tools to isolate a much wider range of individual instruments from a mixed music recording.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.26075",
       "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
       "url": "https://huggingface.co/papers/2612.26075",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.081,
+      "score": 4.088,
       "signals": {
-        "hf_upvotes": 41,
+        "hf_upvotes": 42,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -292,16 +292,16 @@
       "category": "Industry"
     },
     {
-      "id": "web:e621cbb3e635ef59",
-      "title": "Mistral 5 Flash",
-      "url": "https://docs.mistral.ai/models/mistral-5-flash",
+      "id": "web:4838cb784b65f50a",
+      "title": "If AI takes all the jobs, what will people do all day?",
+      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "source": "hn",
       "category": "Industry"
     },
     {
-      "id": "web:4838cb784b65f50a",
-      "title": "If AI takes all the jobs, what will people do all day?",
-      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "id": "web:e621cbb3e635ef59",
+      "title": "Mistral 5 Flash",
+      "url": "https://docs.mistral.ai/models/mistral-5-flash",
       "source": "hn",
       "category": "Industry"
     },
@@ -313,11 +313,25 @@
       "category": "Tool / Open source"
     },
     {
+      "id": "arxiv:2612.25282",
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "url": "https://huggingface.co/papers/2612.25282",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.26709",
       "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
       "url": "https://huggingface.co/papers/2612.26709",
       "source": "hf_papers",
       "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.09218",
+      "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+      "url": "https://huggingface.co/papers/2611.09218",
+      "source": "hf_papers",
+      "category": "Tool / Open source"
     },
     {
       "id": "web:826ff95d406e8277",
@@ -369,10 +383,17 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2611.09218",
-      "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
-      "url": "https://huggingface.co/papers/2611.09218",
+      "id": "arxiv:2612.27231",
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "url": "https://huggingface.co/papers/2612.27231",
       "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "github:witnesstodark/broken-sky",
+      "title": "witnesstodark/broken-sky: World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apar",
+      "url": "https://github.com/witnesstodark/broken-sky",
+      "source": "github",
       "category": "Tool / Open source"
     },
     {
@@ -404,27 +425,6 @@
       "category": "Industry"
     },
     {
-      "id": "github:witnesstodark/broken-sky",
-      "title": "witnesstodark/broken-sky: World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apar",
-      "url": "https://github.com/witnesstodark/broken-sky",
-      "source": "github",
-      "category": "Tool / Open source"
-    },
-    {
-      "id": "web:fa3cb8f4cc193f30",
-      "title": "Building planetary resilience against disease outbreaks",
-      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
-      "source": "blog:google_research",
-      "category": "Industry"
-    },
-    {
-      "id": "arxiv:2612.25282",
-      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-      "url": "https://huggingface.co/papers/2612.25282",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.23105",
       "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
       "url": "https://huggingface.co/papers/2612.23105",
@@ -432,11 +432,11 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.27231",
-      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-      "url": "https://huggingface.co/papers/2612.27231",
-      "source": "hf_papers",
-      "category": "Research"
+      "id": "web:fa3cb8f4cc193f30",
+      "title": "Building planetary resilience against disease outbreaks",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+      "source": "blog:google_research",
+      "category": "Industry"
     },
     {
       "id": "arxiv:2612.22634",
@@ -474,20 +474,6 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.26249",
-      "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
-      "url": "https://huggingface.co/papers/2612.26249",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.24998",
-      "title": "Grounding Dexterous World Action Models in Physical Representations",
-      "url": "https://huggingface.co/papers/2612.24998",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.10899",
       "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
       "url": "https://huggingface.co/papers/2612.10899",
@@ -502,9 +488,44 @@
       "category": "Training method"
     },
     {
+      "id": "arxiv:2612.26249",
+      "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
+      "url": "https://huggingface.co/papers/2612.26249",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.24998",
+      "title": "Grounding Dexterous World Action Models in Physical Representations",
+      "url": "https://huggingface.co/papers/2612.24998",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.25388",
+      "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
+      "url": "https://huggingface.co/papers/2612.25388",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.26601",
       "title": "Implicit Neural Tokenizers",
       "url": "https://huggingface.co/papers/2612.26601",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.26255",
+      "title": "JevAgent: Bringing Decision Models into Agent Systems",
+      "url": "https://huggingface.co/papers/2612.26255",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.18018",
+      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+      "url": "https://huggingface.co/papers/2612.18018",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -530,32 +551,11 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.18018",
-      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
-      "url": "https://huggingface.co/papers/2612.18018",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.26255",
-      "title": "JevAgent: Bringing Decision Models into Agent Systems",
-      "url": "https://huggingface.co/papers/2612.26255",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.25599",
-      "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
-      "url": "https://huggingface.co/papers/2612.25599",
+      "id": "arxiv:2612.15943",
+      "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
+      "url": "https://huggingface.co/papers/2612.15943",
       "source": "hf_papers",
       "category": "Training method"
-    },
-    {
-      "id": "arxiv:2612.25388",
-      "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
-      "url": "https://huggingface.co/papers/2612.25388",
-      "source": "hf_papers",
-      "category": "Research"
     }
   ]
 }
