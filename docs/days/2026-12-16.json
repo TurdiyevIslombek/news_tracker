@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-16",
-  "generated_at": "2026-12-19T05:23:55Z",
+  "generated_at": "2026-12-19T12:25:51Z",
   "headline": "Today in AI developments, Google DeepMind introduced a cybersecurity model called Gemini Titanium, while researchers and open-source advocates released new panoramic vision tools, desktop agents, and interactive world models. Meanwhile, an open letter urged the U.S. Congress to protect open-source AI from restrictive legislation and export rules.",
   "headline_status": "done",
   "items": [
@@ -155,11 +155,11 @@
       "url": "https://github.com/nexu-io/opendesign-tv",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.604,
+      "score": 4.625,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 1502
+        "github_stars": 1556
       },
       "published_at": "2026-12-14T16:35:31Z",
       "summary": "OpenDesign TV is an open-source, local-first alternative to platforms like Higgsfield and LibTV designed for creating short dramas and motion comics. It offers over 200 remixable templates, integrates with various coding agents and models, and aims to reduce video production costs significantly.",
@@ -523,18 +523,18 @@
       "category": "Industry"
     },
     {
-      "id": "web:547eb3e54a832c10",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "source": "blog:deepmind",
-      "category": "Research"
-    },
-    {
       "id": "github:drhazemali/well-architected",
       "title": "DrHazemAli/well-architected: Well Architected is a complete architectural framework for mission-critical software: principles, references, d",
       "url": "https://github.com/DrHazemAli/well-architected",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "web:547eb3e54a832c10",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": "blog:deepmind",
+      "category": "Research"
     },
     {
       "id": "web:b998739adf02806a",

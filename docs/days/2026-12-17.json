@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-17",
-  "generated_at": "2026-12-19T05:23:55Z",
+  "generated_at": "2026-12-19T12:25:51Z",
   "headline": "Mistral releases new AI models developed with NVIDIA, while researchers introduce tools to evaluate safety and generate scientific discoveries using AI agents.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://mistral.ai/news/mistral-5/",
       "source": "blog:mistral",
       "category": "Model release",
-      "score": 10.643,
+      "score": 10.648,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1649,
+        "hn_points": 1659,
         "github_stars": 0
       },
       "published_at": "2026-12-17T12:00:06Z",
@@ -47,10 +47,10 @@
       "url": "https://www.anthropic.com/conjectures",
       "source": "hn",
       "category": "Research",
-      "score": 6.026,
+      "score": 6.032,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 665,
+        "hn_points": 670,
         "github_stars": 0
       },
       "published_at": "2026-12-17T17:05:34Z",
@@ -83,10 +83,10 @@
       "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
       "source": "hn",
       "category": "Industry",
-      "score": 5.718,
+      "score": 5.723,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 456,
+        "hn_points": 459,
         "github_stars": 0
       },
       "published_at": "2026-12-17T16:45:43Z",
@@ -467,18 +467,18 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.25636",
-      "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
-      "url": "https://huggingface.co/papers/2612.25636",
-      "source": "hf_papers",
-      "category": "Training method"
-    },
-    {
       "id": "github:n4wmachine/creator-distill",
       "title": "n4wmachine/creator-distill: Distill a YouTube creator's channel into a reusable, updatable Markdown knowledge base for AI agents.",
       "url": "https://github.com/n4wmachine/creator-distill",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.25636",
+      "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+      "url": "https://huggingface.co/papers/2612.25636",
+      "source": "hf_papers",
+      "category": "Training method"
     },
     {
       "id": "arxiv:2612.10899",
