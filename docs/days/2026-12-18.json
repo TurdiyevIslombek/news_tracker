@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T22:07:52Z",
-  "headline": "OpenAI and Google released new voice and high-volume models respectively, while researchers introduced new tools to detect speech deepfakes and evaluate AI performance in 3D environments.",
+  "generated_at": "2026-12-19T05:23:55Z",
+  "headline": "OpenAI and Google release new AI models focusing on multimodal features and efficiency, while researchers highlight widespread flaws in public AI benchmarks.",
   "headline_status": "done",
   "items": [
     {
@@ -11,10 +11,10 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "source": "blog:openai",
       "category": "Model release",
-      "score": 9.359,
+      "score": 9.483,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 348,
+        "hn_points": 424,
         "github_stars": 0
       },
       "published_at": "2026-12-18T08:00:00Z",
@@ -29,9 +29,9 @@
       "url": "https://huggingface.co/papers/2612.23279",
       "source": "hf_papers",
       "category": "Research",
-      "score": 6.355,
+      "score": 6.345,
       "signals": {
-        "hf_upvotes": 334,
+        "hf_upvotes": 340,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -47,10 +47,10 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "source": "hn",
       "category": "Model release",
-      "score": 5.844,
+      "score": 5.989,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 509,
+        "hn_points": 644,
         "github_stars": 0
       },
       "published_at": "2026-12-18T16:33:12Z",
@@ -65,10 +65,10 @@
       "url": "https://github.com/anthropics/rattle",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.768,
+      "score": 5.944,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 467,
+        "hn_points": 614,
         "github_stars": 0
       },
       "published_at": "2026-12-18T16:15:01Z",
@@ -83,10 +83,10 @@
       "url": "https://hamel.dev/blog/posts/benchmarks/",
       "source": "hn",
       "category": "Research",
-      "score": 5.546,
+      "score": 5.648,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 432,
+        "hn_points": 513,
         "github_stars": 0
       },
       "published_at": "2026-12-18T08:44:07Z",
@@ -96,15 +96,33 @@
       "summary_status": "done"
     },
     {
+      "id": "github:v3sr/chonk.cpp",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "source": "hn",
+      "category": "Tool / Open source",
+      "score": 5.333,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 256,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-18T19:57:18Z",
+      "summary": "A developer released chonk.cpp, a tool designed to run large, sparse Mixture-of-Experts AI models at high speeds on single graphics cards. It serves as an upgrade to llama.cpp and allows users to run a 95-billion parameter model on a single 24GB RTX 3090 GPU at over 100 tokens per second.",
+      "why_it_matters": "It significantly lowers the hardware barrier required to run very large AI models locally.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "github:web-casa/divemakeup",
       "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
       "url": "https://github.com/web-casa/divemakeup",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.103,
+      "score": 5.109,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 267,
+        "hn_points": 280,
         "github_stars": 0
       },
       "published_at": "2026-12-18T05:30:04Z",
@@ -114,32 +132,14 @@
       "summary_status": "done"
     },
     {
-      "id": "web:a112d738e6869445",
-      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-      "source": "hn",
-      "category": "Industry",
-      "score": 4.812,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 123,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-18T20:30:37Z",
-      "summary": "Only a title is available, so details are unclear.",
-      "why_it_matters": "The details are missing because only a title was provided.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.28817",
       "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
       "url": "https://huggingface.co/papers/2612.28817",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.666,
+      "score": 4.7,
       "signals": {
-        "hf_upvotes": 69,
+        "hf_upvotes": 73,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -155,9 +155,9 @@
       "url": "https://huggingface.co/papers/2612.29160",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.574,
+      "score": 4.583,
       "signals": {
-        "hf_upvotes": 61,
+        "hf_upvotes": 63,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -173,7 +173,7 @@
       "url": "https://huggingface.co/papers/2612.29238",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.497,
+      "score": 4.474,
       "signals": {
         "hf_upvotes": 56,
         "hn_points": 0,
@@ -191,9 +191,9 @@
       "url": "https://huggingface.co/papers/2612.27404",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.412,
+      "score": 4.405,
       "signals": {
-        "hf_upvotes": 47,
+        "hf_upvotes": 48,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -209,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.29132",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.295,
+      "score": 4.293,
       "signals": {
-        "hf_upvotes": 46,
+        "hf_upvotes": 47,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -227,7 +227,7 @@
       "url": "https://huggingface.co/papers/2612.29072",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.254,
+      "score": 4.227,
       "signals": {
         "hf_upvotes": 40,
         "hn_points": 0,
@@ -240,38 +240,38 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.29408",
-      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-      "url": "https://huggingface.co/papers/2612.29408",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.133,
-      "signals": {
-        "hf_upvotes": 38,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-17T18:54:49Z",
-      "summary": "This paper explores whether frontier AI models can autonomously build computer vision systems rather than just acting as direct predictors. The authors introduce AutoCV-Bench, a benchmark of 46 computer vision problems across six domains, and test several frontier models as independent agents or experts guiding coding agents. Results show models can successfully design pipelines by inspecting data and error overlays, though performance varies by problem formulation and model pairing.",
-      "why_it_matters": "It demonstrates a shift in how frontier models can be used to engineer and build dedicated vision systems rather than just processing images directly.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.29005",
       "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
       "url": "https://huggingface.co/papers/2612.29005",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.096,
+      "score": 4.148,
       "signals": {
-        "hf_upvotes": 38,
+        "hf_upvotes": 41,
         "hn_points": 0,
         "github_stars": 0
       },
       "published_at": "2026-12-17T15:58:28Z",
       "summary": "The authors introduce Agentic Behavioral Perception, a framework that treats behavioral observation in face-to-face conversations as an active investigation rather than standard video classification. They build a multimodal extraction engine called DyadKit and a testbed named SubtleLens to evaluate how language models detect subtle nonverbal shifts. Experiments reveal that unguided agents miss human shifts, but co-evolving concise guidelines and Python tools can improve discovery and attribution.",
       "why_it_matters": "It improves how AI models perceive and interpret nuanced nonverbal communication in human interactions.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.29408",
+      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+      "url": "https://huggingface.co/papers/2612.29408",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.135,
+      "signals": {
+        "hf_upvotes": 39,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-17T18:54:49Z",
+      "summary": "This paper explores whether frontier AI models can autonomously build computer vision systems rather than just acting as direct predictors. The authors introduce AutoCV-Bench, a benchmark of 46 computer vision problems across six domains, and test several frontier models as independent agents or experts guiding coding agents. Results show models can successfully design pipelines by inspecting data and error overlays, though performance varies by problem formulation and model pairing.",
+      "why_it_matters": "It demonstrates a shift in how frontier models can be used to engineer and build dedicated vision systems rather than just processing images directly.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
@@ -285,16 +285,16 @@
       "category": "Industry"
     },
     {
-      "id": "github:v3sr/chonk.cpp",
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "source": "hn",
-      "category": "Tool / Open source"
-    },
-    {
       "id": "hn:50954030",
       "title": "Ask HN: What is the point of LICENCE in the AI age?",
       "url": "https://news.ycombinator.com/item?id=50954030",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:a112d738e6869445",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "source": "hn",
       "category": "Industry"
     },
@@ -327,6 +327,13 @@
       "category": "Industry"
     },
     {
+      "id": "arxiv:2612.25628",
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "url": "https://huggingface.co/papers/2612.25628",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "web:e9aa80ce53e90afd",
       "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
       "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
@@ -355,6 +362,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.27713",
+      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+      "url": "https://huggingface.co/papers/2612.27713",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
       "id": "web:d956c71f85e932c7",
       "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
       "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
@@ -367,13 +381,6 @@
       "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
       "source": "blog:google_research",
       "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.27713",
-      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
-      "url": "https://huggingface.co/papers/2612.27713",
-      "source": "hf_papers",
-      "category": "Training method"
     },
     {
       "id": "web:7937d54a3be5daec",
@@ -390,11 +397,25 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.28290",
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "url": "https://huggingface.co/papers/2612.28290",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "web:d7e1ba763c15f50e",
       "title": "How we built Intelligent UI in ChatGPT",
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "source": "blog:openai",
       "category": "Industry"
+    },
+    {
+      "id": "github:ndragun92/gamedev-craft",
+      "title": "ndragun92/gamedev-craft: Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real game",
+      "url": "https://github.com/ndragun92/gamedev-craft",
+      "source": "github",
+      "category": "Tool / Open source"
     },
     {
       "id": "web:e86c773126ef292a",
@@ -404,11 +425,11 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "github:ndragun92/gamedev-craft",
-      "title": "ndragun92/gamedev-craft: Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real game",
-      "url": "https://github.com/ndragun92/gamedev-craft",
-      "source": "github",
-      "category": "Tool / Open source"
+      "id": "arxiv:2612.29393",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "url": "https://huggingface.co/papers/2612.29393",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "web:73dd2a7b8870ab58",
@@ -432,16 +453,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.28590",
-      "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
-      "url": "https://huggingface.co/papers/2612.28590",
+      "id": "arxiv:2612.26210",
+      "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+      "url": "https://huggingface.co/papers/2612.26210",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.26210",
-      "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
-      "url": "https://huggingface.co/papers/2612.26210",
+      "id": "arxiv:2612.28590",
+      "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+      "url": "https://huggingface.co/papers/2612.28590",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -463,13 +484,6 @@
       "id": "arxiv:2612.25928",
       "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
       "url": "https://huggingface.co/papers/2612.25928",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.29393",
-      "title": "Benchmarking Embodied Fluid Intelligence",
-      "url": "https://huggingface.co/papers/2612.29393",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -516,9 +530,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.25628",
-      "title": "FEAL: The First Exam for Agentic Laboratories",
-      "url": "https://huggingface.co/papers/2612.25628",
+      "id": "arxiv:2612.29360",
+      "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+      "url": "https://huggingface.co/papers/2612.29360",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -530,30 +544,16 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.29445",
-      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
-      "url": "https://huggingface.co/papers/2612.29445",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.29360",
-      "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
-      "url": "https://huggingface.co/papers/2612.29360",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.29367",
-      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
-      "url": "https://huggingface.co/papers/2612.29367",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.25719",
       "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
       "url": "https://huggingface.co/papers/2612.25719",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.29445",
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "url": "https://huggingface.co/papers/2612.29445",
       "source": "hf_papers",
       "category": "Research"
     }

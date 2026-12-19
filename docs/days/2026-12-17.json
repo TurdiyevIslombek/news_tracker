@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-17",
-  "generated_at": "2026-12-18T22:07:52Z",
+  "generated_at": "2026-12-19T05:23:55Z",
   "headline": "Mistral releases new AI models developed with NVIDIA, while researchers introduce tools to evaluate safety and generate scientific discoveries using AI agents.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://mistral.ai/news/mistral-5/",
       "source": "blog:mistral",
       "category": "Model release",
-      "score": 10.636,
+      "score": 10.643,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1634,
+        "hn_points": 1649,
         "github_stars": 0
       },
       "published_at": "2026-12-17T12:00:06Z",
@@ -47,10 +47,10 @@
       "url": "https://www.anthropic.com/conjectures",
       "source": "hn",
       "category": "Research",
-      "score": 6.024,
+      "score": 6.026,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 663,
+        "hn_points": 665,
         "github_stars": 0
       },
       "published_at": "2026-12-17T17:05:34Z",
@@ -83,10 +83,10 @@
       "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
       "source": "hn",
       "category": "Industry",
-      "score": 5.711,
+      "score": 5.718,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 452,
+        "hn_points": 456,
         "github_stars": 0
       },
       "published_at": "2026-12-17T16:45:43Z",
@@ -132,6 +132,24 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.11568",
+      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+      "url": "https://huggingface.co/papers/2612.11568",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 5.158,
+      "signals": {
+        "hf_upvotes": 103,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-17T00:00:00Z",
+      "summary": "Researchers explore 'attention misalignment,' a problem where AI assistants include extraneous content outside a user's immediate focus, causing communication friction. They introduce a new benchmark and find that current large language models struggle to accurately predict user focus mid-response, scoring below 46% in top-1 hit rate.",
+      "why_it_matters": "Understanding and fixing attention misalignment is crucial for making interactive AI assistants more efficient and less frustrating to use.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.23913",
       "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
       "url": "https://huggingface.co/papers/2612.23913",
@@ -146,24 +164,6 @@
       "published_at": "2026-12-17T00:00:00Z",
       "summary": "This paper presents Cosmos-Latent-Policy, an efficient framework that uses the latent states of a video world model to train robotic action policies without needing to generate full videos. By using a lightweight latent gateway and training a small action expert, the method saves computational resources while achieving high performance across robotic environments. It outperforms several larger world-action models while using fewer resources and lower latency.",
       "why_it_matters": "It provides a more computationally efficient way to train robotic control policies by bypassing the costly video generation step of world models.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.11568",
-      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
-      "url": "https://huggingface.co/papers/2612.11568",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 5.148,
-      "signals": {
-        "hf_upvotes": 102,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-17T00:00:00Z",
-      "summary": "Researchers explore 'attention misalignment,' a problem where AI assistants include extraneous content outside a user's immediate focus, causing communication friction. They introduce a new benchmark and find that current large language models struggle to accurately predict user focus mid-response, scoring below 46% in top-1 hit rate.",
-      "why_it_matters": "Understanding and fixing attention misalignment is crucial for making interactive AI assistants more efficient and less frustrating to use.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -191,9 +191,9 @@
       "url": "https://huggingface.co/papers/2612.25958",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.372,
+      "score": 4.389,
       "signals": {
-        "hf_upvotes": 57,
+        "hf_upvotes": 58,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -204,38 +204,38 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.21769",
-      "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
-      "url": "https://huggingface.co/papers/2612.21769",
-      "source": "hf_papers",
-      "category": "Training method",
-      "score": 4.251,
-      "signals": {
-        "hf_upvotes": 41,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-17T00:00:00Z",
-      "summary": "This paper introduces Pull-Push Vector Quantization (PPVQ), a method for training image tokenizer codebooks without relying on auxiliary losses. By passing reconstruction gradients to every code through a Gaussian kernel based on its distance to the encoder feature, PPVQ pulls helpful codes closer and pushes others away. Experiments show that this approach improves reconstruction and generation performance compared to prior tokenization methods.",
-      "why_it_matters": "It simplifies the training of vector-quantized image tokenizers by using reconstruction loss as the sole training signal.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.27220",
       "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
       "url": "https://huggingface.co/papers/2612.27220",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.219,
+      "score": 4.28,
       "signals": {
-        "hf_upvotes": 15,
+        "hf_upvotes": 16,
         "hn_points": 0,
         "github_stars": 0
       },
       "published_at": "2026-12-16T18:59:00Z",
       "summary": "Researchers introduce DeFormer, a music source separation model designed to split a stereo recording into 12 individual instrument tracks rather than the standard four stems. The model uses a specialized architecture and training approach to handle the fine distinctions needed for more granular instrument separation. In tests and human evaluations with audio experts, DeFormer outperformed baseline models on both objective metrics and subjective sound quality.",
       "why_it_matters": "It advances audio processing technology by allowing automated tools to isolate a much wider range of individual instruments from a mixed music recording.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.21769",
+      "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+      "url": "https://huggingface.co/papers/2612.21769",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 4.275,
+      "signals": {
+        "hf_upvotes": 42,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-17T00:00:00Z",
+      "summary": "This paper introduces Pull-Push Vector Quantization (PPVQ), a method for training image tokenizer codebooks without relying on auxiliary losses. By passing reconstruction gradients to every code through a Gaussian kernel based on its distance to the encoder feature, PPVQ pulls helpful codes closer and pushes others away. Experiments show that this approach improves reconstruction and generation performance compared to prior tokenization methods.",
+      "why_it_matters": "It simplifies the training of vector-quantized image tokenizers by using reconstruction loss as the sole training signal.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },

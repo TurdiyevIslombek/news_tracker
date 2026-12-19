@@ -325,14 +325,27 @@
     "status": "done"
   },
   "2026-12-18": {
-    "headline": "OpenAI and Google released new voice and high-volume models respectively, while researchers introduced new tools to detect speech deepfakes and evaluate AI performance in 3D environments.",
+    "headline": "OpenAI and Google release new AI models focusing on multimodal features and efficiency, while researchers highlight widespread flaws in public AI benchmarks.",
     "basis": [
       "arxiv:2612.23279",
       "github:anthropics/rattle",
-      "github:web-casa/divemakeup",
+      "github:v3sr/chonk.cpp",
       "web:1ac17e5a29e6c465",
       "web:3aeade938fbaf241",
       "web:fb9ba942e81c1ff6"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
+  },
+  "2026-12-19": {
+    "headline": "Today in AI: Recent developments include Anthropic finding and adjusting safety measures for its upcoming models, new benchmarks and training methods for improving model reasoning and evaluation, and practical business applications like automated tax form processing.",
+    "basis": [
+      "arxiv:2612.28238",
+      "web:0aac0c93d4c43cad",
+      "web:64dacc568130ade2",
+      "web:82e2ef08ecd121b5",
+      "web:d0c14dbf5a76a849",
+      "web:d89c0cd582d77935"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
