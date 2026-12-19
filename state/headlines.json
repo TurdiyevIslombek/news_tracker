@@ -338,14 +338,14 @@
     "status": "done"
   },
   "2026-12-19": {
-    "headline": "Today in AI: Recent developments include Anthropic finding and adjusting safety measures for its upcoming models, new benchmarks and training methods for improving model reasoning and evaluation, and practical business applications like automated tax form processing.",
+    "headline": "Today's AI news covers regulatory and safety debates surrounding major firms, new development tools for agents, and practical business applications. Anthropic faced criticism and legal disclosures regarding its research safeguards and internal priorities, while developers responded with new custom licenses. Meanwhile, a lightweight 3D engine was released for AI agents, and various companies integrated newer models for faster coding and administrative automation.",
     "basis": [
-      "arxiv:2612.28238",
+      "github:bndrwe/bob",
+      "github:the-shop/mitnc",
       "web:0aac0c93d4c43cad",
       "web:64dacc568130ade2",
-      "web:82e2ef08ecd121b5",
-      "web:d0c14dbf5a76a849",
-      "web:d89c0cd582d77935"
+      "web:92c3c7709d0a9553",
+      "web:c8674f293dc35d69"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"

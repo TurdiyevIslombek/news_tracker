@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-18",
-  "generated_at": "2026-12-19T12:25:51Z",
+  "generated_at": "2026-12-19T21:27:14Z",
   "headline": "OpenAI and Google release new AI models focusing on multimodal features and efficiency, while researchers highlight widespread flaws in public AI benchmarks.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "source": "blog:openai",
       "category": "Model release",
-      "score": 9.523,
+      "score": 9.562,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 446,
+        "hn_points": 468,
         "github_stars": 0
       },
       "published_at": "2026-12-18T08:00:00Z",
@@ -47,10 +47,10 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "source": "hn",
       "category": "Model release",
-      "score": 6.09,
+      "score": 6.165,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 731,
+        "hn_points": 803,
         "github_stars": 0
       },
       "published_at": "2026-12-18T16:33:12Z",
@@ -65,10 +65,10 @@
       "url": "https://github.com/anthropics/rattle",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 6.04,
+      "score": 6.144,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 693,
+        "hn_points": 789,
         "github_stars": 0
       },
       "published_at": "2026-12-18T16:15:01Z",
@@ -78,33 +78,15 @@
       "summary_status": "done"
     },
     {
-      "id": "web:1ac17e5a29e6c465",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "source": "hn",
-      "category": "Research",
-      "score": 5.674,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 530,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-18T08:44:07Z",
-      "summary": "Recent investigations into public AI benchmarks reveal widespread issues, including grader bugs, impossible tasks, and benchmarks that become saturated once minor flaws are fixed. Studies show that scores can swing wildly based on minor changes or that multimodal benchmarks do not actually test multimodal capabilities. These flaws complicate how engineers and executives choose models based on public performance charts.",
-      "why_it_matters": "It exposes major reliability flaws in popular AI benchmarks that currently guide multi-million dollar spending and public perception.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "github:v3sr/chonk.cpp",
       "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
       "url": "https://github.com/V3sr/chonk.cpp",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.533,
+      "score": 5.703,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 329,
+        "hn_points": 407,
         "github_stars": 0
       },
       "published_at": "2026-12-18T19:57:18Z",
@@ -114,15 +96,33 @@
       "summary_status": "done"
     },
     {
+      "id": "web:1ac17e5a29e6c465",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source": "hn",
+      "category": "Research",
+      "score": 5.692,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 542,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-18T08:44:07Z",
+      "summary": "Recent investigations into public AI benchmarks reveal widespread issues, including grader bugs, impossible tasks, and benchmarks that become saturated once minor flaws are fixed. Studies show that scores can swing wildly based on minor changes or that multimodal benchmarks do not actually test multimodal capabilities. These flaws complicate how engineers and executives choose models based on public performance charts.",
+      "why_it_matters": "It exposes major reliability flaws in popular AI benchmarks that currently guide multi-million dollar spending and public perception.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "github:web-casa/divemakeup",
       "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
       "url": "https://github.com/web-casa/divemakeup",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.137,
+      "score": 5.145,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 290,
+        "hn_points": 293,
         "github_stars": 0
       },
       "published_at": "2026-12-18T05:30:04Z",
@@ -137,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.28817",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.753,
+      "score": 4.815,
       "signals": {
-        "hf_upvotes": 77,
+        "hf_upvotes": 82,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -155,9 +155,9 @@
       "url": "https://huggingface.co/papers/2612.29160",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.583,
+      "score": 4.614,
       "signals": {
-        "hf_upvotes": 63,
+        "hf_upvotes": 65,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -173,15 +173,33 @@
       "url": "https://huggingface.co/papers/2612.29238",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.492,
+      "score": 4.509,
       "signals": {
-        "hf_upvotes": 57,
+        "hf_upvotes": 58,
         "hn_points": 0,
         "github_stars": 0
       },
       "published_at": "2026-12-17T17:43:42Z",
       "summary": "WorldAtlas is a unified benchmark designed to evaluate world generation models, which synthesize persistent environments reacting to camera and action controls. By standardizing tasks across video generation and interactive world models, it measures generative quality, spatiotemporal consistency, and physical plausibility. Evaluations across 44 models revealed a recurring trade-off between strong visual quality and consistent camera control or action accuracy.",
       "why_it_matters": "It provides a standardized way to measure true world-building consistency in AI models rather than just isolated visual appeal.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.25628",
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "url": "https://huggingface.co/papers/2612.25628",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.465,
+      "signals": {
+        "hf_upvotes": 51,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": "Researchers introduce FEAL (First Exam for Agentic Laboratories), a new benchmark designed to evaluate how reliably and safely autonomous AI agents can conduct scientific experiments. The test assesses whether agents can select measurements, detect bad data, and stop safely across 90 virtual experiments built from real laboratory setups. Testing 12 models revealed frequent failures, including misreading measurements and occasional safety violations.",
+      "why_it_matters": "It provides a standardized way to test the scientific competence and safety of AI systems before letting them operate real laboratory equipment.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -204,32 +222,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.29132",
-      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-      "url": "https://huggingface.co/papers/2612.29132",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.314,
-      "signals": {
-        "hf_upvotes": 48,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-17T16:56:37Z",
-      "summary": "Researchers introduce Recurva, an infrastructure designed to make recursive self-improvement in AI systems explicit and diagnosable through nested loops and modular layers. Using a test case called Harness^2, the authors demonstrate how the system tracks task gains, exposes overfitting, and separates visible feedback from held-out evaluations. The project will be open-sourced to aid transparent research.",
-      "why_it_matters": "It provides a structured way to study and debug how AI systems can safely improve themselves over time.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.29072",
       "title": "PEAR-Go: Learning to Use Robots Efficiently",
       "url": "https://huggingface.co/papers/2612.29072",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.275,
+      "score": 4.342,
       "signals": {
-        "hf_upvotes": 42,
+        "hf_upvotes": 45,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -240,38 +240,38 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.29132",
+      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+      "url": "https://huggingface.co/papers/2612.29132",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.334,
+      "signals": {
+        "hf_upvotes": 49,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-17T16:56:37Z",
+      "summary": "Researchers introduce Recurva, an infrastructure designed to make recursive self-improvement in AI systems explicit and diagnosable through nested loops and modular layers. Using a test case called Harness^2, the authors demonstrate how the system tracks task gains, exposes overfitting, and separates visible feedback from held-out evaluations. The project will be open-sourced to aid transparent research.",
+      "why_it_matters": "It provides a structured way to study and debug how AI systems can safely improve themselves over time.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.29408",
       "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
       "url": "https://huggingface.co/papers/2612.29408",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.23,
+      "score": 4.317,
       "signals": {
-        "hf_upvotes": 43,
+        "hf_upvotes": 47,
         "hn_points": 0,
         "github_stars": 0
       },
       "published_at": "2026-12-17T18:54:49Z",
       "summary": "This paper explores whether frontier AI models can autonomously build computer vision systems rather than just acting as direct predictors. The authors introduce AutoCV-Bench, a benchmark of 46 computer vision problems across six domains, and test several frontier models as independent agents or experts guiding coding agents. Results show models can successfully design pipelines by inspecting data and error overlays, though performance varies by problem formulation and model pairing.",
       "why_it_matters": "It demonstrates a shift in how frontier models can be used to engineer and build dedicated vision systems rather than just processing images directly.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.25628",
-      "title": "FEAL: The First Exam for Agentic Laboratories",
-      "url": "https://huggingface.co/papers/2612.25628",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.227,
-      "signals": {
-        "hf_upvotes": 40,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-18T00:00:00Z",
-      "summary": "Researchers introduce FEAL (First Exam for Agentic Laboratories), a new benchmark designed to evaluate how reliably and safely autonomous AI agents can conduct scientific experiments. The test assesses whether agents can select measurements, detect bad data, and stop safely across 90 virtual experiments built from real laboratory setups. Testing 12 models revealed frequent failures, including misreading measurements and occasional safety violations.",
-      "why_it_matters": "It provides a standardized way to test the scientific competence and safety of AI systems before letting them operate real laboratory equipment.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
@@ -355,6 +355,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.28290",
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "url": "https://huggingface.co/papers/2612.28290",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.27713",
       "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
       "url": "https://huggingface.co/papers/2612.27713",
@@ -383,13 +390,6 @@
       "category": "Research"
     },
     {
-      "id": "web:7937d54a3be5daec",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "blog:openai",
-      "category": "Industry"
-    },
-    {
       "id": "arxiv:2612.28743",
       "title": "What Should Students of Machine Learning Still Learn?",
       "url": "https://arxiv.org/abs/2612.28743",
@@ -397,16 +397,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.28290",
-      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
-      "url": "https://huggingface.co/papers/2612.28290",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "web:d7e1ba763c15f50e",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "id": "web:7937d54a3be5daec",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
       "source": "blog:openai",
       "category": "Industry"
     },
@@ -418,11 +411,18 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "web:e86c773126ef292a",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "blog:huggingface",
-      "category": "Tool / Open source"
+      "id": "arxiv:2612.29393",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "url": "https://huggingface.co/papers/2612.29393",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "web:d7e1ba763c15f50e",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "blog:openai",
+      "category": "Industry"
     },
     {
       "id": "arxiv:2612.26210",
@@ -432,9 +432,23 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.29393",
-      "title": "Benchmarking Embodied Fluid Intelligence",
-      "url": "https://huggingface.co/papers/2612.29393",
+      "id": "web:e86c773126ef292a",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "blog:huggingface",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.22854",
+      "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+      "url": "https://huggingface.co/papers/2612.22854",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.29130",
+      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+      "url": "https://huggingface.co/papers/2612.29130",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -460,16 +474,9 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2612.22854",
-      "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
-      "url": "https://huggingface.co/papers/2612.22854",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.29130",
-      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
-      "url": "https://huggingface.co/papers/2612.29130",
+      "id": "arxiv:2612.25928",
+      "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+      "url": "https://huggingface.co/papers/2612.25928",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -488,13 +495,6 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.25928",
-      "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
-      "url": "https://huggingface.co/papers/2612.25928",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.21694",
       "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing",
       "url": "https://huggingface.co/papers/2612.21694",
@@ -509,18 +509,18 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.24235",
-      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
-      "url": "https://huggingface.co/papers/2612.24235",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "github:kendrekaran/glide",
       "title": "kendrekaran/glide: Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, G",
       "url": "https://github.com/kendrekaran/glide",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.24235",
+      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+      "url": "https://huggingface.co/papers/2612.24235",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.28983",

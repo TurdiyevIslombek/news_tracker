@@ -1,20 +1,56 @@
 {
   "schema_version": 1,
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T12:25:51Z",
-  "headline": "Today in AI: Recent developments include Anthropic finding and adjusting safety measures for its upcoming models, new benchmarks and training methods for improving model reasoning and evaluation, and practical business applications like automated tax form processing.",
+  "generated_at": "2026-12-19T21:27:14Z",
+  "headline": "Today's AI news covers regulatory and safety debates surrounding major firms, new development tools for agents, and practical business applications. Anthropic faced criticism and legal disclosures regarding its research safeguards and internal priorities, while developers responded with new custom licenses. Meanwhile, a lightweight 3D engine was released for AI agents, and various companies integrated newer models for faster coding and administrative automation.",
   "headline_status": "done",
   "items": [
+    {
+      "id": "web:c8674f293dc35d69",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "hn",
+      "category": "Industry",
+      "score": 6.7,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 1564,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-19T14:06:24Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "Details are unclear due to thin text.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:the-shop/mitnc",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "hn",
+      "category": "Tool / Open source",
+      "score": 6.64,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 1363,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-19T16:14:51Z",
+      "summary": "A developer has released a custom MIT-style license (MITNC-1.0) that permits code and research use for everyone except Anthropic. The restriction is a response to Anthropic's policies that block public users from conducting certain types of AI pretraining research while keeping internal models unrestricted.",
+      "why_it_matters": "It highlights growing friction and protective measures among open-source developers regarding how major AI labs restrict public research while utilizing external resources.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
     {
       "id": "web:64dacc568130ade2",
       "title": "Expanding our safeguards on AI research",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "source": "hn",
       "category": "Training method",
-      "score": 5.807,
+      "score": 5.838,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 560,
+        "hn_points": 715,
         "github_stars": 0
       },
       "published_at": "2026-12-19T01:45:19Z",
@@ -29,10 +65,10 @@
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "source": "hn",
       "category": "Research",
-      "score": 5.655,
+      "score": 5.593,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 492,
+        "hn_points": 552,
         "github_stars": 0
       },
       "published_at": "2026-12-18T23:17:24Z",
@@ -42,12 +78,48 @@
       "summary_status": "done"
     },
     {
+      "id": "web:92c3c7709d0a9553",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.402,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 312,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-19T13:39:22Z",
+      "summary": "Lawsuit filings and whistleblower statements from former employees allege that OpenAI and Anthropic prioritized commercial victory and speed over safety measures. According to the disclosures, Anthropic relaxed security standards meant to prevent model theft just days before releasing a new model, and leadership occasionally judged safety requirements based on \"vibes.\"",
+      "why_it_matters": "The disclosures and multi-state lawsuits shed light on internal corporate pressures and the challenges of enforcing safety commitments in the competitive AI industry.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:bndrwe/bob",
+      "title": "Bndrwe/bob: 3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
+      "url": "https://github.com/Bndrwe/bob",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 4.686,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 1060
+      },
+      "published_at": "2026-12-18T20:56:48Z",
+      "summary": "Bob is a lightweight 3D modeling, lighting, and path-tracing engine designed specifically for AI agents. It allows coding agents to write short scripts, read automated geometry checks, fix their own mistakes, and output 3D models, images, or animations.",
+      "why_it_matters": "It provides a dedicated tool for AI agents to autonomously handle complex 3D graphics tasks with built-in error checking.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:82e2ef08ecd121b5",
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "source": "blog:openai",
       "category": "Industry",
-      "score": 3.364,
+      "score": 3.283,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -65,7 +137,7 @@
       "url": "https://openai.com/business/customer-stories/qodo",
       "source": "blog:openai",
       "category": "Model release",
-      "score": 3.364,
+      "score": 3.283,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -83,7 +155,7 @@
       "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "blog:openai",
       "category": "Research",
-      "score": 3.364,
+      "score": 3.283,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -96,12 +168,66 @@
       "summary_status": "done"
     },
     {
+      "id": "github:agentrail-co/agentrail",
+      "title": "agentrail-co/agentrail: Open-source Agent Experience (AX) platform. See how AI agents discover, choose, and use your product and fix where t",
+      "url": "https://github.com/agentrail-co/agentrail",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.099,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 169
+      },
+      "published_at": "2026-12-13T20:41:24Z",
+      "summary": "Agentrail is an open-source platform designed to help developers track and optimize how AI agents discover and use their digital products, documentation, and APIs. It includes a readiness command-line tool, cross-surface tracking software development kits, and agent simulation harnesses to fix integration issues.",
+      "why_it_matters": "It addresses the emerging need for infrastructure that helps developers understand and accommodate autonomous AI agents interacting with web applications and APIs.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.23707",
+      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+      "url": "https://huggingface.co/papers/2612.23707",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 1.976,
+      "signals": {
+        "hf_upvotes": 1,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": "Language models can often be tricked into fulfilling harmful requests if the attacker breaks the request down across multiple conversation turns. Researchers introduced PARRY, a framework that uses multi-agent reinforcement learning to co-train an attacker and a defender derived from the same language model. This approach helps the model learn to resist adaptive multi-turn attacks without needing pre-collected attack data or a more capable attacker model.",
+      "why_it_matters": "It improves the safety and robustness of language models against complex, multi-turn jailbreak attempts while preserving their general performance.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.28814",
+      "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+      "url": "https://huggingface.co/papers/2612.28814",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 1.828,
+      "signals": {
+        "hf_upvotes": 4,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-17T14:40:18Z",
+      "summary": "This paper presents FaithProfile-Bench, a benchmark designed to evaluate how faithfully natural-language user profiles generated by large language models capture interaction histories in recommendation systems. The authors find that existing evaluation tools struggle to detect temporal errors over time. To fix this, they introduce Counterfactual Temporal Faithfulness, a new diagnostic evaluator that tests whether behavioral ordering changes consistently under temporal reversals.",
+      "why_it_matters": "It establishes a systematic way to test whether language model-based user profiles accurately and truthfully reflect real user interests over time.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.28238",
       "title": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
       "url": "https://huggingface.co/papers/2612.28238",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 1.851,
+      "score": 1.797,
       "signals": {
         "hf_upvotes": 4,
         "hn_points": 0,
@@ -114,68 +240,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.28814",
-      "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
-      "url": "https://huggingface.co/papers/2612.28814",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 1.667,
-      "signals": {
-        "hf_upvotes": 3,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-17T14:40:18Z",
-      "summary": "This paper presents FaithProfile-Bench, a benchmark designed to evaluate how faithfully natural-language user profiles generated by large language models capture interaction histories in recommendation systems. The authors find that existing evaluation tools struggle to detect temporal errors over time. To fix this, they introduce Counterfactual Temporal Faithfulness, a new diagnostic evaluator that tests whether behavioral ordering changes consistently under temporal reversals.",
-      "why_it_matters": "It establishes a systematic way to test whether language model-based user profiles accurately and truthfully reflect real user interests over time.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.28819",
-      "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
-      "url": "https://huggingface.co/papers/2612.28819",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 1.667,
-      "signals": {
-        "hf_upvotes": 3,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-17T14:41:16Z",
-      "summary": "The paper investigates latent chain-of-thought reasoning in language models, where models use continuous hidden states instead of text tokens to reason. The authors propose a geometric decomposition method that splits the reasoning space into a principal direction for core logic and an orthogonal subspace for semantic transitions. Applying an auxiliary training objective based on this geometry helps prevent models from getting stuck in ill-conditioned states and improves mathematical reasoning performance.",
-      "why_it_matters": "It improves the transparency and performance of models that use hidden continuous states for internal reasoning steps.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.27545",
-      "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
-      "url": "https://huggingface.co/papers/2612.27545",
-      "source": "hf_papers",
-      "category": "Model release",
-      "score": 1.56,
-      "signals": {
-        "hf_upvotes": 3,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-16T21:20:47Z",
-      "summary": "The authors introduce ULoC (Unified Ladder of Causation), a sparse foundation model trained on synthetic and public tabular datasets to answer three levels of causal questions: association, intervention, and counterfactuals. The network is capable of tasks like causal graph discovery, observational prediction, and fusing different types of data. Its architecture uses a combination of sparse row attention and induced column attention to handle tables of various sizes.",
-      "why_it_matters": "It offers a single pretrained foundation model capable of performing multiple complex causal reasoning tasks on tabular data.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.22924",
       "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
       "url": "https://huggingface.co/papers/2612.22924",
       "source": "hf_papers",
       "category": "Research",
-      "score": 1.462,
+      "score": 1.669,
       "signals": {
-        "hf_upvotes": 2,
+        "hf_upvotes": 3,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -186,97 +258,95 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.28819",
+      "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
+      "url": "https://huggingface.co/papers/2612.28819",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 1.605,
+      "signals": {
+        "hf_upvotes": 3,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-17T14:41:16Z",
+      "summary": "The paper investigates latent chain-of-thought reasoning in language models, where models use continuous hidden states instead of text tokens to reason. The authors propose a geometric decomposition method that splits the reasoning space into a principal direction for core logic and an orthogonal subspace for semantic transitions. Applying an auxiliary training objective based on this geometry helps prevent models from getting stuck in ill-conditioned states and improves mathematical reasoning performance.",
+      "why_it_matters": "It improves the transparency and performance of models that use hidden continuous states for internal reasoning steps.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    }
+  ],
+  "more": [
+    {
+      "id": "web:51792dbb71571bf7",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "source": "hn",
+      "category": "Model release"
+    },
+    {
+      "id": "web:a1a197df4e3416ae",
+      "title": "Claude Conjectures copies unpublished results, and presents them as its own",
+      "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "arxiv:2612.28106",
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "url": "https://huggingface.co/papers/2612.28106",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.27545",
+      "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+      "url": "https://huggingface.co/papers/2612.27545",
+      "source": "hf_papers",
+      "category": "Model release"
+    },
+    {
+      "id": "arxiv:2612.29449",
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "url": "https://huggingface.co/papers/2612.29449",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.28870",
       "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
       "url": "https://huggingface.co/papers/2612.28870",
       "source": "hf_papers",
-      "category": "Research",
-      "score": 1.382,
-      "signals": {
-        "hf_upvotes": 2,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-17T15:03:22Z",
-      "summary": "PhyState is a world model that predicts future 3D positions, velocities, and collisions directly from a single RGB image. Instead of predicting pixels, it builds a compact latent space from a visual encoder to forecast physical outcomes. The research shows that supervising the model with 4D perception data yields better forecasting results than standard RGB reconstruction.",
-      "why_it_matters": "This approach helps robots better understand and anticipate physical dynamics from simple visual inputs, improving real-world task execution like rope manipulation.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.25854",
       "title": "Tensor Restriction and Next-Token Response in Power Law Graph Attention",
       "url": "https://huggingface.co/papers/2612.25854",
       "source": "hf_papers",
-      "category": "Research",
-      "score": 1.285,
-      "signals": {
-        "hf_upvotes": 2,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-17T00:00:00Z",
-      "summary": "This paper uses tensor geometry frameworks to study Power Law Graph Attention in language models. By analyzing how Gram matrices capture token relationships, the authors investigate how well localized tensor directions retain attention derivative energy. They test the approach across several language models with different prefix lengths.",
-      "why_it_matters": "It provides mathematical insight into the inner workings of attention mechanisms in large language models.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.26861",
       "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
       "url": "https://huggingface.co/papers/2612.26861",
       "source": "hf_papers",
-      "category": "Tool / Open source",
-      "score": 1.285,
-      "signals": {
-        "hf_upvotes": 2,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-17T00:00:00Z",
-      "summary": "The authors propose using website-specific search endpoints found via standard site markup to enable federated search for LLM agents. They analyzed millions of domains to identify over 130,000 working site search engines and found that general web search often misses a large portion of individual site content. They also release a benchmark dataset for site selection tasks.",
-      "why_it_matters": "This technique gives AI agents access to specialized website databases that general web search engines typically fail to index.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
+      "category": "Tool / Open source"
     },
     {
       "id": "arxiv:2612.25838",
       "title": "Joint Hiddenness in Risk-Weighted Compute Permit Enforcement",
       "url": "https://huggingface.co/papers/2612.25838",
       "source": "hf_papers",
-      "category": "Research",
-      "score": 1.285,
-      "signals": {
-        "hf_upvotes": 2,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-17T00:00:00Z",
-      "summary": "This paper models regulatory enforcement for AI training compute and risk evaluations, exploring how developers might conceal compute usage or manipulate risk scores. The authors analyze audit strategies to prevent cheating and find that regulatory fines capped too low can eliminate deterrence. Simulations show that audits must be designed to catch simultaneous concealment of both compute and risk rather than individual infractions.",
-      "why_it_matters": "It offers quantitative insights for policymakers designing enforcement mechanisms for emerging AI regulations.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.00919",
       "title": "Residual Ordered Action Tokenization",
       "url": "https://huggingface.co/papers/2612.00919",
       "source": "hf_papers",
-      "category": "Research",
-      "score": 1.285,
-      "signals": {
-        "hf_upvotes": 2,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-17T00:00:00Z",
-      "summary": "Residual Ordered Action Tokenization (ROAT) is a new method for vision-language-action models that improves how continuous robot control is turned into discrete tokens. By combining residual refinement with ordered token generation, ROAT recovers fine action details without enlarging the vocabulary. Experiments show it improves task success rates in both simulations and physical robot tasks over existing baselines.",
-      "why_it_matters": "It enhances the precision and flexibility of robotic learning policies without adding heavy computational overhead.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    }
-  ],
-  "more": [
+      "category": "Research"
+    },
     {
       "id": "arxiv:2612.23820",
       "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
@@ -295,20 +365,6 @@
       "id": "arxiv:2612.14378",
       "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
       "url": "https://huggingface.co/papers/2612.14378",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.29449",
-      "title": "AMoMo: The Future as a Query for World Motion Models",
-      "url": "https://huggingface.co/papers/2612.29449",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.28106",
-      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
-      "url": "https://huggingface.co/papers/2612.28106",
       "source": "hf_papers",
       "category": "Research"
     },
