@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-18",
-  "generated_at": "2026-12-20T05:14:09Z",
+  "generated_at": "2026-12-20T12:32:04Z",
   "headline": "OpenAI and Google release new AI models focusing on multimodal features and efficiency, while researchers highlight widespread flaws in public AI benchmarks.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "source": "blog:openai",
       "category": "Model release",
-      "score": 9.574,
+      "score": 9.577,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 475,
+        "hn_points": 477,
         "github_stars": 0
       },
       "published_at": "2026-12-18T08:00:00Z",
@@ -47,10 +47,10 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "source": "hn",
       "category": "Model release",
-      "score": 6.176,
+      "score": 6.18,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 814,
+        "hn_points": 818,
         "github_stars": 0
       },
       "published_at": "2026-12-18T16:33:12Z",
@@ -65,10 +65,10 @@
       "url": "https://github.com/anthropics/rattle",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 6.154,
+      "score": 6.16,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 799,
+        "hn_points": 805,
         "github_stars": 0
       },
       "published_at": "2026-12-18T16:15:01Z",
@@ -83,10 +83,10 @@
       "url": "https://github.com/V3sr/chonk.cpp",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.714,
+      "score": 5.72,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 413,
+        "hn_points": 416,
         "github_stars": 0
       },
       "published_at": "2026-12-18T19:57:18Z",

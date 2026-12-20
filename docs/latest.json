@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T05:14:09Z",
+  "generated_at": "2026-12-20T12:32:04Z",
   "headline": "Today's AI updates include criticism of Anthropic's pricing and training practices, the release of an open-source tool called Chicane to defend against automated AI attacks, and a new benchmark designed to test AI trading agents on historical stock data.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "source": "hn",
       "category": "Industry",
-      "score": 5.941,
+      "score": 6.048,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 590,
+        "hn_points": 817,
         "github_stars": 0
       },
       "published_at": "2026-12-19T22:47:07Z",
@@ -24,51 +24,15 @@
       "summary_status": "done"
     },
     {
-      "id": "web:23904829fbf7a2e6",
-      "title": "Cancel Claude and Keep AI Research Open",
-      "url": "https://dumpclaude.com/",
-      "source": "hn",
-      "category": "Industry",
-      "score": 5.211,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 245,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-19T21:29:21Z",
-      "summary": "A critical commentary discusses Anthropic, noting claims regarding its training data practices and private model weights. It also mentions publisher disputes and the company's founders' wealth.",
-      "why_it_matters": "It reflects ongoing controversies surrounding data sourcing, openness, and regulatory lobbying in the AI industry.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:a23db0bd849a20d1",
-      "title": "Claudnt: A chatbot that refuses every request",
-      "url": "https://www.daniellitt.com/research-preview/",
-      "source": "hn",
-      "category": "Tool / Open source",
-      "score": 5.144,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 195,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-20T02:16:33Z",
-      "summary": "Only a title is available, so details are unclear.",
-      "why_it_matters": "No conclusion can be drawn from the empty text.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "web:63cf05c9cb3f9b48",
       "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
       "url": "https://compute.cheap/models/deepseek-v4-1-flash",
       "source": "hn",
       "category": "Model release",
-      "score": 4.796,
+      "score": 5.66,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 124,
+        "hn_points": 455,
         "github_stars": 0
       },
       "published_at": "2026-12-20T02:44:21Z",
@@ -78,15 +42,51 @@
       "summary_status": "done"
     },
     {
+      "id": "web:a23db0bd849a20d1",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "source": "hn",
+      "category": "Tool / Open source",
+      "score": 5.401,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 333,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-20T02:16:33Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "No conclusion can be drawn from the empty text.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:23904829fbf7a2e6",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.122,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 264,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-19T21:29:21Z",
+      "summary": "A critical commentary discusses Anthropic, noting claims regarding its training data practices and private model weights. It also mentions publisher disputes and the company's founders' wealth.",
+      "why_it_matters": "It reflects ongoing controversies surrounding data sourcing, openness, and regulatory lobbying in the AI industry.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:2a0b03d4cf0d308d",
       "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
       "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 4.221,
+      "score": 4.137,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 78,
+        "hn_points": 83,
         "github_stars": 0
       },
       "published_at": "2026-12-19T17:41:33Z",
@@ -101,10 +101,10 @@
       "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
       "source": "hn",
       "category": "Industry",
-      "score": 4.149,
+      "score": 4.112,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 74,
+        "hn_points": 83,
         "github_stars": 0
       },
       "published_at": "2026-12-19T16:08:32Z",
@@ -119,10 +119,10 @@
       "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
       "source": "hn",
       "category": "Industry",
-      "score": 4.077,
+      "score": 4.02,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 61,
+        "hn_points": 68,
         "github_stars": 0
       },
       "published_at": "2026-12-19T20:04:52Z",
@@ -132,12 +132,30 @@
       "summary_status": "done"
     },
     {
+      "id": "github:tonyzedginidze/svgdiagram",
+      "title": "tonyzedginidze/svgdiagram: 1,073 publication-grade SVG diagram templates your AI agent can render locally from JSON. CLI, stdio MCP server, ",
+      "url": "https://github.com/tonyzedginidze/svgdiagram",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.215,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 203
+      },
+      "published_at": "2026-12-14T22:35:15Z",
+      "summary": "This open-source tool provides over a thousand publication-grade SVG diagram templates that coding agents can render locally from structured JSON. It handles layout and typography entirely on the local machine without requiring network calls or API keys. Developers can use it via a command-line interface, JavaScript SDK, or Model Context Protocol server.",
+      "why_it_matters": "It gives AI coding assistants a reliable way to generate clean, visually polished diagrams without struggling with raw SVG formatting.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "github:yyexee/stocks-agent",
       "title": "yyexee/stocks-agent: stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was",
       "url": "https://github.com/yyexee/stocks-agent",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.219,
+      "score": 3.212,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -146,24 +164,6 @@
       "published_at": "2026-12-15T06:09:53Z",
       "summary": "This package provides a benchmark and leaderboard for testing large language model trading agents on US stocks. It replays news minute-by-minute across historical market periods to prevent agents from seeing future outcomes. The system also includes tools for paper trading, risk checking, and macro data integration.",
       "why_it_matters": "It offers a structured environment to rigorously test how well AI models handle financial trading under realistic time constraints.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:tonyzedginidze/svgdiagram",
-      "title": "tonyzedginidze/svgdiagram: 1,073 publication-grade SVG diagram templates your AI agent can render locally from JSON. CLI, stdio MCP server, ",
-      "url": "https://github.com/tonyzedginidze/svgdiagram",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.172,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 187
-      },
-      "published_at": "2026-12-14T22:35:15Z",
-      "summary": "This open-source tool provides over a thousand publication-grade SVG diagram templates that coding agents can render locally from structured JSON. It handles layout and typography entirely on the local machine without requiring network calls or API keys. Developers can use it via a command-line interface, JavaScript SDK, or Model Context Protocol server.",
-      "why_it_matters": "It gives AI coding assistants a reliable way to generate clean, visually polished diagrams without struggling with raw SVG formatting.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
