@@ -1,400 +1,172 @@
 {
   "schema_version": 1,
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T21:27:14Z",
-  "headline": "Today's AI news covers regulatory and safety debates surrounding major firms, new development tools for agents, and practical business applications. Anthropic faced criticism and legal disclosures regarding its research safeguards and internal priorities, while developers responded with new custom licenses. Meanwhile, a lightweight 3D engine was released for AI agents, and various companies integrated newer models for faster coding and administrative automation.",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T05:14:09Z",
+  "headline": "Today's AI updates include criticism of Anthropic's pricing and training practices, the release of an open-source tool called Chicane to defend against automated AI attacks, and a new benchmark designed to test AI trading agents on historical stock data.",
   "headline_status": "done",
   "items": [
     {
-      "id": "web:c8674f293dc35d69",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "id": "web:7bbd39d1de256f50",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "source": "hn",
       "category": "Industry",
-      "score": 6.7,
+      "score": 5.941,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1564,
+        "hn_points": 590,
         "github_stars": 0
       },
-      "published_at": "2026-12-19T14:06:24Z",
+      "published_at": "2026-12-19T22:47:07Z",
+      "summary": "An author argues that Anthropic's API pricing is too expensive compared to its benchmark performance. Referring to Artificial Analysis data, the text claims most Claude models are outperformed on a cost-versus-intelligence basis by alternatives.",
+      "why_it_matters": "It highlights how cost and pricing strategies influence developers' choices among competing AI models.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:23904829fbf7a2e6",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.211,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 245,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-19T21:29:21Z",
+      "summary": "A critical commentary discusses Anthropic, noting claims regarding its training data practices and private model weights. It also mentions publisher disputes and the company's founders' wealth.",
+      "why_it_matters": "It reflects ongoing controversies surrounding data sourcing, openness, and regulatory lobbying in the AI industry.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:a23db0bd849a20d1",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "source": "hn",
+      "category": "Tool / Open source",
+      "score": 5.144,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 195,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-20T02:16:33Z",
       "summary": "Only a title is available, so details are unclear.",
-      "why_it_matters": "Details are unclear due to thin text.",
+      "why_it_matters": "No conclusion can be drawn from the empty text.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
     {
-      "id": "github:the-shop/mitnc",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://github.com/the-shop/mitnc",
+      "id": "web:63cf05c9cb3f9b48",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
       "source": "hn",
-      "category": "Tool / Open source",
-      "score": 6.64,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 1363,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-19T16:14:51Z",
-      "summary": "A developer has released a custom MIT-style license (MITNC-1.0) that permits code and research use for everyone except Anthropic. The restriction is a response to Anthropic's policies that block public users from conducting certain types of AI pretraining research while keeping internal models unrestricted.",
-      "why_it_matters": "It highlights growing friction and protective measures among open-source developers regarding how major AI labs restrict public research while utilizing external resources.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:64dacc568130ade2",
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "source": "hn",
-      "category": "Training method",
-      "score": 5.838,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 715,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-19T01:45:19Z",
-      "summary": "Anthropic is expanding its safety safeguards by blocking research on pretraining for its upcoming Opus models to slow down how quickly models advance at AI research and development. The company also adjusted how it trains publicly released models to limit their capability improvements in this specific area. These changes are intended to prevent models from advancing far beyond Claude Opus 5.5 in automated AI development.",
-      "why_it_matters": "It represents a proactive safety measure by an AI lab to intentionally limit the self-improving research capabilities of future large language models.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:0aac0c93d4c43cad",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "source": "hn",
-      "category": "Research",
-      "score": 5.593,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 552,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-18T23:17:24Z",
-      "summary": "A researcher found three bugs in Rattle, a new Rust-like language with a formally verified parser released by Anthropic. Although the parser's correctness is mathematically proved against its specification, the specification itself handles certain edge cases in ways the authors likely did not intend. These bugs cause valid-looking hints or trait bounds to be rejected by accident.",
-      "why_it_matters": "It demonstrates that even formally verified software can contain unintended behavior if the underlying specification fails to capture the author's real intent.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:92c3c7709d0a9553",
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "source": "hn",
-      "category": "Industry",
-      "score": 5.402,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 312,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-19T13:39:22Z",
-      "summary": "Lawsuit filings and whistleblower statements from former employees allege that OpenAI and Anthropic prioritized commercial victory and speed over safety measures. According to the disclosures, Anthropic relaxed security standards meant to prevent model theft just days before releasing a new model, and leadership occasionally judged safety requirements based on \"vibes.\"",
-      "why_it_matters": "The disclosures and multi-state lawsuits shed light on internal corporate pressures and the challenges of enforcing safety commitments in the competitive AI industry.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:bndrwe/bob",
-      "title": "Bndrwe/bob: 3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
-      "url": "https://github.com/Bndrwe/bob",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 4.686,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 1060
-      },
-      "published_at": "2026-12-18T20:56:48Z",
-      "summary": "Bob is a lightweight 3D modeling, lighting, and path-tracing engine designed specifically for AI agents. It allows coding agents to write short scripts, read automated geometry checks, fix their own mistakes, and output 3D models, images, or animations.",
-      "why_it_matters": "It provides a dedicated tool for AI agents to autonomously handle complex 3D graphics tasks with built-in error checking.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:82e2ef08ecd121b5",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "source": "blog:openai",
-      "category": "Industry",
-      "score": 3.283,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-18T00:00:00Z",
-      "summary": "Abundance Wealth Counselors, a small wealth management firm, uses ChatGPT, Codex, and custom AI tools to automate administrative tasks and streamline client communications. The firm uses AI to split tax form PDFs, transfer data from emails to forms, and generate comprehensive prep packets for client interviews. These automations free staff from repetitive manual data entry and paperwork.",
-      "why_it_matters": "It highlights how small businesses can successfully deploy generative AI tools to handle everyday administrative workflows and improve operational efficiency.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:d0c14dbf5a76a849",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "source": "blog:openai",
       "category": "Model release",
-      "score": 3.283,
+      "score": 4.796,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 0,
+        "hn_points": 124,
         "github_stars": 0
       },
-      "published_at": "2026-12-18T00:00:00Z",
-      "summary": "Qodo is utilizing newer OpenAI models, including the GPT-6 family, to power its code review governance platform. In benchmarks, GPT-5.6 delivered code reviews 1.5 times faster while using half the tokens compared to GPT-5.5, while GPT-6 models improved bug-finding precision and recall.",
-      "why_it_matters": "It shows measurable performance gains in speed, cost efficiency, and accuracy for enterprise software development tasks using newer AI model generations.",
+      "published_at": "2026-12-20T02:44:21Z",
+      "summary": "Details are provided for an uncensored version of the DeepSeek v4.1 Flash model. The text highlights token pricing variations based on traffic mix and input caching.",
+      "why_it_matters": "It provides cost and performance metrics for running a specific modified open model variant.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
     {
-      "id": "web:d89c0cd582d77935",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "source": "blog:openai",
-      "category": "Research",
-      "score": 3.283,
+      "id": "web:2a0b03d4cf0d308d",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "source": "hn",
+      "category": "Tool / Open source",
+      "score": 4.221,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 0,
+        "hn_points": 78,
         "github_stars": 0
       },
-      "published_at": "2026-12-18T00:00:00Z",
-      "summary": "OpenAI and Etched collaborated to show how AI models can automatically develop and optimize inference software for new hardware architectures. Given hardware documentation not present in their training data, OpenAI's models created a working Kimi-K3 Gated MLA kernel and optimized it to near-maximum performance within hours. The models also improved the inference performance of already optimized models like Kimi-K3-2.8T and DeepSeek-V3.1 on Etched silicon.",
-      "why_it_matters": "It proves that advanced AI models can rapidly generate and optimize low-level software for unfamiliar hardware architectures, a process that traditionally takes human engineers weeks or months.",
+      "published_at": "2026-12-19T17:41:33Z",
+      "summary": "Manifold has released an open-source tool called Chicane to protect websites and APIs from automated AI attacks. The tool deploys convincing decoys that slow down and mislead automated agents without exposing real application data.",
+      "why_it_matters": "It offers a practical defense mechanism for web infrastructure against automated, AI-driven probing and attacks.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
     {
-      "id": "github:agentrail-co/agentrail",
-      "title": "agentrail-co/agentrail: Open-source Agent Experience (AX) platform. See how AI agents discover, choose, and use your product and fix where t",
-      "url": "https://github.com/agentrail-co/agentrail",
+      "id": "web:3068c01f1c201b69",
+      "title": "Linux in the Land of LLMs [video]",
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.149,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 74,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-19T16:08:32Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "Details are unavailable to assess the significance of the item.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:ac17a9ca214741b3",
+      "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.077,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 61,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-19T20:04:52Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "Details are unavailable to assess the significance of the item.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:yyexee/stocks-agent",
+      "title": "yyexee/stocks-agent: stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was",
+      "url": "https://github.com/yyexee/stocks-agent",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.099,
+      "score": 3.219,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 169
+        "github_stars": 200
       },
-      "published_at": "2026-12-13T20:41:24Z",
-      "summary": "Agentrail is an open-source platform designed to help developers track and optimize how AI agents discover and use their digital products, documentation, and APIs. It includes a readiness command-line tool, cross-surface tracking software development kits, and agent simulation harnesses to fix integration issues.",
-      "why_it_matters": "It addresses the emerging need for infrastructure that helps developers understand and accommodate autonomous AI agents interacting with web applications and APIs.",
+      "published_at": "2026-12-15T06:09:53Z",
+      "summary": "This package provides a benchmark and leaderboard for testing large language model trading agents on US stocks. It replays news minute-by-minute across historical market periods to prevent agents from seeing future outcomes. The system also includes tools for paper trading, risk checking, and macro data integration.",
+      "why_it_matters": "It offers a structured environment to rigorously test how well AI models handle financial trading under realistic time constraints.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.23707",
-      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
-      "url": "https://huggingface.co/papers/2612.23707",
-      "source": "hf_papers",
-      "category": "Training method",
-      "score": 1.976,
+      "id": "github:tonyzedginidze/svgdiagram",
+      "title": "tonyzedginidze/svgdiagram: 1,073 publication-grade SVG diagram templates your AI agent can render locally from JSON. CLI, stdio MCP server, ",
+      "url": "https://github.com/tonyzedginidze/svgdiagram",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.172,
       "signals": {
-        "hf_upvotes": 1,
+        "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 0
+        "github_stars": 187
       },
-      "published_at": "2026-12-18T00:00:00Z",
-      "summary": "Language models can often be tricked into fulfilling harmful requests if the attacker breaks the request down across multiple conversation turns. Researchers introduced PARRY, a framework that uses multi-agent reinforcement learning to co-train an attacker and a defender derived from the same language model. This approach helps the model learn to resist adaptive multi-turn attacks without needing pre-collected attack data or a more capable attacker model.",
-      "why_it_matters": "It improves the safety and robustness of language models against complex, multi-turn jailbreak attempts while preserving their general performance.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.28814",
-      "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
-      "url": "https://huggingface.co/papers/2612.28814",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 1.828,
-      "signals": {
-        "hf_upvotes": 4,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-17T14:40:18Z",
-      "summary": "This paper presents FaithProfile-Bench, a benchmark designed to evaluate how faithfully natural-language user profiles generated by large language models capture interaction histories in recommendation systems. The authors find that existing evaluation tools struggle to detect temporal errors over time. To fix this, they introduce Counterfactual Temporal Faithfulness, a new diagnostic evaluator that tests whether behavioral ordering changes consistently under temporal reversals.",
-      "why_it_matters": "It establishes a systematic way to test whether language model-based user profiles accurately and truthfully reflect real user interests over time.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.28238",
-      "title": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
-      "url": "https://huggingface.co/papers/2612.28238",
-      "source": "hf_papers",
-      "category": "Training method",
-      "score": 1.797,
-      "signals": {
-        "hf_upvotes": 4,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-17T09:17:04Z",
-      "summary": "Researchers introduce Depth-MOPD, a training method that combines multiple reinforcement learning specialist models into a single student model by looking at intermediate layers rather than just final outputs. The approach fuses specialists' predictions along student trajectories and dynamically selects layers during training. Experiments show this method closes about 90% of the performance gap between base models and specialists while using less training compute.",
-      "why_it_matters": "It provides a more efficient way to distill knowledge from multiple specialized AI models into one unified model by supervising intermediate reasoning steps.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.22924",
-      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
-      "url": "https://huggingface.co/papers/2612.22924",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 1.669,
-      "signals": {
-        "hf_upvotes": 3,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-18T00:00:00Z",
-      "summary": "Researchers present Surround, a system that generates camera-controllable 360-degree videos from a small number of unordered perspective images. The method fine-tunes a video diffusion model using point-cloud renders and input images as context for guidance. Additionally, the model can be distilled into a fast autoregressive generator that streams long videos at up to 6.8 frames per second.",
-      "why_it_matters": "It enables the creation of immersive, temporally consistent 360-degree videos from sparse everyday photo inputs.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.28819",
-      "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
-      "url": "https://huggingface.co/papers/2612.28819",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 1.605,
-      "signals": {
-        "hf_upvotes": 3,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-17T14:41:16Z",
-      "summary": "The paper investigates latent chain-of-thought reasoning in language models, where models use continuous hidden states instead of text tokens to reason. The authors propose a geometric decomposition method that splits the reasoning space into a principal direction for core logic and an orthogonal subspace for semantic transitions. Applying an auxiliary training objective based on this geometry helps prevent models from getting stuck in ill-conditioned states and improves mathematical reasoning performance.",
-      "why_it_matters": "It improves the transparency and performance of models that use hidden continuous states for internal reasoning steps.",
+      "published_at": "2026-12-14T22:35:15Z",
+      "summary": "This open-source tool provides over a thousand publication-grade SVG diagram templates that coding agents can render locally from structured JSON. It handles layout and typography entirely on the local machine without requiring network calls or API keys. Developers can use it via a command-line interface, JavaScript SDK, or Model Context Protocol server.",
+      "why_it_matters": "It gives AI coding assistants a reliable way to generate clean, visually polished diagrams without struggling with raw SVG formatting.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
   ],
-  "more": [
-    {
-      "id": "web:51792dbb71571bf7",
-      "title": "Google releases an open-source tool that reduces coding agent token usage",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "source": "hn",
-      "category": "Model release"
-    },
-    {
-      "id": "web:a1a197df4e3416ae",
-      "title": "Claude Conjectures copies unpublished results, and presents them as its own",
-      "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
-      "id": "arxiv:2612.28106",
-      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
-      "url": "https://huggingface.co/papers/2612.28106",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.27545",
-      "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
-      "url": "https://huggingface.co/papers/2612.27545",
-      "source": "hf_papers",
-      "category": "Model release"
-    },
-    {
-      "id": "arxiv:2612.29449",
-      "title": "AMoMo: The Future as a Query for World Motion Models",
-      "url": "https://huggingface.co/papers/2612.29449",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.28870",
-      "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
-      "url": "https://huggingface.co/papers/2612.28870",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.25854",
-      "title": "Tensor Restriction and Next-Token Response in Power Law Graph Attention",
-      "url": "https://huggingface.co/papers/2612.25854",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.26861",
-      "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
-      "url": "https://huggingface.co/papers/2612.26861",
-      "source": "hf_papers",
-      "category": "Tool / Open source"
-    },
-    {
-      "id": "arxiv:2612.25838",
-      "title": "Joint Hiddenness in Risk-Weighted Compute Permit Enforcement",
-      "url": "https://huggingface.co/papers/2612.25838",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.00919",
-      "title": "Residual Ordered Action Tokenization",
-      "url": "https://huggingface.co/papers/2612.00919",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.23820",
-      "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
-      "url": "https://huggingface.co/papers/2612.23820",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.24627",
-      "title": "SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies",
-      "url": "https://huggingface.co/papers/2612.24627",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.14378",
-      "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
-      "url": "https://huggingface.co/papers/2612.14378",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.27739",
-      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
-      "url": "https://huggingface.co/papers/2612.27739",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.26110",
-      "title": "AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically Degenerate Road Tunnels",
-      "url": "https://huggingface.co/papers/2612.26110",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.06925",
-      "title": "OmniStage: Directable Video Generation by Routing Unaligned Appearance References to Coarse 3D Geometry",
-      "url": "https://huggingface.co/papers/2612.06925",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.25095",
-      "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
-      "url": "https://huggingface.co/papers/2612.25095",
-      "source": "hf_papers",
-      "category": "Research"
-    }
-  ]
+  "more": []
 }

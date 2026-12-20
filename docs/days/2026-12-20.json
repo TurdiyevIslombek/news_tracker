@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T05:14:09Z",
+  "headline": "Today's AI updates include criticism of Anthropic's pricing and training practices, the release of an open-source tool called Chicane to defend against automated AI attacks, and a new benchmark designed to test AI trading agents on historical stock data.",
+  "headline_status": "done",
+  "items": [
+    {
+      "id": "web:7bbd39d1de256f50",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.941,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 590,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-19T22:47:07Z",
+      "summary": "An author argues that Anthropic's API pricing is too expensive compared to its benchmark performance. Referring to Artificial Analysis data, the text claims most Claude models are outperformed on a cost-versus-intelligence basis by alternatives.",
+      "why_it_matters": "It highlights how cost and pricing strategies influence developers' choices among competing AI models.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:23904829fbf7a2e6",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.211,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 245,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-19T21:29:21Z",
+      "summary": "A critical commentary discusses Anthropic, noting claims regarding its training data practices and private model weights. It also mentions publisher disputes and the company's founders' wealth.",
+      "why_it_matters": "It reflects ongoing controversies surrounding data sourcing, openness, and regulatory lobbying in the AI industry.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:a23db0bd849a20d1",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "source": "hn",
+      "category": "Tool / Open source",
+      "score": 5.144,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 195,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-20T02:16:33Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "No conclusion can be drawn from the empty text.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:63cf05c9cb3f9b48",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "source": "hn",
+      "category": "Model release",
+      "score": 4.796,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 124,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-20T02:44:21Z",
+      "summary": "Details are provided for an uncensored version of the DeepSeek v4.1 Flash model. The text highlights token pricing variations based on traffic mix and input caching.",
+      "why_it_matters": "It provides cost and performance metrics for running a specific modified open model variant.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:2a0b03d4cf0d308d",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "source": "hn",
+      "category": "Tool / Open source",
+      "score": 4.221,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 78,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-19T17:41:33Z",
+      "summary": "Manifold has released an open-source tool called Chicane to protect websites and APIs from automated AI attacks. The tool deploys convincing decoys that slow down and mislead automated agents without exposing real application data.",
+      "why_it_matters": "It offers a practical defense mechanism for web infrastructure against automated, AI-driven probing and attacks.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:3068c01f1c201b69",
+      "title": "Linux in the Land of LLMs [video]",
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.149,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 74,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-19T16:08:32Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "Details are unavailable to assess the significance of the item.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:ac17a9ca214741b3",
+      "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.077,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 61,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-19T20:04:52Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "Details are unavailable to assess the significance of the item.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:yyexee/stocks-agent",
+      "title": "yyexee/stocks-agent: stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was",
+      "url": "https://github.com/yyexee/stocks-agent",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.219,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 200
+      },
+      "published_at": "2026-12-15T06:09:53Z",
+      "summary": "This package provides a benchmark and leaderboard for testing large language model trading agents on US stocks. It replays news minute-by-minute across historical market periods to prevent agents from seeing future outcomes. The system also includes tools for paper trading, risk checking, and macro data integration.",
+      "why_it_matters": "It offers a structured environment to rigorously test how well AI models handle financial trading under realistic time constraints.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:tonyzedginidze/svgdiagram",
+      "title": "tonyzedginidze/svgdiagram: 1,073 publication-grade SVG diagram templates your AI agent can render locally from JSON. CLI, stdio MCP server, ",
+      "url": "https://github.com/tonyzedginidze/svgdiagram",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.172,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 187
+      },
+      "published_at": "2026-12-14T22:35:15Z",
+      "summary": "This open-source tool provides over a thousand publication-grade SVG diagram templates that coding agents can render locally from structured JSON. It handles layout and typography entirely on the local machine without requiring network calls or API keys. Developers can use it via a command-line interface, JavaScript SDK, or Model Context Protocol server.",
+      "why_it_matters": "It gives AI coding assistants a reliable way to generate clean, visually polished diagrams without struggling with raw SVG formatting.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    }
+  ],
+  "more": []
+}

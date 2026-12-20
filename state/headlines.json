@@ -349,5 +349,18 @@
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
+  },
+  "2026-12-20": {
+    "headline": "Today's AI updates include criticism of Anthropic's pricing and training practices, the release of an open-source tool called Chicane to defend against automated AI attacks, and a new benchmark designed to test AI trading agents on historical stock data.",
+    "basis": [
+      "web:23904829fbf7a2e6",
+      "web:2a0b03d4cf0d308d",
+      "web:3068c01f1c201b69",
+      "web:63cf05c9cb3f9b48",
+      "web:7bbd39d1de256f50",
+      "web:a23db0bd849a20d1"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
   }
 }
