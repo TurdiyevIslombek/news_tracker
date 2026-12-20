@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T12:32:25Z",
+  "generated_at": "2026-12-20T21:43:44Z",
   "latest": "2026-12-20",
   "days": [
     {
       "date": "2026-12-20",
-      "headline": "Today's AI updates include criticism of Anthropic's pricing and training practices, the release of an open-source tool called Chicane to defend against automated AI attacks, and a new benchmark designed to test AI trading agents on historical stock data.",
-      "item_count": 9,
-      "generated_at": "2026-12-20T12:32:04Z"
+      "headline": "AI Industry Highlights: Pricing Debates, Security Flaws, and Open-Source Tools",
+      "item_count": 15,
+      "generated_at": "2026-12-20T21:43:15Z"
     },
     {
       "date": "2026-12-19",
       "headline": "Today's AI news covers regulatory and safety debates surrounding major firms, new development tools for agents, and practical business applications. Anthropic faced criticism and legal disclosures regarding its research safeguards and internal priorities, while developers responded with new custom licenses. Meanwhile, a lightweight 3D engine was released for AI agents, and various companies integrated newer models for faster coding and administrative automation.",
       "item_count": 15,
-      "generated_at": "2026-12-20T12:32:04Z"
+      "generated_at": "2026-12-20T21:43:15Z"
     },
     {
       "date": "2026-12-18",
@@ -31,13 +31,13 @@
       "date": "2026-12-16",
       "headline": "Today in AI developments, Google DeepMind introduced a cybersecurity model called Gemini Titanium, while researchers and open-source advocates released new panoramic vision tools, desktop agents, and interactive world models. Meanwhile, an open letter urged the U.S. Congress to protect open-source AI from restrictive legislation and export rules.",
       "item_count": 15,
-      "generated_at": "2026-12-20T12:32:04Z"
+      "generated_at": "2026-12-20T21:43:15Z"
     },
     {
       "date": "2026-12-15",
       "headline": "Today's updates include new desktop and mobile AI agents from Google and open-source developers, a new OpenAI model focused on video and 3D animation, and research advancements in physics and model training efficiency.",
       "item_count": 15,
-      "generated_at": "2026-12-20T12:32:04Z"
+      "generated_at": "2026-12-20T21:43:15Z"
     },
     {
       "date": "2026-12-14",

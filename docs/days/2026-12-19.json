@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-19",
-  "generated_at": "2026-12-20T12:32:04Z",
+  "generated_at": "2026-12-20T21:43:15Z",
   "headline": "Today's AI news covers regulatory and safety debates surrounding major firms, new development tools for agents, and practical business applications. Anthropic faced criticism and legal disclosures regarding its research safeguards and internal priorities, while developers responded with new custom licenses. Meanwhile, a lightweight 3D engine was released for AI agents, and various companies integrated newer models for faster coding and administrative automation.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "source": "hn",
       "category": "Industry",
-      "score": 7.031,
+      "score": 7.118,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 2538,
+        "hn_points": 2830,
         "github_stars": 0
       },
       "published_at": "2026-12-19T14:06:24Z",
@@ -29,10 +29,10 @@
       "url": "https://github.com/the-shop/mitnc",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 6.873,
+      "score": 6.913,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1964,
+        "hn_points": 2066,
         "github_stars": 0
       },
       "published_at": "2026-12-19T16:14:51Z",
@@ -47,10 +47,10 @@
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "source": "hn",
       "category": "Training method",
-      "score": 5.873,
+      "score": 5.895,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 785,
+        "hn_points": 807,
         "github_stars": 0
       },
       "published_at": "2026-12-19T01:45:19Z",
@@ -65,10 +65,10 @@
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "source": "hn",
       "category": "Research",
-      "score": 5.584,
+      "score": 5.594,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 572,
+        "hn_points": 579,
         "github_stars": 0
       },
       "published_at": "2026-12-18T23:17:24Z",
@@ -83,10 +83,10 @@
       "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
       "source": "hn",
       "category": "Industry",
-      "score": 5.413,
+      "score": 5.432,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 339,
+        "hn_points": 347,
         "github_stars": 0
       },
       "published_at": "2026-12-19T13:39:22Z",
@@ -101,11 +101,11 @@
       "url": "https://github.com/Bndrwe/bob",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 5.023,
+      "score": 5.12,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 1970
+        "github_stars": 2316
       },
       "published_at": "2026-12-18T20:56:48Z",
       "summary": "Bob is a lightweight 3D modeling, lighting, and path-tracing engine designed specifically for AI agents. It allows coding agents to write short scripts, read automated geometry checks, fix their own mistakes, and output 3D models, images, or animations.",

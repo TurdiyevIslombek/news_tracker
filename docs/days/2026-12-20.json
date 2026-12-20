@@ -1,20 +1,38 @@
 {
   "schema_version": 1,
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T12:32:04Z",
-  "headline": "Today's AI updates include criticism of Anthropic's pricing and training practices, the release of an open-source tool called Chicane to defend against automated AI attacks, and a new benchmark designed to test AI trading agents on historical stock data.",
+  "generated_at": "2026-12-20T21:43:15Z",
+  "headline": "AI Industry Highlights: Pricing Debates, Security Flaws, and Open-Source Tools",
   "headline_status": "done",
   "items": [
+    {
+      "id": "github:lexuge/robotic",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source": "hn",
+      "category": "Tool / Open source",
+      "score": 6.505,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 1286,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-20T12:37:23Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "Details are unavailable to determine the impact.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
     {
       "id": "web:7bbd39d1de256f50",
       "title": "Don't pay Claude API rates",
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "source": "hn",
       "category": "Industry",
-      "score": 6.048,
+      "score": 6.013,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 817,
+        "hn_points": 948,
         "github_stars": 0
       },
       "published_at": "2026-12-19T22:47:07Z",
@@ -29,10 +47,10 @@
       "url": "https://compute.cheap/models/deepseek-v4-1-flash",
       "source": "hn",
       "category": "Model release",
-      "score": 5.66,
+      "score": 5.509,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 455,
+        "hn_points": 467,
         "github_stars": 0
       },
       "published_at": "2026-12-20T02:44:21Z",
@@ -47,10 +65,10 @@
       "url": "https://www.daniellitt.com/research-preview/",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.401,
+      "score": 5.339,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 333,
+        "hn_points": 381,
         "github_stars": 0
       },
       "published_at": "2026-12-20T02:16:33Z",
@@ -65,10 +83,10 @@
       "url": "https://dumpclaude.com/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.122,
+      "score": 5.006,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 264,
+        "hn_points": 275,
         "github_stars": 0
       },
       "published_at": "2026-12-19T21:29:21Z",
@@ -78,20 +96,74 @@
       "summary_status": "done"
     },
     {
-      "id": "web:2a0b03d4cf0d308d",
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "id": "hn:50977135",
+      "title": "Ask HN: Future of AI?",
+      "url": "https://news.ycombinator.com/item?id=50977135",
       "source": "hn",
-      "category": "Tool / Open source",
-      "score": 4.137,
+      "category": "Industry",
+      "score": 4.748,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 83,
+        "hn_points": 136,
         "github_stars": 0
       },
-      "published_at": "2026-12-19T17:41:33Z",
-      "summary": "Manifold has released an open-source tool called Chicane to protect websites and APIs from automated AI attacks. The tool deploys convincing decoys that slow down and mislead automated agents without exposing real application data.",
-      "why_it_matters": "It offers a practical defense mechanism for web infrastructure against automated, AI-driven probing and attacks.",
+      "published_at": "2026-12-20T14:12:38Z",
+      "summary": "An open discussion post on Hacker News explores the future of AI as it increasingly handles software engineering tasks and impacts startups. Users are discussing what competitive advantages and economic dynamics might emerge in this new landscape.",
+      "why_it_matters": "It captures industry anxiety and speculation regarding the long-term viability of software jobs and startups in an AI-dominated market.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:a0e914825c36ed11",
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.541,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 88,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-20T19:52:05Z",
+      "summary": "A security researcher discovered a vulnerability in Google's Gemini chat application where real-time chat titles and updates could be accessed without authentication. By manipulating object paths in Google's Punctual notification service, unauthenticated users could view events intended to be private.",
+      "why_it_matters": "It highlights a significant security flaw exposing user activity data on a major AI platform.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:sudhendra/pretrain-index",
+      "title": "Sudhendra/pretrain-index: Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 liv",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 4.418,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 677
+      },
+      "published_at": "2026-12-19T21:14:14Z",
+      "summary": "This repository provides a Markdown-first, agent-optimized knowledge base and lite-graph covering foundation model pre-training techniques. It catalogs specifications, hardware fleets, interconnect topologies, and milestone recipes from various frontier labs and open-source projects.",
+      "why_it_matters": "It offers developers and researchers a structured, source-verified reference database for large-scale AI model training architectures and hardware configurations.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:dfb80b5f598e765d",
+      "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
+      "url": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.397,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 79,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-20T17:35:58Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "Details are unavailable to determine the impact.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -101,10 +173,10 @@
       "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
       "source": "hn",
       "category": "Industry",
-      "score": 4.112,
+      "score": 4.091,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 83,
+        "hn_points": 95,
         "github_stars": 0
       },
       "published_at": "2026-12-19T16:08:32Z",
@@ -114,15 +186,51 @@
       "summary_status": "done"
     },
     {
+      "id": "web:2a0b03d4cf0d308d",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "source": "hn",
+      "category": "Tool / Open source",
+      "score": 4.068,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 90,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-19T17:41:33Z",
+      "summary": "Manifold has released an open-source tool called Chicane to protect websites and APIs from automated AI attacks. The tool deploys convincing decoys that slow down and mislead automated agents without exposing real application data.",
+      "why_it_matters": "It offers a practical defense mechanism for web infrastructure against automated, AI-driven probing and attacks.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:08370e2544ea9640",
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.032,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 65,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-20T07:51:46Z",
+      "summary": "Digital archives like The New School Archives are experiencing frequent site outages and server strains caused by automated bots harvesting data to train large language models. Consequently, researchers are facing difficulties accessing online heritage collections and are increasingly forced to book in-person appointments.",
+      "why_it_matters": "Aggressive AI data harvesting is disrupting public access to digital historical archives, forcing institutions to rethink how they manage online resources.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:ac17a9ca214741b3",
       "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
       "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
       "source": "hn",
       "category": "Industry",
-      "score": 4.02,
+      "score": 3.955,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 68,
+        "hn_points": 75,
         "github_stars": 0
       },
       "published_at": "2026-12-19T20:04:52Z",
@@ -132,41 +240,49 @@
       "summary_status": "done"
     },
     {
+      "id": "github:larrywg/freedive",
+      "title": "LarryWg/freedive: An open-source Skydive alternative for Android.",
+      "url": "https://github.com/LarryWg/freedive",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.271,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 215
+      },
+      "published_at": "2026-12-16T06:43:08Z",
+      "summary": "Freedive is an open-source Android app that lets users control their phones using spoken or typed goals via various AI models. It features an on-screen assistant named Pip that can interact with apps, handle searches, and support live video and voice sessions.",
+      "why_it_matters": "It provides an open-source tool for integrating AI agents and models directly into Android device workflows.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "github:tonyzedginidze/svgdiagram",
       "title": "tonyzedginidze/svgdiagram: 1,073 publication-grade SVG diagram templates your AI agent can render locally from JSON. CLI, stdio MCP server, ",
       "url": "https://github.com/tonyzedginidze/svgdiagram",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.215,
+      "score": 3.236,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 203
+        "github_stars": 212
       },
       "published_at": "2026-12-14T22:35:15Z",
       "summary": "This open-source tool provides over a thousand publication-grade SVG diagram templates that coding agents can render locally from structured JSON. It handles layout and typography entirely on the local machine without requiring network calls or API keys. Developers can use it via a command-line interface, JavaScript SDK, or Model Context Protocol server.",
       "why_it_matters": "It gives AI coding assistants a reliable way to generate clean, visually polished diagrams without struggling with raw SVG formatting.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
-    },
+    }
+  ],
+  "more": [
     {
       "id": "github:yyexee/stocks-agent",
       "title": "yyexee/stocks-agent: stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was",
       "url": "https://github.com/yyexee/stocks-agent",
       "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.212,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 200
-      },
-      "published_at": "2026-12-15T06:09:53Z",
-      "summary": "This package provides a benchmark and leaderboard for testing large language model trading agents on US stocks. It replays news minute-by-minute across historical market periods to prevent agents from seeing future outcomes. The system also includes tools for paper trading, risk checking, and macro data integration.",
-      "why_it_matters": "It offers a structured environment to rigorously test how well AI models handle financial trading under realistic time constraints.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
+      "category": "Tool / Open source"
     }
-  ],
-  "more": []
+  ]
 }
