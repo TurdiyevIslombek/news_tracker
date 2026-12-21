@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T21:43:15Z",
-  "headline": "AI Industry Highlights: Pricing Debates, Security Flaws, and Open-Source Tools",
+  "generated_at": "2026-12-21T05:50:36Z",
+  "headline": "A security researcher found a vulnerability in Google's Gemini that exposed real-time chat titles without authentication, while industry discussions focused on Anthropic's pricing, training practices, and API costs. Meanwhile, developers and researchers are exploring new tools, including a knowledge base for foundation model pre-training techniques and a fast uncensored version of the DeepSeek model. Other items lacked sufficient details beyond their titles.",
   "headline_status": "done",
   "items": [
     {
@@ -11,10 +11,10 @@
       "url": "https://github.com/LEXUGE/robotic",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 6.505,
+      "score": 6.574,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1286,
+        "hn_points": 1489,
         "github_stars": 0
       },
       "published_at": "2026-12-20T12:37:23Z",
@@ -24,15 +24,33 @@
       "summary_status": "done"
     },
     {
+      "id": "web:a0e914825c36ed11",
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source": "hn",
+      "category": "Industry",
+      "score": 6.017,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 605,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-20T19:52:05Z",
+      "summary": "A security researcher discovered a vulnerability in Google's Gemini chat application where real-time chat titles and updates could be accessed without authentication. By manipulating object paths in Google's Punctual notification service, unauthenticated users could view events intended to be private.",
+      "why_it_matters": "It highlights a significant security flaw exposing user activity data on a major AI platform.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:7bbd39d1de256f50",
       "title": "Don't pay Claude API rates",
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "source": "hn",
       "category": "Industry",
-      "score": 6.013,
+      "score": 5.998,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 948,
+        "hn_points": 969,
         "github_stars": 0
       },
       "published_at": "2026-12-19T22:47:07Z",
@@ -47,10 +65,10 @@
       "url": "https://compute.cheap/models/deepseek-v4-1-flash",
       "source": "hn",
       "category": "Model release",
-      "score": 5.509,
+      "score": 5.476,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 467,
+        "hn_points": 469,
         "github_stars": 0
       },
       "published_at": "2026-12-20T02:44:21Z",
@@ -65,10 +83,10 @@
       "url": "https://www.daniellitt.com/research-preview/",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.339,
+      "score": 5.316,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 381,
+        "hn_points": 387,
         "github_stars": 0
       },
       "published_at": "2026-12-20T02:16:33Z",
@@ -83,10 +101,10 @@
       "url": "https://dumpclaude.com/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.006,
+      "score": 4.987,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 275,
+        "hn_points": 279,
         "github_stars": 0
       },
       "published_at": "2026-12-19T21:29:21Z",
@@ -101,10 +119,10 @@
       "url": "https://news.ycombinator.com/item?id=50977135",
       "source": "hn",
       "category": "Industry",
-      "score": 4.748,
+      "score": 4.871,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 136,
+        "hn_points": 169,
         "github_stars": 0
       },
       "published_at": "2026-12-20T14:12:38Z",
@@ -114,34 +132,16 @@
       "summary_status": "done"
     },
     {
-      "id": "web:a0e914825c36ed11",
-      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "source": "hn",
-      "category": "Industry",
-      "score": 4.541,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 88,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-20T19:52:05Z",
-      "summary": "A security researcher discovered a vulnerability in Google's Gemini chat application where real-time chat titles and updates could be accessed without authentication. By manipulating object paths in Google's Punctual notification service, unauthenticated users could view events intended to be private.",
-      "why_it_matters": "It highlights a significant security flaw exposing user activity data on a major AI platform.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "github:sudhendra/pretrain-index",
       "title": "Sudhendra/pretrain-index: Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 liv",
       "url": "https://github.com/Sudhendra/pretrain-index",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.418,
+      "score": 4.72,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 677
+        "github_stars": 1180
       },
       "published_at": "2026-12-19T21:14:14Z",
       "summary": "This repository provides a Markdown-first, agent-optimized knowledge base and lite-graph covering foundation model pre-training techniques. It catalogs specifications, hardware fleets, interconnect topologies, and milestone recipes from various frontier labs and open-source projects.",
@@ -155,10 +155,10 @@
       "url": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
       "source": "hn",
       "category": "Industry",
-      "score": 4.397,
+      "score": 4.382,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 79,
+        "hn_points": 83,
         "github_stars": 0
       },
       "published_at": "2026-12-20T17:35:58Z",
@@ -173,10 +173,10 @@
       "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
       "source": "hn",
       "category": "Industry",
-      "score": 4.091,
+      "score": 4.073,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 95,
+        "hn_points": 96,
         "github_stars": 0
       },
       "published_at": "2026-12-19T16:08:32Z",
@@ -191,7 +191,7 @@
       "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 4.068,
+      "score": 4.04,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 90,
@@ -209,10 +209,10 @@
       "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
       "source": "hn",
       "category": "Industry",
-      "score": 4.032,
+      "score": 4.014,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 65,
+        "hn_points": 67,
         "github_stars": 0
       },
       "published_at": "2026-12-20T07:51:46Z",
@@ -227,7 +227,7 @@
       "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
       "source": "hn",
       "category": "Industry",
-      "score": 3.955,
+      "score": 3.925,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 75,
@@ -245,11 +245,11 @@
       "url": "https://github.com/LarryWg/freedive",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.271,
+      "score": 3.293,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 215
+        "github_stars": 224
       },
       "published_at": "2026-12-16T06:43:08Z",
       "summary": "Freedive is an open-source Android app that lets users control their phones using spoken or typed goals via various AI models. It features an on-screen assistant named Pip that can interact with apps, handle searches, and support live video and voice sessions.",
@@ -263,7 +263,7 @@
       "url": "https://github.com/tonyzedginidze/svgdiagram",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.236,
+      "score": 3.234,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,

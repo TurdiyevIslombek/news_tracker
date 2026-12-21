@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-17",
-  "generated_at": "2026-12-19T21:27:14Z",
+  "generated_at": "2026-12-21T05:50:36Z",
   "headline": "Mistral releases new AI models developed with NVIDIA, while researchers introduce tools to evaluate safety and generate scientific discoveries using AI agents.",
   "headline_status": "done",
   "items": [
@@ -446,20 +446,6 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.26190",
-      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
-      "url": "https://huggingface.co/papers/2612.26190",
-      "source": "hf_papers",
-      "category": "Training method"
-    },
-    {
-      "id": "arxiv:2612.26079",
-      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
-      "url": "https://huggingface.co/papers/2612.26079",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "github:tianyucodings/nanoskydive",
       "title": "TianyuCodings/NanoSkydive: A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a ",
       "url": "https://github.com/TianyuCodings/NanoSkydive",
@@ -467,11 +453,25 @@
       "category": "Tool / Open source"
     },
     {
+      "id": "arxiv:2612.26190",
+      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+      "url": "https://huggingface.co/papers/2612.26190",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
       "id": "github:n4wmachine/creator-distill",
       "title": "n4wmachine/creator-distill: Distill a YouTube creator's channel into a reusable, updatable Markdown knowledge base for AI agents.",
       "url": "https://github.com/n4wmachine/creator-distill",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.26079",
+      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+      "url": "https://huggingface.co/papers/2612.26079",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.25636",

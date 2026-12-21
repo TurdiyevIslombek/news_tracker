@@ -1,31 +1,37 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T21:43:44Z",
-  "latest": "2026-12-20",
+  "generated_at": "2026-12-21T05:51:15Z",
+  "latest": "2026-12-21",
   "days": [
     {
-      "date": "2026-12-20",
-      "headline": "AI Industry Highlights: Pricing Debates, Security Flaws, and Open-Source Tools",
+      "date": "2026-12-21",
+      "headline": "Anthropic faces developer and user backlash over new policy and model restrictions, while a new global study finds that most employees say verifying AI outputs requires significant effort without proper workplace support.",
       "item_count": 15,
-      "generated_at": "2026-12-20T21:43:15Z"
+      "generated_at": "2026-12-21T05:50:36Z"
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "A security researcher found a vulnerability in Google's Gemini that exposed real-time chat titles without authentication, while industry discussions focused on Anthropic's pricing, training practices, and API costs. Meanwhile, developers and researchers are exploring new tools, including a knowledge base for foundation model pre-training techniques and a fast uncensored version of the DeepSeek model. Other items lacked sufficient details beyond their titles.",
+      "item_count": 15,
+      "generated_at": "2026-12-21T05:50:36Z"
     },
     {
       "date": "2026-12-19",
       "headline": "Today's AI news covers regulatory and safety debates surrounding major firms, new development tools for agents, and practical business applications. Anthropic faced criticism and legal disclosures regarding its research safeguards and internal priorities, while developers responded with new custom licenses. Meanwhile, a lightweight 3D engine was released for AI agents, and various companies integrated newer models for faster coding and administrative automation.",
       "item_count": 15,
-      "generated_at": "2026-12-20T21:43:15Z"
+      "generated_at": "2026-12-21T05:50:36Z"
     },
     {
       "date": "2026-12-18",
       "headline": "OpenAI and Google release new AI models focusing on multimodal features and efficiency, while researchers highlight widespread flaws in public AI benchmarks.",
       "item_count": 15,
-      "generated_at": "2026-12-20T12:32:04Z"
+      "generated_at": "2026-12-21T05:50:36Z"
     },
     {
       "date": "2026-12-17",
       "headline": "Mistral releases new AI models developed with NVIDIA, while researchers introduce tools to evaluate safety and generate scientific discoveries using AI agents.",
       "item_count": 15,
-      "generated_at": "2026-12-19T21:27:14Z"
+      "generated_at": "2026-12-21T05:50:36Z"
     },
     {
       "date": "2026-12-16",
@@ -37,7 +43,7 @@
       "date": "2026-12-15",
       "headline": "Today's updates include new desktop and mobile AI agents from Google and open-source developers, a new OpenAI model focused on video and 3D animation, and research advancements in physics and model training efficiency.",
       "item_count": 15,
-      "generated_at": "2026-12-20T21:43:15Z"
+      "generated_at": "2026-12-21T05:50:36Z"
     },
     {
       "date": "2026-12-14",

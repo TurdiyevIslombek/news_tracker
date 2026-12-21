@@ -351,14 +351,27 @@
     "status": "done"
   },
   "2026-12-20": {
-    "headline": "AI Industry Highlights: Pricing Debates, Security Flaws, and Open-Source Tools",
+    "headline": "A security researcher found a vulnerability in Google's Gemini that exposed real-time chat titles without authentication, while industry discussions focused on Anthropic's pricing, training practices, and API costs. Meanwhile, developers and researchers are exploring new tools, including a knowledge base for foundation model pre-training techniques and a fast uncensored version of the DeepSeek model. Other items lacked sufficient details beyond their titles.",
     "basis": [
       "github:lexuge/robotic",
-      "hn:50977135",
       "web:23904829fbf7a2e6",
       "web:63cf05c9cb3f9b48",
       "web:7bbd39d1de256f50",
+      "web:a0e914825c36ed11",
       "web:a23db0bd849a20d1"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
+  },
+  "2026-12-21": {
+    "headline": "Anthropic faces developer and user backlash over new policy and model restrictions, while a new global study finds that most employees say verifying AI outputs requires significant effort without proper workplace support.",
+    "basis": [
+      "web:0bd5b6e3d3ee7fd2",
+      "web:35e85e644809e4a7",
+      "web:56d175c4996f9f8a",
+      "web:583964678885c35f",
+      "web:708d1046f03479b9",
+      "web:eac6358bcb59ce20"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"

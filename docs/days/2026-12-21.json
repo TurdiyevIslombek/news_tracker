@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T05:50:36Z",
+  "headline": "Anthropic faces developer and user backlash over new policy and model restrictions, while a new global study finds that most employees say verifying AI outputs requires significant effort without proper workplace support.",
+  "headline_status": "done",
+  "items": [
+    {
+      "id": "web:35e85e644809e4a7",
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 6.267,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 875,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-20T23:50:36Z",
+      "summary": "A long-time paying user expresses intense frustration with Anthropic's recent policy decisions and cancels all their Claude subscriptions. The user cites anger over corporate control regarding what topics people are allowed to discuss using the AI.",
+      "why_it_matters": "It highlights growing friction and user backlash against strict usage policies and guardrails imposed by major AI providers.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:eac6358bcb59ce20",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.704,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 422,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T00:41:17Z",
+      "summary": "An analysis of Anthropic's recent announcements, research papers, and lobbying suggests the company is moving toward a system of legal and cryptographic enforcement for AI safety. This includes tools like FlashProve, which uses zero-knowledge proofs to let companies prove they followed rules and ran safety checks without revealing their proprietary model secrets.",
+      "why_it_matters": "This strategy points to a future where AI development is heavily monitored by external auditors and cryptographic verification rather than just company self-reporting.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:708d1046f03479b9",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.629,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 382,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T00:50:08Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The lack of text makes it impossible to determine the significance of the event.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:583964678885c35f",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.484,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 312,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T01:30:52Z",
+      "summary": "Anthropic announced that its upcoming Opus model and future releases will block users from utilizing Claude to help pretrain new foundation AI models, such as designing architectures or working on scaling. The company says this aims to prevent uncontrollable advances or unsafe AI development, though some industry executives criticized the move for concentrating power and slowing legitimate research.",
+      "why_it_matters": "This restriction places concrete operational limits on how developers can use a frontier AI model for core machine learning research.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:56d175c4996f9f8a",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.947,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 151,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T03:09:08Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "Without text, the specific context and impact of this tool or decision cannot be assessed.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:0bd5b6e3d3ee7fd2",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.938,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 155,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T01:58:31Z",
+      "summary": "A global study by EY surveyed 21,500 employees across 70 countries and found that 95% of workers use AI, but only 35% have seen their workflows redesigned to support it. Furthermore, 58% of employees report that checking AI outputs takes more effort when workplaces fail to support them properly.",
+      "why_it_matters": "It highlights a major productivity gap where widespread AI adoption fails to deliver full value unless organizations actively redesign their workflows.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.28863",
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "url": "https://huggingface.co/papers/2612.28863",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.941,
+      "signals": {
+        "hf_upvotes": 21,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "Researchers introduce TwinEnv-Bench, a benchmark designed to test how software and terminal agents adapt to unexpected shifts in Linux sandboxes. Testing nine frontier models showed a massive drop in performance from 99% baseline competence down to 48.3% target pass rates when facing hidden host changes.",
+      "why_it_matters": "The findings show that current AI agents struggle to adapt to realistic, changing environments and that quick-fix prompts are insufficient substitutes for proper post-training.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.10994",
+      "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+      "url": "https://huggingface.co/papers/2612.10994",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 3.558,
+      "signals": {
+        "hf_upvotes": 14,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "The authors propose Recursive Task Evolution (RTE), a method that uses a model's own past failures to automatically build new, targeted training tasks. By testing where a model struggles, the system generates custom practice environments, raising Qwen3.5-27B's pass rate on Terminal-Bench 2.1 significantly.",
+      "why_it_matters": "This automated training approach provides a scalable way to improve the reasoning and execution skills of terminal-based AI agents without manual task creation.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.11317",
+      "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+      "url": "https://huggingface.co/papers/2612.11317",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.153,
+      "signals": {
+        "hf_upvotes": 9,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "Researchers developed LQ-Molecule, a generative model that simulates all-atom biomolecular dynamics for proteins, nucleic acids, and protein-ligand complexes. The model incorporates a multiscale memory mechanism to predict molecular movements up to 100 times faster than traditional explicit-solvent sampling.",
+      "why_it_matters": "It offers scientists a faster, highly accurate way to study molecular behavior, helping accelerate research into drug design and biological functions.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.29491",
+      "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+      "url": "https://huggingface.co/papers/2612.29491",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 3.047,
+      "signals": {
+        "hf_upvotes": 8,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "The authors introduce Web2LongTraj, a pipeline that mines natural web corpora to create long-horizon multi-step training trajectories for AI agents without needing manual environments. Using special operators to expand and stitch these web records, the pipeline generates billions of training tokens that improve agent performance across coding and multi-step tasks.",
+      "why_it_matters": "It provides a scalable, corpus-first way to train long-horizon AI agents, bypassing the high costs of building custom simulation environments.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.20556",
+      "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+      "url": "https://huggingface.co/papers/2612.20556",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.047,
+      "signals": {
+        "hf_upvotes": 8,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "The paper introduces vHarness, a microkernel-based architecture that uses formal verification to prevent bugs in AI agent control systems. By isolating safety-critical control logic from external services, it successfully blocks historical failure scenarios and upstream errors with minimal latency overhead.",
+      "why_it_matters": "It improves the reliability and safety of AI agents by mathematically proving that their control frameworks cannot be corrupted by asynchronous events or faulty tool interactions.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.30448",
+      "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+      "url": "https://huggingface.co/papers/2612.30448",
+      "source": "hf_papers",
+      "category": "Model release",
+      "score": 2.099,
+      "signals": {
+        "hf_upvotes": 6,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-18T10:17:11Z",
+      "summary": "PITA is a unified continuous multimodal flow model that operates directly on raw pixels rather than frozen latent spaces. It uses bidirectional dual-teacher alignment during training and parallel text decoding to achieve fast image generation and visual question answering without external visual codecs.",
+      "why_it_matters": "It eliminates the need for lossy external codecs in multimodal models, leading to faster processing speeds and strong performance on both image generation and visual understanding.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.30215",
+      "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+      "url": "https://huggingface.co/papers/2612.30215",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 1.949,
+      "signals": {
+        "hf_upvotes": 2,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "WorldWalker equips general-purpose vision-language models with embodied navigation capabilities using a combination of supervised fine-tuning and large-scale closed-loop reinforcement learning. The resulting models achieve high success rates across multiple navigation benchmarks, outperforming several existing baselines.",
+      "why_it_matters": "It helps general-purpose AI agents perform complex, long-horizon physical and digital navigation tasks reliably without getting lost or stopping prematurely.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.22483",
+      "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.22483",
+      "source": "hf_papers",
+      "category": "Tool / Open source",
+      "score": 1.543,
+      "signals": {
+        "hf_upvotes": 1,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "Uni-MapX is a robot-use agent framework that bridges language model reasoning with precise physical manipulation using an online metric 3D point cloud built from wrist-camera motion. The system allows an AI planner and controller to share a unified spatial state without requiring a depth sensor.",
+      "why_it_matters": "It gives language model-based robotics precise metric awareness for tasks like plugging components together, scoring near-perfect success rates on benchmark evaluations.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.29867",
+      "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
+      "url": "https://huggingface.co/papers/2612.29867",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 1.121,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-18T01:45:15Z",
+      "summary": "Drift-WAM is a training method for one-step world-action models that avoids the performance drop normally caused by single-step action sampling. It uses tailored objectives—Future Video Alignment for the video branch and a drifting loss for the action branch—to maintain high success rates while speeding up control tasks.",
+      "why_it_matters": "It drastically speeds up robot action execution and video generation in world models without sacrificing accuracy or requiring multi-step teachers.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    }
+  ],
+  "more": [
+    {
+      "id": "web:d80f0a2b81e692fd",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "arxiv:2612.19738",
+      "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication",
+      "url": "https://huggingface.co/papers/2612.19738",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31363",
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "url": "https://arxiv.org/abs/2612.31363",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31362",
+      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+      "url": "https://arxiv.org/abs/2612.31362",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31361",
+      "title": "CaRP: Confidence and Reliability in Parsing",
+      "url": "https://arxiv.org/abs/2612.31361",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31360",
+      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+      "url": "https://arxiv.org/abs/2612.31360",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31356",
+      "title": "Optimal Sequential Calibration",
+      "url": "https://arxiv.org/abs/2612.31356",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31348",
+      "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+      "url": "https://arxiv.org/abs/2612.31348",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31345",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.31345",
+      "source": "arxiv",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.31335",
+      "title": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall",
+      "url": "https://arxiv.org/abs/2612.31335",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31333",
+      "title": "FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones",
+      "url": "https://arxiv.org/abs/2612.31333",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31328",
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "url": "https://arxiv.org/abs/2612.31328",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31324",
+      "title": "A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach",
+      "url": "https://arxiv.org/abs/2612.31324",
+      "source": "arxiv",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.31316",
+      "title": "FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires",
+      "url": "https://arxiv.org/abs/2612.31316",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31313",
+      "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
+      "url": "https://arxiv.org/abs/2612.31313",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31309",
+      "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+      "url": "https://arxiv.org/abs/2612.31309",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31308",
+      "title": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
+      "url": "https://arxiv.org/abs/2612.31308",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31306",
+      "title": "IWCAE: Importance-Weighted Conditional Autoencoders for Domain-Adaptive Generative Modeling",
+      "url": "https://arxiv.org/abs/2612.31306",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31303",
+      "title": "FennecLens: Open Estimation of Age, Sex, Height and Weight from CT",
+      "url": "https://arxiv.org/abs/2612.31303",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31292",
+      "title": "A comprehensive benchmark for water with foundation machine learned interatomic potentials",
+      "url": "https://arxiv.org/abs/2612.31292",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31290",
+      "title": "Polynomial-Time Handovers from Strict and Degenerate Saddles to Local Polyak-Lojasiewicz Basins in Deep Learning",
+      "url": "https://arxiv.org/abs/2612.31290",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31275",
+      "title": "QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.31275",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31265",
+      "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+      "url": "https://arxiv.org/abs/2612.31265",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31264",
+      "title": "Whose Motion Is It? Learning Motion-Source Attribution in Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.31264",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31262",
+      "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+      "url": "https://arxiv.org/abs/2612.31262",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31255",
+      "title": "WebSfM: photogrammetry in a browser tab",
+      "url": "https://arxiv.org/abs/2612.31255",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31244",
+      "title": "LARVAE: Lightweight Aligned Residual Variational Autoencoders",
+      "url": "https://arxiv.org/abs/2612.31244",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31243",
+      "title": "From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration",
+      "url": "https://arxiv.org/abs/2612.31243",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31238",
+      "title": "Learned wait predictions at battery swap stations: online updating helps riders while nightly retraining harms them",
+      "url": "https://arxiv.org/abs/2612.31238",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31237",
+      "title": "Discovery of Adversarial Endgame Chess Positions",
+      "url": "https://arxiv.org/abs/2612.31237",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31221",
+      "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+      "url": "https://arxiv.org/abs/2612.31221",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31211",
+      "title": "Topology of spatiotemporal trajectories",
+      "url": "https://arxiv.org/abs/2612.31211",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31206",
+      "title": "LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions",
+      "url": "https://arxiv.org/abs/2612.31206",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31204",
+      "title": "Contact Compensates for Occlusion: Adapting Pose Trackers with Contacts",
+      "url": "https://arxiv.org/abs/2612.31204",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31191",
+      "title": "Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers",
+      "url": "https://arxiv.org/abs/2612.31191",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31185",
+      "title": "Hidden Transform Reuse as a Risk Factor for Multi-Exposure Face Template Linkage",
+      "url": "https://arxiv.org/abs/2612.31185",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31173",
+      "title": "Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Judgment",
+      "url": "https://arxiv.org/abs/2612.31173",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31172",
+      "title": "Decision Certificates Without a Shared Snapshot: Budgeted Evidence Planning for Tool-Using Agents",
+      "url": "https://arxiv.org/abs/2612.31172",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31170",
+      "title": "Easy Scaling with Batched Transformers",
+      "url": "https://arxiv.org/abs/2612.31170",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31169",
+      "title": "Thaw: A Continuous-Time World for Cooperative AI Research",
+      "url": "https://arxiv.org/abs/2612.31169",
+      "source": "arxiv",
+      "category": "Research"
+    }
+  ]
+}
