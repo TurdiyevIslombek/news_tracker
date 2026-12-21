@@ -364,12 +364,12 @@
     "status": "done"
   },
   "2026-12-21": {
-    "headline": "Anthropic faces developer and user backlash over new policy and model restrictions, while a new global study finds that most employees say verifying AI outputs requires significant effort without proper workplace support.",
+    "headline": "OpenAI launched a new early-access program featuring a model called GPT-Ada that has been applied to engineering and physics problems, while Anthropic faced user and developer backlash over new policy restrictions and safety enforcement plans. Meanwhile, a global study by EY found that many employees spend significant effort checking AI outputs when workflows are not properly redesigned.",
     "basis": [
-      "web:0bd5b6e3d3ee7fd2",
+      "web:161319e6b534ba7a",
       "web:35e85e644809e4a7",
-      "web:56d175c4996f9f8a",
       "web:583964678885c35f",
+      "web:6c6bf9729b708b2e",
       "web:708d1046f03479b9",
       "web:eac6358bcb59ce20"
     ],
