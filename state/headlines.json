@@ -364,14 +364,27 @@
     "status": "done"
   },
   "2026-12-21": {
-    "headline": "OpenAI launched a new early-access program featuring a model called GPT-Ada that has been applied to engineering and physics problems, while Anthropic faced user and developer backlash over new policy restrictions and safety enforcement plans. Meanwhile, a global study by EY found that many employees spend significant effort checking AI outputs when workflows are not properly redesigned.",
+    "headline": "OpenAI introduces early-access model GPT-Ada for engineering and physics research, while Anthropic faces user backlash and policy changes regarding AI safety guardrails and pretraining restrictions.",
     "basis": [
       "web:161319e6b534ba7a",
       "web:35e85e644809e4a7",
-      "web:583964678885c35f",
       "web:6c6bf9729b708b2e",
       "web:708d1046f03479b9",
+      "web:72623fe1941334da",
       "web:eac6358bcb59ce20"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
+  },
+  "2026-12-22": {
+    "headline": "Today's developments feature new cybersecurity-focused models from OpenAI, tools to speed up AI models on edge devices and laptops, and open-source releases aimed at advancing agent research and text-to-speech capabilities.",
+    "basis": [
+      "web:27cc86e273bafb5d",
+      "web:5e5f07dcdb1afeda",
+      "web:7a910826853926aa",
+      "web:a1a890e0b687450f",
+      "web:cd8a3e5832699589",
+      "web:d7185ea5b9e127b4"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"

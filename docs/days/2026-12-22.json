@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T00:45:36Z",
+  "headline": "Today's developments feature new cybersecurity-focused models from OpenAI, tools to speed up AI models on edge devices and laptops, and open-source releases aimed at advancing agent research and text-to-speech capabilities.",
+  "headline_status": "done",
+  "items": [
+    {
+      "id": "web:7a910826853926aa",
+      "title": "Claude sabotaged latest Strata release?",
+      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.628,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 394,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T18:40:23Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The context is not provided.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:27cc86e273bafb5d",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "source": "hn",
+      "category": "Tool / Open source",
+      "score": 5.582,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 359,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T19:52:37Z",
+      "summary": "Commontraces is a crowdsourced collection of real coding agent traces released into the public domain. It allows contributors to securely upload local agent sessions—with personal details and keys automatically redacted—to help open-source labs access data similar to what closed-source companies use. The project aims to accelerate open-source large language model development by giving everyone access to these real sessions.",
+      "why_it_matters": "It provides open-source developers with real-world agent session data that is usually only available to closed-source AI labs.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:cd8a3e5832699589",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+      "source": "hn",
+      "category": "Model release",
+      "score": 4.997,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 175,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T19:20:53Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The context is not provided.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:5e5f07dcdb1afeda",
+      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+      "source": "hn",
+      "category": "Research",
+      "score": 4.178,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 67,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T16:49:21Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The context is not provided.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:a1a890e0b687450f",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "blog:huggingface",
+      "category": "Training method",
+      "score": 3.834,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T18:12:39Z",
+      "summary": "The release introduces the LFM3-DFlash2 drafter family, which are speculative-decoding draft models designed to speed up the LFM3-1.7B and LFM3-VL-2B models on edge devices like laptops and phones. These drafters use a tree-based approach to propose multiple token candidates in a single pass, which the target model then verifies. This method achieves up to 4.5x faster generation speeds on mobile devices while maintaining the exact output distribution of the target model.",
+      "why_it_matters": "It significantly accelerates language model text generation on resource-constrained hardware without sacrificing output quality.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:d7185ea5b9e127b4",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "blog:huggingface",
+      "category": "Tool / Open source",
+      "score": 3.809,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T17:08:49Z",
+      "summary": "NVIDIA Isaac Sim now supports Microduck robot APIs, enabling developers to build and test robot applications in simulation. Using NVIDIA Cosmos and Nemotron 3.5 Bolt on a Jetson Orin Nano, developers can run an agent application that interprets text requests and camera input to control the robot.",
+      "why_it_matters": "This hardware-in-the-loop setup lets developers evaluate robot agent applications using target hardware and simulation under controlled conditions.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:996a2b0ffaad8494",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "blog:openai",
+      "category": "Model release",
+      "score": 3.503,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "OpenAI has introduced GPT-6.2 Cyber, a model designed for finding exploits, patching bugs, and redteaming software. The company is also expanding access to several general-purpose models, including GPT-6.3 Astra and GPT-6.1 Sol, with fewer refusals for cybersecurity tasks.",
+      "why_it_matters": "GPT-6.2 Cyber achieves high rates of arbitrary code execution on exploit benchmarks and can autonomously analyze and patch compiled software binaries.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:zhu-j-faceonlive/chotu-tts",
+      "title": "zhu-j-faceonlive/Chotu-TTS: One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in",
+      "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.47,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 190
+      },
+      "published_at": "2026-12-20T07:33:18Z",
+      "summary": "Chotu-TTS is a tiny 0.99 MB neural text-to-speech model that runs offline on a single CPU core or in the browser via WebAssembly. It operates significantly faster than real time and supports streaming, making it suitable for LLM voice agents and edge devices.",
+      "why_it_matters": "Its small footprint and local execution allow developers to embed fast, private speech synthesis directly into web pages, applications, or hardware firmware without a GPU.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:hajimi0721owo/hachimic",
+      "title": "Hajimi0721owo/HachiMic: 哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice",
+      "url": "https://github.com/Hajimi0721owo/HachiMic",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.404,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 155
+      },
+      "published_at": "2026-12-20T13:19:50Z",
+      "summary": "HachiMic is a local voice studio designed for AI agents that handles voice cloning, sentence-by-sentence dubbing, and real-time voice chat on Mac and Windows devices. It provides offline model options and can integrate with local command-line AI agents for voice-based interactions.",
+      "why_it_matters": "It gives users a local, privacy-focused way to add voice synthesis and speech-to-text capabilities to AI workflows without requiring cloud API keys.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:shuaixinhuang/sculta-rattle",
+      "title": "ShuaixinHuang/sculta-rattle: Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts",
+      "url": "https://github.com/ShuaixinHuang/sculta-rattle",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.328,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 196
+      },
+      "published_at": "2026-12-19T06:18:05Z",
+      "summary": "Sculta Rattle is an open-source 3D modeling engine that allows AI assistants to use MCP protocols to design parametric parts, edit models, and check mechanical assemblies. It features optimized box throughput and batch export performance compared to the original version.",
+      "why_it_matters": "It connects AI assistants directly to parametric 3D design workflows to generate technical drawings and solid models.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:zhu-j-faceonlive/diffusers.js",
+      "title": "zhu-j-faceonlive/diffusers.js: Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable e",
+      "url": "https://github.com/zhu-j-faceonlive/diffusers.js",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.293,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 140
+      },
+      "published_at": "2026-12-20T08:08:25Z",
+      "summary": "Diffusers.js is an open-source library that allows users to run AI image, video, and music generation models directly inside a web browser using WebGPU. It requires no backend server or API keys, keeping prompts and generated media private on the user's device while downloading model weights straight from Hugging Face. The package mirrors familiar Python APIs, making it straightforward to integrate into web frameworks or simple HTML files.",
+      "why_it_matters": "It lets developers build client-side AI media generation tools without incurring server costs or sending user data to external APIs.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    }
+  ],
+  "more": []
+}

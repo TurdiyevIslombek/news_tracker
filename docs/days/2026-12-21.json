@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T15:40:31Z",
-  "headline": "OpenAI launched a new early-access program featuring a model called GPT-Ada that has been applied to engineering and physics problems, while Anthropic faced user and developer backlash over new policy restrictions and safety enforcement plans. Meanwhile, a global study by EY found that many employees spend significant effort checking AI outputs when workflows are not properly redesigned.",
+  "generated_at": "2026-12-22T00:45:36Z",
+  "headline": "OpenAI introduces early-access model GPT-Ada for engineering and physics research, while Anthropic faces user backlash and policy changes regarding AI safety guardrails and pretraining restrictions.",
   "headline_status": "done",
   "items": [
     {
@@ -11,10 +11,10 @@
       "url": "https://openai.com/index/voyager",
       "source": "blog:openai",
       "category": "Industry",
-      "score": 9.287,
+      "score": 9.763,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 224,
+        "hn_points": 521,
         "github_stars": 0
       },
       "published_at": "2026-12-21T13:58:01Z",
@@ -29,10 +29,10 @@
       "url": "https://openai.com/index/gpt-ada-physics",
       "source": "blog:openai",
       "category": "Industry",
-      "score": 8.26,
+      "score": 9.236,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 78,
+        "hn_points": 325,
         "github_stars": 0
       },
       "published_at": "2026-12-21T06:00:00Z",
@@ -47,10 +47,10 @@
       "url": "https://verne.sh/goodbye-anthropic/",
       "source": "hn",
       "category": "Industry",
-      "score": 6.561,
+      "score": 6.464,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1629,
+        "hn_points": 1703,
         "github_stars": 0
       },
       "published_at": "2026-12-20T23:50:36Z",
@@ -60,15 +60,33 @@
       "summary_status": "done"
     },
     {
+      "id": "web:72623fe1941334da",
+      "title": "Anthropic Wants to End Humanity's Good Fortunes",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 6.179,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 858,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T14:47:45Z",
+      "summary": "This text discusses the historical factors that enabled the development of AI, such as public research sharing, open-source communities, and GPU research. The author expresses concern that future directions driven by companies like Anthropic might negatively alter this progress.",
+      "why_it_matters": "It offers an opinionated view on the historical dependencies of AI development and the potential risks posed by current industry leaders.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:eac6358bcb59ce20",
       "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
       "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
       "source": "hn",
       "category": "Industry",
-      "score": 5.758,
+      "score": 5.638,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 585,
+        "hn_points": 597,
         "github_stars": 0
       },
       "published_at": "2026-12-21T00:41:17Z",
@@ -78,33 +96,15 @@
       "summary_status": "done"
     },
     {
-      "id": "web:583964678885c35f",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "source": "hn",
-      "category": "Industry",
-      "score": 5.734,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 557,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-21T01:30:52Z",
-      "summary": "Anthropic announced that its upcoming Opus model and future releases will block users from utilizing Claude to help pretrain new foundation AI models, such as designing architectures or working on scaling. The company says this aims to prevent uncontrollable advances or unsafe AI development, though some industry executives criticized the move for concentrating power and slowing legitimate research.",
-      "why_it_matters": "This restriction places concrete operational limits on how developers can use a frontier AI model for core machine learning research.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "web:708d1046f03479b9",
       "title": "Anthropic's developer backlash has officially broken a GitHub record",
       "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
       "source": "hn",
       "category": "Industry",
-      "score": 5.714,
+      "score": 5.605,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 552,
+        "hn_points": 571,
         "github_stars": 0
       },
       "published_at": "2026-12-21T00:50:08Z",
@@ -114,12 +114,30 @@
       "summary_status": "done"
     },
     {
+      "id": "web:583964678885c35f",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.604,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 563,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T01:30:52Z",
+      "summary": "Anthropic announced that its upcoming Opus model and future releases will block users from utilizing Claude to help pretrain new foundation AI models, such as designing architectures or working on scaling. The company says this aims to prevent uncontrollable advances or unsafe AI development, though some industry executives criticized the move for concentrating power and slowing legitimate research.",
+      "why_it_matters": "This restriction places concrete operational limits on how developers can use a frontier AI model for core machine learning research.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.12272",
       "title": "Demystifying Thinking With Images",
       "url": "https://huggingface.co/papers/2612.12272",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.282,
+      "score": 5.148,
       "signals": {
         "hf_upvotes": 102,
         "hn_points": 0,
@@ -132,48 +150,12 @@
       "summary_status": "done"
     },
     {
-      "id": "web:0bd5b6e3d3ee7fd2",
-      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "source": "hn",
-      "category": "Industry",
-      "score": 5.26,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 304,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-21T01:58:31Z",
-      "summary": "A global study by EY surveyed 21,500 employees across 70 countries and found that 95% of workers use AI, but only 35% have seen their workflows redesigned to support it. Furthermore, 58% of employees report that checking AI outputs takes more effort when workplaces fail to support them properly.",
-      "why_it_matters": "It highlights a major productivity gap where widespread AI adoption fails to deliver full value unless organizations actively redesign their workflows.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.19990",
-      "title": "Can Video Generation Models Really Learn to Reason?",
-      "url": "https://huggingface.co/papers/2612.19990",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.559,
-      "signals": {
-        "hf_upvotes": 49,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-21T00:00:00Z",
-      "summary": "This study examines whether video generation models can truly learn visual reasoning through post-training methods like reinforcement learning or supervised fine-tuning. Using a new evaluation framework called VideoGym across seven generalization levels, the authors found that post-trained video models struggle with unseen tasks and combined rules. Instead of reasoning, current video models tend to replay familiar patterns from their training data.",
-      "why_it_matters": "The findings suggest that creating genuine visual reasoners will require fundamental changes to large-scale pretraining rather than relying on post-training alone.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.31363",
       "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
       "url": "https://huggingface.co/papers/2612.31363",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.505,
+      "score": 4.474,
       "signals": {
         "hf_upvotes": 77,
         "hn_points": 0,
@@ -186,12 +168,30 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.19990",
+      "title": "Can Video Generation Models Really Learn to Reason?",
+      "url": "https://huggingface.co/papers/2612.19990",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.425,
+      "signals": {
+        "hf_upvotes": 49,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "This study examines whether video generation models can truly learn visual reasoning through post-training methods like reinforcement learning or supervised fine-tuning. Using a new evaluation framework called VideoGym across seven generalization levels, the authors found that post-trained video models struggle with unseen tasks and combined rules. Instead of reasoning, current video models tend to replay familiar patterns from their training data.",
+      "why_it_matters": "The findings suggest that creating genuine visual reasoners will require fundamental changes to large-scale pretraining rather than relying on post-training alone.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.28863",
       "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
       "url": "https://huggingface.co/papers/2612.28863",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.476,
+      "score": 4.342,
       "signals": {
         "hf_upvotes": 45,
         "hn_points": 0,
@@ -209,7 +209,7 @@
       "url": "https://huggingface.co/papers/2612.10994",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.385,
+      "score": 4.251,
       "signals": {
         "hf_upvotes": 41,
         "hn_points": 0,
@@ -227,7 +227,7 @@
       "url": "https://huggingface.co/papers/2612.29491",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 3.979,
+      "score": 3.846,
       "signals": {
         "hf_upvotes": 27,
         "hn_points": 0,
@@ -240,12 +240,30 @@
       "summary_status": "done"
     },
     {
+      "id": "github:alibabaresearch/sparkdiffusion",
+      "title": "AlibabaResearch/SparkDiffusion: Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × ",
+      "url": "https://github.com/AlibabaResearch/SparkDiffusion",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.62,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 389
+      },
+      "published_at": "2026-12-17T04:48:23Z",
+      "summary": "Alibaba Research has re-released SparkDiffusion, an open-source framework designed to accelerate video and audio-visual generation. It includes features like sparse low-rank attention and few-step distillation to speed up models like Wan and MiniMax-H3 significantly.",
+      "why_it_matters": "It provides developers and researchers with tools to run video and streaming audio generation models much faster on both cluster hardware and consumer GPUs.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:f63c4d8b71c53fa6",
       "title": "The next generation of game development",
       "url": "https://openai.com/index/next-generation-game-development",
       "source": "blog:openai",
       "category": "Model release",
-      "score": 3.759,
+      "score": 3.602,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -256,27 +274,16 @@
       "why_it_matters": "It introduces new AI capabilities aimed at accelerating 3D world creation and game prototyping.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.28879",
-      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
-      "url": "https://huggingface.co/papers/2612.28879",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 3.692,
-      "signals": {
-        "hf_upvotes": 20,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-21T00:00:00Z",
-      "summary": "The authors present Native-RUA, an open-weight vision-language model trained to write executable Python subgoals for robotic manipulation. The system combines 2D image targets with calibrated camera geometry to create 3D spatial anchors and uses guarded execution with state-versioned memory to handle scene changes. Evaluated across multiple simulation benchmarks and physical hardware, the model demonstrates strong task success rates.",
-      "why_it_matters": "It advances how vision-language models can control robots through multi-turn reasoning and executable code.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
     }
   ],
   "more": [
+    {
+      "id": "web:0bd5b6e3d3ee7fd2",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "source": "hn",
+      "category": "Industry"
+    },
     {
       "id": "web:56d175c4996f9f8a",
       "title": "Anthropic designed Rattle to prevent ML research",
@@ -292,13 +299,6 @@
       "category": "Industry"
     },
     {
-      "id": "web:72623fe1941334da",
-      "title": "Anthropic Wants to End Humanity's Good Fortunes",
-      "url": "https://simmsreeve.com/blog/lucky/",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
       "id": "web:d4ba9351ec993f80",
       "title": "Epic Games Prohibits AI Models to Train on Their Content",
       "url": "https://legal.epicgames.com/epicgames/tos/preview",
@@ -306,11 +306,11 @@
       "category": "Industry"
     },
     {
-      "id": "github:alibabaresearch/sparkdiffusion",
-      "title": "AlibabaResearch/SparkDiffusion: Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × ",
-      "url": "https://github.com/AlibabaResearch/SparkDiffusion",
-      "source": "github",
-      "category": "Tool / Open source"
+      "id": "arxiv:2612.28879",
+      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+      "url": "https://huggingface.co/papers/2612.28879",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.31262",
@@ -327,13 +327,6 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.28220",
-      "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models",
-      "url": "https://huggingface.co/papers/2612.28220",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.30758",
       "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
       "url": "https://huggingface.co/papers/2612.30758",
@@ -341,9 +334,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.20556",
-      "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
-      "url": "https://huggingface.co/papers/2612.20556",
+      "id": "arxiv:2612.28220",
+      "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models",
+      "url": "https://huggingface.co/papers/2612.28220",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -353,6 +346,13 @@
       "url": "https://huggingface.co/papers/2612.30448",
       "source": "hf_papers",
       "category": "Model release"
+    },
+    {
+      "id": "arxiv:2612.20556",
+      "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+      "url": "https://huggingface.co/papers/2612.20556",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.25872",
