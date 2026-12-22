@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-21",
-  "generated_at": "2026-12-22T14:15:57Z",
+  "generated_at": "2026-12-22T23:15:07Z",
   "headline": "OpenAI introduces early-access model GPT-Ada for engineering and physics research, while Anthropic faces user backlash and policy changes regarding AI safety guardrails and pretraining restrictions.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://openai.com/index/voyager",
       "source": "blog:openai",
       "category": "Industry",
-      "score": 9.915,
+      "score": 9.926,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 630,
+        "hn_points": 639,
         "github_stars": 0
       },
       "published_at": "2026-12-21T13:58:01Z",
@@ -29,10 +29,10 @@
       "url": "https://openai.com/index/gpt-ada-physics",
       "source": "blog:openai",
       "category": "Industry",
-      "score": 9.313,
+      "score": 9.32,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 358,
+        "hn_points": 361,
         "github_stars": 0
       },
       "published_at": "2026-12-21T06:00:00Z",
@@ -47,10 +47,10 @@
       "url": "https://verne.sh/goodbye-anthropic/",
       "source": "hn",
       "category": "Industry",
-      "score": 6.489,
+      "score": 6.5,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1758,
+        "hn_points": 1781,
         "github_stars": 0
       },
       "published_at": "2026-12-20T23:50:36Z",
@@ -65,10 +65,10 @@
       "url": "https://simmsreeve.com/blog/lucky/",
       "source": "hn",
       "category": "Industry",
-      "score": 6.217,
+      "score": 6.229,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 900,
+        "hn_points": 913,
         "github_stars": 0
       },
       "published_at": "2026-12-21T14:47:45Z",
@@ -83,10 +83,10 @@
       "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
       "source": "hn",
       "category": "Industry",
-      "score": 5.642,
+      "score": 5.649,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 600,
+        "hn_points": 605,
         "github_stars": 0
       },
       "published_at": "2026-12-21T00:41:17Z",
@@ -101,10 +101,10 @@
       "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
       "source": "hn",
       "category": "Industry",
-      "score": 5.617,
+      "score": 5.624,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 580,
+        "hn_points": 585,
         "github_stars": 0
       },
       "published_at": "2026-12-21T00:50:08Z",
@@ -119,10 +119,10 @@
       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
       "source": "hn",
       "category": "Industry",
-      "score": 5.608,
+      "score": 5.611,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 566,
+        "hn_points": 568,
         "github_stars": 0
       },
       "published_at": "2026-12-21T01:30:52Z",
@@ -137,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.12272",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.511,
+      "score": 5.537,
       "signals": {
-        "hf_upvotes": 147,
+        "hf_upvotes": 151,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -155,9 +155,9 @@
       "url": "https://huggingface.co/papers/2612.10994",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.762,
+      "score": 4.79,
       "signals": {
-        "hf_upvotes": 69,
+        "hf_upvotes": 71,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -191,9 +191,9 @@
       "url": "https://huggingface.co/papers/2612.31363",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.549,
+      "score": 4.56,
       "signals": {
-        "hf_upvotes": 83,
+        "hf_upvotes": 84,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -263,11 +263,11 @@
       "url": "https://github.com/AlibabaResearch/SparkDiffusion",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.696,
+      "score": 3.706,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 441
+        "github_stars": 449
       },
       "published_at": "2026-12-17T04:48:23Z",
       "summary": "Alibaba Research has re-released SparkDiffusion, an open-source framework designed to accelerate video and audio-visual generation. It includes features like sparse low-rank attention and few-step distillation to speed up models like Wan and MiniMax-H3 significantly.",
@@ -369,6 +369,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.31328",
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "url": "https://huggingface.co/papers/2612.31328",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.30215",
       "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
       "url": "https://huggingface.co/papers/2612.30215",
@@ -379,13 +386,6 @@
       "id": "arxiv:2612.29558",
       "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
       "url": "https://huggingface.co/papers/2612.29558",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.31328",
-      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
-      "url": "https://huggingface.co/papers/2612.31328",
       "source": "hf_papers",
       "category": "Research"
     },

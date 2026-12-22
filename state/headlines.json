@@ -377,13 +377,13 @@
     "status": "done"
   },
   "2026-12-22": {
-    "headline": "AI providers face user pushback over strict safety guardrails, while new models, benchmarks, and agent systems expand research capabilities.",
+    "headline": "Recent developments highlight growing friction between AI safety guardrails and developer utility, alongside new tools like Kimi's K3.2 Flash and Mistral's scientific research team. Additionally, researchers introduced new benchmarks and collaborative frameworks to evaluate AI agents on security tasks and complex workflows.",
     "basis": [
-      "arxiv:2612.34628",
       "hn:51002896",
       "hn:51002983",
       "web:6a204b9f7d4ec3e1",
       "web:73ecc1a3f7292093",
+      "web:89ef39eb0c8b2861",
       "web:cbf4bdeb4754175d"
     ],
     "by": "gemini/gemini-3.5-flash-lite",

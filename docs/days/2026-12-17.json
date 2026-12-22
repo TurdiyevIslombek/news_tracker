@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-17",
-  "generated_at": "2026-12-21T05:50:36Z",
+  "generated_at": "2026-12-22T23:15:07Z",
   "headline": "Mistral releases new AI models developed with NVIDIA, while researchers introduce tools to evaluate safety and generate scientific discoveries using AI agents.",
   "headline_status": "done",
   "items": [
@@ -369,6 +369,13 @@
       "category": "Industry"
     },
     {
+      "id": "github:witnesstodark/broken-sky",
+      "title": "witnesstodark/broken-sky: World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apar",
+      "url": "https://github.com/witnesstodark/broken-sky",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
       "id": "web:f15986585cb49ebb",
       "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
       "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
@@ -381,13 +388,6 @@
       "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
       "source": "blog:nvidia",
       "category": "Industry"
-    },
-    {
-      "id": "github:witnesstodark/broken-sky",
-      "title": "witnesstodark/broken-sky: World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apar",
-      "url": "https://github.com/witnesstodark/broken-sky",
-      "source": "github",
-      "category": "Tool / Open source"
     },
     {
       "id": "arxiv:2612.27231",

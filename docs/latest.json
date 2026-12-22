@@ -1,20 +1,38 @@
 {
   "schema_version": 1,
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T14:15:57Z",
-  "headline": "AI providers face user pushback over strict safety guardrails, while new models, benchmarks, and agent systems expand research capabilities.",
+  "generated_at": "2026-12-22T23:15:07Z",
+  "headline": "Recent developments highlight growing friction between AI safety guardrails and developer utility, alongside new tools like Kimi's K3.2 Flash and Mistral's scientific research team. Additionally, researchers introduced new benchmarks and collaborative frameworks to evaluate AI agents on security tasks and complex workflows.",
   "headline_status": "done",
   "items": [
+    {
+      "id": "web:89ef39eb0c8b2861",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source": "blog:mistral",
+      "category": "Industry",
+      "score": 10.397,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 1188,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-22T12:00:42Z",
+      "summary": "Mistral AI has launched Mistral Discovery, a new research team dedicated to advancing scientific research using open and frontier AI models. The team brings together domain scientists, AI researchers, and engineers to collaborate on fundamental challenges in fields like physics. The initiative aims to provide open access to methods and tools so that scientists are not restricted by proprietary gatekeepers.",
+      "why_it_matters": "This initiative attempts to bridge the gap between closed commercial AI technologies and open scientific research by giving researchers direct access to advanced AI models.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
     {
       "id": "web:6a204b9f7d4ec3e1",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
       "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "source": "hn",
       "category": "Industry",
-      "score": 6.397,
+      "score": 6.557,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1096,
+        "hn_points": 1669,
         "github_stars": 0
       },
       "published_at": "2026-12-22T06:05:14Z",
@@ -24,33 +42,15 @@
       "summary_status": "done"
     },
     {
-      "id": "web:73ecc1a3f7292093",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "source": "hn",
-      "category": "Industry",
-      "score": 6.158,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 898,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-22T02:18:16Z",
-      "summary": "An opinion piece argues that low pricing from DeepSeek is undercutting competitors like Anthropic, pushing companies to look for alternative ways to compete. The author compares inference costs, token usage, and pricing structures across popular AI providers.",
-      "why_it_matters": "It discusses how cost competition and pricing pressures are shaping the business strategies of major AI companies.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "hn:51002983",
       "title": "I'm canceling my Anthropic Max subscription",
       "url": "https://news.ycombinator.com/item?id=51002983",
       "source": "hn",
       "category": "Industry",
-      "score": 6.147,
+      "score": 6.35,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 768,
+        "hn_points": 1247,
         "github_stars": 0
       },
       "published_at": "2026-12-22T07:34:38Z",
@@ -65,10 +65,10 @@
       "url": "https://news.ycombinator.com/item?id=51002896",
       "source": "hn",
       "category": "Industry",
-      "score": 6.055,
+      "score": 6.342,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 689,
+        "hn_points": 1240,
         "github_stars": 0
       },
       "published_at": "2026-12-22T07:21:28Z",
@@ -78,15 +78,33 @@
       "summary_status": "done"
     },
     {
+      "id": "web:73ecc1a3f7292093",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 6.217,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 1179,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-22T02:18:16Z",
+      "summary": "An opinion piece argues that low pricing from DeepSeek is undercutting competitors like Anthropic, pushing companies to look for alternative ways to compete. The author compares inference costs, token usage, and pricing structures across popular AI providers.",
+      "why_it_matters": "It discusses how cost competition and pricing pressures are shaping the business strategies of major AI companies.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:cbf4bdeb4754175d",
       "title": "Kimi K3.2 Flash",
       "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
       "source": "hn",
       "category": "Model release",
-      "score": 6.013,
+      "score": 5.985,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 751,
+        "hn_points": 884,
         "github_stars": 0
       },
       "published_at": "2026-12-22T02:10:43Z",
@@ -96,32 +114,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.34628",
-      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-      "url": "https://huggingface.co/papers/2612.34628",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 5.36,
-      "signals": {
-        "hf_upvotes": 130,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-21T12:11:29Z",
-      "summary": "Researchers introduce Self-Managing Agent Teams (SMAT), a system where language model agents share equal authority to organize their workflow, manage team membership, and curate shared context dynamically. Tested across multiple programming benchmarks, SMAT outperformed independent runs and orchestrator-led teams, and successfully built an SMT solver from scratch that outscored competition track winners.",
-      "why_it_matters": "It demonstrates that decentralized, self-organizing agent teams can outperform traditional rigid or single-controller multi-agent setups on complex tasks.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.18102",
       "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
       "url": "https://huggingface.co/papers/2612.18102",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.288,
+      "score": 5.636,
       "signals": {
-        "hf_upvotes": 100,
+        "hf_upvotes": 165,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -132,56 +132,20 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.34550",
-      "title": "Ichnia: From General to Medical Deep Research",
-      "url": "https://huggingface.co/papers/2612.34550",
-      "source": "hf_papers",
-      "category": "Model release",
-      "score": 4.187,
-      "signals": {
-        "hf_upvotes": 40,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-21T11:18:32Z",
-      "summary": "The authors introduce Ichnia, a family of 35B-parameter deep research agents tailored for general (Ichnia-base) and medical (Ichnia-med) tasks. The agents maintain a structured research state to track evidence consistency and use specialized training to synthesize clinical literature and update medical guidelines.",
-      "why_it_matters": "The models achieve strong performance compared to larger open-weight models on complex multi-step search and medical guideline benchmarks.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.29342",
-      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
-      "url": "https://huggingface.co/papers/2612.29342",
+      "id": "arxiv:2612.34628",
+      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "url": "https://huggingface.co/papers/2612.34628",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.169,
+      "score": 5.542,
       "signals": {
-        "hf_upvotes": 32,
+        "hf_upvotes": 174,
         "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-22T00:00:00Z",
-      "summary": "Researchers present SwiftWAM, a fast and efficient world-action model trained from scratch for real-time robotic manipulation on consumer hardware. Using a rolling single-step denoising approach and an asynchronous variant, it achieves high success rates across various robotic manipulation benchmarks while running at 15 to 30 Hz on a single GPU.",
-      "why_it_matters": "It offers a lightweight alternative to massive pretrained vision-language backbones, enabling high-frequency robot control without heavy inference latency.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.35234",
-      "title": "Keep Moving, Robot",
-      "url": "https://huggingface.co/papers/2612.35234",
-      "source": "hf_papers",
-      "category": "Training method",
-      "score": 4.022,
-      "signals": {
-        "hf_upvotes": 31,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-21T17:07:21Z",
-      "summary": "The paper proposes AsyncRUA, an asynchronous execution framework for vision-language models acting as native robot-use agents. By combining speculative forecasting, command correction, and motion blending, the framework allows the robot to keep moving without pausing between model inferences.",
-      "why_it_matters": "It removes motion disruptions and smoothness issues inherent in traditional synchronous robot-control loops using vision-language models.",
+      "published_at": "2026-12-21T12:11:29Z",
+      "summary": "Researchers introduce Self-Managing Agent Teams (SMAT), a system where language model agents share equal authority to organize their workflow, manage team membership, and curate shared context dynamically. Tested across multiple programming benchmarks, SMAT outperformed independent runs and orchestrator-led teams, and successfully built an SMT solver from scratch that outscored competition track winners.",
+      "why_it_matters": "It demonstrates that decentralized, self-organizing agent teams can outperform traditional rigid or single-controller multi-agent setups on complex tasks.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -191,9 +155,9 @@
       "url": "https://huggingface.co/papers/2612.33656",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.005,
+      "score": 4.842,
       "signals": {
-        "hf_upvotes": 27,
+        "hf_upvotes": 74,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -204,38 +168,38 @@
       "summary_status": "done"
     },
     {
-      "id": "web:05b4320b4b5f3f7d",
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "blog:deepmind",
-      "category": "Industry",
-      "score": 3.994,
+      "id": "arxiv:2612.34550",
+      "title": "Ichnia: From General to Medical Deep Research",
+      "url": "https://huggingface.co/papers/2612.34550",
+      "source": "hf_papers",
+      "category": "Model release",
+      "score": 4.175,
       "signals": {
-        "hf_upvotes": 0,
+        "hf_upvotes": 44,
         "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-22T14:02:46Z",
-      "summary": "Google DeepMind has introduced a security oversight agent designed to protect autonomous AI agents from malicious instructions hidden in ordinary web content, documents, or code. The system combines classic security rules with selective AI reasoning to inspect actions before they are executed. It is already protecting millions of internal developer actions and is rolling out to individual users in Google Antigravity and the Gemini app.",
-      "why_it_matters": "It offers an active defense mechanism that helps prevent autonomous AI agents from being tricked into running unauthorized code or leaking data during multi-step workflows.",
+      "published_at": "2026-12-21T11:18:32Z",
+      "summary": "The authors introduce Ichnia, a family of 35B-parameter deep research agents tailored for general (Ichnia-base) and medical (Ichnia-med) tasks. The agents maintain a structured research state to track evidence consistency and use specialized training to synthesize clinical literature and update medical guidelines.",
+      "why_it_matters": "The models achieve strong performance compared to larger open-weight models on complex multi-step search and medical guideline benchmarks.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.34071",
-      "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
-      "url": "https://huggingface.co/papers/2612.34071",
+      "id": "arxiv:2612.35234",
+      "title": "Keep Moving, Robot",
+      "url": "https://huggingface.co/papers/2612.35234",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 3.959,
+      "score": 4.147,
       "signals": {
-        "hf_upvotes": 34,
+        "hf_upvotes": 40,
         "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-21T05:38:17Z",
-      "summary": "Researchers introduce CoSiT, a framework that lets robot policies evolve through simulated trials before being deployed on real robots. The system uses a vision-language agent to construct 3D scenes and an autoregressive video diffusion renderer to generate photorealistic simulation episodes. Using these simulation records on real hardware significantly reduced the total action segments and active execution time needed for tasks.",
-      "why_it_matters": "It bridges the gap between simulation and the real world, reducing the cost and trial-and-error time required to train physical robots.",
+      "published_at": "2026-12-21T17:07:21Z",
+      "summary": "The paper proposes AsyncRUA, an asynchronous execution framework for vision-language models acting as native robot-use agents. By combining speculative forecasting, command correction, and motion blending, the framework allows the robot to keep moving without pausing between model inferences.",
+      "why_it_matters": "It removes motion disruptions and smoothness issues inherent in traditional synchronous robot-control loops using vision-language models.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -245,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.34577",
       "source": "hf_papers",
       "category": "Tool / Open source",
-      "score": 3.845,
+      "score": 4.086,
       "signals": {
-        "hf_upvotes": 28,
+        "hf_upvotes": 40,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -258,25 +222,75 @@
       "summary_status": "done"
     },
     {
-      "id": "github:biomklfasery/decepticon",
-      "title": "biomklfasery/decepticon: decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph — planning, ",
-      "url": "https://github.com/biomklfasery/decepticon",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.669,
+      "id": "arxiv:2612.29342",
+      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+      "url": "https://huggingface.co/papers/2612.29342",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.051,
+      "signals": {
+        "hf_upvotes": 33,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-22T00:00:00Z",
+      "summary": "Researchers present SwiftWAM, a fast and efficient world-action model trained from scratch for real-time robotic manipulation on consumer hardware. Using a rolling single-step denoising approach and an asynchronous variant, it achieves high success rates across various robotic manipulation benchmarks while running at 15 to 30 Hz on a single GPU.",
+      "why_it_matters": "It offers a lightweight alternative to massive pretrained vision-language backbones, enabling high-frequency robot control without heavy inference latency.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.34071",
+      "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+      "url": "https://huggingface.co/papers/2612.34071",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 3.952,
+      "signals": {
+        "hf_upvotes": 37,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T05:38:17Z",
+      "summary": "Researchers introduce CoSiT, a framework that lets robot policies evolve through simulated trials before being deployed on real robots. The system uses a vision-language agent to construct 3D scenes and an autoregressive video diffusion renderer to generate photorealistic simulation episodes. Using these simulation records on real hardware significantly reduced the total action segments and active execution time needed for tasks.",
+      "why_it_matters": "It bridges the gap between simulation and the real world, reducing the cost and trial-and-error time required to train physical robots.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:aeb6ccc70b9b6bc6",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "blog:openai",
+      "category": "Model release",
+      "score": 3.889,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 394
+        "github_stars": 0
       },
-      "published_at": "2026-12-18T20:07:57Z",
-      "summary": "Decepticon is an autonomous AI red-team agent built using LangGraph to orchestrate full penetration testing workflows. It handles planning, reconnaissance, verification, and generates a reviewable evidence chain. It supports both local and cloud models and is available via an MIT license.",
-      "why_it_matters": "It provides an open-source tool for automating security penetration testing workflows using language model orchestration.",
+      "published_at": "2026-12-22T19:00:00Z",
+      "summary": "OpenAI has updated ChatGPT for Financial Services to include GPT-6.3 Astra, a model featuring improved financial reasoning, judgment, and search tools. The update helps financial professionals evaluate opportunities, analyze complex documents, and utilize data from sources like LSEG and Grata Intelligence. According to internal evaluations, the new model performed strongly on investment banking tasks while lowering costs.",
+      "why_it_matters": "It introduces a specialized AI model tailored for complex financial analysis and reasoning tasks used by industry professionals.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
   ],
   "more": [
+    {
+      "id": "web:817f3317d116ac41",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "hn:51000903",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "source": "hn",
+      "category": "Industry"
+    },
     {
       "id": "web:27cc86e273bafb5d",
       "title": "Upload your agent logs to accelerate open-source LLM research",
@@ -285,9 +299,9 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "hn:51000903",
-      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "url": "https://news.ycombinator.com/item?id=51000903",
+      "id": "hn:51010756",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "url": "https://news.ycombinator.com/item?id=51010756",
       "source": "hn",
       "category": "Industry"
     },
@@ -306,11 +320,53 @@
       "category": "Industry"
     },
     {
+      "id": "hn:51010557",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:a43f31c48af5f267",
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:eabb91c168470acf",
+      "title": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:5d946535ff754ccf",
+      "title": "AI is worse for the climate than previously known",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
       "id": "web:dabee13d6878dfa0",
       "title": "Sitting Congress members have ties to Anthropic",
       "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
       "source": "hn",
       "category": "Industry"
+    },
+    {
+      "id": "web:bc5ac5f251f83bf9",
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "github:anthropics/crypto-notes",
+      "title": "Anthropic's Crypto-Notes",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "source": "hn",
+      "category": "Tool / Open source"
     },
     {
       "id": "web:cd8a3e5832699589",
@@ -327,9 +383,30 @@
       "category": "Tool / Open source"
     },
     {
+      "id": "web:1f76f061d2a90981",
+      "title": "A Language Model Built by Hand",
+      "url": "https://www.vals.ai/research/hand-built-language-model",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:26e178db62bcecea",
+      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
       "id": "web:df811de4e4c4ee41",
       "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
       "url": "https://iacr.org/policy/ai_statement.html",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:93cc9d30d67c5c11",
+      "title": "Please Stop Talking to Me with AI",
+      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
       "source": "hn",
       "category": "Industry"
     },
@@ -341,11 +418,18 @@
       "category": "Research"
     },
     {
-      "id": "github:bharinosha/t3code",
-      "title": "bharinosha/t3code: t3code: control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair, take over a running ",
-      "url": "https://github.com/bharinosha/t3code",
-      "source": "github",
-      "category": "Tool / Open source"
+      "id": "web:0a59669c855c2eac",
+      "title": "With models later than Claude 5.5, structured outputs might never match schema",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:42986ca7bf65b985",
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "source": "blog:google_research",
+      "category": "Research"
     },
     {
       "id": "github:khang99kl/orca",
@@ -355,11 +439,39 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "web:a1a890e0b687450f",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "source": "blog:huggingface",
-      "category": "Training method"
+      "id": "web:05b4320b4b5f3f7d",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "blog:deepmind",
+      "category": "Industry"
+    },
+    {
+      "id": "github:bharinosha/t3code",
+      "title": "bharinosha/t3code: t3code: control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair, take over a running ",
+      "url": "https://github.com/bharinosha/t3code",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "web:c0efd3bb69fc754a",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "blog:openai",
+      "category": "Industry"
+    },
+    {
+      "id": "arxiv:2612.35428",
+      "title": "Intellect-4",
+      "url": "https://huggingface.co/papers/2612.35428",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "github:biomklfasery/decepticon",
+      "title": "biomklfasery/decepticon: decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph — planning, ",
+      "url": "https://github.com/biomklfasery/decepticon",
+      "source": "github",
+      "category": "Tool / Open source"
     },
     {
       "id": "github:zhu-j-faceonlive/chotu-tts",
@@ -369,6 +481,34 @@
       "category": "Tool / Open source"
     },
     {
+      "id": "web:28d968d7b7b008c0",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "blog:openai",
+      "category": "Industry"
+    },
+    {
+      "id": "arxiv:2612.32326",
+      "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
+      "url": "https://huggingface.co/papers/2612.32326",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31362",
+      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+      "url": "https://huggingface.co/papers/2612.31362",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "web:a1a890e0b687450f",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "blog:huggingface",
+      "category": "Training method"
+    },
+    {
       "id": "web:d7185ea5b9e127b4",
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -376,9 +516,16 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.32326",
-      "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
-      "url": "https://huggingface.co/papers/2612.32326",
+      "id": "github:casoukmilert/strata",
+      "title": "casoukmilert/strata: strata runs big AI models on consumer hardware with a one-click install for Windows, Linux and Mac, an auto-tuned infer",
+      "url": "https://github.com/casoukmilert/strata",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.31544",
+      "title": "GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation",
+      "url": "https://huggingface.co/papers/2612.31544",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -397,13 +544,6 @@
       "category": "Industry"
     },
     {
-      "id": "github:hajimi0721owo/hachimic",
-      "title": "Hajimi0721owo/HachiMic: 哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice",
-      "url": "https://github.com/Hajimi0721owo/HachiMic",
-      "source": "github",
-      "category": "Tool / Open source"
-    },
-    {
       "id": "github:shuaixinhuang/sculta-rattle",
       "title": "ShuaixinHuang/sculta-rattle: Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts",
       "url": "https://github.com/ShuaixinHuang/sculta-rattle",
@@ -411,151 +551,11 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.32252",
-      "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
-      "url": "https://huggingface.co/papers/2612.32252",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "github:zhu-j-faceonlive/diffusers.js",
-      "title": "zhu-j-faceonlive/diffusers.js: Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable e",
-      "url": "https://github.com/zhu-j-faceonlive/diffusers.js",
+      "id": "github:hajimi0721owo/hachimic",
+      "title": "Hajimi0721owo/HachiMic: 哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice",
+      "url": "https://github.com/Hajimi0721owo/HachiMic",
       "source": "github",
       "category": "Tool / Open source"
-    },
-    {
-      "id": "arxiv:2612.35146",
-      "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
-      "url": "https://huggingface.co/papers/2612.35146",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.34082",
-      "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
-      "url": "https://huggingface.co/papers/2612.34082",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.31544",
-      "title": "GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation",
-      "url": "https://huggingface.co/papers/2612.31544",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.08468",
-      "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
-      "url": "https://huggingface.co/papers/2612.08468",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.35477",
-      "title": "SyncStream: Implicit Two-View Video Streaming",
-      "url": "https://huggingface.co/papers/2612.35477",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.19105",
-      "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
-      "url": "https://huggingface.co/papers/2612.19105",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.33947",
-      "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
-      "url": "https://huggingface.co/papers/2612.33947",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.25624",
-      "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
-      "url": "https://huggingface.co/papers/2612.25624",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.20310",
-      "title": "Waifu2D: We Animate Illustrations For You",
-      "url": "https://huggingface.co/papers/2612.20310",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.33907",
-      "title": "Clicking the Past: When Screen History Misdirects Computer-Use Agents",
-      "url": "https://huggingface.co/papers/2612.33907",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.35038",
-      "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
-      "url": "https://huggingface.co/papers/2612.35038",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.35160",
-      "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing",
-      "url": "https://huggingface.co/papers/2612.35160",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.34300",
-      "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
-      "url": "https://huggingface.co/papers/2612.34300",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.32063",
-      "title": "Reframing GUI Grounding as Intent-Level Object Detection",
-      "url": "https://huggingface.co/papers/2612.32063",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.31529",
-      "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model",
-      "url": "https://huggingface.co/papers/2612.31529",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.33053",
-      "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
-      "url": "https://huggingface.co/papers/2612.33053",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.32684",
-      "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators",
-      "url": "https://huggingface.co/papers/2612.32684",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.33569",
-      "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
-      "url": "https://huggingface.co/papers/2612.33569",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.26994",
-      "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
-      "url": "https://huggingface.co/papers/2612.26994",
-      "source": "hf_papers",
-      "category": "Training method"
     }
   ]
 }
