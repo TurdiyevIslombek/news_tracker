@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-18",
-  "generated_at": "2026-12-21T05:50:36Z",
+  "generated_at": "2026-12-22T14:15:57Z",
   "headline": "OpenAI and Google release new AI models focusing on multimodal features and efficiency, while researchers highlight widespread flaws in public AI benchmarks.",
   "headline_status": "done",
   "items": [
@@ -369,18 +369,18 @@
       "category": "Training method"
     },
     {
-      "id": "web:31f53144efefb1cc",
-      "title": "Mathematical proof discovery with Gemini",
-      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-      "source": "blog:google_research",
-      "category": "Research"
-    },
-    {
       "id": "github:ndragun92/gamedev-craft",
       "title": "ndragun92/gamedev-craft: Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real game",
       "url": "https://github.com/ndragun92/gamedev-craft",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "web:31f53144efefb1cc",
+      "title": "Mathematical proof discovery with Gemini",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "source": "blog:google_research",
+      "category": "Research"
     },
     {
       "id": "web:d956c71f85e932c7",

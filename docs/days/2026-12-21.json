@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-21",
-  "generated_at": "2026-12-22T00:45:36Z",
+  "generated_at": "2026-12-22T14:15:57Z",
   "headline": "OpenAI introduces early-access model GPT-Ada for engineering and physics research, while Anthropic faces user backlash and policy changes regarding AI safety guardrails and pretraining restrictions.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://openai.com/index/voyager",
       "source": "blog:openai",
       "category": "Industry",
-      "score": 9.763,
+      "score": 9.915,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 521,
+        "hn_points": 630,
         "github_stars": 0
       },
       "published_at": "2026-12-21T13:58:01Z",
@@ -29,10 +29,10 @@
       "url": "https://openai.com/index/gpt-ada-physics",
       "source": "blog:openai",
       "category": "Industry",
-      "score": 9.236,
+      "score": 9.313,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 325,
+        "hn_points": 358,
         "github_stars": 0
       },
       "published_at": "2026-12-21T06:00:00Z",
@@ -47,10 +47,10 @@
       "url": "https://verne.sh/goodbye-anthropic/",
       "source": "hn",
       "category": "Industry",
-      "score": 6.464,
+      "score": 6.489,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1703,
+        "hn_points": 1758,
         "github_stars": 0
       },
       "published_at": "2026-12-20T23:50:36Z",
@@ -65,10 +65,10 @@
       "url": "https://simmsreeve.com/blog/lucky/",
       "source": "hn",
       "category": "Industry",
-      "score": 6.179,
+      "score": 6.217,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 858,
+        "hn_points": 900,
         "github_stars": 0
       },
       "published_at": "2026-12-21T14:47:45Z",
@@ -83,10 +83,10 @@
       "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
       "source": "hn",
       "category": "Industry",
-      "score": 5.638,
+      "score": 5.642,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 597,
+        "hn_points": 600,
         "github_stars": 0
       },
       "published_at": "2026-12-21T00:41:17Z",
@@ -101,10 +101,10 @@
       "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
       "source": "hn",
       "category": "Industry",
-      "score": 5.605,
+      "score": 5.617,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 571,
+        "hn_points": 580,
         "github_stars": 0
       },
       "published_at": "2026-12-21T00:50:08Z",
@@ -119,10 +119,10 @@
       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
       "source": "hn",
       "category": "Industry",
-      "score": 5.604,
+      "score": 5.608,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 563,
+        "hn_points": 566,
         "github_stars": 0
       },
       "published_at": "2026-12-21T01:30:52Z",
@@ -137,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.12272",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.148,
+      "score": 5.511,
       "signals": {
-        "hf_upvotes": 102,
+        "hf_upvotes": 147,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -150,68 +150,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.31363",
-      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
-      "url": "https://huggingface.co/papers/2612.31363",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.474,
-      "signals": {
-        "hf_upvotes": 77,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-18T18:59:56Z",
-      "summary": "Researchers introduce Delta3R, a streaming model that recovers camera poses and 3D scene geometry from video streams using a frame-wise delta attention mechanism. This approach maintains a fixed-size recurrent state to limit error accumulation while reducing peak memory usage by about 40% compared to previous methods. Tests on a large dense benchmark show that the model outperforms competing streaming and optimization approaches in depth accuracy and point-cloud quality.",
-      "why_it_matters": "It improves the efficiency and accuracy of real-time 3D reconstruction from video.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.19990",
-      "title": "Can Video Generation Models Really Learn to Reason?",
-      "url": "https://huggingface.co/papers/2612.19990",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.425,
-      "signals": {
-        "hf_upvotes": 49,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-21T00:00:00Z",
-      "summary": "This study examines whether video generation models can truly learn visual reasoning through post-training methods like reinforcement learning or supervised fine-tuning. Using a new evaluation framework called VideoGym across seven generalization levels, the authors found that post-trained video models struggle with unseen tasks and combined rules. Instead of reasoning, current video models tend to replay familiar patterns from their training data.",
-      "why_it_matters": "The findings suggest that creating genuine visual reasoners will require fundamental changes to large-scale pretraining rather than relying on post-training alone.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.28863",
-      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
-      "url": "https://huggingface.co/papers/2612.28863",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.342,
-      "signals": {
-        "hf_upvotes": 45,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-21T00:00:00Z",
-      "summary": "Researchers introduce TwinEnv-Bench, a benchmark designed to test how software and terminal agents adapt to unexpected shifts in Linux sandboxes. Testing nine frontier models showed a massive drop in performance from 99% baseline competence down to 48.3% target pass rates when facing hidden host changes.",
-      "why_it_matters": "The findings show that current AI agents struggle to adapt to realistic, changing environments and that quick-fix prompts are insufficient substitutes for proper post-training.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.10994",
       "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
       "url": "https://huggingface.co/papers/2612.10994",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.251,
+      "score": 4.762,
       "signals": {
-        "hf_upvotes": 41,
+        "hf_upvotes": 69,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -222,14 +168,68 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.19990",
+      "title": "Can Video Generation Models Really Learn to Reason?",
+      "url": "https://huggingface.co/papers/2612.19990",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.624,
+      "signals": {
+        "hf_upvotes": 60,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "This study examines whether video generation models can truly learn visual reasoning through post-training methods like reinforcement learning or supervised fine-tuning. Using a new evaluation framework called VideoGym across seven generalization levels, the authors found that post-trained video models struggle with unseen tasks and combined rules. Instead of reasoning, current video models tend to replay familiar patterns from their training data.",
+      "why_it_matters": "The findings suggest that creating genuine visual reasoners will require fundamental changes to large-scale pretraining rather than relying on post-training alone.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.31363",
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "url": "https://huggingface.co/papers/2612.31363",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.549,
+      "signals": {
+        "hf_upvotes": 83,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-18T18:59:56Z",
+      "summary": "Researchers introduce Delta3R, a streaming model that recovers camera poses and 3D scene geometry from video streams using a frame-wise delta attention mechanism. This approach maintains a fixed-size recurrent state to limit error accumulation while reducing peak memory usage by about 40% compared to previous methods. Tests on a large dense benchmark show that the model outperforms competing streaming and optimization approaches in depth accuracy and point-cloud quality.",
+      "why_it_matters": "It improves the efficiency and accuracy of real-time 3D reconstruction from video.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.28863",
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "url": "https://huggingface.co/papers/2612.28863",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.385,
+      "signals": {
+        "hf_upvotes": 47,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "Researchers introduce TwinEnv-Bench, a benchmark designed to test how software and terminal agents adapt to unexpected shifts in Linux sandboxes. Testing nine frontier models showed a massive drop in performance from 99% baseline competence down to 48.3% target pass rates when facing hidden host changes.",
+      "why_it_matters": "The findings show that current AI agents struggle to adapt to realistic, changing environments and that quick-fix prompts are insufficient substitutes for proper post-training.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.29491",
       "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
       "url": "https://huggingface.co/papers/2612.29491",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 3.846,
+      "score": 4.124,
       "signals": {
-        "hf_upvotes": 27,
+        "hf_upvotes": 36,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -240,38 +240,38 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.25872",
+      "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+      "url": "https://huggingface.co/papers/2612.25872",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.732,
+      "signals": {
+        "hf_upvotes": 24,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "Researchers investigated whether a technique called weight-space programming (WSP), which lets models edit their own weights directly, can replace standard reinforcement learning methods like GRPO for post-training large language models. They found that WSP primarily acts as a format and termination repair tool—modifying tokens to fix how answers are parsed and ended—rather than improving actual reasoning content. As a result, WSP does not serve as a general substitute for GRPO, and simple constrained decoding achieves similar benefits without changing any model weights.",
+      "why_it_matters": "This study clarifies the actual mechanism behind weight-space programming, showing it is a surface-level fix for formatting rather than a true replacement for reinforcement learning in training reasoning capabilities.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "github:alibabaresearch/sparkdiffusion",
       "title": "AlibabaResearch/SparkDiffusion: Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × ",
       "url": "https://github.com/AlibabaResearch/SparkDiffusion",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.62,
+      "score": 3.696,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 389
+        "github_stars": 441
       },
       "published_at": "2026-12-17T04:48:23Z",
       "summary": "Alibaba Research has re-released SparkDiffusion, an open-source framework designed to accelerate video and audio-visual generation. It includes features like sparse low-rank attention and few-step distillation to speed up models like Wan and MiniMax-H3 significantly.",
       "why_it_matters": "It provides developers and researchers with tools to run video and streaming audio generation models much faster on both cluster hardware and consumer GPUs.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:f63c4d8b71c53fa6",
-      "title": "The next generation of game development",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "source": "blog:openai",
-      "category": "Model release",
-      "score": 3.602,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-21T05:44:00Z",
-      "summary": "OpenAI announces a new program called Voyager and introduces a model named GPT-Ada designed to create editable 3D worlds for game development and animation. The model handles technical world-building tasks while allowing artists to control movement and lighting. To test these capabilities, developers used GPT-Ada to turn a film project into a playable game and build an original game from scratch in Unreal Engine.",
-      "why_it_matters": "It introduces new AI capabilities aimed at accelerating 3D world creation and game prototyping.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
@@ -306,13 +306,6 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2612.28879",
-      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
-      "url": "https://huggingface.co/papers/2612.28879",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.31262",
       "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
       "url": "https://huggingface.co/papers/2612.31262",
@@ -320,9 +313,23 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.11317",
-      "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
-      "url": "https://huggingface.co/papers/2612.11317",
+      "id": "arxiv:2612.28879",
+      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+      "url": "https://huggingface.co/papers/2612.28879",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "web:f63c4d8b71c53fa6",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "blog:openai",
+      "category": "Model release"
+    },
+    {
+      "id": "arxiv:2612.28220",
+      "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models",
+      "url": "https://huggingface.co/papers/2612.28220",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -334,9 +341,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.28220",
-      "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models",
-      "url": "https://huggingface.co/papers/2612.28220",
+      "id": "arxiv:2612.11317",
+      "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+      "url": "https://huggingface.co/papers/2612.11317",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.20556",
+      "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+      "url": "https://huggingface.co/papers/2612.20556",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -348,20 +362,6 @@
       "category": "Model release"
     },
     {
-      "id": "arxiv:2612.20556",
-      "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
-      "url": "https://huggingface.co/papers/2612.20556",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.25872",
-      "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
-      "url": "https://huggingface.co/papers/2612.25872",
-      "source": "hf_papers",
-      "category": "Training method"
-    },
-    {
       "id": "arxiv:2612.30946",
       "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
       "url": "https://huggingface.co/papers/2612.30946",
@@ -369,11 +369,11 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.13841",
-      "title": "Cloning Atari Worlds: Learning Games in the Weights",
-      "url": "https://huggingface.co/papers/2612.13841",
+      "id": "arxiv:2612.30215",
+      "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+      "url": "https://huggingface.co/papers/2612.30215",
       "source": "hf_papers",
-      "category": "Research"
+      "category": "Training method"
     },
     {
       "id": "arxiv:2612.29558",
@@ -390,6 +390,20 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.13841",
+      "title": "Cloning Atari Worlds: Learning Games in the Weights",
+      "url": "https://huggingface.co/papers/2612.13841",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.04365",
+      "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
+      "url": "https://huggingface.co/papers/2612.04365",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.30884",
       "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support",
       "url": "https://huggingface.co/papers/2612.30884",
@@ -400,13 +414,6 @@
       "id": "arxiv:2612.29867",
       "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
       "url": "https://huggingface.co/papers/2612.29867",
-      "source": "hf_papers",
-      "category": "Training method"
-    },
-    {
-      "id": "arxiv:2612.30215",
-      "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
-      "url": "https://huggingface.co/papers/2612.30215",
       "source": "hf_papers",
       "category": "Training method"
     },
@@ -432,23 +439,16 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.19738",
-      "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication",
-      "url": "https://huggingface.co/papers/2612.19738",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.04365",
-      "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
-      "url": "https://huggingface.co/papers/2612.04365",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.27680",
       "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection",
       "url": "https://huggingface.co/papers/2612.27680",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.19738",
+      "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication",
+      "url": "https://huggingface.co/papers/2612.19738",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -457,13 +457,6 @@
       "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
       "url": "https://huggingface.co/papers/2612.31059",
       "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.31362",
-      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-      "url": "https://arxiv.org/abs/2612.31362",
-      "source": "arxiv",
       "category": "Research"
     },
     {
@@ -554,6 +547,13 @@
       "id": "arxiv:2612.31306",
       "title": "IWCAE: Importance-Weighted Conditional Autoencoders for Domain-Adaptive Generative Modeling",
       "url": "https://arxiv.org/abs/2612.31306",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31303",
+      "title": "FennecLens: Open Estimation of Age, Sex, Height and Weight from CT",
+      "url": "https://arxiv.org/abs/2612.31303",
       "source": "arxiv",
       "category": "Research"
     }
