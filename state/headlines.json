@@ -390,14 +390,14 @@
     "status": "done"
   },
   "2026-12-23": {
-    "headline": "Today's developments in artificial intelligence include new safety evaluation requirements at OpenAI, policy updates at Cloudflare, and subscription launches from Mistral. Meanwhile, researchers have introduced new methods for improving real-time computer agents, humanoid robot motion, and AI knowledge representation.",
+    "headline": "Today's developments in AI highlight new industry safety and policy changes alongside fresh model releases and research frameworks. OpenAI introduced structured safety evaluations for its research workloads, while Cloudflare altered language on its website regarding customer data usage for training. Meanwhile, companies launched new high-tier subscriptions and models, and researchers introduced privacy-focused desktop assistants and robotic motion frameworks.",
     "basis": [
-      "arxiv:2612.35514",
-      "arxiv:2612.35593",
       "hn:51016411",
-      "hn:51017485",
+      "hn:51019938",
+      "hn:51020354",
       "web:b25022c8760d8958",
-      "web:c0efd3bb69fc754a"
+      "web:c0efd3bb69fc754a",
+      "web:e73662f8cc697910"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-21",
-  "generated_at": "2026-12-23T06:11:29Z",
+  "generated_at": "2026-12-23T13:58:30Z",
   "headline": "OpenAI introduces early-access model GPT-Ada for engineering and physics research, while Anthropic faces user backlash and policy changes regarding AI safety guardrails and pretraining restrictions.",
   "headline_status": "done",
   "items": [
@@ -263,11 +263,11 @@
       "url": "https://github.com/AlibabaResearch/SparkDiffusion",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.708,
+      "score": 3.723,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 450
+        "github_stars": 462
       },
       "published_at": "2026-12-17T04:48:23Z",
       "summary": "Alibaba Research has re-released SparkDiffusion, an open-source framework designed to accelerate video and audio-visual generation. It includes features like sparse low-rank attention and few-step distillation to speed up models like Wan and MiniMax-H3 significantly.",
@@ -488,13 +488,6 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.31345",
-      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-      "url": "https://arxiv.org/abs/2612.31345",
-      "source": "arxiv",
-      "category": "Training method"
-    },
-    {
       "id": "arxiv:2612.31335",
       "title": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall",
       "url": "https://arxiv.org/abs/2612.31335",
@@ -554,6 +547,13 @@
       "id": "arxiv:2612.31303",
       "title": "FennecLens: Open Estimation of Age, Sex, Height and Weight from CT",
       "url": "https://arxiv.org/abs/2612.31303",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.31292",
+      "title": "A comprehensive benchmark for water with foundation machine learned interatomic potentials",
+      "url": "https://arxiv.org/abs/2612.31292",
       "source": "arxiv",
       "category": "Research"
     }
