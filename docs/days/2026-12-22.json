@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T23:15:07Z",
-  "headline": "Recent developments highlight growing friction between AI safety guardrails and developer utility, alongside new tools like Kimi's K3.2 Flash and Mistral's scientific research team. Additionally, researchers introduced new benchmarks and collaborative frameworks to evaluate AI agents on security tasks and complex workflows.",
+  "generated_at": "2026-12-23T06:11:29Z",
+  "headline": "Mistral launched a new research team for scientific applications, while Anthropic released new Claude models alongside updates to business data retention and feature sets. Meanwhile, developers discussed changing tools amid growing frustration with strict safety guardrails and restrictions on security and research tasks.",
   "headline_status": "done",
   "items": [
     {
@@ -11,10 +11,10 @@
       "url": "https://mistral.ai/news/mistral-discovery/",
       "source": "blog:mistral",
       "category": "Industry",
-      "score": 10.397,
+      "score": 10.526,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1188,
+        "hn_points": 1423,
         "github_stars": 0
       },
       "published_at": "2026-12-22T12:00:42Z",
@@ -29,15 +29,33 @@
       "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "source": "hn",
       "category": "Industry",
-      "score": 6.557,
+      "score": 6.56,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1669,
+        "hn_points": 1702,
         "github_stars": 0
       },
       "published_at": "2026-12-22T06:05:14Z",
       "summary": "A user discusses running into safety guardrails when trying to use Claude to perform a security audit on their own website. They note that the AI will point out vulnerable code areas as long as it isn't asked to write exploit scripts, and suggest applying for special access if needed.",
       "why_it_matters": "It highlights how safety restrictions can affect developers trying to perform authorized security testing on their own code.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "hn:51002896",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "source": "hn",
+      "category": "Industry",
+      "score": 6.372,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 1309,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-22T07:21:28Z",
+      "summary": "A developer asks for recommendations on alternative agentic coding tools after deciding to stop using Claude Code due to recent changes in guardrails.",
+      "why_it_matters": "Only a title and a brief sentence are available, so details are unclear.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -50,29 +68,11 @@
       "score": 6.35,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1247,
+        "hn_points": 1267,
         "github_stars": 0
       },
       "published_at": "2026-12-22T07:34:38Z",
       "summary": "A user states they are canceling their Anthropic subscription due to recent restrictions placed on mathematics, research, biology, and security.",
-      "why_it_matters": "Only a title and a brief sentence are available, so details are unclear.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "hn:51002896",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "source": "hn",
-      "category": "Industry",
-      "score": 6.342,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 1240,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-22T07:21:28Z",
-      "summary": "A developer asks for recommendations on alternative agentic coding tools after deciding to stop using Claude Code due to recent changes in guardrails.",
       "why_it_matters": "Only a title and a brief sentence are available, so details are unclear.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
@@ -83,10 +83,10 @@
       "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "source": "hn",
       "category": "Industry",
-      "score": 6.217,
+      "score": 6.218,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1179,
+        "hn_points": 1197,
         "github_stars": 0
       },
       "published_at": "2026-12-22T02:18:16Z",
@@ -96,20 +96,20 @@
       "summary_status": "done"
     },
     {
-      "id": "web:cbf4bdeb4754175d",
-      "title": "Kimi K3.2 Flash",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "id": "web:817f3317d116ac41",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
       "source": "hn",
-      "category": "Model release",
-      "score": 5.985,
+      "category": "Industry",
+      "score": 6.007,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 884,
+        "hn_points": 644,
         "github_stars": 0
       },
-      "published_at": "2026-12-22T02:10:43Z",
-      "summary": "Kimi has released K3.2 Flash, a smaller model designed for speed and cost efficiency in everyday tasks. It features a one-million token context window, native support for images and videos, and handles coding, reasoning, and agentic workloads. The model has also been optimized to run efficiently on various chips, with API access and open weights planned for the coming weeks.",
-      "why_it_matters": "It offers users a faster, more affordable option for high-volume and latency-sensitive workloads while complementing more powerful models.",
+      "published_at": "2026-12-22T17:21:32Z",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, introducing new default data retention settings for business plans while offering Zero Data Retention options for enterprise customers. The update also brings changes to structured outputs, thinking summaries, and introduces a beta feature for creating 3D models from text descriptions. Consumer plans are unaffected by the data retention changes.",
+      "why_it_matters": "It outlines important data handling policies, security measures, and feature changes for organizations using Anthropic's latest AI models.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -119,9 +119,9 @@
       "url": "https://huggingface.co/papers/2612.18102",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.636,
+      "score": 5.631,
       "signals": {
-        "hf_upvotes": 165,
+        "hf_upvotes": 166,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -137,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.34628",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.542,
+      "score": 5.622,
       "signals": {
-        "hf_upvotes": 174,
+        "hf_upvotes": 190,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -155,9 +155,9 @@
       "url": "https://huggingface.co/papers/2612.33656",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.842,
+      "score": 4.908,
       "signals": {
-        "hf_upvotes": 74,
+        "hf_upvotes": 80,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -173,9 +173,9 @@
       "url": "https://huggingface.co/papers/2612.34550",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.175,
+      "score": 4.273,
       "signals": {
-        "hf_upvotes": 44,
+        "hf_upvotes": 49,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -191,9 +191,9 @@
       "url": "https://huggingface.co/papers/2612.35234",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.147,
+      "score": 4.162,
       "signals": {
-        "hf_upvotes": 40,
+        "hf_upvotes": 41,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -209,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.34577",
       "source": "hf_papers",
       "category": "Tool / Open source",
-      "score": 4.086,
+      "score": 4.149,
       "signals": {
-        "hf_upvotes": 40,
+        "hf_upvotes": 43,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -227,9 +227,9 @@
       "url": "https://huggingface.co/papers/2612.29342",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.051,
+      "score": 4.069,
       "signals": {
-        "hf_upvotes": 33,
+        "hf_upvotes": 34,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -245,9 +245,9 @@
       "url": "https://huggingface.co/papers/2612.34071",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 3.952,
+      "score": 3.997,
       "signals": {
-        "hf_upvotes": 37,
+        "hf_upvotes": 39,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -258,31 +258,31 @@
       "summary_status": "done"
     },
     {
-      "id": "web:aeb6ccc70b9b6bc6",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "blog:openai",
+      "id": "arxiv:2612.35428",
+      "title": "Intellect-4",
+      "url": "https://huggingface.co/papers/2612.35428",
+      "source": "hf_papers",
       "category": "Model release",
-      "score": 3.889,
+      "score": 3.907,
       "signals": {
-        "hf_upvotes": 0,
+        "hf_upvotes": 31,
         "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-22T19:00:00Z",
-      "summary": "OpenAI has updated ChatGPT for Financial Services to include GPT-6.3 Astra, a model featuring improved financial reasoning, judgment, and search tools. The update helps financial professionals evaluate opportunities, analyze complex documents, and utilize data from sources like LSEG and Grata Intelligence. According to internal evaluations, the new model performed strongly on investment banking tasks while lowering costs.",
-      "why_it_matters": "It introduces a specialized AI model tailored for complex financial analysis and reasoning tasks used by industry professionals.",
+      "published_at": "2026-12-21T18:33:03Z",
+      "summary": "Researchers introduce INTELLECT-4, a 284-billion-parameter Mixture-of-Experts model trained using a unified stack that combines data generation, supervised fine-tuning, and reinforcement learning. The model operates natively as a recursive language model that can write Python, use tools, manage context, and delegate tasks. The team has open-sourced both the model weights and the core infrastructure, with evaluations showing strong performance across multiple agentic benchmarks.",
+      "why_it_matters": "It provides the open-source community with a powerful new model and a complete training stack designed for complex, long-running agent tasks.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
   ],
   "more": [
     {
-      "id": "web:817f3317d116ac41",
-      "title": "Claude Opus 5.6 requires data retention by default",
-      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "id": "web:cbf4bdeb4754175d",
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
       "source": "hn",
-      "category": "Industry"
+      "category": "Model release"
     },
     {
       "id": "hn:51000903",
@@ -313,44 +313,9 @@
       "category": "Industry"
     },
     {
-      "id": "web:7a910826853926aa",
-      "title": "Claude sabotaged latest Strata release?",
-      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
-      "id": "hn:51010557",
-      "title": "Anthropic is speedrunning the \"trust\" problem",
-      "url": "https://news.ycombinator.com/item?id=51010557",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
-      "id": "web:a43f31c48af5f267",
-      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
       "id": "web:eabb91c168470acf",
       "title": "I do not consent to be governed by AI corporations",
       "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
-      "id": "web:5d946535ff754ccf",
-      "title": "AI is worse for the climate than previously known",
-      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
-      "id": "web:dabee13d6878dfa0",
-      "title": "Sitting Congress members have ties to Anthropic",
-      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
       "source": "hn",
       "category": "Industry"
     },
@@ -362,11 +327,46 @@
       "category": "Industry"
     },
     {
+      "id": "hn:51010557",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:5d946535ff754ccf",
+      "title": "AI is worse for the climate than previously known",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:7a910826853926aa",
+      "title": "Claude sabotaged latest Strata release?",
+      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:a43f31c48af5f267",
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
       "id": "github:anthropics/crypto-notes",
       "title": "Anthropic's Crypto-Notes",
       "url": "https://github.com/anthropics/crypto-notes",
       "source": "hn",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "web:dabee13d6878dfa0",
+      "title": "Sitting Congress members have ties to Anthropic",
+      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "source": "hn",
+      "category": "Industry"
     },
     {
       "id": "web:cd8a3e5832699589",
@@ -397,16 +397,16 @@
       "category": "Industry"
     },
     {
-      "id": "web:df811de4e4c4ee41",
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "url": "https://iacr.org/policy/ai_statement.html",
+      "id": "web:93cc9d30d67c5c11",
+      "title": "Please Stop Talking to Me with AI",
+      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
       "source": "hn",
       "category": "Industry"
     },
     {
-      "id": "web:93cc9d30d67c5c11",
-      "title": "Please Stop Talking to Me with AI",
-      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+      "id": "web:df811de4e4c4ee41",
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "url": "https://iacr.org/policy/ai_statement.html",
       "source": "hn",
       "category": "Industry"
     },
@@ -425,11 +425,11 @@
       "category": "Industry"
     },
     {
-      "id": "web:42986ca7bf65b985",
-      "title": "Embedding-free topic discovery in Google Shopping",
-      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
-      "source": "blog:google_research",
-      "category": "Research"
+      "id": "web:aeb6ccc70b9b6bc6",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "blog:openai",
+      "category": "Model release"
     },
     {
       "id": "github:khang99kl/orca",
@@ -437,6 +437,13 @@
       "url": "https://github.com/khang99kl/orca",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "web:42986ca7bf65b985",
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "source": "blog:google_research",
+      "category": "Research"
     },
     {
       "id": "web:05b4320b4b5f3f7d",
@@ -453,20 +460,6 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "web:c0efd3bb69fc754a",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "source": "blog:openai",
-      "category": "Industry"
-    },
-    {
-      "id": "arxiv:2612.35428",
-      "title": "Intellect-4",
-      "url": "https://huggingface.co/papers/2612.35428",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "github:biomklfasery/decepticon",
       "title": "biomklfasery/decepticon: decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph — planning, ",
       "url": "https://github.com/biomklfasery/decepticon",
@@ -479,6 +472,13 @@
       "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.31362",
+      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+      "url": "https://huggingface.co/papers/2612.31362",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "web:28d968d7b7b008c0",
@@ -495,18 +495,18 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.31362",
-      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-      "url": "https://huggingface.co/papers/2612.31362",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "web:a1a890e0b687450f",
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "source": "blog:huggingface",
       "category": "Training method"
+    },
+    {
+      "id": "github:casoukmilert/strata",
+      "title": "casoukmilert/strata: strata runs big AI models on consumer hardware with a one-click install for Windows, Linux and Mac, an auto-tuned infer",
+      "url": "https://github.com/casoukmilert/strata",
+      "source": "github",
+      "category": "Tool / Open source"
     },
     {
       "id": "web:d7185ea5b9e127b4",
@@ -516,11 +516,11 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "github:casoukmilert/strata",
-      "title": "casoukmilert/strata: strata runs big AI models on consumer hardware with a one-click install for Windows, Linux and Mac, an auto-tuned infer",
-      "url": "https://github.com/casoukmilert/strata",
-      "source": "github",
-      "category": "Tool / Open source"
+      "id": "arxiv:2612.35477",
+      "title": "SyncStream: Implicit Two-View Video Streaming",
+      "url": "https://huggingface.co/papers/2612.35477",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.31544",

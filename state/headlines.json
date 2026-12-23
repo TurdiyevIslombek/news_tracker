@@ -377,14 +377,27 @@
     "status": "done"
   },
   "2026-12-22": {
-    "headline": "Recent developments highlight growing friction between AI safety guardrails and developer utility, alongside new tools like Kimi's K3.2 Flash and Mistral's scientific research team. Additionally, researchers introduced new benchmarks and collaborative frameworks to evaluate AI agents on security tasks and complex workflows.",
+    "headline": "Mistral launched a new research team for scientific applications, while Anthropic released new Claude models alongside updates to business data retention and feature sets. Meanwhile, developers discussed changing tools amid growing frustration with strict safety guardrails and restrictions on security and research tasks.",
     "basis": [
       "hn:51002896",
       "hn:51002983",
       "web:6a204b9f7d4ec3e1",
       "web:73ecc1a3f7292093",
-      "web:89ef39eb0c8b2861",
-      "web:cbf4bdeb4754175d"
+      "web:817f3317d116ac41",
+      "web:89ef39eb0c8b2861"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
+  },
+  "2026-12-23": {
+    "headline": "Today's developments in artificial intelligence include new safety evaluation requirements at OpenAI, policy updates at Cloudflare, and subscription launches from Mistral. Meanwhile, researchers have introduced new methods for improving real-time computer agents, humanoid robot motion, and AI knowledge representation.",
+    "basis": [
+      "arxiv:2612.35514",
+      "arxiv:2612.35593",
+      "hn:51016411",
+      "hn:51017485",
+      "web:b25022c8760d8958",
+      "web:c0efd3bb69fc754a"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
