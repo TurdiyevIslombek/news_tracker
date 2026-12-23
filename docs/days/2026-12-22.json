@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-22",
-  "generated_at": "2026-12-23T13:58:30Z",
+  "generated_at": "2026-12-23T23:10:30Z",
   "headline": "Mistral launched a new research team for scientific applications, while Anthropic released new Claude models alongside updates to business data retention and feature sets. Meanwhile, developers discussed changing tools amid growing frustration with strict safety guardrails and restrictions on security and research tasks.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://mistral.ai/news/mistral-discovery/",
       "source": "blog:mistral",
       "category": "Industry",
-      "score": 10.582,
+      "score": 10.6,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1527,
+        "hn_points": 1562,
         "github_stars": 0
       },
       "published_at": "2026-12-22T12:00:42Z",
@@ -29,10 +29,10 @@
       "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "source": "hn",
       "category": "Industry",
-      "score": 6.567,
+      "score": 6.578,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1717,
+        "hn_points": 1740,
         "github_stars": 0
       },
       "published_at": "2026-12-22T06:05:14Z",
@@ -47,10 +47,10 @@
       "url": "https://news.ycombinator.com/item?id=51002896",
       "source": "hn",
       "category": "Industry",
-      "score": 6.387,
+      "score": 6.405,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1334,
+        "hn_points": 1364,
         "github_stars": 0
       },
       "published_at": "2026-12-22T07:21:28Z",
@@ -65,10 +65,10 @@
       "url": "https://news.ycombinator.com/item?id=51002983",
       "source": "hn",
       "category": "Industry",
-      "score": 6.361,
+      "score": 6.37,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1285,
+        "hn_points": 1300,
         "github_stars": 0
       },
       "published_at": "2026-12-22T07:34:38Z",
@@ -83,10 +83,10 @@
       "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "source": "hn",
       "category": "Industry",
-      "score": 6.224,
+      "score": 6.235,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1206,
+        "hn_points": 1223,
         "github_stars": 0
       },
       "published_at": "2026-12-22T02:18:16Z",
@@ -101,10 +101,10 @@
       "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
       "source": "hn",
       "category": "Industry",
-      "score": 6.019,
+      "score": 6.028,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 654,
+        "hn_points": 661,
         "github_stars": 0
       },
       "published_at": "2026-12-22T17:21:32Z",
@@ -155,9 +155,9 @@
       "url": "https://huggingface.co/papers/2612.33656",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.088,
+      "score": 5.129,
       "signals": {
-        "hf_upvotes": 96,
+        "hf_upvotes": 100,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -209,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.34577",
       "source": "hf_papers",
       "category": "Tool / Open source",
-      "score": 4.171,
+      "score": 4.193,
       "signals": {
-        "hf_upvotes": 44,
+        "hf_upvotes": 45,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -245,9 +245,9 @@
       "url": "https://huggingface.co/papers/2612.35428",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.025,
+      "score": 4.052,
       "signals": {
-        "hf_upvotes": 35,
+        "hf_upvotes": 36,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -263,9 +263,9 @@
       "url": "https://huggingface.co/papers/2612.34071",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 3.997,
+      "score": 4.022,
       "signals": {
-        "hf_upvotes": 39,
+        "hf_upvotes": 40,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -446,6 +446,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.31362",
+      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+      "url": "https://huggingface.co/papers/2612.31362",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "github:zhu-j-faceonlive/chotu-tts",
       "title": "zhu-j-faceonlive/Chotu-TTS: One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in",
       "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
@@ -465,13 +472,6 @@
       "url": "https://github.com/bharinosha/t3code",
       "source": "github",
       "category": "Tool / Open source"
-    },
-    {
-      "id": "arxiv:2612.31362",
-      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-      "url": "https://huggingface.co/papers/2612.31362",
-      "source": "hf_papers",
-      "category": "Research"
     },
     {
       "id": "github:biomklfasery/decepticon",

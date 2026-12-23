@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-21",
-  "generated_at": "2026-12-23T13:58:30Z",
+  "generated_at": "2026-12-23T23:10:30Z",
   "headline": "OpenAI introduces early-access model GPT-Ada for engineering and physics research, while Anthropic faces user backlash and policy changes regarding AI safety guardrails and pretraining restrictions.",
   "headline_status": "done",
   "items": [
@@ -263,11 +263,11 @@
       "url": "https://github.com/AlibabaResearch/SparkDiffusion",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.723,
+      "score": 3.726,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 462
+        "github_stars": 464
       },
       "published_at": "2026-12-17T04:48:23Z",
       "summary": "Alibaba Research has re-released SparkDiffusion, an open-source framework designed to accelerate video and audio-visual generation. It includes features like sparse low-rank attention and few-step distillation to speed up models like Wan and MiniMax-H3 significantly.",

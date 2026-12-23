@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T13:58:30Z",
-  "headline": "Today's developments in AI highlight new industry safety and policy changes alongside fresh model releases and research frameworks. OpenAI introduced structured safety evaluations for its research workloads, while Cloudflare altered language on its website regarding customer data usage for training. Meanwhile, companies launched new high-tier subscriptions and models, and researchers introduced privacy-focused desktop assistants and robotic motion frameworks.",
+  "generated_at": "2026-12-23T23:10:30Z",
+  "headline": "Recent developments highlight growing pains in AI deployment and safety practices. Companies including Anthropic and Cloudflare faced user concerns over policy and technical changes regarding data usage and output reliability, while OpenAI introduced stricter pre-execution safety documentation for research workloads. Meanwhile, new releases and research brought updates in high-volume models, privacy-focused desktop assistants, and robot motion synthesis.",
   "headline_status": "done",
   "items": [
     {
@@ -11,10 +11,10 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "source": "blog:openai",
       "category": "Industry",
-      "score": 7.961,
+      "score": 7.892,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 76,
+        "hn_points": 80,
         "github_stars": 0
       },
       "published_at": "2026-12-22T12:00:00Z",
@@ -29,10 +29,10 @@
       "url": "https://news.ycombinator.com/item?id=51019938",
       "source": "hn",
       "category": "Industry",
-      "score": 6.187,
+      "score": 6.546,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 789,
+        "hn_points": 1570,
         "github_stars": 0
       },
       "published_at": "2026-12-23T08:07:08Z",
@@ -47,10 +47,10 @@
       "url": "https://news.ycombinator.com/item?id=51016411",
       "source": "hn",
       "category": "Industry",
-      "score": 5.858,
+      "score": 5.887,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 640,
+        "hn_points": 806,
         "github_stars": 0
       },
       "published_at": "2026-12-23T00:28:03Z",
@@ -60,20 +60,20 @@
       "summary_status": "done"
     },
     {
-      "id": "web:b25022c8760d8958",
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "url": "https://mistral.ai/pricing/",
+      "id": "web:a1fa4feb96a2c9f4",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
       "source": "hn",
-      "category": "Model release",
-      "score": 5.397,
+      "category": "Industry",
+      "score": 5.83,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 380,
+        "hn_points": 564,
         "github_stars": 0
       },
-      "published_at": "2026-12-22T22:02:33Z",
-      "summary": "Mistral is launching a new Max-Tier subscription plan that provides extensive access to its AI agent workspace, Vibe. The tier includes high usage limits for coding, long-running tasks, and its newest models, Mistral 5 Flash and Nano. It also offers integrations for IDEs, terminal-native tools, and enterprise connectors.",
-      "why_it_matters": "This release expands commercial options for developers and enterprises seeking heavy access to dedicated AI coding and automation tools.",
+      "published_at": "2026-12-23T13:19:20Z",
+      "summary": "Anthropic updated its documentation to state that Claude 5.6 models can no longer guarantee valid JSON outputs matching a requested schema. When failures occur, the API may still report the request as successful while billing the customer for both the failed outputs and invisible internal processing tokens. Additionally, the new models may sometimes invent details, ignore optional data, or cut off lists prematurely.",
+      "why_it_matters": "This change removes a key reliability guarantee for developers building automated applications, introducing extra debugging work and unexpected costs.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -83,10 +83,10 @@
       "url": "https://news.ycombinator.com/item?id=51020354",
       "source": "hn",
       "category": "Industry",
-      "score": 5.278,
+      "score": 5.666,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 246,
+        "hn_points": 512,
         "github_stars": 0
       },
       "published_at": "2026-12-23T08:57:45Z",
@@ -101,10 +101,10 @@
       "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
       "source": "hn",
       "category": "Model release",
-      "score": 5.275,
+      "score": 5.539,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 264,
+        "hn_points": 462,
         "github_stars": 0
       },
       "published_at": "2026-12-23T06:27:34Z",
@@ -119,9 +119,9 @@
       "url": "https://huggingface.co/papers/2612.36899",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.0,
+      "score": 4.933,
       "signals": {
-        "hf_upvotes": 90,
+        "hf_upvotes": 94,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -137,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.35514",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.996,
+      "score": 4.882,
       "signals": {
-        "hf_upvotes": 74,
+        "hf_upvotes": 77,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -155,9 +155,9 @@
       "url": "https://huggingface.co/papers/2612.35593",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.685,
+      "score": 4.677,
       "signals": {
-        "hf_upvotes": 79,
+        "hf_upvotes": 84,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -173,9 +173,9 @@
       "url": "https://huggingface.co/papers/2612.30173",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.649,
+      "score": 4.551,
       "signals": {
-        "hf_upvotes": 52,
+        "hf_upvotes": 55,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -191,9 +191,9 @@
       "url": "https://huggingface.co/papers/2612.35410",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.205,
+      "score": 4.109,
       "signals": {
-        "hf_upvotes": 33,
+        "hf_upvotes": 35,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -209,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.37744",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.145,
+      "score": 4.095,
       "signals": {
-        "hf_upvotes": 34,
+        "hf_upvotes": 37,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -227,9 +227,9 @@
       "url": "https://huggingface.co/papers/2612.36998",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.029,
+      "score": 4.0,
       "signals": {
-        "hf_upvotes": 33,
+        "hf_upvotes": 36,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -240,20 +240,20 @@
       "summary_status": "done"
     },
     {
-      "id": "github:thom-heinrich/piratecontextprotocol",
-      "title": "thom-heinrich/piratecontextprotocol: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pira",
-      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "id": "github:erfanzar/inferrax",
+      "title": "erfanzar/inferrax: Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "url": "https://github.com/erfanzar/inferrax",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.674,
+      "score": 3.972,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 367
+        "github_stars": 317
       },
-      "published_at": "2026-12-20T12:23:43Z",
-      "summary": "Pirate Context Protocol (PCP) is an open protocol designed to connect AI agents to external applications and data using standard HTTPS links. Instead of relying on specific plugins or SDKs, it lets agents read and modify data through links whose permissions are strictly controlled by the owner. The project includes a dashboard, Docker support, and temporary workspaces for testing.",
-      "why_it_matters": "It provides a simple, link-based mechanism for granting AI agents controlled access to external tools and files without custom vendor integrations.",
+      "published_at": "2026-12-22T23:17:36Z",
+      "summary": "Inferrax is an independent, text-only LLM inference engine built in Rust and Metal for Apple Silicon. It allows users to run large Mixture-of-Experts models efficiently by keeping only active parts of the model in memory, drastically reducing the required RAM without using Python or the MLX runtime.",
+      "why_it_matters": "It enables developers to run massive AI models locally on consumer Apple hardware that would normally lack sufficient memory.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -263,9 +263,9 @@
       "url": "https://huggingface.co/papers/2612.37602",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.665,
+      "score": 3.846,
       "signals": {
-        "hf_upvotes": 21,
+        "hf_upvotes": 29,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -278,6 +278,55 @@
   ],
   "more": [
     {
+      "id": "web:8d83c6f157babb31",
+      "title": "GLM-5.4 Weights Released",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "source": "hn",
+      "category": "Model release"
+    },
+    {
+      "id": "web:2e81f23ff368235b",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "hn:51027707",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "github:erfanzar/inferrex",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "source": "hn",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "web:b25022c8760d8958",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "source": "hn",
+      "category": "Model release"
+    },
+    {
+      "id": "hn:51025030",
+      "title": "Tell HN: Anthropic doesn't need you forever",
+      "url": "https://news.ycombinator.com/item?id=51025030",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "hn:51021542",
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "url": "https://news.ycombinator.com/item?id=51021542",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
       "id": "web:f73cadd1f18e511a",
       "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
       "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
@@ -285,9 +334,65 @@
       "category": "Industry"
     },
     {
+      "id": "web:d284682679f5520b",
+      "title": "The great AI freakout is coming",
+      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:d398d128310be867",
+      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+      "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
       "id": "web:eff1885a89de6985",
       "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
       "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:519b2e2b6df69233",
+      "title": "Inference engineering for decision models",
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:dfab52972b91eb99",
+      "title": "Making sense of Anthropic's crypto dump",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:3ac06279d1eff6a1",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "hn:51025085",
+      "title": "OpenAI also becomes unusable – what next?",
+      "url": "https://news.ycombinator.com/item?id=51025085",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:ed787b9694994ef7",
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:8825afb312e561da",
+      "title": "No human or AI has collected our security bounty yet",
+      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
       "source": "hn",
       "category": "Industry"
     },
@@ -306,6 +411,27 @@
       "category": "Research"
     },
     {
+      "id": "github:thom-heinrich/piratecontextprotocol",
+      "title": "thom-heinrich/piratecontextprotocol: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pira",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "web:bf066db5dfbc711e",
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "source": "blog:google_research",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.33998",
+      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+      "url": "https://huggingface.co/papers/2612.33998",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.36271",
       "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
       "url": "https://huggingface.co/papers/2612.36271",
@@ -313,9 +439,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.33998",
-      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-      "url": "https://huggingface.co/papers/2612.33998",
+      "id": "web:47c8b3394061b9a3",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "blog:openai",
+      "category": "Industry"
+    },
+    {
+      "id": "arxiv:2612.10888",
+      "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
+      "url": "https://huggingface.co/papers/2612.10888",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -327,23 +460,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.35385",
-      "title": "Exploiting Complementary Item Information for Generative Recommendation",
-      "url": "https://huggingface.co/papers/2612.35385",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.10888",
-      "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
-      "url": "https://huggingface.co/papers/2612.10888",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.36757",
       "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
       "url": "https://huggingface.co/papers/2612.36757",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.37522",
+      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+      "url": "https://huggingface.co/papers/2612.37522",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -355,9 +481,9 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.33075",
-      "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
-      "url": "https://huggingface.co/papers/2612.33075",
+      "id": "arxiv:2612.35385",
+      "title": "Exploiting Complementary Item Information for Generative Recommendation",
+      "url": "https://huggingface.co/papers/2612.35385",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -376,6 +502,20 @@
       "category": "Model release"
     },
     {
+      "id": "arxiv:2612.33075",
+      "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
+      "url": "https://huggingface.co/papers/2612.33075",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.35519",
+      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "url": "https://huggingface.co/papers/2612.35519",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.31345",
       "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
       "url": "https://huggingface.co/papers/2612.31345",
@@ -390,11 +530,11 @@
       "category": "Training method"
     },
     {
-      "id": "arxiv:2612.35519",
-      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-      "url": "https://huggingface.co/papers/2612.35519",
+      "id": "arxiv:2612.35151",
+      "title": "Contrastive Self-Distillation from User Feedback",
+      "url": "https://huggingface.co/papers/2612.35151",
       "source": "hf_papers",
-      "category": "Research"
+      "category": "Training method"
     },
     {
       "id": "arxiv:2612.35527",
@@ -404,44 +544,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.36781",
-      "title": "Mira-Action: Canonical Visual Action Maps for Robotic World Models",
-      "url": "https://huggingface.co/papers/2612.36781",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.34622",
-      "title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
-      "url": "https://huggingface.co/papers/2612.34622",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.33171",
-      "title": "PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?",
-      "url": "https://huggingface.co/papers/2612.33171",
-      "source": "hf_papers",
-      "category": "Training method"
-    },
-    {
-      "id": "arxiv:2612.35151",
-      "title": "Contrastive Self-Distillation from User Feedback",
-      "url": "https://huggingface.co/papers/2612.35151",
-      "source": "hf_papers",
-      "category": "Training method"
-    },
-    {
-      "id": "arxiv:2612.35476",
-      "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
-      "url": "https://huggingface.co/papers/2612.35476",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.34253",
-      "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
-      "url": "https://huggingface.co/papers/2612.34253",
+      "id": "arxiv:2612.36623",
+      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+      "url": "https://huggingface.co/papers/2612.36623",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -449,111 +554,6 @@
       "id": "arxiv:2612.31265",
       "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
       "url": "https://huggingface.co/papers/2612.31265",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.34255",
-      "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
-      "url": "https://huggingface.co/papers/2612.34255",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.37754",
-      "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
-      "url": "https://huggingface.co/papers/2612.37754",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.35377",
-      "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models",
-      "url": "https://huggingface.co/papers/2612.35377",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.26994",
-      "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
-      "url": "https://huggingface.co/papers/2612.26994",
-      "source": "hf_papers",
-      "category": "Training method"
-    },
-    {
-      "id": "arxiv:2612.28209",
-      "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
-      "url": "https://huggingface.co/papers/2612.28209",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.37522",
-      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
-      "url": "https://huggingface.co/papers/2612.37522",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.34425",
-      "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
-      "url": "https://huggingface.co/papers/2612.34425",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.37715",
-      "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing",
-      "url": "https://huggingface.co/papers/2612.37715",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.31221",
-      "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
-      "url": "https://huggingface.co/papers/2612.31221",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.35187",
-      "title": "Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding",
-      "url": "https://huggingface.co/papers/2612.35187",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.31817",
-      "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
-      "url": "https://huggingface.co/papers/2612.31817",
-      "source": "hf_papers",
-      "category": "Training method"
-    },
-    {
-      "id": "arxiv:2612.37516",
-      "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
-      "url": "https://huggingface.co/papers/2612.37516",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.32044",
-      "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-      "url": "https://huggingface.co/papers/2612.32044",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.34997",
-      "title": "Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution",
-      "url": "https://huggingface.co/papers/2612.34997",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.33016",
-      "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents",
-      "url": "https://huggingface.co/papers/2612.33016",
       "source": "hf_papers",
       "category": "Research"
     }

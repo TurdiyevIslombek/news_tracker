@@ -390,12 +390,12 @@
     "status": "done"
   },
   "2026-12-23": {
-    "headline": "Today's developments in AI highlight new industry safety and policy changes alongside fresh model releases and research frameworks. OpenAI introduced structured safety evaluations for its research workloads, while Cloudflare altered language on its website regarding customer data usage for training. Meanwhile, companies launched new high-tier subscriptions and models, and researchers introduced privacy-focused desktop assistants and robotic motion frameworks.",
+    "headline": "Recent developments highlight growing pains in AI deployment and safety practices. Companies including Anthropic and Cloudflare faced user concerns over policy and technical changes regarding data usage and output reliability, while OpenAI introduced stricter pre-execution safety documentation for research workloads. Meanwhile, new releases and research brought updates in high-volume models, privacy-focused desktop assistants, and robot motion synthesis.",
     "basis": [
       "hn:51016411",
       "hn:51019938",
       "hn:51020354",
-      "web:b25022c8760d8958",
+      "web:a1fa4feb96a2c9f4",
       "web:c0efd3bb69fc754a",
       "web:e73662f8cc697910"
     ],
