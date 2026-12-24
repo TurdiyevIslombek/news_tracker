@@ -390,11 +390,11 @@
     "status": "done"
   },
   "2026-12-23": {
-    "headline": "AI developers and users continue to grapple with tightening safety guardrails, stricter content blocks, and changing data policies across major platforms. Meanwhile, new research highlights methods for balancing privacy and cost in desktop assistants, as well as self-improving motion synthesis for humanoid robots.",
+    "headline": "AI developers face growing frustrations over strict safety guardrails and output reliability issues, while new tools emerge for data privacy and agent connectivity.",
     "basis": [
+      "github:thom-heinrich/piratecontextprotocol",
       "hn:51016411",
       "hn:51019938",
-      "hn:51020354",
       "hn:51027707",
       "web:a1fa4feb96a2c9f4",
       "web:c0efd3bb69fc754a"
@@ -403,14 +403,14 @@
     "status": "done"
   },
   "2026-12-24": {
-    "headline": "Recent AI developments feature new models like Nvidia's Nemotron Dory2.0 4B and specialized memory systems designed to improve long-term AI agents. Researchers have also introduced new benchmarks for testing genetic discovery and methods for text-only training of multimodal interaction models.",
+    "headline": "Nvidia announced it is becoming a frontier AI model company focused on specialized sectors, while new research highlights current hurdles for AI agents in rebuilding websites and managing long-term memory. Additionally, researchers introduced a new framework to speed up robot action generation, and studies explored methods to reduce memory loss during sequential AI training.",
     "basis": [
-      "arxiv:2612.34691",
-      "arxiv:2612.37032",
+      "arxiv:2612.37079",
       "arxiv:2612.37536",
-      "arxiv:2612.39625",
-      "web:b78a12b810794091",
-      "web:de4fc503b115e06d"
+      "arxiv:2612.39766",
+      "web:22c048dda326a42b",
+      "web:8d4483d5f38ecf60",
+      "web:d259095bd86aa2f9"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"

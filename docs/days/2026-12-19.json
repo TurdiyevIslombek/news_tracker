@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-19",
-  "generated_at": "2026-12-24T06:18:24Z",
+  "generated_at": "2026-12-24T18:52:41Z",
   "headline": "Today's AI news covers regulatory and safety debates surrounding major firms, new development tools for agents, and practical business applications. Anthropic faced criticism and legal disclosures regarding its research safeguards and internal priorities, while developers responded with new custom licenses. Meanwhile, a lightweight 3D engine was released for AI agents, and various companies integrated newer models for faster coding and administrative automation.",
   "headline_status": "done",
   "items": [
@@ -101,11 +101,11 @@
       "url": "https://github.com/Bndrwe/bob",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 5.382,
+      "score": 5.417,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 3583
+        "github_stars": 3797
       },
       "published_at": "2026-12-18T20:56:48Z",
       "summary": "Bob is a lightweight 3D modeling, lighting, and path-tracing engine designed specifically for AI agents. It allows coding agents to write short scripts, read automated geometry checks, fix their own mistakes, and output 3D models, images, or animations.",

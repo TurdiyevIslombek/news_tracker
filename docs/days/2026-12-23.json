@@ -1,10 +1,28 @@
 {
   "schema_version": 1,
   "date": "2026-12-23",
-  "generated_at": "2026-12-24T06:18:24Z",
-  "headline": "AI developers and users continue to grapple with tightening safety guardrails, stricter content blocks, and changing data policies across major platforms. Meanwhile, new research highlights methods for balancing privacy and cost in desktop assistants, as well as self-improving motion synthesis for humanoid robots.",
+  "generated_at": "2026-12-24T18:52:41Z",
+  "headline": "AI developers face growing frustrations over strict safety guardrails and output reliability issues, while new tools emerge for data privacy and agent connectivity.",
   "headline_status": "done",
   "items": [
+    {
+      "id": "github:thom-heinrich/piratecontextprotocol",
+      "title": "thom-heinrich/piratecontextprotocol: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pira",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 9.297,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 197,
+        "github_stars": 745
+      },
+      "published_at": "2026-12-20T12:23:43Z",
+      "summary": "Pirate Context Protocol (PCP) is an open protocol designed to connect AI agents to external applications and data using standard HTTPS links. Instead of relying on specific plugins or SDKs, it lets agents read and modify data through links whose permissions are strictly controlled by the owner. The project includes a dashboard, Docker support, and temporary workspaces for testing.",
+      "why_it_matters": "It provides a simple, link-based mechanism for granting AI agents controlled access to external tools and files without custom vendor integrations.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
     {
       "id": "web:c0efd3bb69fc754a",
       "title": "An update on OpenAI’s approach to safety cases",
@@ -29,10 +47,10 @@
       "url": "https://news.ycombinator.com/item?id=51019938",
       "source": "hn",
       "category": "Industry",
-      "score": 6.544,
+      "score": 6.559,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1596,
+        "hn_points": 1626,
         "github_stars": 0
       },
       "published_at": "2026-12-23T08:07:08Z",
@@ -42,33 +60,15 @@
       "summary_status": "done"
     },
     {
-      "id": "hn:51016411",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "source": "hn",
-      "category": "Industry",
-      "score": 5.888,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 819,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-23T00:28:03Z",
-      "summary": "Cloudflare removed a sentence from its Responsible AI page stating that they do not train large language models on customer data. The change was noticed via web archives between December 8 and December 15. The alteration has raised questions among observers regarding whether the company has updated its data usage policies.",
-      "why_it_matters": "Changes in privacy commitments by major infrastructure providers can significantly impact customer trust regarding data confidentiality.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "hn:51027707",
       "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
       "url": "https://news.ycombinator.com/item?id=51027707",
       "source": "hn",
       "category": "Industry",
-      "score": 5.884,
+      "score": 5.939,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 519,
+        "hn_points": 556,
         "github_stars": 0
       },
       "published_at": "2026-12-23T19:26:21Z",
@@ -78,15 +78,33 @@
       "summary_status": "done"
     },
     {
+      "id": "hn:51016411",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.899,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 831,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-23T00:28:03Z",
+      "summary": "Cloudflare removed a sentence from its Responsible AI page stating that they do not train large language models on customer data. The change was noticed via web archives between December 8 and December 15. The alteration has raised questions among observers regarding whether the company has updated its data usage policies.",
+      "why_it_matters": "Changes in privacy commitments by major infrastructure providers can significantly impact customer trust regarding data confidentiality.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:a1fa4feb96a2c9f4",
       "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
       "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
       "source": "hn",
       "category": "Industry",
-      "score": 5.827,
+      "score": 5.85,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 574,
+        "hn_points": 591,
         "github_stars": 0
       },
       "published_at": "2026-12-23T13:19:20Z",
@@ -96,20 +114,20 @@
       "summary_status": "done"
     },
     {
-      "id": "hn:51020354",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
+      "id": "web:2e81f23ff368235b",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "source": "hn",
-      "category": "Industry",
-      "score": 5.665,
+      "category": "Tool / Open source",
+      "score": 5.784,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 521,
+        "hn_points": 481,
         "github_stars": 0
       },
-      "published_at": "2026-12-23T08:57:45Z",
-      "summary": "An opinion post discusses the possibility that AI will eventually replace traditional apps and operating systems as the primary interface for technology. The author raises concerns that strict AI safety guardrails could eventually evolve into restrictions on human freedom of expression and thought.",
-      "why_it_matters": "It highlights growing ethical debates around how strict AI safety policies might impact personal freedom if AI becomes the central layer of all digital interaction.",
+      "published_at": "2026-12-23T17:46:50Z",
+      "summary": "A developer has built a tracking tool that measures public sentiment on Hacker News regarding different AI labs and their models. The tool uses automated classification to track net positive and negative comments for both companies and specific models over time. Data shows that individual models often receive more positive feedback than the companies that create them.",
+      "why_it_matters": "It provides a data-driven way to observe how developer and enthusiast communities perceive different AI creators and their releases over time.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -119,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.36899",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.956,
+      "score": 4.986,
       "signals": {
-        "hf_upvotes": 97,
+        "hf_upvotes": 100,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -155,9 +173,9 @@
       "url": "https://huggingface.co/papers/2612.35593",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.707,
+      "score": 4.751,
       "signals": {
-        "hf_upvotes": 87,
+        "hf_upvotes": 91,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -191,11 +209,11 @@
       "url": "https://github.com/erfanzar/inferrax",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.165,
+      "score": 4.378,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 446
+        "github_stars": 637
       },
       "published_at": "2026-12-22T23:17:36Z",
       "summary": "Inferrax is an independent, text-only LLM inference engine built in Rust and Metal for Apple Silicon. It allows users to run large Mixture-of-Experts models efficiently by keeping only active parts of the model in memory, drastically reducing the required RAM without using Python or the MLX runtime.",
@@ -209,9 +227,9 @@
       "url": "https://huggingface.co/papers/2612.37744",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.136,
+      "score": 4.208,
       "signals": {
-        "hf_upvotes": 39,
+        "hf_upvotes": 42,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -245,9 +263,9 @@
       "url": "https://huggingface.co/papers/2612.36998",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.018,
+      "score": 4.044,
       "signals": {
-        "hf_upvotes": 37,
+        "hf_upvotes": 38,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -256,31 +274,13 @@
       "why_it_matters": "It demonstrates a more efficient way to improve how trustworthy and well-calibrated large language models are when evaluating their own answers.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
-    },
-    {
-      "id": "github:thom-heinrich/piratecontextprotocol",
-      "title": "thom-heinrich/piratecontextprotocol: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pira",
-      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.908,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 571
-      },
-      "published_at": "2026-12-20T12:23:43Z",
-      "summary": "Pirate Context Protocol (PCP) is an open protocol designed to connect AI agents to external applications and data using standard HTTPS links. Instead of relying on specific plugins or SDKs, it lets agents read and modify data through links whose permissions are strictly controlled by the owner. The project includes a dashboard, Docker support, and temporary workspaces for testing.",
-      "why_it_matters": "It provides a simple, link-based mechanism for granting AI agents controlled access to external tools and files without custom vendor integrations.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
     }
   ],
   "more": [
     {
-      "id": "web:2e81f23ff368235b",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "id": "hn:51020354",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
       "source": "hn",
       "category": "Industry"
     },
@@ -320,6 +320,13 @@
       "category": "Industry"
     },
     {
+      "id": "web:3ac06279d1eff6a1",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
       "id": "hn:51021542",
       "title": "Ask HN: What is your experience with DeepSeek harness?",
       "url": "https://news.ycombinator.com/item?id=51021542",
@@ -341,13 +348,6 @@
       "category": "Industry"
     },
     {
-      "id": "web:3ac06279d1eff6a1",
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
       "id": "web:d398d128310be867",
       "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
       "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
@@ -362,16 +362,16 @@
       "category": "Industry"
     },
     {
-      "id": "web:ed787b9694994ef7",
-      "title": "Anthropic's \"shadow company\" of AI agents",
-      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "id": "web:519b2e2b6df69233",
+      "title": "Inference engineering for decision models",
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
       "source": "hn",
       "category": "Industry"
     },
     {
-      "id": "web:519b2e2b6df69233",
-      "title": "Inference engineering for decision models",
-      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "id": "web:ed787b9694994ef7",
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
       "source": "hn",
       "category": "Industry"
     },
@@ -432,6 +432,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.37522",
+      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+      "url": "https://huggingface.co/papers/2612.37522",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.33998",
       "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
       "url": "https://huggingface.co/papers/2612.33998",
@@ -456,13 +463,6 @@
       "id": "arxiv:2612.10888",
       "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
       "url": "https://huggingface.co/papers/2612.10888",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.37522",
-      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
-      "url": "https://huggingface.co/papers/2612.37522",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -502,6 +502,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.35151",
+      "title": "Contrastive Self-Distillation from User Feedback",
+      "url": "https://huggingface.co/papers/2612.35151",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
       "id": "arxiv:2612.33075",
       "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
       "url": "https://huggingface.co/papers/2612.33075",
@@ -514,13 +521,6 @@
       "url": "https://huggingface.co/papers/2612.35519",
       "source": "hf_papers",
       "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.35151",
-      "title": "Contrastive Self-Distillation from User Feedback",
-      "url": "https://huggingface.co/papers/2612.35151",
-      "source": "hf_papers",
-      "category": "Training method"
     },
     {
       "id": "arxiv:2612.31345",
@@ -544,16 +544,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.35527",
-      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-      "url": "https://huggingface.co/papers/2612.35527",
+      "id": "arxiv:2612.36623",
+      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+      "url": "https://huggingface.co/papers/2612.36623",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.36623",
-      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
-      "url": "https://huggingface.co/papers/2612.36623",
+      "id": "arxiv:2612.35527",
+      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "url": "https://huggingface.co/papers/2612.35527",
       "source": "hf_papers",
       "category": "Research"
     }
