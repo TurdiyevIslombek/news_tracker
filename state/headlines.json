@@ -390,14 +390,27 @@
     "status": "done"
   },
   "2026-12-23": {
-    "headline": "Recent developments highlight growing pains in AI deployment and safety practices. Companies including Anthropic and Cloudflare faced user concerns over policy and technical changes regarding data usage and output reliability, while OpenAI introduced stricter pre-execution safety documentation for research workloads. Meanwhile, new releases and research brought updates in high-volume models, privacy-focused desktop assistants, and robot motion synthesis.",
+    "headline": "AI developers and users continue to grapple with tightening safety guardrails, stricter content blocks, and changing data policies across major platforms. Meanwhile, new research highlights methods for balancing privacy and cost in desktop assistants, as well as self-improving motion synthesis for humanoid robots.",
     "basis": [
       "hn:51016411",
       "hn:51019938",
       "hn:51020354",
+      "hn:51027707",
       "web:a1fa4feb96a2c9f4",
-      "web:c0efd3bb69fc754a",
-      "web:e73662f8cc697910"
+      "web:c0efd3bb69fc754a"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
+  },
+  "2026-12-24": {
+    "headline": "Recent AI developments feature new models like Nvidia's Nemotron Dory2.0 4B and specialized memory systems designed to improve long-term AI agents. Researchers have also introduced new benchmarks for testing genetic discovery and methods for text-only training of multimodal interaction models.",
+    "basis": [
+      "arxiv:2612.34691",
+      "arxiv:2612.37032",
+      "arxiv:2612.37536",
+      "arxiv:2612.39625",
+      "web:b78a12b810794091",
+      "web:de4fc503b115e06d"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
