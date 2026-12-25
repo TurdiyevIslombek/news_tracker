@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-20",
-  "generated_at": "2026-12-25T06:19:59Z",
+  "generated_at": "2026-12-25T18:46:58Z",
   "headline": "A security researcher found a vulnerability in Google's Gemini that exposed real-time chat titles without authentication, while industry discussions focused on Anthropic's pricing, training practices, and API costs. Meanwhile, developers and researchers are exploring new tools, including a knowledge base for foundation model pre-training techniques and a fast uncensored version of the DeepSeek model. Other items lacked sufficient details beyond their titles.",
   "headline_status": "done",
   "items": [
@@ -119,11 +119,11 @@
       "url": "https://github.com/Sudhendra/pretrain-index",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.973,
+      "score": 4.976,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 1799
+        "github_stars": 1808
       },
       "published_at": "2026-12-19T21:14:14Z",
       "summary": "This repository provides a Markdown-first, agent-optimized knowledge base and lite-graph covering foundation model pre-training techniques. It catalogs specifications, hardware fleets, interconnect topologies, and milestone recipes from various frontier labs and open-source projects.",

@@ -416,14 +416,14 @@
     "status": "done"
   },
   "2026-12-25": {
-    "headline": "Today's developments in artificial intelligence include software updates from OpenAI restricting original music composition in favor of audio generation, and new research exploring methods to improve hybrid language model efficiency and self-evolving agent organizations. Additionally, researchers introduced platforms for recursive self-improvement and video rendering without traditional autoencoders, while industry reports highlighted the rise of AI-generated advertising campaigns.",
+    "headline": "Today's AI updates include new benchmarks and agent frameworks for managing tasks across changing environments and modalities, alongside reports of capability restrictions in music generation tools.",
     "basis": [
       "arxiv:2612.31967",
       "arxiv:2612.32186",
-      "arxiv:2612.39353",
-      "github:danielwh2/native-kit",
+      "arxiv:2612.41291",
       "github:openai/codex",
-      "web:7c332bec9a918c0b"
+      "hn:51050528",
+      "web:b6e88a239882bbe1"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"

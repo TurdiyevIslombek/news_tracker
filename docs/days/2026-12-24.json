@@ -1,38 +1,20 @@
 {
   "schema_version": 1,
   "date": "2026-12-24",
-  "generated_at": "2026-12-25T06:19:59Z",
+  "generated_at": "2026-12-25T18:46:58Z",
   "headline": "Nvidia shifts focus toward building open frontier AI models for specialized sectors, while open-source advocates organize a coalition in Washington to influence incoming regulations. Meanwhile, new research introduces specialized memory models and evaluation benchmarks to help AI agents manage long-term tasks and browser interactions.",
   "headline_status": "done",
   "items": [
-    {
-      "id": "web:d259095bd86aa2f9",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "source": "hn",
-      "category": "Industry",
-      "score": 6.353,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 1159,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-24T11:33:09Z",
-      "summary": "Nvidia CEO Jensen Huang announced that the company is becoming a frontier AI model company, focusing on open models across specialized sectors like physical AI, robotics, biology, and autonomous driving. Nvidia plans to provide foundational models like its Nemotron-4 line that partners can fine-tune and customize rather than building a consumer chatbot. Huang noted that Nvidia will also rent out chips where questions exist about selling them.",
-      "why_it_matters": "This marks a major strategic shift for Nvidia from exclusively providing hardware to actively producing foundational AI models across multiple specialized industries.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
     {
       "id": "web:debce992689f9edc",
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "hn",
       "category": "Industry",
-      "score": 6.213,
+      "score": 6.475,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1343,
+        "hn_points": 1864,
         "github_stars": 0
       },
       "published_at": "2026-12-23T19:17:45Z",
@@ -42,14 +24,32 @@
       "summary_status": "done"
     },
     {
+      "id": "web:d259095bd86aa2f9",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "hn",
+      "category": "Industry",
+      "score": 6.42,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 1261,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-24T11:33:09Z",
+      "summary": "Nvidia CEO Jensen Huang announced that the company is becoming a frontier AI model company, focusing on open models across specialized sectors like physical AI, robotics, biology, and autonomous driving. Nvidia plans to provide foundational models like its Nemotron-4 line that partners can fine-tune and customize rather than building a consumer chatbot. Huang noted that Nvidia will also rent out chips where questions exist about selling them.",
+      "why_it_matters": "This marks a major strategic shift for Nvidia from exclusively providing hardware to actively producing foundational AI models across multiple specialized industries.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.37536",
       "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
       "url": "https://huggingface.co/papers/2612.37536",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.846,
+      "score": 5.87,
       "signals": {
-        "hf_upvotes": 206,
+        "hf_upvotes": 211,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -65,9 +65,9 @@
       "url": "https://huggingface.co/papers/2612.39766",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.77,
+      "score": 5.863,
       "signals": {
-        "hf_upvotes": 204,
+        "hf_upvotes": 224,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -83,10 +83,10 @@
       "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.41,
+      "score": 5.421,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 345,
+        "hn_points": 350,
         "github_stars": 0
       },
       "published_at": "2026-12-24T12:47:51Z",
@@ -101,9 +101,9 @@
       "url": "https://huggingface.co/papers/2612.37079",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.057,
+      "score": 5.067,
       "signals": {
-        "hf_upvotes": 93,
+        "hf_upvotes": 94,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -119,10 +119,10 @@
       "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 4.831,
+      "score": 4.839,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 198,
+        "hn_points": 200,
         "github_stars": 0
       },
       "published_at": "2026-12-24T05:23:39Z",
@@ -132,14 +132,32 @@
       "summary_status": "done"
     },
     {
+      "id": "hn:51039208",
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.719,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 133,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-24T15:58:39Z",
+      "summary": "A Hacker News user discusses the financial viability of leasing an Apple Studio with an M5 Ultra and 256GB of RAM as a personal setup for running local AI models and agent swarms. They consider whether depreciation rates and hardware capability make the monthly lease a good long-term investment for fine-tuning smaller models.",
+      "why_it_matters": "It highlights practical hardware considerations for developers looking to run and fine-tune open-weight AI models locally.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.32044",
       "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
       "url": "https://huggingface.co/papers/2612.32044",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.672,
+      "score": 4.688,
       "signals": {
-        "hf_upvotes": 63,
+        "hf_upvotes": 64,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -150,32 +168,14 @@
       "summary_status": "done"
     },
     {
-      "id": "hn:51039208",
-      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-      "url": "https://news.ycombinator.com/item?id=51039208",
-      "source": "hn",
-      "category": "Industry",
-      "score": 4.669,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 125,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-24T15:58:39Z",
-      "summary": "A Hacker News user discusses the financial viability of leasing an Apple Studio with an M5 Ultra and 256GB of RAM as a personal setup for running local AI models and agent swarms. They consider whether depreciation rates and hardware capability make the monthly lease a good long-term investment for fine-tuning smaller models.",
-      "why_it_matters": "It highlights practical hardware considerations for developers looking to run and fine-tune open-weight AI models locally.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.39625",
       "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
       "url": "https://huggingface.co/papers/2612.39625",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.442,
+      "score": 4.478,
       "signals": {
-        "hf_upvotes": 54,
+        "hf_upvotes": 56,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -227,15 +227,33 @@
       "url": "https://github.com/zeeekh35k/deepseek-pojia",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.277,
+      "score": 4.387,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 551
+        "github_stars": 662
       },
       "published_at": "2026-12-23T22:15:33Z",
       "summary": "This repository provides prompt presets, rules, and configurations aimed at bypassing restrictions or jailbreaking DeepSeek and related AI models. It includes features like multi-round re-anchoring and cold-start preheating.",
       "why_it_matters": "It is a collection of prompt engineering techniques designed to alter the safety and operational behavior of language models.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.36232",
+      "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+      "url": "https://huggingface.co/papers/2612.36232",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 4.364,
+      "signals": {
+        "hf_upvotes": 46,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-24T00:00:00Z",
+      "summary": "This paper presents Confucius4-T3PO, a text-to-text simultaneous machine translation model that balances translation quality and latency. It uses a two-stage training pipeline involving segment-aligned data construction and a preference optimization technique to explore quality-latency trade-offs effectively. Built on Qwen2.5-14B-Instruct, the model demonstrates strong translation performance and efficiency results across multiple evaluation benchmarks.",
+      "why_it_matters": "It introduces a novel training approach that improves how real-time translation models handle the difficult balance between speed and translation quality.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -245,33 +263,15 @@
       "url": "https://huggingface.co/papers/2612.38500",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.271,
+      "score": 4.322,
       "signals": {
-        "hf_upvotes": 18,
+        "hf_upvotes": 19,
         "hn_points": 0,
         "github_stars": 0
       },
       "published_at": "2026-12-23T07:39:44Z",
       "summary": "Researchers introduced 'Imagining', a text-only training method that prepares streaming multimodal interaction models to handle audio, video, and text chunk by chunk. Instead of hard-to-obtain video and audio data, the model is trained on text descriptions paired with target replies or silence markers. By fine-tuning Qwen3-Omni with this approach, the resulting model outperformed four open-source streaming models across five benchmarks.",
       "why_it_matters": "This method bypasses the high cost and difficulty of gathering multimodal training data for real-time conversational AI assistants.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.34004",
-      "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-      "url": "https://huggingface.co/papers/2612.34004",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.177,
-      "signals": {
-        "hf_upvotes": 38,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-24T00:00:00Z",
-      "summary": "Researchers introduce EmbodiGrade, a benchmark designed to evaluate how well embodied AI models generalize from lab skills to real-world work tasks across few-shot, zero-shot, and in-context learning tracks. Testing 21 models, the benchmark measures metrics like success rate, safety, execution quality, and latency across hundreds of lab and real-world tasks.",
-      "why_it_matters": "It provides a standardized way to measure and improve how effectively robotics and embodied AI systems transition from controlled environments to real-world applications.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
@@ -283,6 +283,13 @@
       "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
       "source": "hn",
       "category": "Industry"
+    },
+    {
+      "id": "arxiv:2612.34004",
+      "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+      "url": "https://huggingface.co/papers/2612.34004",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "web:de4fc503b115e06d",
@@ -306,11 +313,11 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.36232",
-      "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
-      "url": "https://huggingface.co/papers/2612.36232",
-      "source": "hf_papers",
-      "category": "Training method"
+      "id": "web:b78a12b810794091",
+      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "url": "https://gpumart.com/listings",
+      "source": "hn",
+      "category": "Industry"
     },
     {
       "id": "arxiv:2612.38306",
@@ -318,13 +325,6 @@
       "url": "https://huggingface.co/papers/2612.38306",
       "source": "hf_papers",
       "category": "Research"
-    },
-    {
-      "id": "web:b78a12b810794091",
-      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-      "url": "https://gpumart.com/listings",
-      "source": "hn",
-      "category": "Industry"
     },
     {
       "id": "arxiv:2612.38632",
@@ -341,13 +341,6 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.38455",
-      "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
-      "url": "https://huggingface.co/papers/2612.38455",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.38888",
       "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
       "url": "https://huggingface.co/papers/2612.38888",
@@ -360,6 +353,13 @@
       "url": "https://github.com/RNA4219/NemoSand",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.38455",
+      "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+      "url": "https://huggingface.co/papers/2612.38455",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.30987",
