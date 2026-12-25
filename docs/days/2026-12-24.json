@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T18:52:41Z",
-  "headline": "Nvidia announced it is becoming a frontier AI model company focused on specialized sectors, while new research highlights current hurdles for AI agents in rebuilding websites and managing long-term memory. Additionally, researchers introduced a new framework to speed up robot action generation, and studies explored methods to reduce memory loss during sequential AI training.",
+  "generated_at": "2026-12-25T06:19:59Z",
+  "headline": "Nvidia shifts focus toward building open frontier AI models for specialized sectors, while open-source advocates organize a coalition in Washington to influence incoming regulations. Meanwhile, new research introduces specialized memory models and evaluation benchmarks to help AI agents manage long-term tasks and browser interactions.",
   "headline_status": "done",
   "items": [
     {
@@ -11,10 +11,10 @@
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "source": "hn",
       "category": "Industry",
-      "score": 6.241,
+      "score": 6.353,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 880,
+        "hn_points": 1159,
         "github_stars": 0
       },
       "published_at": "2026-12-24T11:33:09Z",
@@ -24,14 +24,50 @@
       "summary_status": "done"
     },
     {
+      "id": "web:debce992689f9edc",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "source": "hn",
+      "category": "Industry",
+      "score": 6.213,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 1343,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-23T19:17:45Z",
+      "summary": "A coalition of open-source AI advocates, researchers, and tech companies is organizing in Washington to educate the incoming Congress. The group aims to push back against regulations they view as misguided, propose alternatives, and counter the influence of heavily funded labs like Anthropic and OpenAI. Key participants include representatives from Hugging Face, Mozilla, and the Finney Foundation.",
+      "why_it_matters": "This organizing effort represents a major push by open-source advocates to shape upcoming U.S. federal AI policy and counter regulatory pressure.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.37536",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "url": "https://huggingface.co/papers/2612.37536",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 5.846,
+      "signals": {
+        "hf_upvotes": 206,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-24T00:00:00Z",
+      "summary": "Researchers introduce MemoraX W1, a family of dedicated memory-writing models built on Qwen3.5-9B designed to help AI agents manage long-term memory. Using a multi-stage training approach combining supervised fine-tuning and reinforcement learning, the models organize interaction history into structured, traceable memories while reducing token costs.",
+      "why_it_matters": "It offers a specialized architecture and training pipeline that makes long-term memory management for AI agents more efficient and less token-heavy.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.39766",
       "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
       "url": "https://huggingface.co/papers/2612.39766",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.757,
+      "score": 5.77,
       "signals": {
-        "hf_upvotes": 188,
+        "hf_upvotes": 204,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -47,10 +83,10 @@
       "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.481,
+      "score": 5.41,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 328,
+        "hn_points": 345,
         "github_stars": 0
       },
       "published_at": "2026-12-24T12:47:51Z",
@@ -60,32 +96,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.37536",
-      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-      "url": "https://huggingface.co/papers/2612.37536",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 5.459,
-      "signals": {
-        "hf_upvotes": 129,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-24T00:00:00Z",
-      "summary": "Researchers introduce MemoraX W1, a family of dedicated memory-writing models built on Qwen3.5-9B designed to help AI agents manage long-term memory. Using a multi-stage training approach combining supervised fine-tuning and reinforcement learning, the models organize interaction history into structured, traceable memories while reducing token costs.",
-      "why_it_matters": "It offers a specialized architecture and training pipeline that makes long-term memory management for AI agents more efficient and less token-heavy.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.37079",
       "title": "Parallelizing Flows for One-Pass Action Generation",
       "url": "https://huggingface.co/papers/2612.37079",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.125,
+      "score": 5.057,
       "signals": {
-        "hf_upvotes": 92,
+        "hf_upvotes": 93,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -101,10 +119,10 @@
       "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 4.872,
+      "score": 4.831,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 186,
+        "hn_points": 198,
         "github_stars": 0
       },
       "published_at": "2026-12-24T05:23:39Z",
@@ -119,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.32044",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.703,
+      "score": 4.672,
       "signals": {
-        "hf_upvotes": 60,
+        "hf_upvotes": 63,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -137,10 +155,10 @@
       "url": "https://news.ycombinator.com/item?id=51039208",
       "source": "hn",
       "category": "Industry",
-      "score": 4.615,
+      "score": 4.669,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 100,
+        "hn_points": 125,
         "github_stars": 0
       },
       "published_at": "2026-12-24T15:58:39Z",
@@ -150,32 +168,14 @@
       "summary_status": "done"
     },
     {
-      "id": "web:30d9ccbdd86eeaf8",
-      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "source": "hn",
-      "category": "Industry",
-      "score": 4.554,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 172,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-23T12:35:09Z",
-      "summary": "An online adjunct professor recounts her experience being interviewed by a former student under false pretenses for a New York Times story about using AI to complete coursework. She describes the shock of discovering the true nature of the interview mid-conversation and her subsequent unsuccessful attempts to publish a rebuttal.",
-      "why_it_matters": "It provides a personal account of how students using AI to generate coursework impacts educators.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.39625",
       "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
       "url": "https://huggingface.co/papers/2612.39625",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.452,
+      "score": 4.442,
       "signals": {
-        "hf_upvotes": 51,
+        "hf_upvotes": 54,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -186,20 +186,20 @@
       "summary_status": "done"
     },
     {
-      "id": "github:zeeekh35k/deepseek-pojia",
-      "title": "zeeekh35k/deepseek-pojia: deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
-      "url": "https://github.com/zeeekh35k/deepseek-pojia",
+      "id": "github:xingrui7878-crypto/lokospace-ai-desktop",
+      "title": "xingrui7878-crypto/LokoSpace-AI-Desktop: LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Cod",
+      "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.351,
+      "score": 4.442,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 550
+        "github_stars": 1224
       },
-      "published_at": "2026-12-23T22:15:33Z",
-      "summary": "This repository provides prompt presets, rules, and configurations aimed at bypassing restrictions or jailbreaking DeepSeek and related AI models. It includes features like multi-round re-anchoring and cold-start preheating.",
-      "why_it_matters": "It is a collection of prompt engineering techniques designed to alter the safety and operational behavior of language models.",
+      "published_at": "2026-12-22T09:24:35Z",
+      "summary": "LokoSpace AI Desktop is a multi-agent workspace, agent harness, and AI plugin framework designed for enterprise AI deployment. It allows users to build and monetize AI plugins with native UI and standard operating procedure orchestration. The software integrates tools like group chats with coding harnesses and enterprise workflows.",
+      "why_it_matters": "It provides a desktop workspace for coordinating multiple AI agents and enterprise workflows across devices.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -209,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.35112",
       "source": "hf_papers",
       "category": "Tool / Open source",
-      "score": 4.347,
+      "score": 4.391,
       "signals": {
-        "hf_upvotes": 56,
+        "hf_upvotes": 61,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -222,38 +222,20 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.34004",
-      "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-      "url": "https://huggingface.co/papers/2612.34004",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.175,
-      "signals": {
-        "hf_upvotes": 35,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-24T00:00:00Z",
-      "summary": "Researchers introduce EmbodiGrade, a benchmark designed to evaluate how well embodied AI models generalize from lab skills to real-world work tasks across few-shot, zero-shot, and in-context learning tracks. Testing 21 models, the benchmark measures metrics like success rate, safety, execution quality, and latency across hundreds of lab and real-world tasks.",
-      "why_it_matters": "It provides a standardized way to measure and improve how effectively robotics and embodied AI systems transition from controlled environments to real-world applications.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.37032",
-      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
-      "url": "https://huggingface.co/papers/2612.37032",
-      "source": "hf_papers",
+      "id": "github:zeeekh35k/deepseek-pojia",
+      "title": "zeeekh35k/deepseek-pojia: deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+      "url": "https://github.com/zeeekh35k/deepseek-pojia",
+      "source": "github",
       "category": "Tool / Open source",
-      "score": 4.088,
+      "score": 4.277,
       "signals": {
-        "hf_upvotes": 32,
+        "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 0
+        "github_stars": 551
       },
-      "published_at": "2026-12-24T00:00:00Z",
-      "summary": "Touch-AoE is a framework that unifies tactile and geometric modeling for egocentric hand manipulation using a model called FeelFormer. Trained on synchronized video, motion capture, and tactile glove data, the model jointly predicts hand pose, contact, and tactile response from video frames. The authors have publicly released the model, annotations, and evaluation data.",
-      "why_it_matters": "It provides robots learning from human video with better supervision for hand-object contact and tactile responses.",
+      "published_at": "2026-12-23T22:15:33Z",
+      "summary": "This repository provides prompt presets, rules, and configurations aimed at bypassing restrictions or jailbreaking DeepSeek and related AI models. It includes features like multi-round re-anchoring and cold-start preheating.",
+      "why_it_matters": "It is a collection of prompt engineering techniques designed to alter the safety and operational behavior of language models.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -263,9 +245,9 @@
       "url": "https://huggingface.co/papers/2612.38500",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.084,
+      "score": 4.271,
       "signals": {
-        "hf_upvotes": 14,
+        "hf_upvotes": 18,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -274,13 +256,31 @@
       "why_it_matters": "This method bypasses the high cost and difficulty of gathering multimodal training data for real-time conversational AI assistants.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.34004",
+      "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+      "url": "https://huggingface.co/papers/2612.34004",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.177,
+      "signals": {
+        "hf_upvotes": 38,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-24T00:00:00Z",
+      "summary": "Researchers introduce EmbodiGrade, a benchmark designed to evaluate how well embodied AI models generalize from lab skills to real-world work tasks across few-shot, zero-shot, and in-context learning tracks. Testing 21 models, the benchmark measures metrics like success rate, safety, execution quality, and latency across hundreds of lab and real-world tasks.",
+      "why_it_matters": "It provides a standardized way to measure and improve how effectively robotics and embodied AI systems transition from controlled environments to real-world applications.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
     }
   ],
   "more": [
     {
-      "id": "web:debce992689f9edc",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "id": "web:30d9ccbdd86eeaf8",
+      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
       "source": "hn",
       "category": "Industry"
     },
@@ -299,18 +299,11 @@
       "category": "Research"
     },
     {
-      "id": "github:xingrui7878-crypto/lokospace-ai-desktop",
-      "title": "xingrui7878-crypto/LokoSpace-AI-Desktop: LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Cod",
-      "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
-      "source": "github",
+      "id": "arxiv:2612.37032",
+      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+      "url": "https://huggingface.co/papers/2612.37032",
+      "source": "hf_papers",
       "category": "Tool / Open source"
-    },
-    {
-      "id": "web:b78a12b810794091",
-      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-      "url": "https://gpumart.com/listings",
-      "source": "hn",
-      "category": "Industry"
     },
     {
       "id": "arxiv:2612.36232",
@@ -327,11 +320,11 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.39200",
-      "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
-      "url": "https://huggingface.co/papers/2612.39200",
-      "source": "hf_papers",
-      "category": "Research"
+      "id": "web:b78a12b810794091",
+      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "url": "https://gpumart.com/listings",
+      "source": "hn",
+      "category": "Industry"
     },
     {
       "id": "arxiv:2612.38632",
@@ -341,37 +334,16 @@
       "category": "Research"
     },
     {
-      "id": "github:rna4219/nemosand",
-      "title": "RNA4219/NemoSand: Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B ",
-      "url": "https://github.com/RNA4219/NemoSand",
-      "source": "github",
-      "category": "Tool / Open source"
+      "id": "arxiv:2612.39200",
+      "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+      "url": "https://huggingface.co/papers/2612.39200",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.38455",
       "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
       "url": "https://huggingface.co/papers/2612.38455",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "web:11af01232ac10b2f",
-      "title": "A Sonnet for Another Machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "source": "blog:openai",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.30987",
-      "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
-      "url": "https://huggingface.co/papers/2612.30987",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.38446",
-      "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
-      "url": "https://huggingface.co/papers/2612.38446",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -383,9 +355,37 @@
       "category": "Training method"
     },
     {
-      "id": "arxiv:2612.38982",
-      "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
-      "url": "https://huggingface.co/papers/2612.38982",
+      "id": "github:rna4219/nemosand",
+      "title": "RNA4219/NemoSand: Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B ",
+      "url": "https://github.com/RNA4219/NemoSand",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.30987",
+      "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
+      "url": "https://huggingface.co/papers/2612.30987",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "web:11af01232ac10b2f",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "blog:openai",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.38446",
+      "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.38446",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.39608",
+      "title": "Polyphase Looped Language Models",
+      "url": "https://huggingface.co/papers/2612.39608",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -400,6 +400,13 @@
       "id": "arxiv:2612.38570",
       "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
       "url": "https://huggingface.co/papers/2612.38570",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.38982",
+      "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
+      "url": "https://huggingface.co/papers/2612.38982",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -446,6 +453,20 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.32469",
+      "title": "Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2612.32469",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.23287",
+      "title": "Meta-Learning Adaptations for Pretrained Language Models",
+      "url": "https://huggingface.co/papers/2612.23287",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
       "id": "arxiv:2612.38228",
       "title": "Gated and Higher-Rank Delta Learning",
       "url": "https://huggingface.co/papers/2612.38228",
@@ -474,20 +495,6 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.35478",
-      "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
-      "url": "https://huggingface.co/papers/2612.35478",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.32469",
-      "title": "Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning",
-      "url": "https://huggingface.co/papers/2612.32469",
-      "source": "hf_papers",
-      "category": "Training method"
-    },
-    {
       "id": "arxiv:2612.35528",
       "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
       "url": "https://huggingface.co/papers/2612.35528",
@@ -498,6 +505,13 @@
       "id": "arxiv:2612.37736",
       "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
       "url": "https://huggingface.co/papers/2612.37736",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.35478",
+      "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+      "url": "https://huggingface.co/papers/2612.35478",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -542,20 +556,6 @@
       "url": "https://huggingface.co/papers/2612.36561",
       "source": "hf_papers",
       "category": "Training method"
-    },
-    {
-      "id": "arxiv:2612.37373",
-      "title": "VAgentX: Unifying Video Agent Capabilities and Evaluation",
-      "url": "https://huggingface.co/papers/2612.37373",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.34997",
-      "title": "Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution",
-      "url": "https://huggingface.co/papers/2612.34997",
-      "source": "hf_papers",
-      "category": "Research"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-23",
-  "generated_at": "2026-12-24T18:52:41Z",
+  "generated_at": "2026-12-25T06:19:59Z",
   "headline": "AI developers face growing frustrations over strict safety guardrails and output reliability issues, while new tools emerge for data privacy and agent connectivity.",
   "headline_status": "done",
   "items": [
@@ -11,11 +11,11 @@
       "url": "https://github.com/thom-heinrich/piratecontextprotocol",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 9.297,
+      "score": 9.34,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 197,
-        "github_stars": 745
+        "github_stars": 800
       },
       "published_at": "2026-12-20T12:23:43Z",
       "summary": "Pirate Context Protocol (PCP) is an open protocol designed to connect AI agents to external applications and data using standard HTTPS links. Instead of relying on specific plugins or SDKs, it lets agents read and modify data through links whose permissions are strictly controlled by the owner. The project includes a dashboard, Docker support, and temporary workspaces for testing.",
@@ -47,10 +47,10 @@
       "url": "https://news.ycombinator.com/item?id=51019938",
       "source": "hn",
       "category": "Industry",
-      "score": 6.559,
+      "score": 6.563,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1626,
+        "hn_points": 1634,
         "github_stars": 0
       },
       "published_at": "2026-12-23T08:07:08Z",
@@ -65,10 +65,10 @@
       "url": "https://news.ycombinator.com/item?id=51027707",
       "source": "hn",
       "category": "Industry",
-      "score": 5.939,
+      "score": 5.952,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 556,
+        "hn_points": 565,
         "github_stars": 0
       },
       "published_at": "2026-12-23T19:26:21Z",
@@ -101,10 +101,10 @@
       "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
       "source": "hn",
       "category": "Industry",
-      "score": 5.85,
+      "score": 5.856,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 591,
+        "hn_points": 595,
         "github_stars": 0
       },
       "published_at": "2026-12-23T13:19:20Z",
@@ -119,10 +119,10 @@
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.784,
+      "score": 5.794,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 481,
+        "hn_points": 487,
         "github_stars": 0
       },
       "published_at": "2026-12-23T17:46:50Z",
@@ -173,9 +173,9 @@
       "url": "https://huggingface.co/papers/2612.35593",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.751,
+      "score": 4.762,
       "signals": {
-        "hf_upvotes": 91,
+        "hf_upvotes": 92,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -209,11 +209,11 @@
       "url": "https://github.com/erfanzar/inferrax",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.378,
+      "score": 4.453,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 637
+        "github_stars": 721
       },
       "published_at": "2026-12-22T23:17:36Z",
       "summary": "Inferrax is an independent, text-only LLM inference engine built in Rust and Metal for Apple Silicon. It allows users to run large Mixture-of-Experts models efficiently by keeping only active parts of the model in memory, drastically reducing the required RAM without using Python or the MLX runtime.",
@@ -245,9 +245,9 @@
       "url": "https://huggingface.co/papers/2612.35410",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.124,
+      "score": 4.151,
       "signals": {
-        "hf_upvotes": 36,
+        "hf_upvotes": 37,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -425,16 +425,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.36271",
-      "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
-      "url": "https://huggingface.co/papers/2612.36271",
+      "id": "arxiv:2612.37522",
+      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+      "url": "https://huggingface.co/papers/2612.37522",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.37522",
-      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
-      "url": "https://huggingface.co/papers/2612.37522",
+      "id": "arxiv:2612.36271",
+      "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
+      "url": "https://huggingface.co/papers/2612.36271",
       "source": "hf_papers",
       "category": "Research"
     },

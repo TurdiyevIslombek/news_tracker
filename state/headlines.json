@@ -403,14 +403,27 @@
     "status": "done"
   },
   "2026-12-24": {
-    "headline": "Nvidia announced it is becoming a frontier AI model company focused on specialized sectors, while new research highlights current hurdles for AI agents in rebuilding websites and managing long-term memory. Additionally, researchers introduced a new framework to speed up robot action generation, and studies explored methods to reduce memory loss during sequential AI training.",
+    "headline": "Nvidia shifts focus toward building open frontier AI models for specialized sectors, while open-source advocates organize a coalition in Washington to influence incoming regulations. Meanwhile, new research introduces specialized memory models and evaluation benchmarks to help AI agents manage long-term tasks and browser interactions.",
     "basis": [
       "arxiv:2612.37079",
       "arxiv:2612.37536",
       "arxiv:2612.39766",
       "web:22c048dda326a42b",
-      "web:8d4483d5f38ecf60",
-      "web:d259095bd86aa2f9"
+      "web:d259095bd86aa2f9",
+      "web:debce992689f9edc"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
+  },
+  "2026-12-25": {
+    "headline": "Today's developments in artificial intelligence include software updates from OpenAI restricting original music composition in favor of audio generation, and new research exploring methods to improve hybrid language model efficiency and self-evolving agent organizations. Additionally, researchers introduced platforms for recursive self-improvement and video rendering without traditional autoencoders, while industry reports highlighted the rise of AI-generated advertising campaigns.",
+    "basis": [
+      "arxiv:2612.31967",
+      "arxiv:2612.32186",
+      "arxiv:2612.39353",
+      "github:danielwh2/native-kit",
+      "github:openai/codex",
+      "web:7c332bec9a918c0b"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"

@@ -1,25 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T18:53:28Z",
-  "latest": "2026-12-24",
+  "generated_at": "2026-12-25T06:20:52Z",
+  "latest": "2026-12-25",
   "days": [
     {
-      "date": "2026-12-24",
-      "headline": "Nvidia announced it is becoming a frontier AI model company focused on specialized sectors, while new research highlights current hurdles for AI agents in rebuilding websites and managing long-term memory. Additionally, researchers introduced a new framework to speed up robot action generation, and studies explored methods to reduce memory loss during sequential AI training.",
+      "date": "2026-12-25",
+      "headline": "Today's developments in artificial intelligence include software updates from OpenAI restricting original music composition in favor of audio generation, and new research exploring methods to improve hybrid language model efficiency and self-evolving agent organizations. Additionally, researchers introduced platforms for recursive self-improvement and video rendering without traditional autoencoders, while industry reports highlighted the rise of AI-generated advertising campaigns.",
       "item_count": 15,
-      "generated_at": "2026-12-24T18:52:41Z"
+      "generated_at": "2026-12-25T06:19:59Z"
+    },
+    {
+      "date": "2026-12-24",
+      "headline": "Nvidia shifts focus toward building open frontier AI models for specialized sectors, while open-source advocates organize a coalition in Washington to influence incoming regulations. Meanwhile, new research introduces specialized memory models and evaluation benchmarks to help AI agents manage long-term tasks and browser interactions.",
+      "item_count": 15,
+      "generated_at": "2026-12-25T06:19:59Z"
     },
     {
       "date": "2026-12-23",
       "headline": "AI developers face growing frustrations over strict safety guardrails and output reliability issues, while new tools emerge for data privacy and agent connectivity.",
       "item_count": 15,
-      "generated_at": "2026-12-24T18:52:41Z"
+      "generated_at": "2026-12-25T06:19:59Z"
     },
     {
       "date": "2026-12-22",
       "headline": "Mistral launched a new research team for scientific applications, while Anthropic released new Claude models alongside updates to business data retention and feature sets. Meanwhile, developers discussed changing tools amid growing frustration with strict safety guardrails and restrictions on security and research tasks.",
       "item_count": 15,
-      "generated_at": "2026-12-24T18:52:41Z"
+      "generated_at": "2026-12-25T06:19:59Z"
     },
     {
       "date": "2026-12-21",
@@ -31,7 +37,7 @@
       "date": "2026-12-20",
       "headline": "A security researcher found a vulnerability in Google's Gemini that exposed real-time chat titles without authentication, while industry discussions focused on Anthropic's pricing, training practices, and API costs. Meanwhile, developers and researchers are exploring new tools, including a knowledge base for foundation model pre-training techniques and a fast uncensored version of the DeepSeek model. Other items lacked sufficient details beyond their titles.",
       "item_count": 15,
-      "generated_at": "2026-12-24T18:52:41Z"
+      "generated_at": "2026-12-25T06:19:59Z"
     },
     {
       "date": "2026-12-19",

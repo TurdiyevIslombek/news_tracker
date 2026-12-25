@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-22",
-  "generated_at": "2026-12-24T18:52:41Z",
+  "generated_at": "2026-12-25T06:19:59Z",
   "headline": "Mistral launched a new research team for scientific applications, while Anthropic released new Claude models alongside updates to business data retention and feature sets. Meanwhile, developers discussed changing tools amid growing frustration with strict safety guardrails and restrictions on security and research tasks.",
   "headline_status": "done",
   "items": [
@@ -509,18 +509,18 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.35477",
-      "title": "SyncStream: Implicit Two-View Video Streaming",
-      "url": "https://huggingface.co/papers/2612.35477",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "github:shuaixinhuang/sculta-rattle",
       "title": "ShuaixinHuang/sculta-rattle: Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts",
       "url": "https://github.com/ShuaixinHuang/sculta-rattle",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.35477",
+      "title": "SyncStream: Implicit Two-View Video Streaming",
+      "url": "https://huggingface.co/papers/2612.35477",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "web:a1a890e0b687450f",
