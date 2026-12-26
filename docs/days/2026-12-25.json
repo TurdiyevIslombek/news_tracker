@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-25",
-  "generated_at": "2026-12-26T13:21:31Z",
+  "generated_at": "2026-12-26T21:58:52Z",
   "headline": "Recent developments in artificial intelligence include new benchmarks to evaluate coding agents on multi-step 3D game creation and self-improvement tasks, alongside policy discussions regarding user data privacy. Researchers also introduced frameworks for multi-agent organizations and multi-modality data processing, while technical studies explored solutions for memory management issues in hybrid language models. Additionally, users report that OpenAI tools have begun refusing to compose original music in editable formats, pushing users toward audio file generation instead.",
   "headline_status": "done",
   "items": [
@@ -11,9 +11,9 @@
       "url": "https://huggingface.co/papers/2612.41450",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.629,
+      "score": 5.645,
       "signals": {
-        "hf_upvotes": 177,
+        "hf_upvotes": 180,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -29,15 +29,33 @@
       "url": "https://docs.inference.coop/",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.578,
+      "score": 5.633,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 393,
+        "hn_points": 421,
         "github_stars": 0
       },
       "published_at": "2026-12-25T15:49:54Z",
       "summary": "The Inference Cooperative is a member-governed project that provides AI chat and API access through shared infrastructure. Members pay sliding-scale dues and participate in project governance. The project operates with fiscal sponsorship from a nonprofit and relies on an open collective for funding.",
       "why_it_matters": "It offers a community-governed alternative to commercial AI infrastructure and access.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "hn:51050528",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.473,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 347,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-25T15:34:21Z",
+      "summary": "A Hacker News user questions Anthropic's privacy policy regarding whether user data with opt-out settings can still be used to build reinforcement learning environments. The user speculates that this practice might help subsidize lower-cost subscription tiers. No definitive answer or official response is provided in the text.",
+      "why_it_matters": "It raises questions about user privacy and data usage practices for commercial AI services.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -60,32 +78,14 @@
       "summary_status": "done"
     },
     {
-      "id": "hn:51050528",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "source": "hn",
-      "category": "Industry",
-      "score": 5.433,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 330,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-25T15:34:21Z",
-      "summary": "A Hacker News user questions Anthropic's privacy policy regarding whether user data with opt-out settings can still be used to build reinforcement learning environments. The user speculates that this practice might help subsidize lower-cost subscription tiers. No definitive answer or official response is provided in the text.",
-      "why_it_matters": "It raises questions about user privacy and data usage practices for commercial AI services.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.41291",
       "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
       "url": "https://huggingface.co/papers/2612.41291",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.362,
+      "score": 5.39,
       "signals": {
-        "hf_upvotes": 138,
+        "hf_upvotes": 142,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -119,9 +119,9 @@
       "url": "https://huggingface.co/papers/2612.32186",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.844,
+      "score": 4.857,
       "signals": {
-        "hf_upvotes": 75,
+        "hf_upvotes": 76,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -137,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.35524",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.641,
+      "score": 4.703,
       "signals": {
-        "hf_upvotes": 61,
+        "hf_upvotes": 65,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -155,9 +155,9 @@
       "url": "https://huggingface.co/papers/2612.39353",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.08,
+      "score": 4.1,
       "signals": {
-        "hf_upvotes": 47,
+        "hf_upvotes": 48,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -191,15 +191,33 @@
       "url": "https://huggingface.co/papers/2612.41368",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 3.936,
+      "score": 3.994,
       "signals": {
-        "hf_upvotes": 32,
+        "hf_upvotes": 34,
         "hn_points": 0,
         "github_stars": 0
       },
       "published_at": "2026-12-24T18:21:59Z",
       "summary": "The text introduces RSI-Galaxy, a recursive self-improvement framework for general AI agents that optimizes prompt, plan, tool, memory, and context components. The system scales up tasks using numerous open-source services and distills successful execution traces into a single agent via supervised fine-tuning. Experiments show that this approach improves agent performance across multiple benchmarks compared to static methods.",
       "why_it_matters": "It provides a systematic way to evolve and internalize agent behavior to improve performance on complex tasks.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.41443",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "url": "https://huggingface.co/papers/2612.41443",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.943,
+      "signals": {
+        "hf_upvotes": 32,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-24T18:59:08Z",
+      "summary": "PixRenderer is a 5-billion parameter generative reference renderer that operates without a 3D variational autoencoder (VAE) to convert simulator outputs into photorealistic video. By processing inputs directly and streaming decoded pixels using 2D convolutions, it achieves twice the speed, uses half the peak memory, and responds faster than standard VAE-based models.",
+      "why_it_matters": "It removes bottlenecks associated with 3D VAEs to enable faster, more memory-efficient real-time streaming video rendering.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -227,33 +245,15 @@
       "url": "https://github.com/danielwh2/dormer",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.897,
+      "score": 3.922,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 427
+        "github_stars": 445
       },
       "published_at": "2026-12-23T23:44:10Z",
       "summary": "Dormer is an early alpha deterministic rendering engine written in Rust for macOS, featuring WebKit views and hardware media support. It includes capabilities like background browser tabs, local app hosting, and support for AI agent harnesses via stdio MCP.",
       "why_it_matters": "It provides developers with a deterministic rendering engine and browser tools that can integrate with AI agent harnesses.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.39578",
-      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
-      "url": "https://huggingface.co/papers/2612.39578",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 3.831,
-      "signals": {
-        "hf_upvotes": 36,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-23T17:32:44Z",
-      "summary": "WorldVerse is a video-diffusion world model that unifies camera control, view organization, and cross-view synthesis to generate coherent 3D worlds from limited observations. It uses frame-wise latents, rank-based positional encoding for trajectory smoothness, and 3D rendering guidance to maintain consistency during exploration.",
-      "why_it_matters": "It advances generative world modeling by enabling smooth, consistent 3D environment traversal across diverse viewing routes.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -278,9 +278,9 @@
   ],
   "more": [
     {
-      "id": "arxiv:2612.41443",
-      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-      "url": "https://huggingface.co/papers/2612.41443",
+      "id": "arxiv:2612.39578",
+      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+      "url": "https://huggingface.co/papers/2612.39578",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -348,16 +348,23 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.32047",
-      "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
-      "url": "https://huggingface.co/papers/2612.32047",
+      "id": "arxiv:2612.38130",
+      "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+      "url": "https://huggingface.co/papers/2612.38130",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.38130",
-      "title": "Adaptive Gradient Descent Breaks the Silver Rate",
-      "url": "https://huggingface.co/papers/2612.38130",
+      "id": "arxiv:2612.41432",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "https://huggingface.co/papers/2612.41432",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.32047",
+      "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+      "url": "https://huggingface.co/papers/2612.32047",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -379,13 +386,6 @@
       "id": "arxiv:2612.40097",
       "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
       "url": "https://huggingface.co/papers/2612.40097",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.41432",
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-      "url": "https://huggingface.co/papers/2612.41432",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -432,6 +432,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.40749",
+      "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+      "url": "https://huggingface.co/papers/2612.40749",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
       "id": "arxiv:2612.39594",
       "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
       "url": "https://huggingface.co/papers/2612.39594",
@@ -446,13 +453,6 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.40749",
-      "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
-      "url": "https://huggingface.co/papers/2612.40749",
-      "source": "hf_papers",
-      "category": "Training method"
-    },
-    {
       "id": "arxiv:2612.39173",
       "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
       "url": "https://huggingface.co/papers/2612.39173",
@@ -463,20 +463,6 @@
       "id": "arxiv:2612.39025",
       "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
       "url": "https://huggingface.co/papers/2612.39025",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.40954",
-      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
-      "url": "https://huggingface.co/papers/2612.40954",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.34280",
-      "title": "Language Models as Observers of Their Own Bias",
-      "url": "https://huggingface.co/papers/2612.34280",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -495,11 +481,32 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.40954",
+      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+      "url": "https://huggingface.co/papers/2612.40954",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.34280",
+      "title": "Language Models as Observers of Their Own Bias",
+      "url": "https://huggingface.co/papers/2612.34280",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.35130",
       "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
       "url": "https://huggingface.co/papers/2612.35130",
       "source": "hf_papers",
       "category": "Research"
+    },
+    {
+      "id": "arxiv:2507.14503",
+      "title": "Knowledge Distillation as Conditional Generation",
+      "url": "https://huggingface.co/papers/2507.14503",
+      "source": "hf_papers",
+      "category": "Training method"
     },
     {
       "id": "arxiv:2612.34295",
@@ -514,13 +521,6 @@
       "url": "https://huggingface.co/papers/2612.41084",
       "source": "hf_papers",
       "category": "Research"
-    },
-    {
-      "id": "arxiv:2507.14503",
-      "title": "Knowledge Distillation as Conditional Generation",
-      "url": "https://huggingface.co/papers/2507.14503",
-      "source": "hf_papers",
-      "category": "Training method"
     },
     {
       "id": "arxiv:2612.37025",
