@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T18:46:58Z",
-  "headline": "Today's AI updates include new benchmarks and agent frameworks for managing tasks across changing environments and modalities, alongside reports of capability restrictions in music generation tools.",
+  "generated_at": "2026-12-26T06:07:05Z",
+  "headline": "Recent developments in artificial intelligence include new benchmarks to evaluate coding agents on multi-step 3D game creation and self-improvement tasks, alongside policy discussions regarding user data privacy. Researchers also introduced frameworks for multi-agent organizations and multi-modality data processing, while technical studies explored solutions for memory management issues in hybrid language models. Additionally, users report that OpenAI tools have begun refusing to compose original music in editable formats, pushing users toward audio file generation instead.",
   "headline_status": "done",
   "items": [
     {
@@ -11,10 +11,10 @@
       "url": "https://github.com/openai/codex/issues/70477",
       "source": "hn",
       "category": "Industry",
-      "score": 5.518,
+      "score": 5.463,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 508,
+        "hn_points": 519,
         "github_stars": 0
       },
       "published_at": "2026-12-24T20:02:13Z",
@@ -24,14 +24,32 @@
       "summary_status": "done"
     },
     {
+      "id": "web:b6e88a239882bbe1",
+      "title": "Inference Cooperative is AI under users' control",
+      "url": "https://docs.inference.coop/",
+      "source": "hn",
+      "category": "Tool / Open source",
+      "score": 5.448,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 334,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-25T15:49:54Z",
+      "summary": "The Inference Cooperative is a member-governed project that provides AI chat and API access through shared infrastructure. Members pay sliding-scale dues and participate in project governance. The project operates with fiscal sponsorship from a nonprofit and relies on an open collective for funding.",
+      "why_it_matters": "It offers a community-governed alternative to commercial AI infrastructure and access.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.41291",
       "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
       "url": "https://huggingface.co/papers/2612.41291",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.027,
+      "score": 5.333,
       "signals": {
-        "hf_upvotes": 92,
+        "hf_upvotes": 134,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -42,14 +60,50 @@
       "summary_status": "done"
     },
     {
+      "id": "hn:51050528",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.31,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 283,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-25T15:34:21Z",
+      "summary": "A Hacker News user questions Anthropic's privacy policy regarding whether user data with opt-out settings can still be used to build reinforcement learning environments. The user speculates that this practice might help subsidize lower-cost subscription tiers. No definitive answer or official response is provided in the text.",
+      "why_it_matters": "It raises questions about user privacy and data usage practices for commercial AI services.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 5.091,
+      "signals": {
+        "hf_upvotes": 103,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-24T18:59:37Z",
+      "summary": "Researchers introduce RSIBench, a benchmark designed to test whether AI agents can improve their own open-source harnesses through recursive self-improvement while model weights stay fixed. The study evaluates seven models across 100 tasks and finds varying results, with Claude Opus 5 achieving an RSI lift of 8.33 percentage points on held-out tasks.",
+      "why_it_matters": "The benchmark provides an empirical testbed for evaluating whether AI models can successfully enhance their own operating environments and generalize those improvements to unseen tasks.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.31967",
       "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
       "url": "https://huggingface.co/papers/2612.31967",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.95,
+      "score": 4.895,
       "signals": {
-        "hf_upvotes": 77,
+        "hf_upvotes": 79,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -60,32 +114,14 @@
       "summary_status": "done"
     },
     {
-      "id": "hn:51050528",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "source": "hn",
-      "category": "Industry",
-      "score": 4.885,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 142,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-25T15:34:21Z",
-      "summary": "A Hacker News user questions Anthropic's privacy policy regarding whether user data with opt-out settings can still be used to build reinforcement learning environments. The user speculates that this practice might help subsidize lower-cost subscription tiers. No definitive answer or official response is provided in the text.",
-      "why_it_matters": "It raises questions about user privacy and data usage practices for commercial AI services.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.32186",
       "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
       "url": "https://huggingface.co/papers/2612.32186",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.87,
+      "score": 4.804,
       "signals": {
-        "hf_upvotes": 71,
+        "hf_upvotes": 72,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -96,20 +132,20 @@
       "summary_status": "done"
     },
     {
-      "id": "web:b6e88a239882bbe1",
-      "title": "Inference Cooperative is AI under users' control",
-      "url": "https://docs.inference.coop/",
-      "source": "hn",
-      "category": "Tool / Open source",
-      "score": 4.828,
+      "id": "arxiv:2612.35524",
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "url": "https://huggingface.co/papers/2612.35524",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.227,
       "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 131,
+        "hf_upvotes": 40,
+        "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-25T15:49:54Z",
-      "summary": "The Inference Cooperative is a member-governed project that provides AI chat and API access through shared infrastructure. Members pay sliding-scale dues and participate in project governance. The project operates with fiscal sponsorship from a nonprofit and relies on an open collective for funding.",
-      "why_it_matters": "It offers a community-governed alternative to commercial AI infrastructure and access.",
+      "published_at": "2026-12-25T00:00:00Z",
+      "summary": "Researchers present Omni-Agent, an open-source agent harness that enables large language models to perceive and reason over arbitrary data modalities without extra training. It uses a Sense layer to decode various file types and a Mind layer to check and re-verify data when trajectories disagree. Evaluations show it outperforms baseline tools and several models on difficult perception tasks.",
+      "why_it_matters": "It allows language models to handle a wide variety of specialized non-text data types without requiring expensive retraining.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -119,7 +155,7 @@
       "url": "https://huggingface.co/papers/2612.39353",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.112,
+      "score": 4.08,
       "signals": {
         "hf_upvotes": 47,
         "hn_points": 0,
@@ -132,32 +168,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.35524",
-      "title": "Omni-Agent: Harnessing Agents for Any Modality",
-      "url": "https://huggingface.co/papers/2612.35524",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.059,
-      "signals": {
-        "hf_upvotes": 31,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-25T00:00:00Z",
-      "summary": "Researchers present Omni-Agent, an open-source agent harness that enables large language models to perceive and reason over arbitrary data modalities without extra training. It uses a Sense layer to decode various file types and a Mind layer to check and re-verify data when trajectories disagree. Evaluations show it outperforms baseline tools and several models on difficult perception tasks.",
-      "why_it_matters": "It allows language models to handle a wide variety of specialized non-text data types without requiring expensive retraining.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.38897",
       "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
       "url": "https://huggingface.co/papers/2612.38897",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 3.995,
+      "score": 4.01,
       "signals": {
-        "hf_upvotes": 29,
+        "hf_upvotes": 32,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -173,10 +191,10 @@
       "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
       "source": "hn",
       "category": "Industry",
-      "score": 3.978,
+      "score": 3.922,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 77,
+        "hn_points": 78,
         "github_stars": 0
       },
       "published_at": "2026-12-24T17:17:48Z",
@@ -191,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.41368",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 3.941,
+      "score": 3.905,
       "signals": {
-        "hf_upvotes": 30,
+        "hf_upvotes": 31,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -209,11 +227,11 @@
       "url": "https://github.com/danielwh2/dormer",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.871,
+      "score": 3.887,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 382
+        "github_stars": 420
       },
       "published_at": "2026-12-23T23:44:10Z",
       "summary": "Dormer is an early alpha deterministic rendering engine written in Rust for macOS, featuring WebKit views and hardware media support. It includes capabilities like background browser tabs, local app hosting, and support for AI agent harnesses via stdio MCP.",
@@ -227,7 +245,7 @@
       "url": "https://huggingface.co/papers/2612.39578",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.866,
+      "score": 3.831,
       "signals": {
         "hf_upvotes": 36,
         "hn_points": 0,
@@ -240,34 +258,16 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.41450",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "url": "https://huggingface.co/papers/2612.41450",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 3.812,
-      "signals": {
-        "hf_upvotes": 26,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-24T18:59:37Z",
-      "summary": "Researchers introduce RSIBench, a benchmark designed to test whether AI agents can improve their own open-source harnesses through recursive self-improvement while model weights stay fixed. The study evaluates seven models across 100 tasks and finds varying results, with Claude Opus 5 achieving an RSI lift of 8.33 percentage points on held-out tasks.",
-      "why_it_matters": "The benchmark provides an empirical testbed for evaluating whether AI models can successfully enhance their own operating environments and generalize those improvements to unseen tasks.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "github:bharinosha/deepseek-harness-pojia",
       "title": "bharinosha/deepseek-harness-pojia: DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web",
       "url": "https://github.com/bharinosha/deepseek-harness-pojia",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.798,
+      "score": 3.768,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 345
+        "github_stars": 350
       },
       "published_at": "2026-12-23T22:15:44Z",
       "summary": "This repository provides a plugin and prompt rule set for DeepSeek Harness, supporting web and desktop interfaces with one-click installation and removal. It focuses on prompt customization and constraint bypassing locally without collecting user data.",
@@ -278,13 +278,6 @@
   ],
   "more": [
     {
-      "id": "arxiv:2612.41443",
-      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-      "url": "https://huggingface.co/papers/2612.41443",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "github:danielwh2/native-kit",
       "title": "danielwh2/native-kit: Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in B",
       "url": "https://github.com/danielwh2/native-kit",
@@ -292,9 +285,9 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.41332",
-      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
-      "url": "https://huggingface.co/papers/2612.41332",
+      "id": "arxiv:2612.41443",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "url": "https://huggingface.co/papers/2612.41443",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -304,6 +297,13 @@
       "url": "https://github.com/hawerjamon/gpt-pojia",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.41332",
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "url": "https://huggingface.co/papers/2612.41332",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "hn:51028412",
@@ -334,6 +334,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.41057",
+      "title": "Nesterov Policy Optimization",
+      "url": "https://huggingface.co/papers/2612.41057",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.32047",
       "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
       "url": "https://huggingface.co/papers/2612.32047",
@@ -348,16 +355,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.41057",
-      "title": "Nesterov Policy Optimization",
-      "url": "https://huggingface.co/papers/2612.41057",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.33738",
-      "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
-      "url": "https://huggingface.co/papers/2612.33738",
+      "id": "arxiv:2612.40502",
+      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "url": "https://huggingface.co/papers/2612.40502",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -369,20 +369,6 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.39846",
-      "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
-      "url": "https://huggingface.co/papers/2612.39846",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.40097",
-      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
-      "url": "https://huggingface.co/papers/2612.40097",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.41432",
       "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
       "url": "https://huggingface.co/papers/2612.41432",
@@ -390,16 +376,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.40502",
-      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
-      "url": "https://huggingface.co/papers/2612.40502",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.39800",
-      "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
-      "url": "https://huggingface.co/papers/2612.39800",
+      "id": "arxiv:2612.39846",
+      "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+      "url": "https://huggingface.co/papers/2612.39846",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -411,9 +390,30 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.33738",
+      "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
+      "url": "https://huggingface.co/papers/2612.33738",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.31909",
       "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
       "url": "https://huggingface.co/papers/2612.31909",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.40097",
+      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+      "url": "https://huggingface.co/papers/2612.40097",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.39800",
+      "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+      "url": "https://huggingface.co/papers/2612.39800",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -432,9 +432,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.39173",
-      "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
-      "url": "https://huggingface.co/papers/2612.39173",
+      "id": "arxiv:2612.39594",
+      "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+      "url": "https://huggingface.co/papers/2612.39594",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.39741",
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "url": "https://huggingface.co/papers/2612.39741",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -444,6 +451,13 @@
       "url": "https://huggingface.co/papers/2612.40749",
       "source": "hf_papers",
       "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.39173",
+      "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+      "url": "https://huggingface.co/papers/2612.39173",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.39025",
@@ -460,16 +474,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.39594",
-      "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
-      "url": "https://huggingface.co/papers/2612.39594",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.39741",
-      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
-      "url": "https://huggingface.co/papers/2612.39741",
+      "id": "arxiv:2612.34280",
+      "title": "Language Models as Observers of Their Own Bias",
+      "url": "https://huggingface.co/papers/2612.34280",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -488,16 +495,23 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.34280",
-      "title": "Language Models as Observers of Their Own Bias",
-      "url": "https://huggingface.co/papers/2612.34280",
+      "id": "arxiv:2612.35130",
+      "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+      "url": "https://huggingface.co/papers/2612.35130",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.35130",
-      "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
-      "url": "https://huggingface.co/papers/2612.35130",
+      "id": "arxiv:2612.34295",
+      "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+      "url": "https://huggingface.co/papers/2612.34295",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.41084",
+      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+      "url": "https://huggingface.co/papers/2612.41084",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -509,23 +523,9 @@
       "category": "Training method"
     },
     {
-      "id": "arxiv:2612.34295",
-      "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
-      "url": "https://huggingface.co/papers/2612.34295",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.37025",
       "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners",
       "url": "https://huggingface.co/papers/2612.37025",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.41084",
-      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
-      "url": "https://huggingface.co/papers/2612.41084",
       "source": "hf_papers",
       "category": "Research"
     },

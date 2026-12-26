@@ -1,25 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T18:47:36Z",
-  "latest": "2026-12-25",
+  "generated_at": "2026-12-26T06:08:06Z",
+  "latest": "2026-12-26",
   "days": [
     {
+      "date": "2026-12-26",
+      "headline": "Anthropic releases Claude Opus and Sonnet 5.6 models, new research highlights open-ended conversation risks, and developers evaluate the efficiency of coding agents.",
+      "item_count": 10,
+      "generated_at": "2026-12-26T06:07:05Z"
+    },
+    {
       "date": "2026-12-25",
-      "headline": "Today's AI updates include new benchmarks and agent frameworks for managing tasks across changing environments and modalities, alongside reports of capability restrictions in music generation tools.",
+      "headline": "Recent developments in artificial intelligence include new benchmarks to evaluate coding agents on multi-step 3D game creation and self-improvement tasks, alongside policy discussions regarding user data privacy. Researchers also introduced frameworks for multi-agent organizations and multi-modality data processing, while technical studies explored solutions for memory management issues in hybrid language models. Additionally, users report that OpenAI tools have begun refusing to compose original music in editable formats, pushing users toward audio file generation instead.",
       "item_count": 15,
-      "generated_at": "2026-12-25T18:46:58Z"
+      "generated_at": "2026-12-26T06:07:05Z"
     },
     {
       "date": "2026-12-24",
       "headline": "Nvidia shifts focus toward building open frontier AI models for specialized sectors, while open-source advocates organize a coalition in Washington to influence incoming regulations. Meanwhile, new research introduces specialized memory models and evaluation benchmarks to help AI agents manage long-term tasks and browser interactions.",
       "item_count": 15,
-      "generated_at": "2026-12-25T18:46:58Z"
+      "generated_at": "2026-12-26T06:07:05Z"
     },
     {
       "date": "2026-12-23",
       "headline": "AI developers face growing frustrations over strict safety guardrails and output reliability issues, while new tools emerge for data privacy and agent connectivity.",
       "item_count": 15,
-      "generated_at": "2026-12-25T18:46:58Z"
+      "generated_at": "2026-12-26T06:07:05Z"
     },
     {
       "date": "2026-12-22",

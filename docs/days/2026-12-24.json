@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-24",
-  "generated_at": "2026-12-25T18:46:58Z",
+  "generated_at": "2026-12-26T06:07:05Z",
   "headline": "Nvidia shifts focus toward building open frontier AI models for specialized sectors, while open-source advocates organize a coalition in Washington to influence incoming regulations. Meanwhile, new research introduces specialized memory models and evaluation benchmarks to help AI agents manage long-term tasks and browser interactions.",
   "headline_status": "done",
   "items": [
@@ -29,10 +29,10 @@
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "source": "hn",
       "category": "Industry",
-      "score": 6.42,
+      "score": 6.426,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1261,
+        "hn_points": 1271,
         "github_stars": 0
       },
       "published_at": "2026-12-24T11:33:09Z",
@@ -47,9 +47,9 @@
       "url": "https://huggingface.co/papers/2612.37536",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.87,
+      "score": 5.875,
       "signals": {
-        "hf_upvotes": 211,
+        "hf_upvotes": 212,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -65,9 +65,9 @@
       "url": "https://huggingface.co/papers/2612.39766",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.863,
+      "score": 5.867,
       "signals": {
-        "hf_upvotes": 224,
+        "hf_upvotes": 225,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -83,10 +83,10 @@
       "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.421,
+      "score": 5.433,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 350,
+        "hn_points": 355,
         "github_stars": 0
       },
       "published_at": "2026-12-24T12:47:51Z",
@@ -137,10 +137,10 @@
       "url": "https://news.ycombinator.com/item?id=51039208",
       "source": "hn",
       "category": "Industry",
-      "score": 4.719,
+      "score": 4.724,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 133,
+        "hn_points": 134,
         "github_stars": 0
       },
       "published_at": "2026-12-24T15:58:39Z",
@@ -204,6 +204,24 @@
       "summary_status": "done"
     },
     {
+      "id": "github:zeeekh35k/deepseek-pojia",
+      "title": "zeeekh35k/deepseek-pojia: deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+      "url": "https://github.com/zeeekh35k/deepseek-pojia",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 4.394,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 669
+      },
+      "published_at": "2026-12-23T22:15:33Z",
+      "summary": "This repository provides prompt presets, rules, and configurations aimed at bypassing restrictions or jailbreaking DeepSeek and related AI models. It includes features like multi-round re-anchoring and cold-start preheating.",
+      "why_it_matters": "It is a collection of prompt engineering techniques designed to alter the safety and operational behavior of language models.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.35112",
       "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
       "url": "https://huggingface.co/papers/2612.35112",
@@ -218,24 +236,6 @@
       "published_at": "2026-12-23T00:00:00Z",
       "summary": "The authors introduce med-e1, a plugin library and evolution engine designed to build action infrastructure for medical AI agents through recursive self-improvement. The system pairs clinical skills with various tools and reference sources, using automated validation tasks and an evolution engine to refine its capabilities. Evaluated with Qwen3.8-27B, the library consistently improves medical agent performance across several professional health benchmarks.",
       "why_it_matters": "It offers an automated way to expand and maintain the tools and clinical reference skills available to medical AI agents, improving their accuracy on complex healthcare tasks.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:zeeekh35k/deepseek-pojia",
-      "title": "zeeekh35k/deepseek-pojia: deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
-      "url": "https://github.com/zeeekh35k/deepseek-pojia",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 4.387,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 662
-      },
-      "published_at": "2026-12-23T22:15:33Z",
-      "summary": "This repository provides prompt presets, rules, and configurations aimed at bypassing restrictions or jailbreaking DeepSeek and related AI models. It includes features like multi-round re-anchoring and cold-start preheating.",
-      "why_it_matters": "It is a collection of prompt engineering techniques designed to alter the safety and operational behavior of language models.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -369,6 +369,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.39608",
+      "title": "Polyphase Looped Language Models",
+      "url": "https://huggingface.co/papers/2612.39608",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "web:11af01232ac10b2f",
       "title": "A Sonnet for Another Machine",
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
@@ -383,9 +390,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.39608",
-      "title": "Polyphase Looped Language Models",
-      "url": "https://huggingface.co/papers/2612.39608",
+      "id": "arxiv:2612.38982",
+      "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
+      "url": "https://huggingface.co/papers/2612.38982",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -404,9 +411,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.38982",
-      "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
-      "url": "https://huggingface.co/papers/2612.38982",
+      "id": "arxiv:2612.20083",
+      "title": "Understanding Active Perception in MLLM-Based Robot Policies",
+      "url": "https://huggingface.co/papers/2612.20083",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -418,11 +425,11 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.20083",
-      "title": "Understanding Active Perception in MLLM-Based Robot Policies",
-      "url": "https://huggingface.co/papers/2612.20083",
+      "id": "arxiv:2612.39464",
+      "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+      "url": "https://huggingface.co/papers/2612.39464",
       "source": "hf_papers",
-      "category": "Research"
+      "category": "Training method"
     },
     {
       "id": "arxiv:2612.37438",
@@ -430,13 +437,6 @@
       "url": "https://huggingface.co/papers/2612.37438",
       "source": "hf_papers",
       "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.39464",
-      "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
-      "url": "https://huggingface.co/papers/2612.39464",
-      "source": "hf_papers",
-      "category": "Training method"
     },
     {
       "id": "arxiv:2612.15424",

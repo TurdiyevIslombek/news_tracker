@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-23",
-  "generated_at": "2026-12-25T18:46:58Z",
+  "generated_at": "2026-12-26T06:07:05Z",
   "headline": "AI developers face growing frustrations over strict safety guardrails and output reliability issues, while new tools emerge for data privacy and agent connectivity.",
   "headline_status": "done",
   "items": [
@@ -11,11 +11,11 @@
       "url": "https://github.com/thom-heinrich/piratecontextprotocol",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 9.39,
+      "score": 9.451,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 197,
-        "github_stars": 869
+        "github_stars": 962
       },
       "published_at": "2026-12-20T12:23:43Z",
       "summary": "Pirate Context Protocol (PCP) is an open protocol designed to connect AI agents to external applications and data using standard HTTPS links. Instead of relying on specific plugins or SDKs, it lets agents read and modify data through links whose permissions are strictly controlled by the owner. The project includes a dashboard, Docker support, and temporary workspaces for testing.",
@@ -209,11 +209,11 @@
       "url": "https://github.com/erfanzar/inferrax",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.504,
+      "score": 4.519,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 785
+        "github_stars": 805
       },
       "published_at": "2026-12-22T23:17:36Z",
       "summary": "Inferrax is an independent, text-only LLM inference engine built in Rust and Metal for Apple Silicon. It allows users to run large Mixture-of-Experts models efficiently by keeping only active parts of the model in memory, drastically reducing the required RAM without using Python or the MLX runtime.",
