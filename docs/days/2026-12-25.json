@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "date": "2026-12-25",
-  "generated_at": "2026-12-26T06:07:05Z",
+  "generated_at": "2026-12-26T13:21:31Z",
   "headline": "Recent developments in artificial intelligence include new benchmarks to evaluate coding agents on multi-step 3D game creation and self-improvement tasks, alongside policy discussions regarding user data privacy. Researchers also introduced frameworks for multi-agent organizations and multi-modality data processing, while technical studies explored solutions for memory management issues in hybrid language models. Additionally, users report that OpenAI tools have begun refusing to compose original music in editable formats, pushing users toward audio file generation instead.",
   "headline_status": "done",
   "items": [
     {
-      "id": "github:openai/codex",
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "source": "hn",
-      "category": "Industry",
-      "score": 5.463,
+      "id": "arxiv:2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 5.629,
       "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 519,
+        "hf_upvotes": 177,
+        "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-24T20:02:13Z",
-      "summary": "Users report that recent updates to OpenAI's Codex and ChatGPT have introduced a behavior change where models refuse to compose original music directly via MIDI, notation, or code. A new Sound integration plugin causes the system to redirect users toward generating audio files instead of editable formats. This restriction persists even when the Sound plugin is disabled via configuration settings.",
-      "why_it_matters": "This behavioral restriction disrupts workflows for developers and researchers who rely on lightweight, editable formats like MIDI for constrained environments.",
+      "published_at": "2026-12-24T18:59:37Z",
+      "summary": "Researchers introduce RSIBench, a benchmark designed to test whether AI agents can improve their own open-source harnesses through recursive self-improvement while model weights stay fixed. The study evaluates seven models across 100 tasks and finds varying results, with Claude Opus 5 achieving an RSI lift of 8.33 percentage points on held-out tasks.",
+      "why_it_matters": "The benchmark provides an empirical testbed for evaluating whether AI models can successfully enhance their own operating environments and generalize those improvements to unseen tasks.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -29,10 +29,10 @@
       "url": "https://docs.inference.coop/",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.448,
+      "score": 5.578,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 334,
+        "hn_points": 393,
         "github_stars": 0
       },
       "published_at": "2026-12-25T15:49:54Z",
@@ -42,20 +42,20 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.41291",
-      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-      "url": "https://huggingface.co/papers/2612.41291",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 5.333,
+      "id": "github:openai/codex",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.471,
       "signals": {
-        "hf_upvotes": 134,
-        "hn_points": 0,
+        "hf_upvotes": 0,
+        "hn_points": 524,
         "github_stars": 0
       },
-      "published_at": "2026-12-24T17:24:14Z",
-      "summary": "Researchers introduce 3DGameAgentBench, a benchmark designed to evaluate how coding agents build and update 3D games over multiple user requests. The study shows that testing agents only on final requirements can miss broken features from earlier steps. When the benchmark tracked earlier rules across builds, many agents that passed final tests failed to maintain previous functionality.",
-      "why_it_matters": "It highlights a major blind spot in testing coding agents, showing that meeting new requirements often breaks old ones.",
+      "published_at": "2026-12-24T20:02:13Z",
+      "summary": "Users report that recent updates to OpenAI's Codex and ChatGPT have introduced a behavior change where models refuse to compose original music directly via MIDI, notation, or code. A new Sound integration plugin causes the system to redirect users toward generating audio files instead of editable formats. This restriction persists even when the Sound plugin is disabled via configuration settings.",
+      "why_it_matters": "This behavioral restriction disrupts workflows for developers and researchers who rely on lightweight, editable formats like MIDI for constrained environments.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -65,10 +65,10 @@
       "url": "https://news.ycombinator.com/item?id=51050528",
       "source": "hn",
       "category": "Industry",
-      "score": 5.31,
+      "score": 5.433,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 283,
+        "hn_points": 330,
         "github_stars": 0
       },
       "published_at": "2026-12-25T15:34:21Z",
@@ -78,20 +78,20 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.41450",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "url": "https://huggingface.co/papers/2612.41450",
+      "id": "arxiv:2612.41291",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "url": "https://huggingface.co/papers/2612.41291",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.091,
+      "score": 5.362,
       "signals": {
-        "hf_upvotes": 103,
+        "hf_upvotes": 138,
         "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-24T18:59:37Z",
-      "summary": "Researchers introduce RSIBench, a benchmark designed to test whether AI agents can improve their own open-source harnesses through recursive self-improvement while model weights stay fixed. The study evaluates seven models across 100 tasks and finds varying results, with Claude Opus 5 achieving an RSI lift of 8.33 percentage points on held-out tasks.",
-      "why_it_matters": "The benchmark provides an empirical testbed for evaluating whether AI models can successfully enhance their own operating environments and generalize those improvements to unseen tasks.",
+      "published_at": "2026-12-24T17:24:14Z",
+      "summary": "Researchers introduce 3DGameAgentBench, a benchmark designed to evaluate how coding agents build and update 3D games over multiple user requests. The study shows that testing agents only on final requirements can miss broken features from earlier steps. When the benchmark tracked earlier rules across builds, many agents that passed final tests failed to maintain previous functionality.",
+      "why_it_matters": "It highlights a major blind spot in testing coding agents, showing that meeting new requirements often breaks old ones.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -119,9 +119,9 @@
       "url": "https://huggingface.co/papers/2612.32186",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.804,
+      "score": 4.844,
       "signals": {
-        "hf_upvotes": 72,
+        "hf_upvotes": 75,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -137,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.35524",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.227,
+      "score": 4.641,
       "signals": {
-        "hf_upvotes": 40,
+        "hf_upvotes": 61,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -186,6 +186,24 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.41368",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "url": "https://huggingface.co/papers/2612.41368",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 3.936,
+      "signals": {
+        "hf_upvotes": 32,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-24T18:21:59Z",
+      "summary": "The text introduces RSI-Galaxy, a recursive self-improvement framework for general AI agents that optimizes prompt, plan, tool, memory, and context components. The system scales up tasks using numerous open-source services and distills successful execution traces into a single agent via supervised fine-tuning. Experiments show that this approach improves agent performance across multiple benchmarks compared to static methods.",
+      "why_it_matters": "It provides a systematic way to evolve and internalize agent behavior to improve performance on complex tasks.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:7c332bec9a918c0b",
       "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
       "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
@@ -204,34 +222,16 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.41368",
-      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-      "url": "https://huggingface.co/papers/2612.41368",
-      "source": "hf_papers",
-      "category": "Training method",
-      "score": 3.905,
-      "signals": {
-        "hf_upvotes": 31,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-24T18:21:59Z",
-      "summary": "The text introduces RSI-Galaxy, a recursive self-improvement framework for general AI agents that optimizes prompt, plan, tool, memory, and context components. The system scales up tasks using numerous open-source services and distills successful execution traces into a single agent via supervised fine-tuning. Experiments show that this approach improves agent performance across multiple benchmarks compared to static methods.",
-      "why_it_matters": "It provides a systematic way to evolve and internalize agent behavior to improve performance on complex tasks.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "github:danielwh2/dormer",
       "title": "danielwh2/dormer: A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
       "url": "https://github.com/danielwh2/dormer",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.887,
+      "score": 3.897,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 420
+        "github_stars": 427
       },
       "published_at": "2026-12-23T23:44:10Z",
       "summary": "Dormer is an early alpha deterministic rendering engine written in Rust for macOS, featuring WebKit views and hardware media support. It includes capabilities like background browser tabs, local app hosting, and support for AI agent harnesses via stdio MCP.",
@@ -263,11 +263,11 @@
       "url": "https://github.com/bharinosha/deepseek-harness-pojia",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.768,
+      "score": 3.771,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 350
+        "github_stars": 352
       },
       "published_at": "2026-12-23T22:15:44Z",
       "summary": "This repository provides a plugin and prompt rule set for DeepSeek Harness, supporting web and desktop interfaces with one-click installation and removal. It focuses on prompt customization and constraint bypassing locally without collecting user data.",
@@ -278,13 +278,6 @@
   ],
   "more": [
     {
-      "id": "github:danielwh2/native-kit",
-      "title": "danielwh2/native-kit: Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in B",
-      "url": "https://github.com/danielwh2/native-kit",
-      "source": "github",
-      "category": "Tool / Open source"
-    },
-    {
       "id": "arxiv:2612.41443",
       "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
       "url": "https://huggingface.co/papers/2612.41443",
@@ -292,18 +285,25 @@
       "category": "Research"
     },
     {
-      "id": "github:hawerjamon/gpt-pojia",
-      "title": "hawerjamon/gpt-pojia: GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
-      "url": "https://github.com/hawerjamon/gpt-pojia",
-      "source": "github",
-      "category": "Tool / Open source"
-    },
-    {
       "id": "arxiv:2612.41332",
       "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
       "url": "https://huggingface.co/papers/2612.41332",
       "source": "hf_papers",
       "category": "Research"
+    },
+    {
+      "id": "github:danielwh2/native-kit",
+      "title": "danielwh2/native-kit: Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in B",
+      "url": "https://github.com/danielwh2/native-kit",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "github:hawerjamon/gpt-pojia",
+      "title": "hawerjamon/gpt-pojia: GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+      "url": "https://github.com/hawerjamon/gpt-pojia",
+      "source": "github",
+      "category": "Tool / Open source"
     },
     {
       "id": "hn:51028412",
@@ -341,6 +341,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.40502",
+      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "url": "https://huggingface.co/papers/2612.40502",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.32047",
       "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
       "url": "https://huggingface.co/papers/2612.32047",
@@ -355,16 +362,23 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.40502",
-      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
-      "url": "https://huggingface.co/papers/2612.40502",
+      "id": "arxiv:2612.37326",
+      "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
+      "url": "https://huggingface.co/papers/2612.37326",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.37326",
-      "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
-      "url": "https://huggingface.co/papers/2612.37326",
+      "id": "arxiv:2612.31909",
+      "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
+      "url": "https://huggingface.co/papers/2612.31909",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.40097",
+      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+      "url": "https://huggingface.co/papers/2612.40097",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -393,20 +407,6 @@
       "id": "arxiv:2612.33738",
       "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
       "url": "https://huggingface.co/papers/2612.33738",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.31909",
-      "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
-      "url": "https://huggingface.co/papers/2612.31909",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.40097",
-      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
-      "url": "https://huggingface.co/papers/2612.40097",
       "source": "hf_papers",
       "category": "Research"
     },

@@ -429,12 +429,12 @@
     "status": "done"
   },
   "2026-12-26": {
-    "headline": "Anthropic releases Claude Opus and Sonnet 5.6 models, new research highlights open-ended conversation risks, and developers evaluate the efficiency of coding agents.",
+    "headline": "Today's AI updates include Anthropic's release of the Claude 5.6 model family, research on AI safety vulnerabilities during open-ended conversations, and new experiments showing that coding agents can complete complex tasks using only the bash command line.",
     "basis": [
-      "github:italianconcerto/roguelm",
+      "github:pingdotgg/t3os",
       "web:16fc53a67e13b8a2",
-      "web:2f7888b38015f388",
       "web:c95cdd6caf15e292",
+      "web:d7a12fe7d65c6653",
       "web:ed76c0b96ecda009",
       "web:fd1532bd72bed68c"
     ],
