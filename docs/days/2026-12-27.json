@@ -1,20 +1,38 @@
 {
   "schema_version": 1,
   "date": "2026-12-27",
-  "generated_at": "2026-12-27T13:31:34Z",
-  "headline": "Japan names 'losing your job to AI' as its word of the year, while lawmakers in the US propose identity checks for downloading certain AI models. Meanwhile, Intel announced its new D270 GPU for data centers, and new software and research debate the long-term effects of relying on automated tools.",
+  "generated_at": "2026-12-27T22:25:00Z",
+  "headline": "Google DeepMind has updated its policies to prevent Gemini models from being used to break cryptographic schemes, while Intel has detailed its upcoming D270 GPU built for data center inference. Meanwhile, a proposed U.S. bill would require identity verification for certain AI model downloads, and estimates indicate Nvidia's AI chips will use up to 9 percent of global extreme ultraviolet lithography capacity in 2026.",
   "headline_status": "done",
   "items": [
+    {
+      "id": "web:0f1ee0be9447fd03",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "blog:deepmind",
+      "category": "Industry",
+      "score": 8.88,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 161,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-27T14:50:31Z",
+      "summary": "Google DeepMind has updated its Generative AI Prohibited Use Policy and introduced new safeguards for its Gemini models to prevent them from being used to break cryptographic schemes. The measures are designed to stop models from weakening cryptography while carefully avoiding disruption to defensive cybersecurity work, education, and scientific research. This update follows a government advisory urging a swift transition to post-quantum encryption due to accelerating risks from AI and quantum computing.",
+      "why_it_matters": "It establishes explicit restrictions and technical safeguards to prevent AI models from being weaponized against internet security systems.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
     {
       "id": "web:d7bbb5154d79b51c",
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "url": "https://www.nippon.com/en/articles/-/58275",
       "source": "hn",
       "category": "Industry",
-      "score": 5.147,
+      "score": 5.62,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 204,
+        "hn_points": 471,
         "github_stars": 0
       },
       "published_at": "2026-12-27T09:16:39Z",
@@ -24,20 +42,38 @@
       "summary_status": "done"
     },
     {
-      "id": "web:6b145269f384edd5",
-      "title": "US bill would require identity checks to download certain AI models",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "id": "web:2439b5d51133b302",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "source": "hn",
       "category": "Industry",
-      "score": 4.568,
+      "score": 5.37,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 128,
+        "hn_points": 309,
         "github_stars": 0
       },
-      "published_at": "2026-12-26T23:38:35Z",
-      "summary": "A proposed bipartisan U.S. bill called the TRACE Act would require platforms like Hugging Face and GitHub to collect personal information and verify identities for certain AI model uploads and downloads. The legislation targets models and tools from foreign entities of concern, prompting opposition from digital rights advocates who worry about privacy and anonymous research.",
-      "why_it_matters": "This legislation represents a direct regulatory effort to enforce identity verification for open-source and publicly available AI distribution channels.",
+      "published_at": "2026-12-27T13:29:24Z",
+      "summary": "Estimates suggest that Nvidia's AI chips will use 6 to 9 percent of the world's extreme ultraviolet lithography capacity in 2026, an increase from 1 percent in 2023. About 60 percent of this increase is driven by high-bandwidth memory, which increasingly utilizes ultraviolet manufacturing processes. While the growth in Nvidia's chip manufacturing demand is slowing down year-over-year, it continues to outpace the global expansion of ultraviolet manufacturing capacity.",
+      "why_it_matters": "It highlights how the physical hardware demands of AI chip production are putting a heavy strain on global semiconductor manufacturing resources.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:308ef73869abfa21",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.629,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 102,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-27T19:28:49Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The lack of text prevents determining the significance of the insurance cost surge.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -47,10 +83,10 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "source": "hn",
       "category": "Industry",
-      "score": 4.259,
+      "score": 4.56,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 76,
+        "hn_points": 138,
         "github_stars": 0
       },
       "published_at": "2026-12-27T04:46:00Z",
@@ -60,12 +96,48 @@
       "summary_status": "done"
     },
     {
+      "id": "web:e2a0e82354326e85",
+      "title": "Things AI won't do in 2027",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "source": "hn",
+      "category": "Research",
+      "score": 4.544,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 92,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-27T19:18:59Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The lack of text prevents determining what specific predictions or limitations are discussed.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:6b145269f384edd5",
+      "title": "US bill would require identity checks to download certain AI models",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.467,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 136,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-26T23:38:35Z",
+      "summary": "A proposed bipartisan U.S. bill called the TRACE Act would require platforms like Hugging Face and GitHub to collect personal information and verify identities for certain AI model uploads and downloads. The legislation targets models and tools from foreign entities of concern, prompting opposition from digital rights advocates who worry about privacy and anonymous research.",
+      "why_it_matters": "This legislation represents a direct regulatory effort to enforce identity verification for open-source and publicly available AI distribution channels.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:7b550a9586f2112b",
       "title": "AI Is an Anti-Tool",
       "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
       "source": "hn",
       "category": "Research",
-      "score": 3.574,
+      "score": 3.511,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 60,
@@ -83,11 +155,11 @@
       "url": "https://github.com/Mukicheung/SymHost",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.372,
+      "score": 3.384,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 262
+        "github_stars": 270
       },
       "published_at": "2026-12-22T05:47:35Z",
       "summary": "SymHost is a local-first personal AI operating system featuring a multi-host console, a 3-pane concurrent agent web workbench, an iOS client, and a local SQLite memory engine. It uses standard libraries without requiring third-party runtime package installations.",

@@ -1,37 +1,37 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T13:32:13Z",
+  "generated_at": "2026-12-27T22:25:31Z",
   "latest": "2026-12-27",
   "days": [
     {
       "date": "2026-12-27",
-      "headline": "Japan names 'losing your job to AI' as its word of the year, while lawmakers in the US propose identity checks for downloading certain AI models. Meanwhile, Intel announced its new D270 GPU for data centers, and new software and research debate the long-term effects of relying on automated tools.",
-      "item_count": 5,
-      "generated_at": "2026-12-27T13:31:34Z"
+      "headline": "Google DeepMind has updated its policies to prevent Gemini models from being used to break cryptographic schemes, while Intel has detailed its upcoming D270 GPU built for data center inference. Meanwhile, a proposed U.S. bill would require identity verification for certain AI model downloads, and estimates indicate Nvidia's AI chips will use up to 9 percent of global extreme ultraviolet lithography capacity in 2026.",
+      "item_count": 9,
+      "generated_at": "2026-12-27T22:25:00Z"
     },
     {
       "date": "2026-12-26",
       "headline": "Today's AI updates cover new small-scale models matching older cloud performance, clarification on an AI agent incident, and new research into model behavior during open-ended conversations and coding tasks.",
       "item_count": 15,
-      "generated_at": "2026-12-27T13:31:34Z"
+      "generated_at": "2026-12-27T22:25:00Z"
     },
     {
       "date": "2026-12-25",
       "headline": "Recent developments in artificial intelligence include new benchmarks to evaluate coding agents on multi-step 3D game creation and self-improvement tasks, alongside policy discussions regarding user data privacy. Researchers also introduced frameworks for multi-agent organizations and multi-modality data processing, while technical studies explored solutions for memory management issues in hybrid language models. Additionally, users report that OpenAI tools have begun refusing to compose original music in editable formats, pushing users toward audio file generation instead.",
       "item_count": 15,
-      "generated_at": "2026-12-27T13:31:34Z"
+      "generated_at": "2026-12-27T22:25:00Z"
     },
     {
       "date": "2026-12-24",
       "headline": "Nvidia shifts focus toward building open frontier AI models for specialized sectors, while open-source advocates organize a coalition in Washington to influence incoming regulations. Meanwhile, new research introduces specialized memory models and evaluation benchmarks to help AI agents manage long-term tasks and browser interactions.",
       "item_count": 15,
-      "generated_at": "2026-12-27T13:31:34Z"
+      "generated_at": "2026-12-27T22:25:00Z"
     },
     {
       "date": "2026-12-23",
       "headline": "AI developers face growing frustrations over strict safety guardrails and output reliability issues, while new tools emerge for data privacy and agent connectivity.",
       "item_count": 15,
-      "generated_at": "2026-12-27T13:31:34Z"
+      "generated_at": "2026-12-27T22:25:00Z"
     },
     {
       "date": "2026-12-22",

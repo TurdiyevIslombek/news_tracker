@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-25",
-  "generated_at": "2026-12-27T13:31:34Z",
+  "generated_at": "2026-12-27T22:25:00Z",
   "headline": "Recent developments in artificial intelligence include new benchmarks to evaluate coding agents on multi-step 3D game creation and self-improvement tasks, alongside policy discussions regarding user data privacy. Researchers also introduced frameworks for multi-agent organizations and multi-modality data processing, while technical studies explored solutions for memory management issues in hybrid language models. Additionally, users report that OpenAI tools have begun refusing to compose original music in editable formats, pushing users toward audio file generation instead.",
   "headline_status": "done",
   "items": [
@@ -204,6 +204,24 @@
       "summary_status": "done"
     },
     {
+      "id": "github:danielwh2/dormer",
+      "title": "danielwh2/dormer: A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
+      "url": "https://github.com/danielwh2/dormer",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.952,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 468
+      },
+      "published_at": "2026-12-23T23:44:10Z",
+      "summary": "Dormer is an early alpha deterministic rendering engine written in Rust for macOS, featuring WebKit views and hardware media support. It includes capabilities like background browser tabs, local app hosting, and support for AI agent harnesses via stdio MCP.",
+      "why_it_matters": "It provides developers with a deterministic rendering engine and browser tools that can integrate with AI agent harnesses.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.41443",
       "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
       "url": "https://huggingface.co/papers/2612.41443",
@@ -218,24 +236,6 @@
       "published_at": "2026-12-24T18:59:08Z",
       "summary": "PixRenderer is a 5-billion parameter generative reference renderer that operates without a 3D variational autoencoder (VAE) to convert simulator outputs into photorealistic video. By processing inputs directly and streaming decoded pixels using 2D convolutions, it achieves twice the speed, uses half the peak memory, and responds faster than standard VAE-based models.",
       "why_it_matters": "It removes bottlenecks associated with 3D VAEs to enable faster, more memory-efficient real-time streaming video rendering.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:danielwh2/dormer",
-      "title": "danielwh2/dormer: A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
-      "url": "https://github.com/danielwh2/dormer",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.939,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 458
-      },
-      "published_at": "2026-12-23T23:44:10Z",
-      "summary": "Dormer is an early alpha deterministic rendering engine written in Rust for macOS, featuring WebKit views and hardware media support. It includes capabilities like background browser tabs, local app hosting, and support for AI agent harnesses via stdio MCP.",
-      "why_it_matters": "It provides developers with a deterministic rendering engine and browser tools that can integrate with AI agent harnesses.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },

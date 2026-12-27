@@ -442,12 +442,13 @@
     "status": "done"
   },
   "2026-12-27": {
-    "headline": "Japan names 'losing your job to AI' as its word of the year, while lawmakers in the US propose identity checks for downloading certain AI models. Meanwhile, Intel announced its new D270 GPU for data centers, and new software and research debate the long-term effects of relying on automated tools.",
+    "headline": "Google DeepMind has updated its policies to prevent Gemini models from being used to break cryptographic schemes, while Intel has detailed its upcoming D270 GPU built for data center inference. Meanwhile, a proposed U.S. bill would require identity verification for certain AI model downloads, and estimates indicate Nvidia's AI chips will use up to 9 percent of global extreme ultraviolet lithography capacity in 2026.",
     "basis": [
-      "github:mukicheung/symhost",
-      "web:6b145269f384edd5",
-      "web:7b550a9586f2112b",
+      "web:0f1ee0be9447fd03",
+      "web:2439b5d51133b302",
+      "web:308ef73869abfa21",
       "web:d7bbb5154d79b51c",
+      "web:e2a0e82354326e85",
       "web:f89281e19a4906d8"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
