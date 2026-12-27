@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T05:56:05Z",
+  "headline": "A new U.S. bill proposes identity checks for downloading specific AI models, while researchers debate the impact of AI tools on human skill development. Additionally, developers have released a local personal AI operating system named SymHost featuring multi-host consoles and an iOS client.",
+  "headline_status": "done",
+  "items": [
+    {
+      "id": "web:6b145269f384edd5",
+      "title": "US bill would require identity checks to download certain AI models",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.663,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 118,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-26T23:38:35Z",
+      "summary": "A proposed bipartisan U.S. bill called the TRACE Act would require platforms like Hugging Face and GitHub to collect personal information and verify identities for certain AI model uploads and downloads. The legislation targets models and tools from foreign entities of concern, prompting opposition from digital rights advocates who worry about privacy and anonymous research.",
+      "why_it_matters": "This legislation represents a direct regulatory effort to enforce identity verification for open-source and publicly available AI distribution channels.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:7b550a9586f2112b",
+      "title": "AI Is an Anti-Tool",
+      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "source": "hn",
+      "category": "Research",
+      "score": 3.641,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 60,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-25T16:21:01Z",
+      "summary": "An opinion piece argues that AI chatbots and generative tools function as the opposite of traditional tools because repeated use leads to skill atrophy rather than mastery, and they lack predictable, deterministic outputs. The text cites instances where reliance on chatbots degraded coding abilities and school performance.",
+      "why_it_matters": "It questions the framing of AI as a standard productivity tool by highlighting potential negative impacts on human skill development and predictability.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:mukicheung/symhost",
+      "title": "Mukicheung/SymHost: Your Personal AI Operating System: AI Town Desktop & iOS 26 Liquid Glass Cockpit, 3-Pane Concurrent Agent Workbench & Lo",
+      "url": "https://github.com/Mukicheung/SymHost",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.341,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 246
+      },
+      "published_at": "2026-12-22T05:47:35Z",
+      "summary": "SymHost is a local-first personal AI operating system featuring a multi-host console, a 3-pane concurrent agent web workbench, an iOS client, and a local SQLite memory engine. It uses standard libraries without requiring third-party runtime package installations.",
+      "why_it_matters": "It offers developers a self-hosted, local system for managing concurrent AI agent sessions and cross-model memory across desktop and mobile devices.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    }
+  ],
+  "more": []
+}

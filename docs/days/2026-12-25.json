@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-25",
-  "generated_at": "2026-12-26T21:58:52Z",
+  "generated_at": "2026-12-27T05:56:05Z",
   "headline": "Recent developments in artificial intelligence include new benchmarks to evaluate coding agents on multi-step 3D game creation and self-improvement tasks, alongside policy discussions regarding user data privacy. Researchers also introduced frameworks for multi-agent organizations and multi-modality data processing, while technical studies explored solutions for memory management issues in hybrid language models. Additionally, users report that OpenAI tools have begun refusing to compose original music in editable formats, pushing users toward audio file generation instead.",
   "headline_status": "done",
   "items": [
@@ -11,9 +11,9 @@
       "url": "https://huggingface.co/papers/2612.41450",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.645,
+      "score": 5.651,
       "signals": {
-        "hf_upvotes": 180,
+        "hf_upvotes": 181,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -29,10 +29,10 @@
       "url": "https://docs.inference.coop/",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.633,
+      "score": 5.641,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 421,
+        "hn_points": 425,
         "github_stars": 0
       },
       "published_at": "2026-12-25T15:49:54Z",
@@ -42,15 +42,33 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.41291",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "url": "https://huggingface.co/papers/2612.41291",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 5.49,
+      "signals": {
+        "hf_upvotes": 157,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-24T17:24:14Z",
+      "summary": "Researchers introduce 3DGameAgentBench, a benchmark designed to evaluate how coding agents build and update 3D games over multiple user requests. The study shows that testing agents only on final requirements can miss broken features from earlier steps. When the benchmark tracked earlier rules across builds, many agents that passed final tests failed to maintain previous functionality.",
+      "why_it_matters": "It highlights a major blind spot in testing coding agents, showing that meeting new requirements often breaks old ones.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "hn:51050528",
       "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
       "url": "https://news.ycombinator.com/item?id=51050528",
       "source": "hn",
       "category": "Industry",
-      "score": 5.473,
+      "score": 5.475,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 347,
+        "hn_points": 348,
         "github_stars": 0
       },
       "published_at": "2026-12-25T15:34:21Z",
@@ -78,24 +96,6 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.41291",
-      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-      "url": "https://huggingface.co/papers/2612.41291",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 5.39,
-      "signals": {
-        "hf_upvotes": 142,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-24T17:24:14Z",
-      "summary": "Researchers introduce 3DGameAgentBench, a benchmark designed to evaluate how coding agents build and update 3D games over multiple user requests. The study shows that testing agents only on final requirements can miss broken features from earlier steps. When the benchmark tracked earlier rules across builds, many agents that passed final tests failed to maintain previous functionality.",
-      "why_it_matters": "It highlights a major blind spot in testing coding agents, showing that meeting new requirements often breaks old ones.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.31967",
       "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
       "url": "https://huggingface.co/papers/2612.31967",
@@ -119,9 +119,9 @@
       "url": "https://huggingface.co/papers/2612.32186",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.857,
+      "score": 4.87,
       "signals": {
-        "hf_upvotes": 76,
+        "hf_upvotes": 77,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -137,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.35524",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.703,
+      "score": 4.718,
       "signals": {
-        "hf_upvotes": 65,
+        "hf_upvotes": 66,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -222,6 +222,24 @@
       "summary_status": "done"
     },
     {
+      "id": "github:danielwh2/dormer",
+      "title": "danielwh2/dormer: A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
+      "url": "https://github.com/danielwh2/dormer",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.933,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 453
+      },
+      "published_at": "2026-12-23T23:44:10Z",
+      "summary": "Dormer is an early alpha deterministic rendering engine written in Rust for macOS, featuring WebKit views and hardware media support. It includes capabilities like background browser tabs, local app hosting, and support for AI agent harnesses via stdio MCP.",
+      "why_it_matters": "It provides developers with a deterministic rendering engine and browser tools that can integrate with AI agent harnesses.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:7c332bec9a918c0b",
       "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
       "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
@@ -236,24 +254,6 @@
       "published_at": "2026-12-24T17:17:48Z",
       "summary": "Viral social media videos featuring identical scripts delivered by different AI-generated avatars highlight a trend of marketers using AI tools to create targeted advertisements. The campaign was created by an AI marketing firm using Meta's ad models to demonstrate how brands can generate synthetic user-generated content. This phenomenon demonstrates how AI-generated marketing materials are increasingly circulating online.",
       "why_it_matters": "It highlights the growing saturation of synthetic, AI-generated advertising content on social media platforms.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:danielwh2/dormer",
-      "title": "danielwh2/dormer: A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
-      "url": "https://github.com/danielwh2/dormer",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.922,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 445
-      },
-      "published_at": "2026-12-23T23:44:10Z",
-      "summary": "Dormer is an early alpha deterministic rendering engine written in Rust for macOS, featuring WebKit views and hardware media support. It includes capabilities like background browser tabs, local app hosting, and support for AI agent harnesses via stdio MCP.",
-      "why_it_matters": "It provides developers with a deterministic rendering engine and browser tools that can integrate with AI agent harnesses.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -348,6 +348,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.32047",
+      "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+      "url": "https://huggingface.co/papers/2612.32047",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.38130",
       "title": "Adaptive Gradient Descent Breaks the Silver Rate",
       "url": "https://huggingface.co/papers/2612.38130",
@@ -358,13 +365,6 @@
       "id": "arxiv:2612.41432",
       "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
       "url": "https://huggingface.co/papers/2612.41432",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.32047",
-      "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
-      "url": "https://huggingface.co/papers/2612.32047",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -397,6 +397,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.39800",
+      "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+      "url": "https://huggingface.co/papers/2612.39800",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.38977",
       "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
       "url": "https://huggingface.co/papers/2612.38977",
@@ -407,13 +414,6 @@
       "id": "arxiv:2612.33738",
       "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
       "url": "https://huggingface.co/papers/2612.33738",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.39800",
-      "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
-      "url": "https://huggingface.co/papers/2612.39800",
       "source": "hf_papers",
       "category": "Research"
     },

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-23",
-  "generated_at": "2026-12-26T21:58:52Z",
+  "generated_at": "2026-12-27T05:56:05Z",
   "headline": "AI developers face growing frustrations over strict safety guardrails and output reliability issues, while new tools emerge for data privacy and agent connectivity.",
   "headline_status": "done",
   "items": [
@@ -186,6 +186,24 @@
       "summary_status": "done"
     },
     {
+      "id": "github:erfanzar/inferrax",
+      "title": "erfanzar/inferrax: Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "url": "https://github.com/erfanzar/inferrax",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 4.561,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 864
+      },
+      "published_at": "2026-12-22T23:17:36Z",
+      "summary": "Inferrax is an independent, text-only LLM inference engine built in Rust and Metal for Apple Silicon. It allows users to run large Mixture-of-Experts models efficiently by keeping only active parts of the model in memory, drastically reducing the required RAM without using Python or the MLX runtime.",
+      "why_it_matters": "It enables developers to run massive AI models locally on consumer Apple hardware that would normally lack sufficient memory.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.30173",
       "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
       "url": "https://huggingface.co/papers/2612.30173",
@@ -200,24 +218,6 @@
       "published_at": "2026-12-23T00:00:00Z",
       "summary": "Researchers present AstraBrain-Agent, a real-time robotics architecture designed for robots that interact continuously with people in open spaces. The system uses a dual-rate runtime harness—separating immediate spoken interactions from longer-term background reasoning—to maintain stability and safety without pausing while humans are active.",
       "why_it_matters": "This architecture helps social robots operate smoothly and respond in real-time in dynamic environments shared with humans, solving key delays in robotic reasoning.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:erfanzar/inferrax",
-      "title": "erfanzar/inferrax: Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-      "url": "https://github.com/erfanzar/inferrax",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 4.549,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 847
-      },
-      "published_at": "2026-12-22T23:17:36Z",
-      "summary": "Inferrax is an independent, text-only LLM inference engine built in Rust and Metal for Apple Silicon. It allows users to run large Mixture-of-Experts models efficiently by keeping only active parts of the model in memory, drastically reducing the required RAM without using Python or the MLX runtime.",
-      "why_it_matters": "It enables developers to run massive AI models locally on consumer Apple hardware that would normally lack sufficient memory.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },

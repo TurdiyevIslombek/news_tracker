@@ -440,5 +440,15 @@
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
+  },
+  "2026-12-27": {
+    "headline": "A new U.S. bill proposes identity checks for downloading specific AI models, while researchers debate the impact of AI tools on human skill development. Additionally, developers have released a local personal AI operating system named SymHost featuring multi-host consoles and an iOS client.",
+    "basis": [
+      "github:mukicheung/symhost",
+      "web:6b145269f384edd5",
+      "web:7b550a9586f2112b"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
   }
 }
