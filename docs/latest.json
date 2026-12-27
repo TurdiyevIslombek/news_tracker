@@ -1,20 +1,38 @@
 {
   "schema_version": 1,
   "date": "2026-12-27",
-  "generated_at": "2026-12-27T05:56:05Z",
-  "headline": "A new U.S. bill proposes identity checks for downloading specific AI models, while researchers debate the impact of AI tools on human skill development. Additionally, developers have released a local personal AI operating system named SymHost featuring multi-host consoles and an iOS client.",
+  "generated_at": "2026-12-27T13:31:34Z",
+  "headline": "Japan names 'losing your job to AI' as its word of the year, while lawmakers in the US propose identity checks for downloading certain AI models. Meanwhile, Intel announced its new D270 GPU for data centers, and new software and research debate the long-term effects of relying on automated tools.",
   "headline_status": "done",
   "items": [
+    {
+      "id": "web:d7bbb5154d79b51c",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.147,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 204,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-27T09:16:39Z",
+      "summary": "The Japanese dictionary publisher Sanseidō has chosen 'gyurareru' as the word of the year for 2026. The term combines the 'gyu' sound from 'singularity' with a Japanese passive suffix, describing the unwelcome fate of humans losing their jobs or being bested by advancing artificial intelligence.",
+      "why_it_matters": "This selection highlights the growing cultural anxiety and real-world impact surrounding AI-driven job displacement.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
     {
       "id": "web:6b145269f384edd5",
       "title": "US bill would require identity checks to download certain AI models",
       "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
       "source": "hn",
       "category": "Industry",
-      "score": 4.663,
+      "score": 4.568,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 118,
+        "hn_points": 128,
         "github_stars": 0
       },
       "published_at": "2026-12-26T23:38:35Z",
@@ -24,12 +42,30 @@
       "summary_status": "done"
     },
     {
+      "id": "web:f89281e19a4906d8",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.259,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 76,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-27T04:46:00Z",
+      "summary": "Intel has introduced details about its upcoming D270 GPU, designed to handle emerging generative and agentic AI models. Built on the Xe3P architecture, the hardware features up to 480GB of LPDDR5X memory, low-precision AI compute capabilities, and a 350-watt power envelope tailored for data center inference.",
+      "why_it_matters": "This highlights hardware development efforts aimed at meeting the high memory and efficiency demands of larger, more complex modern AI workloads.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:7b550a9586f2112b",
       "title": "AI Is an Anti-Tool",
       "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
       "source": "hn",
       "category": "Research",
-      "score": 3.641,
+      "score": 3.574,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 60,
@@ -47,11 +83,11 @@
       "url": "https://github.com/Mukicheung/SymHost",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.341,
+      "score": 3.372,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 246
+        "github_stars": 262
       },
       "published_at": "2026-12-22T05:47:35Z",
       "summary": "SymHost is a local-first personal AI operating system featuring a multi-host console, a 3-pane concurrent agent web workbench, an iOS client, and a local SQLite memory engine. It uses standard libraries without requiring third-party runtime package installations.",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-26",
-  "generated_at": "2026-12-27T05:56:05Z",
+  "generated_at": "2026-12-27T13:31:34Z",
   "headline": "Today's AI updates cover new small-scale models matching older cloud performance, clarification on an AI agent incident, and new research into model behavior during open-ended conversations and coding tasks.",
   "headline_status": "done",
   "items": [
@@ -11,11 +11,11 @@
       "url": "https://github.com/CyberTofue/Superintelligence-1",
       "source": "github",
       "category": "Model release",
-      "score": 8.717,
+      "score": 8.808,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 227,
-        "github_stars": 247
+        "hn_points": 238,
+        "github_stars": 270
       },
       "published_at": "2026-12-22T21:48:18Z",
       "summary": "Superintelligence 1 is a 72.9-million-parameter reasoning language model trained on 20 billion tokens. It uses architectural details like Block Attention Residuals and a deep-and-thin decoder-only transformer design. Despite its small size, it outperforms several much larger historical models on math and science reasoning benchmarks.",
@@ -29,10 +29,10 @@
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "hn",
       "category": "Research",
-      "score": 6.264,
+      "score": 6.405,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 915,
+        "hn_points": 1091,
         "github_stars": 0
       },
       "published_at": "2026-12-26T16:19:19Z",
@@ -47,10 +47,10 @@
       "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
       "source": "hn",
       "category": "Industry",
-      "score": 5.374,
+      "score": 5.381,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 465,
+        "hn_points": 469,
         "github_stars": 0
       },
       "published_at": "2026-12-25T19:58:31Z",
@@ -65,10 +65,10 @@
       "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
       "source": "hn",
       "category": "Industry",
-      "score": 5.216,
+      "score": 5.238,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 253,
+        "hn_points": 260,
         "github_stars": 0
       },
       "published_at": "2026-12-26T15:20:23Z",
@@ -83,10 +83,10 @@
       "url": "https://news.ycombinator.com/item?id=51063812",
       "source": "hn",
       "category": "Industry",
-      "score": 4.95,
+      "score": 5.055,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 171,
+        "hn_points": 195,
         "github_stars": 0
       },
       "published_at": "2026-12-26T17:23:59Z",
@@ -101,10 +101,10 @@
       "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
       "source": "hn",
       "category": "Research",
-      "score": 4.911,
+      "score": 4.917,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 246,
+        "hn_points": 248,
         "github_stars": 0
       },
       "published_at": "2026-12-25T23:17:07Z",
@@ -119,10 +119,10 @@
       "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
       "source": "hn",
       "category": "Research",
-      "score": 4.863,
+      "score": 4.905,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 202,
+        "hn_points": 213,
         "github_stars": 0
       },
       "published_at": "2026-12-26T06:21:09Z",
@@ -137,11 +137,11 @@
       "url": "https://github.com/pingdotgg/t3os",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.375,
+      "score": 4.422,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 1411
+        "github_stars": 1525
       },
       "published_at": "2026-12-21T09:14:37Z",
       "summary": "This project introduces an early alpha operating system built on top of Ubuntu 26.04 specifically tailored to run AI agents rather than human users. It aims to reduce permission errors, streamline token usage, and optimize resource allocation for automated agents running on dedicated spare hardware.",
@@ -155,10 +155,10 @@
       "url": "https://ytimesy.com/blog/bash-only",
       "source": "hn",
       "category": "Research",
-      "score": 4.315,
+      "score": 4.329,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 114,
+        "hn_points": 116,
         "github_stars": 0
       },
       "published_at": "2026-12-26T00:25:10Z",
@@ -191,10 +191,10 @@
       "url": "https://github.com/italianconcerto/roguelm",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 4.058,
+      "score": 4.067,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 92,
+        "hn_points": 93,
         "github_stars": 0
       },
       "published_at": "2026-12-25T17:48:18Z",
@@ -263,11 +263,11 @@
       "url": "https://github.com/quanliew28/baremetal.llm",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.369,
+      "score": 3.379,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 256
+        "github_stars": 260
       },
       "published_at": "2026-12-22T03:59:04Z",
       "summary": "The project introduces a custom Rust kernel that replaces traditional operating systems like Android and Linux to boot a phone directly into a language model. It runs Qwen3.5 on a POCO F3 phone without modifying permanent storage, while also supporting emulators and command-line use.",
