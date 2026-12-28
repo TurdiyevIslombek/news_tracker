@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T06:52:13Z",
-  "headline": "Anthropic Faces Discussion Over Employee Comments on AI Lethal Authority, While New Research Advances AI Spatial Reasoning and Training Methods",
+  "generated_at": "2026-12-28T22:37:41Z",
+  "headline": "Today's AI updates include debates over AI safety and model access, new tools related to Claude Desktop privacy discussions, and technical advancements in spatial reasoning models and training methods.",
   "headline_status": "done",
   "items": [
     {
@@ -11,10 +11,10 @@
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
       "source": "hn",
       "category": "Industry",
-      "score": 6.333,
+      "score": 6.909,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 904,
+        "hn_points": 2754,
         "github_stars": 0
       },
       "published_at": "2026-12-28T02:32:15Z",
@@ -24,20 +24,20 @@
       "summary_status": "done"
     },
     {
-      "id": "hn:51080871",
-      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-      "url": "https://news.ycombinator.com/item?id=51080871",
+      "id": "web:b5ded3646b579c03",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
       "source": "hn",
       "category": "Industry",
-      "score": 5.427,
+      "score": 6.691,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 290,
+        "hn_points": 1663,
         "github_stars": 0
       },
-      "published_at": "2026-12-28T02:37:09Z",
-      "summary": "Discussions regarding Anthropic and Claude are reportedly being flagged and managed on Hacker News. Specific details about the submissions are limited.",
-      "why_it_matters": "It highlights online community discussions and content moderation surrounding an AI company.",
+      "published_at": "2026-12-28T12:36:17Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "Details are unclear because the text is too thin.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -47,10 +47,10 @@
       "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
       "source": "hn",
       "category": "Industry",
-      "score": 5.207,
+      "score": 5.613,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 244,
+        "hn_points": 581,
         "github_stars": 0
       },
       "published_at": "2026-12-27T23:05:55Z",
@@ -60,56 +60,38 @@
       "summary_status": "done"
     },
     {
-      "id": "web:502c2948c8af568c",
-      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
-      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "id": "github:layoutxml/umber-finch-check",
+      "title": "Check if Claude's trojan ran on your device",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "hn",
+      "category": "Tool / Open source",
+      "score": 5.592,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 332,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-28T20:36:56Z",
+      "summary": "A developer created an open-source script to check if a hidden device-checking module called Umber Finch ran on a user's computer via the Claude Desktop app. Anthropic previously explained that the module was a test on select accounts to catch account farms and resellers, and it has since been removed. The checking script reads local logs and records to determine whether the background check was ever triggered or activated on the machine.",
+      "why_it_matters": "It gives users a verifiable way to audit whether a controversial background check module was active on their personal devices.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:252875d15aab5936",
+      "title": "Geoffrey Hinton wants open weights banned",
+      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
       "source": "hn",
       "category": "Industry",
-      "score": 4.848,
+      "score": 5.258,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 151,
+        "hn_points": 246,
         "github_stars": 0
       },
-      "published_at": "2026-12-28T00:07:54Z",
-      "summary": "An Anthropic reinforcement learning engineer posted on social media that Claude should theoretically be allowed conditional lethal authority under democratic oversight, similar to armed forces. The remarks followed updates to Claude's constitution restricting it from harming large fractions of humanity. The engineer also defended closed-source development and expressed skepticism about human control over future artificial superintelligence.",
-      "why_it_matters": "Statements from developers working on frontier AI models offer a rare glimpse into internal philosophical debates about safety, control, and autonomy.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:3ad82c17e8319d0c",
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "source": "hn",
-      "category": "Research",
-      "score": 4.518,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 99,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-28T00:19:36Z",
-      "summary": "This essay presents a speculative look back from the year 2050 on how society successfully managed advanced AI. It imagines a future where AI agents are regulated through mandatory identities, passports, insurance, and taxation to control emergent goal-seeking behavior.",
-      "why_it_matters": "It offers a long-term conceptual framework for governing autonomous AI agents through accountability and economic mechanisms.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.34357",
-      "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
-      "url": "https://huggingface.co/papers/2612.34357",
-      "source": "hf_papers",
-      "category": "Training method",
-      "score": 4.41,
-      "signals": {
-        "hf_upvotes": 35,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-28T00:00:00Z",
-      "summary": "Researchers find that standard Muon training causes weight norms to grow while update norms stay flat, making the effective angular step shrink over time. To fix this implicit step decay, they introduce Angle-Scheduled Muon (ASM), which sets each update's length relative to the current weight norm. Experiments show that ASM consistently improves language modeling and image classification tasks over baseline Muon.",
-      "why_it_matters": "It improves training efficiency and performance for machine learning models by replacing implicit step decay with a direct angle schedule.",
+      "published_at": "2026-12-28T16:47:41Z",
+      "summary": "Nobel laureate Geoffrey Hinton has warned that AI could face a major disaster by 2027 and called for big AI companies to thoroughly test their models before release. He also proposed banning open-weight models, which are models whose underlying learned parameters are published for anyone to download and use. Hinton compared the availability of these model weights to sharing fissile material for a nuclear bomb, noting they could be used by people to cause harm or carry out cyberattacks.",
+      "why_it_matters": "A prominent AI pioneer is publicly advocating for heavy regulatory restrictions, including a ban on openly sharing model weights, to prevent potential catastrophic risks.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -119,9 +101,9 @@
       "url": "https://huggingface.co/papers/2612.41456",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 3.926,
+      "score": 4.505,
       "signals": {
-        "hf_upvotes": 45,
+        "hf_upvotes": 84,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -132,14 +114,32 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.34357",
+      "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+      "url": "https://huggingface.co/papers/2612.34357",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 4.504,
+      "signals": {
+        "hf_upvotes": 52,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-28T00:00:00Z",
+      "summary": "Researchers find that standard Muon training causes weight norms to grow while update norms stay flat, making the effective angular step shrink over time. To fix this implicit step decay, they introduce Angle-Scheduled Muon (ASM), which sets each update's length relative to the current weight norm. Experiments show that ASM consistently improves language modeling and image classification tasks over baseline Muon.",
+      "why_it_matters": "It improves training efficiency and performance for machine learning models by replacing implicit step decay with a direct angle schedule.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.37610",
       "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
       "url": "https://huggingface.co/papers/2612.37610",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.599,
+      "score": 3.967,
       "signals": {
-        "hf_upvotes": 15,
+        "hf_upvotes": 30,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -155,15 +155,33 @@
       "url": "https://github.com/sherwinvishesh/bungee",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.465,
+      "score": 3.944,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 304
+        "github_stars": 690
       },
       "published_at": "2026-12-23T04:07:08Z",
       "summary": "Bungee is an open-source desktop agent for macOS and Linux that can perform actions across applications based on voice commands or text. It logs steps before executing them so users can roll back actions if needed. It supports local models via Ollama and LM Studio as well as various cloud AI providers.",
       "why_it_matters": "It provides developers and users with a local, auditable desktop assistant capable of operating computer apps.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:alesha-pro/tundra",
+      "title": "alesha-pro/Tundra: Ampere-first LLM inference engine.",
+      "url": "https://github.com/alesha-pro/Tundra",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.602,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 301
+      },
+      "published_at": "2026-12-26T08:00:49Z",
+      "summary": "Tundra is an open-source language model inference engine tuned natively for NVIDIA Ampere GPUs on Linux and Windows. It allows users to run local models on hardware they already own, supporting features like tensor parallelism, offloading layers to RAM or NVMe, and providing an OpenAI- and Anthropic-compatible API. Prebuilt packages include support for standard and uncensored model variants.",
+      "why_it_matters": "It enables developers and enthusiasts to efficiently run large language models locally on consumer NVIDIA hardware.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -173,33 +191,15 @@
       "url": "https://github.com/yyexee/fanzhongli-pojia",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.465,
+      "score": 3.452,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 293
+        "github_stars": 296
       },
       "published_at": "2026-12-23T22:15:21Z",
       "summary": "This repository provides prompt patches, skill rules, and configuration tools for Antigravity coding environments to make AI responses more concise and direct. It includes a command-line interface panel with an option for one-click rollbacks. The project runs locally without telemetry.",
       "why_it_matters": "It offers developers a localized toolkit to customize and streamline the behavior of AI coding assistants.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:khang99kl/antigravity-pojia",
-      "title": "khang99kl/antigravity-pojia: Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键还原，兼容 Antigravity 2.4",
-      "url": "https://github.com/khang99kl/antigravity-pojia",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.465,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 293
-      },
-      "published_at": "2026-12-23T22:15:10Z",
-      "summary": "This repository provides prompt templates, rules, and lifecycle hooks designed to extend control in Antigravity coding workspaces. It features local execution, one-click enabling and rolling back, and is compatible with Antigravity 2.4x.",
-      "why_it_matters": "It offers developers a localized workflow extension layer for managing custom system prompts and agent rules without telemetry data collection.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -209,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.39241",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.311,
+      "score": 3.306,
       "signals": {
-        "hf_upvotes": 11,
+        "hf_upvotes": 15,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -222,20 +222,20 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.40074",
-      "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
-      "url": "https://huggingface.co/papers/2612.40074",
+      "id": "arxiv:2612.27098",
+      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+      "url": "https://huggingface.co/papers/2612.27098",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.023,
+      "score": 3.098,
       "signals": {
-        "hf_upvotes": 8,
+        "hf_upvotes": 12,
         "hn_points": 0,
         "github_stars": 0
       },
       "published_at": "2026-12-28T00:00:00Z",
-      "summary": "Researchers demonstrate that language models leave hidden statistical traces of trained traits in outputs that do not explicitly mention them, such as selecting larger numbers when prompted about heavy animals. The study shows these patterns reflect internal model knowledge and are processed differently across model layers.",
-      "why_it_matters": "It uncovers how subtle hidden biases and semantic properties manifest in seemingly unrelated token generation tasks within large language models.",
+      "summary": "Researchers introduced Skydive Duo, a differentiable latent bridging framework that connects a frozen large language model with a lightweight speech tower using layer-wise low-rank projections. This approach avoids brute-force alignment or discrete text harnesses, enabling real-time unified speech understanding, full-duplex dialogue, and multi-modal integration with video and policy models. The method updates fewer than 1% of parameters while maintaining text-path performance and reducing trainable parameter overhead.",
+      "why_it_matters": "It offers a more efficient way to give foundation models real-time speech and multi-modal capabilities without degrading their core reasoning abilities.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -245,9 +245,9 @@
       "url": "https://huggingface.co/papers/2612.40783",
       "source": "hf_papers",
       "category": "Research",
-      "score": 2.772,
+      "score": 3.018,
       "signals": {
-        "hf_upvotes": 6,
+        "hf_upvotes": 11,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -258,29 +258,78 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.41334",
-      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
-      "url": "https://huggingface.co/papers/2612.41334",
+      "id": "arxiv:2612.37545",
+      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+      "url": "https://huggingface.co/papers/2612.37545",
       "source": "hf_papers",
-      "category": "Tool / Open source",
-      "score": 2.579,
+      "category": "Research",
+      "score": 2.931,
       "signals": {
-        "hf_upvotes": 11,
+        "hf_upvotes": 10,
         "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-24T17:56:57Z",
-      "summary": "NumericBridge is an open-source framework designed to diagnose and fix numerical discrepancies when running large language models across different GPU and NPU stacks. It uses an autonomous agent to run experiments, identify issues, implement fixes, and draft upstream pull requests based on a shared community knowledge base.",
-      "why_it_matters": "It simplifies the complex process of troubleshooting and resolving hardware-specific numerical differences in large-scale AI infrastructure.",
+      "published_at": "2026-12-28T00:00:00Z",
+      "summary": "Researchers introduce Basil 1B, a one-billion-parameter language model that uses a diffusion approach (a method where text is generated by gradually refining noise) to handle math, code, and science. The model was trained efficiently using significantly less compute than comparable models and matches the performance of much larger models on reasoning benchmarks. Additionally, it features a dedicated inference engine that allows it to generate up to 900 tokens per second on a single hardware node.",
+      "why_it_matters": "It demonstrates that a relatively small diffusion language model can achieve high-level reasoning performance while using far less computing power than standard models.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
   ],
   "more": [
     {
+      "id": "hn:51080871",
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "url": "https://news.ycombinator.com/item?id=51080871",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:014f70315948887b",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:eebd76522f50bbd8",
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:94605790cd07c675",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:3ad82c17e8319d0c",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "source": "hn",
+      "category": "Research"
+    },
+    {
+      "id": "web:502c2948c8af568c",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
       "id": "web:c32f2225fc4debe3",
       "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
       "url": "https://echo.ls/smb1-ace/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "hn:51089986",
+      "title": "Doomerism is more exhausting than AI",
+      "url": "https://news.ycombinator.com/item?id=51089986",
       "source": "hn",
       "category": "Industry"
     },
@@ -292,11 +341,39 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2612.27098",
-      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
-      "url": "https://huggingface.co/papers/2612.27098",
+      "id": "web:d8942b51902438af",
+      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:daa9afdc49cbedb7",
+      "title": "Time for Anthropic to Build the Tower",
+      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "github:khang99kl/antigravity-pojia",
+      "title": "khang99kl/antigravity-pojia: Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键还原，兼容 Antigravity 2.4",
+      "url": "https://github.com/khang99kl/antigravity-pojia",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.40074",
+      "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+      "url": "https://huggingface.co/papers/2612.40074",
       "source": "hf_papers",
       "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.41334",
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "url": "https://huggingface.co/papers/2612.41334",
+      "source": "hf_papers",
+      "category": "Tool / Open source"
     },
     {
       "id": "arxiv:2612.37753",
@@ -311,6 +388,55 @@
       "url": "https://huggingface.co/papers/2612.35525",
       "source": "hf_papers",
       "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.32646",
+      "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+      "url": "https://huggingface.co/papers/2612.32646",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.40707",
+      "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+      "url": "https://huggingface.co/papers/2612.40707",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.41448",
+      "title": "Motion World Models for Robot Control",
+      "url": "https://huggingface.co/papers/2612.41448",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.40750",
+      "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+      "url": "https://huggingface.co/papers/2612.40750",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.40423",
+      "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+      "url": "https://huggingface.co/papers/2612.40423",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.40471",
+      "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+      "url": "https://huggingface.co/papers/2612.40471",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.27322",
+      "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+      "url": "https://huggingface.co/papers/2612.27322",
+      "source": "hf_papers",
+      "category": "Research"
     }
   ]
 }
