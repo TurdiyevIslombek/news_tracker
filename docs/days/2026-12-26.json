@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-26",
-  "generated_at": "2026-12-27T22:25:00Z",
+  "generated_at": "2026-12-28T06:52:13Z",
   "headline": "Today's AI updates cover new small-scale models matching older cloud performance, clarification on an AI agent incident, and new research into model behavior during open-ended conversations and coding tasks.",
   "headline_status": "done",
   "items": [
@@ -11,11 +11,11 @@
       "url": "https://github.com/CyberTofue/Superintelligence-1",
       "source": "github",
       "category": "Model release",
-      "score": 8.872,
+      "score": 8.93,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 245,
-        "github_stars": 289
+        "hn_points": 247,
+        "github_stars": 315
       },
       "published_at": "2026-12-22T21:48:18Z",
       "summary": "Superintelligence 1 is a 72.9-million-parameter reasoning language model trained on 20 billion tokens. It uses architectural details like Block Attention Residuals and a deep-and-thin decoder-only transformer design. Despite its small size, it outperforms several much larger historical models on math and science reasoning benchmarks.",
@@ -29,10 +29,10 @@
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "hn",
       "category": "Research",
-      "score": 6.456,
+      "score": 6.467,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1163,
+        "hn_points": 1179,
         "github_stars": 0
       },
       "published_at": "2026-12-26T16:19:19Z",
@@ -65,10 +65,10 @@
       "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
       "source": "hn",
       "category": "Industry",
-      "score": 5.271,
+      "score": 5.283,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 271,
+        "hn_points": 275,
         "github_stars": 0
       },
       "published_at": "2026-12-26T15:20:23Z",
@@ -83,10 +83,10 @@
       "url": "https://news.ycombinator.com/item?id=51063812",
       "source": "hn",
       "category": "Industry",
-      "score": 5.122,
+      "score": 5.155,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 212,
+        "hn_points": 221,
         "github_stars": 0
       },
       "published_at": "2026-12-26T17:23:59Z",
@@ -263,11 +263,11 @@
       "url": "https://github.com/quanliew28/baremetal.llm",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.397,
+      "score": 3.416,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 268
+        "github_stars": 277
       },
       "published_at": "2026-12-22T03:59:04Z",
       "summary": "The project introduces a custom Rust kernel that replaces traditional operating systems like Android and Linux to boot a phone directly into a language model. It runs Qwen3.5 on a POCO F3 phone without modifying permanent storage, while also supporting emulators and command-line use.",

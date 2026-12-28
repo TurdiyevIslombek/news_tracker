@@ -453,5 +453,18 @@
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
+  },
+  "2026-12-28": {
+    "headline": "Anthropic Faces Discussion Over Employee Comments on AI Lethal Authority, While New Research Advances AI Spatial Reasoning and Training Methods",
+    "basis": [
+      "arxiv:2612.34357",
+      "hn:51080871",
+      "web:3ad82c17e8319d0c",
+      "web:502c2948c8af568c",
+      "web:5837efec41d73713",
+      "web:73b3b05399e72be2"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
   }
 }

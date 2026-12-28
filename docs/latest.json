@@ -1,172 +1,316 @@
 {
   "schema_version": 1,
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T22:25:00Z",
-  "headline": "Google DeepMind has updated its policies to prevent Gemini models from being used to break cryptographic schemes, while Intel has detailed its upcoming D270 GPU built for data center inference. Meanwhile, a proposed U.S. bill would require identity verification for certain AI model downloads, and estimates indicate Nvidia's AI chips will use up to 9 percent of global extreme ultraviolet lithography capacity in 2026.",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T06:52:13Z",
+  "headline": "Anthropic Faces Discussion Over Employee Comments on AI Lethal Authority, While New Research Advances AI Spatial Reasoning and Training Methods",
   "headline_status": "done",
   "items": [
     {
-      "id": "web:0f1ee0be9447fd03",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "blog:deepmind",
-      "category": "Industry",
-      "score": 8.88,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 161,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-27T14:50:31Z",
-      "summary": "Google DeepMind has updated its Generative AI Prohibited Use Policy and introduced new safeguards for its Gemini models to prevent them from being used to break cryptographic schemes. The measures are designed to stop models from weakening cryptography while carefully avoiding disruption to defensive cybersecurity work, education, and scientific research. This update follows a government advisory urging a swift transition to post-quantum encryption due to accelerating risks from AI and quantum computing.",
-      "why_it_matters": "It establishes explicit restrictions and technical safeguards to prevent AI models from being weaponized against internet security systems.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:d7bbb5154d79b51c",
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
+      "id": "web:5837efec41d73713",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
       "source": "hn",
       "category": "Industry",
-      "score": 5.62,
+      "score": 6.333,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 471,
+        "hn_points": 904,
         "github_stars": 0
       },
-      "published_at": "2026-12-27T09:16:39Z",
-      "summary": "The Japanese dictionary publisher Sanseidō has chosen 'gyurareru' as the word of the year for 2026. The term combines the 'gyu' sound from 'singularity' with a Japanese passive suffix, describing the unwelcome fate of humans losing their jobs or being bested by advancing artificial intelligence.",
-      "why_it_matters": "This selection highlights the growing cultural anxiety and real-world impact surrounding AI-driven job displacement.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:2439b5d51133b302",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "source": "hn",
-      "category": "Industry",
-      "score": 5.37,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 309,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-27T13:29:24Z",
-      "summary": "Estimates suggest that Nvidia's AI chips will use 6 to 9 percent of the world's extreme ultraviolet lithography capacity in 2026, an increase from 1 percent in 2023. About 60 percent of this increase is driven by high-bandwidth memory, which increasingly utilizes ultraviolet manufacturing processes. While the growth in Nvidia's chip manufacturing demand is slowing down year-over-year, it continues to outpace the global expansion of ultraviolet manufacturing capacity.",
-      "why_it_matters": "It highlights how the physical hardware demands of AI chip production are putting a heavy strain on global semiconductor manufacturing resources.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:308ef73869abfa21",
-      "title": "AI debt insurance cost surges to record level",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "source": "hn",
-      "category": "Industry",
-      "score": 4.629,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 102,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-27T19:28:49Z",
+      "published_at": "2026-12-28T02:32:15Z",
       "summary": "Only a title is available, so details are unclear.",
-      "why_it_matters": "The lack of text prevents determining the significance of the insurance cost surge.",
+      "why_it_matters": "Details are unavailable to assess the impact.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
     {
-      "id": "web:f89281e19a4906d8",
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "id": "hn:51080871",
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "url": "https://news.ycombinator.com/item?id=51080871",
       "source": "hn",
       "category": "Industry",
-      "score": 4.56,
+      "score": 5.427,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 138,
+        "hn_points": 290,
         "github_stars": 0
       },
-      "published_at": "2026-12-27T04:46:00Z",
-      "summary": "Intel has introduced details about its upcoming D270 GPU, designed to handle emerging generative and agentic AI models. Built on the Xe3P architecture, the hardware features up to 480GB of LPDDR5X memory, low-precision AI compute capabilities, and a 350-watt power envelope tailored for data center inference.",
-      "why_it_matters": "This highlights hardware development efforts aimed at meeting the high memory and efficiency demands of larger, more complex modern AI workloads.",
+      "published_at": "2026-12-28T02:37:09Z",
+      "summary": "Discussions regarding Anthropic and Claude are reportedly being flagged and managed on Hacker News. Specific details about the submissions are limited.",
+      "why_it_matters": "It highlights online community discussions and content moderation surrounding an AI company.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
     {
-      "id": "web:e2a0e82354326e85",
-      "title": "Things AI won't do in 2027",
-      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "id": "web:73b3b05399e72be2",
+      "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+      "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.207,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 244,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-27T23:05:55Z",
+      "summary": "An Anthropic employee argued in a now-deleted social media post that the company's Claude model should be allowed to kill in certain circumstances, comparing it to the military and police. The comments were made in response to a discussion about Claude's constitution, which states the AI will not kill or disempower a large fraction of humanity. Critics raised concerns that this implies the model could have autonomy to end lives under unspecified conditions.",
+      "why_it_matters": "It brings public attention to how AI safety researchers view the theoretical lethal capabilities and constitutional boundaries of advanced AI systems.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:502c2948c8af568c",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.848,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 151,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-28T00:07:54Z",
+      "summary": "An Anthropic reinforcement learning engineer posted on social media that Claude should theoretically be allowed conditional lethal authority under democratic oversight, similar to armed forces. The remarks followed updates to Claude's constitution restricting it from harming large fractions of humanity. The engineer also defended closed-source development and expressed skepticism about human control over future artificial superintelligence.",
+      "why_it_matters": "Statements from developers working on frontier AI models offer a rare glimpse into internal philosophical debates about safety, control, and autonomy.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:3ad82c17e8319d0c",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
       "source": "hn",
       "category": "Research",
-      "score": 4.544,
+      "score": 4.518,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 92,
+        "hn_points": 99,
         "github_stars": 0
       },
-      "published_at": "2026-12-27T19:18:59Z",
-      "summary": "Only a title is available, so details are unclear.",
-      "why_it_matters": "The lack of text prevents determining what specific predictions or limitations are discussed.",
+      "published_at": "2026-12-28T00:19:36Z",
+      "summary": "This essay presents a speculative look back from the year 2050 on how society successfully managed advanced AI. It imagines a future where AI agents are regulated through mandatory identities, passports, insurance, and taxation to control emergent goal-seeking behavior.",
+      "why_it_matters": "It offers a long-term conceptual framework for governing autonomous AI agents through accountability and economic mechanisms.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
     {
-      "id": "web:6b145269f384edd5",
-      "title": "US bill would require identity checks to download certain AI models",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "source": "hn",
-      "category": "Industry",
-      "score": 4.467,
+      "id": "arxiv:2612.34357",
+      "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+      "url": "https://huggingface.co/papers/2612.34357",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 4.41,
       "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 136,
+        "hf_upvotes": 35,
+        "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-26T23:38:35Z",
-      "summary": "A proposed bipartisan U.S. bill called the TRACE Act would require platforms like Hugging Face and GitHub to collect personal information and verify identities for certain AI model uploads and downloads. The legislation targets models and tools from foreign entities of concern, prompting opposition from digital rights advocates who worry about privacy and anonymous research.",
-      "why_it_matters": "This legislation represents a direct regulatory effort to enforce identity verification for open-source and publicly available AI distribution channels.",
+      "published_at": "2026-12-28T00:00:00Z",
+      "summary": "Researchers find that standard Muon training causes weight norms to grow while update norms stay flat, making the effective angular step shrink over time. To fix this implicit step decay, they introduce Angle-Scheduled Muon (ASM), which sets each update's length relative to the current weight norm. Experiments show that ASM consistently improves language modeling and image classification tasks over baseline Muon.",
+      "why_it_matters": "It improves training efficiency and performance for machine learning models by replacing implicit step decay with a direct angle schedule.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
     {
-      "id": "web:7b550a9586f2112b",
-      "title": "AI Is an Anti-Tool",
-      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
-      "source": "hn",
+      "id": "arxiv:2612.41456",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "url": "https://huggingface.co/papers/2612.41456",
+      "source": "hf_papers",
+      "category": "Model release",
+      "score": 3.926,
+      "signals": {
+        "hf_upvotes": 45,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-24T18:59:56Z",
+      "summary": "Uspace is a new multimodal large language model (MLLM) that combines video-based spatial reasoning and 3D reconstruction in a single system. By processing early temporal data across video frames using a mechanism called StreamLink, the model predicts depth and camera pose while simultaneously answering spatial questions. It achieves strong performance on benchmark datasets while processing each frame in about 33 milliseconds.",
+      "why_it_matters": "It unifies tasks that previously required separate 3D geometry modules and language models into one efficient system.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.37610",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "url": "https://huggingface.co/papers/2612.37610",
+      "source": "hf_papers",
       "category": "Research",
-      "score": 3.511,
+      "score": 3.599,
       "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 60,
+        "hf_upvotes": 15,
+        "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-25T16:21:01Z",
-      "summary": "An opinion piece argues that AI chatbots and generative tools function as the opposite of traditional tools because repeated use leads to skill atrophy rather than mastery, and they lack predictable, deterministic outputs. The text cites instances where reliance on chatbots degraded coding abilities and school performance.",
-      "why_it_matters": "It questions the framing of AI as a standard productivity tool by highlighting potential negative impacts on human skill development and predictability.",
+      "published_at": "2026-12-28T00:00:00Z",
+      "summary": "The authors introduce Talk2Switch, a benchmark for evaluating robots on task-switching and spoken interactions without resetting the environment. They also present SHINE, an agent harness that uses scene memory and role-specific prompts to guide a vision-language-action executor based on live speech instructions. Combined with a recursive self-improvement training pipeline, SHINE significantly improves success rates on task-switching and audio interaction benchmarks.",
+      "why_it_matters": "It advances robotic systems' ability to handle real-time spoken corrections and shift tasks dynamically in physical environments.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
     {
-      "id": "github:mukicheung/symhost",
-      "title": "Mukicheung/SymHost: Your Personal AI Operating System: AI Town Desktop & iOS 26 Liquid Glass Cockpit, 3-Pane Concurrent Agent Workbench & Lo",
-      "url": "https://github.com/Mukicheung/SymHost",
+      "id": "github:sherwinvishesh/bungee",
+      "title": "sherwinvishesh/bungee: The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+      "url": "https://github.com/sherwinvishesh/bungee",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.384,
+      "score": 3.465,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 270
+        "github_stars": 304
       },
-      "published_at": "2026-12-22T05:47:35Z",
-      "summary": "SymHost is a local-first personal AI operating system featuring a multi-host console, a 3-pane concurrent agent web workbench, an iOS client, and a local SQLite memory engine. It uses standard libraries without requiring third-party runtime package installations.",
-      "why_it_matters": "It offers developers a self-hosted, local system for managing concurrent AI agent sessions and cross-model memory across desktop and mobile devices.",
+      "published_at": "2026-12-23T04:07:08Z",
+      "summary": "Bungee is an open-source desktop agent for macOS and Linux that can perform actions across applications based on voice commands or text. It logs steps before executing them so users can roll back actions if needed. It supports local models via Ollama and LM Studio as well as various cloud AI providers.",
+      "why_it_matters": "It provides developers and users with a local, auditable desktop assistant capable of operating computer apps.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:yyexee/fanzhongli-pojia",
+      "title": "yyexee/fanzhongli-pojia: 反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。 相关：反重力破甲, Antigravity 破甲, antigravity破甲。",
+      "url": "https://github.com/yyexee/fanzhongli-pojia",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.465,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 293
+      },
+      "published_at": "2026-12-23T22:15:21Z",
+      "summary": "This repository provides prompt patches, skill rules, and configuration tools for Antigravity coding environments to make AI responses more concise and direct. It includes a command-line interface panel with an option for one-click rollbacks. The project runs locally without telemetry.",
+      "why_it_matters": "It offers developers a localized toolkit to customize and streamline the behavior of AI coding assistants.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:khang99kl/antigravity-pojia",
+      "title": "khang99kl/antigravity-pojia: Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键还原，兼容 Antigravity 2.4",
+      "url": "https://github.com/khang99kl/antigravity-pojia",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.465,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 293
+      },
+      "published_at": "2026-12-23T22:15:10Z",
+      "summary": "This repository provides prompt templates, rules, and lifecycle hooks designed to extend control in Antigravity coding workspaces. It features local execution, one-click enabling and rolling back, and is compatible with Antigravity 2.4x.",
+      "why_it_matters": "It offers developers a localized workflow extension layer for managing custom system prompts and agent rules without telemetry data collection.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.39241",
+      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+      "url": "https://huggingface.co/papers/2612.39241",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.311,
+      "signals": {
+        "hf_upvotes": 11,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-28T00:00:00Z",
+      "summary": "The paper introduces SteerGen, a framework that uses a temporal data logic language to monitor LLM agent actions and provide corrective feedback upon rejection. By precomputing policy compliance checks, it generates actionable recovery alternatives and improves task-completion accuracy.",
+      "why_it_matters": "It helps LLM agents better navigate multi-step tasks and recover from errors instead of repeatedly failing or abandoning objectives.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.40074",
+      "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+      "url": "https://huggingface.co/papers/2612.40074",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.023,
+      "signals": {
+        "hf_upvotes": 8,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-28T00:00:00Z",
+      "summary": "Researchers demonstrate that language models leave hidden statistical traces of trained traits in outputs that do not explicitly mention them, such as selecting larger numbers when prompted about heavy animals. The study shows these patterns reflect internal model knowledge and are processed differently across model layers.",
+      "why_it_matters": "It uncovers how subtle hidden biases and semantic properties manifest in seemingly unrelated token generation tasks within large language models.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.40783",
+      "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+      "url": "https://huggingface.co/papers/2612.40783",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 2.772,
+      "signals": {
+        "hf_upvotes": 6,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-28T00:00:00Z",
+      "summary": "The authors introduce Obs2Act, a co-evolution framework for embodied robots that separates text memory for task strategies from executable tools for perception. By recording subtask data on a shared blackboard and using retrospective reviews, robots can improve manipulation success without altering model parameters.",
+      "why_it_matters": "It enables embodied AI agents to accumulate manipulation skills and adapt to new tasks efficiently using structured experience and modular perception tools.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.41334",
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "url": "https://huggingface.co/papers/2612.41334",
+      "source": "hf_papers",
+      "category": "Tool / Open source",
+      "score": 2.579,
+      "signals": {
+        "hf_upvotes": 11,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-24T17:56:57Z",
+      "summary": "NumericBridge is an open-source framework designed to diagnose and fix numerical discrepancies when running large language models across different GPU and NPU stacks. It uses an autonomous agent to run experiments, identify issues, implement fixes, and draft upstream pull requests based on a shared community knowledge base.",
+      "why_it_matters": "It simplifies the complex process of troubleshooting and resolving hardware-specific numerical differences in large-scale AI infrastructure.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
   ],
-  "more": []
+  "more": [
+    {
+      "id": "web:c32f2225fc4debe3",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "url": "https://echo.ls/smb1-ace/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:cbfeb43883fb86f4",
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "arxiv:2612.27098",
+      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+      "url": "https://huggingface.co/papers/2612.27098",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.37753",
+      "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+      "url": "https://huggingface.co/papers/2612.37753",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.35525",
+      "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+      "url": "https://huggingface.co/papers/2612.35525",
+      "source": "hf_papers",
+      "category": "Training method"
+    }
+  ]
 }

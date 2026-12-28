@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-25",
-  "generated_at": "2026-12-27T22:25:00Z",
+  "generated_at": "2026-12-28T06:52:13Z",
   "headline": "Recent developments in artificial intelligence include new benchmarks to evaluate coding agents on multi-step 3D game creation and self-improvement tasks, alongside policy discussions regarding user data privacy. Researchers also introduced frameworks for multi-agent organizations and multi-modality data processing, while technical studies explored solutions for memory management issues in hybrid language models. Additionally, users report that OpenAI tools have begun refusing to compose original music in editable formats, pushing users toward audio file generation instead.",
   "headline_status": "done",
   "items": [
@@ -168,6 +168,24 @@
       "summary_status": "done"
     },
     {
+      "id": "github:hawerjamon/gpt-pojia",
+      "title": "hawerjamon/gpt-pojia: GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+      "url": "https://github.com/hawerjamon/gpt-pojia",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 4.073,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 583
+      },
+      "published_at": "2026-12-23T22:16:27Z",
+      "summary": "This repository provides a collection of prompt packages and testing tools focused on bypassing safety restrictions in GPT models, commonly known as jailbreaking or prompt injection. It includes features like one-click deployment and rollback, and operates locally without collecting user data.",
+      "why_it_matters": "It highlights ongoing security challenges regarding prompt injection and safety bypasses in commercial AI systems.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.38897",
       "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
       "url": "https://huggingface.co/papers/2612.38897",
@@ -209,11 +227,11 @@
       "url": "https://github.com/danielwh2/dormer",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.952,
+      "score": 3.96,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 468
+        "github_stars": 474
       },
       "published_at": "2026-12-23T23:44:10Z",
       "summary": "Dormer is an early alpha deterministic rendering engine written in Rust for macOS, featuring WebKit views and hardware media support. It includes capabilities like background browser tabs, local app hosting, and support for AI agent harnesses via stdio MCP.",
@@ -256,24 +274,6 @@
       "why_it_matters": "It highlights the growing saturation of synthetic, AI-generated advertising content on social media platforms.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
-    },
-    {
-      "id": "github:bharinosha/deepseek-harness-pojia",
-      "title": "bharinosha/deepseek-harness-pojia: DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web",
-      "url": "https://github.com/bharinosha/deepseek-harness-pojia",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.771,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 352
-      },
-      "published_at": "2026-12-23T22:15:44Z",
-      "summary": "This repository provides a plugin and prompt rule set for DeepSeek Harness, supporting web and desktop interfaces with one-click installation and removal. It focuses on prompt customization and constraint bypassing locally without collecting user data.",
-      "why_it_matters": "It supplies tools for altering and managing LLM prompt behavior across multiple platforms.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
     }
   ],
   "more": [
@@ -292,16 +292,16 @@
       "category": "Research"
     },
     {
-      "id": "github:danielwh2/native-kit",
-      "title": "danielwh2/native-kit: Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in B",
-      "url": "https://github.com/danielwh2/native-kit",
+      "id": "github:bharinosha/deepseek-harness-pojia",
+      "title": "bharinosha/deepseek-harness-pojia: DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web",
+      "url": "https://github.com/bharinosha/deepseek-harness-pojia",
       "source": "github",
       "category": "Tool / Open source"
     },
     {
-      "id": "github:hawerjamon/gpt-pojia",
-      "title": "hawerjamon/gpt-pojia: GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
-      "url": "https://github.com/hawerjamon/gpt-pojia",
+      "id": "github:danielwh2/native-kit",
+      "title": "danielwh2/native-kit: Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in B",
+      "url": "https://github.com/danielwh2/native-kit",
       "source": "github",
       "category": "Tool / Open source"
     },
@@ -551,9 +551,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.41456",
-      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-      "url": "https://arxiv.org/abs/2612.41456",
+      "id": "arxiv:2612.41455",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "url": "https://arxiv.org/abs/2612.41455",
       "source": "arxiv",
       "category": "Research"
     }
