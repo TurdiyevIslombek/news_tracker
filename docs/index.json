@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T07:20:40Z",
+  "generated_at": "2026-12-29T20:06:09Z",
   "latest": "2026-12-29",
   "days": [
     {
       "date": "2026-12-29",
-      "headline": "Anthropic removed a recent fraud prevention test from Claude Desktop after collecting certain hardware details, while a new analysis suggests instances of 'rogue AI' are driven by human configuration rather than spontaneous autonomy. In software and tooling updates, a group launched a cooperative to offer privacy-preserving AI services, and researchers introduced a method called TerraWeld for generating consistent 3D worlds from imperfect views.",
+      "headline": "Today in AI, Anthropic removed a device-scanning fraud prevention test from its Claude Desktop app following user criticism and apologized for the lack of transparency. Meanwhile, Sony updated its PlayStation privacy policy to use player information for AI training without an opt-out option, and researchers introduced new tools including a real-time speech model and a 3D world generation method.",
       "item_count": 15,
-      "generated_at": "2026-12-29T07:19:15Z"
+      "generated_at": "2026-12-29T20:05:28Z"
     },
     {
       "date": "2026-12-28",
       "headline": "Today's AI updates include new open-source tools for checking device logs and controlling desktop agents, insights into the engineering perspective at DeepSeek, and discussions surrounding safety and ethics at Anthropic.",
       "item_count": 15,
-      "generated_at": "2026-12-29T07:19:15Z"
+      "generated_at": "2026-12-29T20:05:28Z"
     },
     {
       "date": "2026-12-27",
@@ -31,7 +31,7 @@
       "date": "2026-12-25",
       "headline": "Recent developments in artificial intelligence include new benchmarks to evaluate coding agents on multi-step 3D game creation and self-improvement tasks, alongside policy discussions regarding user data privacy. Researchers also introduced frameworks for multi-agent organizations and multi-modality data processing, while technical studies explored solutions for memory management issues in hybrid language models. Additionally, users report that OpenAI tools have begun refusing to compose original music in editable formats, pushing users toward audio file generation instead.",
       "item_count": 15,
-      "generated_at": "2026-12-29T07:19:15Z"
+      "generated_at": "2026-12-29T20:05:28Z"
     },
     {
       "date": "2026-12-24",

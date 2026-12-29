@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-28",
-  "generated_at": "2026-12-29T07:19:15Z",
+  "generated_at": "2026-12-29T20:05:28Z",
   "headline": "Today's AI updates include new open-source tools for checking device logs and controlling desktop agents, insights into the engineering perspective at DeepSeek, and discussions surrounding safety and ethics at Anthropic.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
       "source": "hn",
       "category": "Industry",
-      "score": 6.952,
+      "score": 6.971,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 2983,
+        "hn_points": 3056,
         "github_stars": 0
       },
       "published_at": "2026-12-28T02:32:15Z",
@@ -29,10 +29,10 @@
       "url": "https://twitter.com/centendwiz/status/2137249654743941211",
       "source": "hn",
       "category": "Industry",
-      "score": 6.795,
+      "score": 6.824,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1964,
+        "hn_points": 2036,
         "github_stars": 0
       },
       "published_at": "2026-12-28T12:36:17Z",
@@ -47,10 +47,10 @@
       "url": "https://github.com/LayoutXML/Umber-Finch-check",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 6.345,
+      "score": 6.525,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 891,
+        "hn_points": 1116,
         "github_stars": 0
       },
       "published_at": "2026-12-28T20:36:56Z",
@@ -65,10 +65,10 @@
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "source": "hn",
       "category": "Industry",
-      "score": 5.845,
+      "score": 6.293,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 488,
+        "hn_points": 855,
         "github_stars": 0
       },
       "published_at": "2026-12-28T19:51:59Z",
@@ -83,10 +83,10 @@
       "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
       "source": "hn",
       "category": "Industry",
-      "score": 5.637,
+      "score": 5.655,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 613,
+        "hn_points": 627,
         "github_stars": 0
       },
       "published_at": "2026-12-27T23:05:55Z",
@@ -101,9 +101,9 @@
       "url": "https://huggingface.co/papers/2612.41456",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.571,
+      "score": 4.635,
       "signals": {
-        "hf_upvotes": 90,
+        "hf_upvotes": 96,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -119,9 +119,9 @@
       "url": "https://huggingface.co/papers/2612.34357",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.556,
+      "score": 4.624,
       "signals": {
-        "hf_upvotes": 56,
+        "hf_upvotes": 60,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -132,32 +132,14 @@
       "summary_status": "done"
     },
     {
-      "id": "github:sherwinvishesh/bungee",
-      "title": "sherwinvishesh/bungee: The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
-      "url": "https://github.com/sherwinvishesh/bungee",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.948,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 695
-      },
-      "published_at": "2026-12-23T04:07:08Z",
-      "summary": "Bungee is an open-source desktop agent for macOS and Linux that can perform actions across applications based on voice commands or text. It logs steps before executing them so users can roll back actions if needed. It supports local models via Ollama and LM Studio as well as various cloud AI providers.",
-      "why_it_matters": "It provides developers and users with a local, auditable desktop assistant capable of operating computer apps.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.37610",
       "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
       "url": "https://huggingface.co/papers/2612.37610",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.947,
+      "score": 4.04,
       "signals": {
-        "hf_upvotes": 30,
+        "hf_upvotes": 33,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -168,16 +150,34 @@
       "summary_status": "done"
     },
     {
+      "id": "github:sherwinvishesh/bungee",
+      "title": "sherwinvishesh/bungee: The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+      "url": "https://github.com/sherwinvishesh/bungee",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.958,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 707
+      },
+      "published_at": "2026-12-23T04:07:08Z",
+      "summary": "Bungee is an open-source desktop agent for macOS and Linux that can perform actions across applications based on voice commands or text. It logs steps before executing them so users can roll back actions if needed. It supports local models via Ollama and LM Studio as well as various cloud AI providers.",
+      "why_it_matters": "It provides developers and users with a local, auditable desktop assistant capable of operating computer apps.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "github:alesha-pro/tundra",
       "title": "alesha-pro/Tundra: Ampere-first LLM inference engine.",
       "url": "https://github.com/alesha-pro/Tundra",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.652,
+      "score": 3.73,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 331
+        "github_stars": 377
       },
       "published_at": "2026-12-26T08:00:49Z",
       "summary": "Tundra is an open-source language model inference engine tuned natively for NVIDIA Ampere GPUs on Linux and Windows. It allows users to run local models on hardware they already own, supporting features like tensor parallelism, offloading layers to RAM or NVMe, and providing an OpenAI- and Anthropic-compatible API. Prebuilt packages include support for standard and uncensored model variants.",
@@ -186,20 +186,20 @@
       "summary_status": "done"
     },
     {
-      "id": "github:yyexee/fanzhongli-pojia",
-      "title": "yyexee/fanzhongli-pojia: 反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。 相关：反重力破甲, Antigravity 破甲, antigravity破甲。",
-      "url": "https://github.com/yyexee/fanzhongli-pojia",
+      "id": "github:khang99kl/antigravity-pojia",
+      "title": "khang99kl/antigravity-pojia: Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键还原，兼容 Antigravity 2.4",
+      "url": "https://github.com/khang99kl/antigravity-pojia",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.45,
+      "score": 3.484,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 296
+        "github_stars": 313
       },
-      "published_at": "2026-12-23T22:15:21Z",
-      "summary": "This repository provides prompt patches, skill rules, and configuration tools for Antigravity coding environments to make AI responses more concise and direct. It includes a command-line interface panel with an option for one-click rollbacks. The project runs locally without telemetry.",
-      "why_it_matters": "It offers developers a localized toolkit to customize and streamline the behavior of AI coding assistants.",
+      "published_at": "2026-12-23T22:15:10Z",
+      "summary": "This repository provides prompt templates, rules, and lifecycle hooks designed to extend control in Antigravity coding workspaces. It features local execution, one-click enabling and rolling back, and is compatible with Antigravity 2.4x.",
+      "why_it_matters": "It offers developers a localized workflow extension layer for managing custom system prompts and agent rules without telemetry data collection.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -209,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.39241",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.347,
+      "score": 3.458,
       "signals": {
-        "hf_upvotes": 16,
+        "hf_upvotes": 18,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -222,32 +222,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.27098",
-      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
-      "url": "https://huggingface.co/papers/2612.27098",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 3.152,
-      "signals": {
-        "hf_upvotes": 13,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-28T00:00:00Z",
-      "summary": "Researchers introduced Skydive Duo, a differentiable latent bridging framework that connects a frozen large language model with a lightweight speech tower using layer-wise low-rank projections. This approach avoids brute-force alignment or discrete text harnesses, enabling real-time unified speech understanding, full-duplex dialogue, and multi-modal integration with video and policy models. The method updates fewer than 1% of parameters while maintaining text-path performance and reducing trainable parameter overhead.",
-      "why_it_matters": "It offers a more efficient way to give foundation models real-time speech and multi-modal capabilities without degrading their core reasoning abilities.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.37545",
       "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
       "url": "https://huggingface.co/papers/2612.37545",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.152,
+      "score": 3.404,
       "signals": {
-        "hf_upvotes": 13,
+        "hf_upvotes": 17,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -258,20 +240,38 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.40783",
-      "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
-      "url": "https://huggingface.co/papers/2612.40783",
+      "id": "arxiv:2612.27098",
+      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+      "url": "https://huggingface.co/papers/2612.27098",
       "source": "hf_papers",
       "category": "Research",
-      "score": 2.998,
+      "score": 3.286,
       "signals": {
-        "hf_upvotes": 11,
+        "hf_upvotes": 15,
         "hn_points": 0,
         "github_stars": 0
       },
       "published_at": "2026-12-28T00:00:00Z",
-      "summary": "The authors introduce Obs2Act, a co-evolution framework for embodied robots that separates text memory for task strategies from executable tools for perception. By recording subtask data on a shared blackboard and using retrospective reviews, robots can improve manipulation success without altering model parameters.",
-      "why_it_matters": "It enables embodied AI agents to accumulate manipulation skills and adapt to new tasks efficiently using structured experience and modular perception tools.",
+      "summary": "Researchers introduced Skydive Duo, a differentiable latent bridging framework that connects a frozen large language model with a lightweight speech tower using layer-wise low-rank projections. This approach avoids brute-force alignment or discrete text harnesses, enabling real-time unified speech understanding, full-duplex dialogue, and multi-modal integration with video and policy models. The method updates fewer than 1% of parameters while maintaining text-path performance and reducing trainable parameter overhead.",
+      "why_it_matters": "It offers a more efficient way to give foundation models real-time speech and multi-modal capabilities without degrading their core reasoning abilities.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.40074",
+      "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+      "url": "https://huggingface.co/papers/2612.40074",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.078,
+      "signals": {
+        "hf_upvotes": 12,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-28T00:00:00Z",
+      "summary": "Researchers demonstrate that language models leave hidden statistical traces of trained traits in outputs that do not explicitly mention them, such as selecting larger numbers when prompted about heavy animals. The study shows these patterns reflect internal model knowledge and are processed differently across model layers.",
+      "why_it_matters": "It uncovers how subtle hidden biases and semantic properties manifest in seemingly unrelated token generation tasks within large language models.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
@@ -355,16 +355,16 @@
       "category": "Industry"
     },
     {
-      "id": "github:khang99kl/antigravity-pojia",
-      "title": "khang99kl/antigravity-pojia: Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键还原，兼容 Antigravity 2.4",
-      "url": "https://github.com/khang99kl/antigravity-pojia",
+      "id": "github:yyexee/fanzhongli-pojia",
+      "title": "yyexee/fanzhongli-pojia: 反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。 相关：反重力破甲, Antigravity 破甲, antigravity破甲。",
+      "url": "https://github.com/yyexee/fanzhongli-pojia",
       "source": "github",
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.40074",
-      "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
-      "url": "https://huggingface.co/papers/2612.40074",
+      "id": "arxiv:2612.40783",
+      "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+      "url": "https://huggingface.co/papers/2612.40783",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -404,13 +404,6 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.41448",
-      "title": "Motion World Models for Robot Control",
-      "url": "https://huggingface.co/papers/2612.41448",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.40750",
       "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
       "url": "https://huggingface.co/papers/2612.40750",
@@ -418,9 +411,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.40423",
-      "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
-      "url": "https://huggingface.co/papers/2612.40423",
+      "id": "arxiv:2612.41448",
+      "title": "Motion World Models for Robot Control",
+      "url": "https://huggingface.co/papers/2612.41448",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -428,6 +421,13 @@
       "id": "arxiv:2612.40471",
       "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
       "url": "https://huggingface.co/papers/2612.40471",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.40423",
+      "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+      "url": "https://huggingface.co/papers/2612.40423",
       "source": "hf_papers",
       "category": "Research"
     }

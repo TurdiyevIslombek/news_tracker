@@ -468,14 +468,14 @@
     "status": "done"
   },
   "2026-12-29": {
-    "headline": "Anthropic removed a recent fraud prevention test from Claude Desktop after collecting certain hardware details, while a new analysis suggests instances of 'rogue AI' are driven by human configuration rather than spontaneous autonomy. In software and tooling updates, a group launched a cooperative to offer privacy-preserving AI services, and researchers introduced a method called TerraWeld for generating consistent 3D worlds from imperfect views.",
+    "headline": "Today in AI, Anthropic removed a device-scanning fraud prevention test from its Claude Desktop app following user criticism and apologized for the lack of transparency. Meanwhile, Sony updated its PlayStation privacy policy to use player information for AI training without an opt-out option, and researchers introduced new tools including a real-time speech model and a 3D world generation method.",
     "basis": [
-      "arxiv:2612.42213",
+      "github:andrew-babo/gflow4ai",
       "web:02098b1a61cb41f2",
       "web:0ee1ce9f9388b87d",
-      "web:7a2c0125556611ed",
-      "web:8618b92c0e477fcb",
-      "web:93f2632c36eb44e0"
+      "web:267d9a2dafc27024",
+      "web:275a1740d585090f",
+      "web:6f243d75f71e6f8a"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
