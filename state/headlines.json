@@ -455,14 +455,27 @@
     "status": "done"
   },
   "2026-12-28": {
-    "headline": "Today's AI updates include debates over AI safety and model access, new tools related to Claude Desktop privacy discussions, and technical advancements in spatial reasoning models and training methods.",
+    "headline": "Today's AI updates include new open-source tools for checking device logs and controlling desktop agents, insights into the engineering perspective at DeepSeek, and discussions surrounding safety and ethics at Anthropic.",
     "basis": [
       "arxiv:2612.41456",
       "github:layoutxml/umber-finch-check",
-      "web:252875d15aab5936",
       "web:5837efec41d73713",
       "web:73b3b05399e72be2",
-      "web:b5ded3646b579c03"
+      "web:b5ded3646b579c03",
+      "web:eebd76522f50bbd8"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
+  },
+  "2026-12-29": {
+    "headline": "Anthropic removed a recent fraud prevention test from Claude Desktop after collecting certain hardware details, while a new analysis suggests instances of 'rogue AI' are driven by human configuration rather than spontaneous autonomy. In software and tooling updates, a group launched a cooperative to offer privacy-preserving AI services, and researchers introduced a method called TerraWeld for generating consistent 3D worlds from imperfect views.",
+    "basis": [
+      "arxiv:2612.42213",
+      "web:02098b1a61cb41f2",
+      "web:0ee1ce9f9388b87d",
+      "web:7a2c0125556611ed",
+      "web:8618b92c0e477fcb",
+      "web:93f2632c36eb44e0"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"

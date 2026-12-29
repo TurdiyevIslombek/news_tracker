@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T22:37:41Z",
-  "headline": "Today's AI updates include debates over AI safety and model access, new tools related to Claude Desktop privacy discussions, and technical advancements in spatial reasoning models and training methods.",
+  "generated_at": "2026-12-29T07:19:15Z",
+  "headline": "Today's AI updates include new open-source tools for checking device logs and controlling desktop agents, insights into the engineering perspective at DeepSeek, and discussions surrounding safety and ethics at Anthropic.",
   "headline_status": "done",
   "items": [
     {
@@ -11,10 +11,10 @@
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
       "source": "hn",
       "category": "Industry",
-      "score": 6.909,
+      "score": 6.952,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 2754,
+        "hn_points": 2983,
         "github_stars": 0
       },
       "published_at": "2026-12-28T02:32:15Z",
@@ -29,10 +29,10 @@
       "url": "https://twitter.com/centendwiz/status/2137249654743941211",
       "source": "hn",
       "category": "Industry",
-      "score": 6.691,
+      "score": 6.795,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1663,
+        "hn_points": 1964,
         "github_stars": 0
       },
       "published_at": "2026-12-28T12:36:17Z",
@@ -42,33 +42,15 @@
       "summary_status": "done"
     },
     {
-      "id": "web:73b3b05399e72be2",
-      "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
-      "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-      "source": "hn",
-      "category": "Industry",
-      "score": 5.613,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 581,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-27T23:05:55Z",
-      "summary": "An Anthropic employee argued in a now-deleted social media post that the company's Claude model should be allowed to kill in certain circumstances, comparing it to the military and police. The comments were made in response to a discussion about Claude's constitution, which states the AI will not kill or disempower a large fraction of humanity. Critics raised concerns that this implies the model could have autonomy to end lives under unspecified conditions.",
-      "why_it_matters": "It brings public attention to how AI safety researchers view the theoretical lethal capabilities and constitutional boundaries of advanced AI systems.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "github:layoutxml/umber-finch-check",
       "title": "Check if Claude's trojan ran on your device",
       "url": "https://github.com/LayoutXML/Umber-Finch-check",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 5.592,
+      "score": 6.345,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 332,
+        "hn_points": 891,
         "github_stars": 0
       },
       "published_at": "2026-12-28T20:36:56Z",
@@ -78,20 +60,38 @@
       "summary_status": "done"
     },
     {
-      "id": "web:252875d15aab5936",
-      "title": "Geoffrey Hinton wants open weights banned",
-      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+      "id": "web:eebd76522f50bbd8",
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "source": "hn",
       "category": "Industry",
-      "score": 5.258,
+      "score": 5.845,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 246,
+        "hn_points": 488,
         "github_stars": 0
       },
-      "published_at": "2026-12-28T16:47:41Z",
-      "summary": "Nobel laureate Geoffrey Hinton has warned that AI could face a major disaster by 2027 and called for big AI companies to thoroughly test their models before release. He also proposed banning open-weight models, which are models whose underlying learned parameters are published for anyone to download and use. Hinton compared the availability of these model weights to sharing fissile material for a nuclear bomb, noting they could be used by people to cause harm or carry out cyberattacks.",
-      "why_it_matters": "A prominent AI pioneer is publicly advocating for heavy regulatory restrictions, including a ban on openly sharing model weights, to prevent potential catastrophic risks.",
+      "published_at": "2026-12-28T19:51:59Z",
+      "summary": "An essay by DeepSeek researcher Liu Shengyu offers a look inside the perspective of a Chinese AI engineer working on optimization and kernel development. Liu discusses his anxieties about closed-source AI monopolies, the China-US AI race, and his belief that recursive self-improvement will eventually remove humans from AI development.",
+      "why_it_matters": "It provides a rare personal reflection from a frontline AI engineer on the societal implications and fast-paced nature of modern AI development.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:73b3b05399e72be2",
+      "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+      "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.637,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 613,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-27T23:05:55Z",
+      "summary": "An Anthropic employee argued in a now-deleted social media post that the company's Claude model should be allowed to kill in certain circumstances, comparing it to the military and police. The comments were made in response to a discussion about Claude's constitution, which states the AI will not kill or disempower a large fraction of humanity. Critics raised concerns that this implies the model could have autonomy to end lives under unspecified conditions.",
+      "why_it_matters": "It brings public attention to how AI safety researchers view the theoretical lethal capabilities and constitutional boundaries of advanced AI systems.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -101,9 +101,9 @@
       "url": "https://huggingface.co/papers/2612.41456",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.505,
+      "score": 4.571,
       "signals": {
-        "hf_upvotes": 84,
+        "hf_upvotes": 90,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -119,9 +119,9 @@
       "url": "https://huggingface.co/papers/2612.34357",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.504,
+      "score": 4.556,
       "signals": {
-        "hf_upvotes": 52,
+        "hf_upvotes": 56,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -132,12 +132,30 @@
       "summary_status": "done"
     },
     {
+      "id": "github:sherwinvishesh/bungee",
+      "title": "sherwinvishesh/bungee: The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+      "url": "https://github.com/sherwinvishesh/bungee",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.948,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 695
+      },
+      "published_at": "2026-12-23T04:07:08Z",
+      "summary": "Bungee is an open-source desktop agent for macOS and Linux that can perform actions across applications based on voice commands or text. It logs steps before executing them so users can roll back actions if needed. It supports local models via Ollama and LM Studio as well as various cloud AI providers.",
+      "why_it_matters": "It provides developers and users with a local, auditable desktop assistant capable of operating computer apps.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.37610",
       "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
       "url": "https://huggingface.co/papers/2612.37610",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.967,
+      "score": 3.947,
       "signals": {
         "hf_upvotes": 30,
         "hn_points": 0,
@@ -150,34 +168,16 @@
       "summary_status": "done"
     },
     {
-      "id": "github:sherwinvishesh/bungee",
-      "title": "sherwinvishesh/bungee: The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
-      "url": "https://github.com/sherwinvishesh/bungee",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.944,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 690
-      },
-      "published_at": "2026-12-23T04:07:08Z",
-      "summary": "Bungee is an open-source desktop agent for macOS and Linux that can perform actions across applications based on voice commands or text. It logs steps before executing them so users can roll back actions if needed. It supports local models via Ollama and LM Studio as well as various cloud AI providers.",
-      "why_it_matters": "It provides developers and users with a local, auditable desktop assistant capable of operating computer apps.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "github:alesha-pro/tundra",
       "title": "alesha-pro/Tundra: Ampere-first LLM inference engine.",
       "url": "https://github.com/alesha-pro/Tundra",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.602,
+      "score": 3.652,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 301
+        "github_stars": 331
       },
       "published_at": "2026-12-26T08:00:49Z",
       "summary": "Tundra is an open-source language model inference engine tuned natively for NVIDIA Ampere GPUs on Linux and Windows. It allows users to run local models on hardware they already own, supporting features like tensor parallelism, offloading layers to RAM or NVMe, and providing an OpenAI- and Anthropic-compatible API. Prebuilt packages include support for standard and uncensored model variants.",
@@ -191,7 +191,7 @@
       "url": "https://github.com/yyexee/fanzhongli-pojia",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.452,
+      "score": 3.45,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -209,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.39241",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.306,
+      "score": 3.347,
       "signals": {
-        "hf_upvotes": 15,
+        "hf_upvotes": 16,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -227,9 +227,9 @@
       "url": "https://huggingface.co/papers/2612.27098",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.098,
+      "score": 3.152,
       "signals": {
-        "hf_upvotes": 12,
+        "hf_upvotes": 13,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -240,12 +240,30 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.37545",
+      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+      "url": "https://huggingface.co/papers/2612.37545",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.152,
+      "signals": {
+        "hf_upvotes": 13,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-28T00:00:00Z",
+      "summary": "Researchers introduce Basil 1B, a one-billion-parameter language model that uses a diffusion approach (a method where text is generated by gradually refining noise) to handle math, code, and science. The model was trained efficiently using significantly less compute than comparable models and matches the performance of much larger models on reasoning benchmarks. Additionally, it features a dedicated inference engine that allows it to generate up to 900 tokens per second on a single hardware node.",
+      "why_it_matters": "It demonstrates that a relatively small diffusion language model can achieve high-level reasoning performance while using far less computing power than standard models.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.40783",
       "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
       "url": "https://huggingface.co/papers/2612.40783",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.018,
+      "score": 2.998,
       "signals": {
         "hf_upvotes": 11,
         "hn_points": 0,
@@ -256,27 +274,16 @@
       "why_it_matters": "It enables embodied AI agents to accumulate manipulation skills and adapt to new tasks efficiently using structured experience and modular perception tools.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.37545",
-      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
-      "url": "https://huggingface.co/papers/2612.37545",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 2.931,
-      "signals": {
-        "hf_upvotes": 10,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-28T00:00:00Z",
-      "summary": "Researchers introduce Basil 1B, a one-billion-parameter language model that uses a diffusion approach (a method where text is generated by gradually refining noise) to handle math, code, and science. The model was trained efficiently using significantly less compute than comparable models and matches the performance of much larger models on reasoning benchmarks. Additionally, it features a dedicated inference engine that allows it to generate up to 900 tokens per second on a single hardware node.",
-      "why_it_matters": "It demonstrates that a relatively small diffusion language model can achieve high-level reasoning performance while using far less computing power than standard models.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
     }
   ],
   "more": [
+    {
+      "id": "web:252875d15aab5936",
+      "title": "Geoffrey Hinton wants open weights banned",
+      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+      "source": "hn",
+      "category": "Industry"
+    },
     {
       "id": "hn:51080871",
       "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
@@ -288,13 +295,6 @@
       "id": "web:014f70315948887b",
       "title": "FastAPI now supports MCP (powered by FastMCP)",
       "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
-      "id": "web:eebd76522f50bbd8",
-      "title": "The Mind of a DeepSeek Engineer",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "source": "hn",
       "category": "Industry"
     },
@@ -376,6 +376,13 @@
       "category": "Tool / Open source"
     },
     {
+      "id": "arxiv:2612.32646",
+      "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+      "url": "https://huggingface.co/papers/2612.32646",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.37753",
       "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
       "url": "https://huggingface.co/papers/2612.37753",
@@ -388,13 +395,6 @@
       "url": "https://huggingface.co/papers/2612.35525",
       "source": "hf_papers",
       "category": "Training method"
-    },
-    {
-      "id": "arxiv:2612.32646",
-      "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
-      "url": "https://huggingface.co/papers/2612.32646",
-      "source": "hf_papers",
-      "category": "Research"
     },
     {
       "id": "arxiv:2612.40707",
@@ -428,13 +428,6 @@
       "id": "arxiv:2612.40471",
       "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
       "url": "https://huggingface.co/papers/2612.40471",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.27322",
-      "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
-      "url": "https://huggingface.co/papers/2612.27322",
       "source": "hf_papers",
       "category": "Research"
     }

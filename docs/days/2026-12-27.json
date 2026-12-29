@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-27",
-  "generated_at": "2026-12-28T22:37:41Z",
+  "generated_at": "2026-12-29T07:19:15Z",
   "headline": "Google DeepMind has updated its policies to prevent Gemini models from being used to break cryptographic schemes, while Intel has detailed its upcoming D270 GPU built for data center inference. Meanwhile, a proposed U.S. bill would require identity verification for certain AI model downloads, and estimates indicate Nvidia's AI chips will use up to 9 percent of global extreme ultraviolet lithography capacity in 2026.",
   "headline_status": "done",
   "items": [
@@ -29,10 +29,10 @@
       "url": "https://www.nippon.com/en/articles/-/58275",
       "source": "hn",
       "category": "Industry",
-      "score": 5.738,
+      "score": 5.741,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 567,
+        "hn_points": 569,
         "github_stars": 0
       },
       "published_at": "2026-12-27T09:16:39Z",
@@ -47,10 +47,10 @@
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "source": "hn",
       "category": "Industry",
-      "score": 5.602,
+      "score": 5.607,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 431,
+        "hn_points": 434,
         "github_stars": 0
       },
       "published_at": "2026-12-27T13:29:24Z",

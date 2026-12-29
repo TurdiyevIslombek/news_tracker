@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-24",
-  "generated_at": "2026-12-28T22:37:41Z",
+  "generated_at": "2026-12-29T07:19:15Z",
   "headline": "Nvidia shifts focus toward building open frontier AI models for specialized sectors, while open-source advocates organize a coalition in Washington to influence incoming regulations. Meanwhile, new research introduces specialized memory models and evaluation benchmarks to help AI agents manage long-term tasks and browser interactions.",
   "headline_status": "done",
   "items": [
@@ -173,11 +173,11 @@
       "url": "https://github.com/zeeekh35k/deepseek-pojia",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.609,
+      "score": 4.611,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 958
+        "github_stars": 961
       },
       "published_at": "2026-12-23T22:15:33Z",
       "summary": "This repository provides prompt presets, rules, and configurations aimed at bypassing restrictions or jailbreaking DeepSeek and related AI models. It includes features like multi-round re-anchoring and cold-start preheating.",

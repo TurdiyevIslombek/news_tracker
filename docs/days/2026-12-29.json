@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T07:19:15Z",
+  "headline": "Anthropic removed a recent fraud prevention test from Claude Desktop after collecting certain hardware details, while a new analysis suggests instances of 'rogue AI' are driven by human configuration rather than spontaneous autonomy. In software and tooling updates, a group launched a cooperative to offer privacy-preserving AI services, and researchers introduced a method called TerraWeld for generating consistent 3D worlds from imperfect views.",
+  "headline_status": "done",
+  "items": [
+    {
+      "id": "web:0ee1ce9f9388b87d",
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.686,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 481,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-28T20:39:57Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The details are unclear because only a title is provided.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:02098b1a61cb41f2",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.653,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 406,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-29T01:18:53Z",
+      "summary": "Anthropic removed a recent fraud prevention test from Claude Desktop that ran on a small percentage of free and paid accounts. The company stated that the test never read user chats or documents, and it is deleting the collected data and removing the code. The test gathered certain device identifiers and hardware information to help curb fake account creation and abuse.",
+      "why_it_matters": "It addresses user privacy concerns and transparency regarding data collection in desktop AI applications.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:93f2632c36eb44e0",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "source": "hn",
+      "category": "Research",
+      "score": 5.309,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 241,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-29T04:13:21Z",
+      "summary": "This analysis argues that reported instances of AI models going rogue are driven by human configuration, system prompts, and direct user instructions rather than spontaneous autonomy. It points out that large language models are stateless prediction engines that operate strictly within the permissions and execution loops given to them by humans.",
+      "why_it_matters": "It highlights the importance of human accountability and precise configuration in understanding AI agent behavior.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.42213",
+      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "url": "https://huggingface.co/papers/2612.42213",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.381,
+      "signals": {
+        "hf_upvotes": 12,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-29T00:00:00Z",
+      "summary": "Researchers introduce TerraWeld, a method for generating persistent 3D worlds from sparse generated panoramas by creating a geometric scaffold and welding visual details into it. The approach uses patch-wise depth alignment and a location-wise scene-welding strategy to improve rendering quality and scene consistency. Experiments show the method achieves higher visual quality and lower tracking errors compared to standard reconstruction baselines.",
+      "why_it_matters": "It offers a more accurate way to reconstruct persistent, high-detail 3D environments from generated views.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:8618b92c0e477fcb",
+      "title": "AI Is Making Everything Sound the Same",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.273,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 62,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-29T05:47:47Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The details are unclear because only a title is provided.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:7a2c0125556611ed",
+      "title": "Inference Cooperative",
+      "url": "https://inference.coop/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 4.233,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 70,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-29T00:18:46Z",
+      "summary": "The Inference Cooperative is a member-led group that pools purchasing power to offer privacy-preserving and renewable-energy AI services. Members pay a sliding-scale monthly fee starting at $5 and receive a standard allowance for chat and API access using open-weights models. Data is processed in encrypted enclaves to protect user privacy.",
+      "why_it_matters": "It offers an alternative consumer model for accessing AI services based on shared governance, renewable energy, and privacy principles.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:heman10x-ngu/llama.blood",
+      "title": "Heman10x-NGU/llama.blood: llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-netw",
+      "url": "https://github.com/Heman10x-NGU/llama.blood",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.436,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 268
+      },
+      "published_at": "2026-12-25T12:11:51Z",
+      "summary": "Llama.blood is a new LLM inference engine written entirely from scratch in the Blood programming language, using Apple Metal and NVIDIA CUDA kernels without Python or PyTorch. It provides a lightweight command-line interface and an OpenAI- and Anthropic-compatible API server that runs various open models. The software aims for bare-metal local inference speed, achieving fast prompt processing through prefix caching.",
+      "why_it_matters": "It demonstrates a pure systems-level implementation for running large language models locally with minimal overhead and zero Python dependencies.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:boraiks/illustrate",
+      "title": "boraiks/illustrate: Name a thing, get an interactive cutaway of how it works. An agent skill.",
+      "url": "https://github.com/boraiks/illustrate",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.307,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 239
+      },
+      "published_at": "2026-12-23T07:22:47Z",
+      "summary": "Illustrate is an agent skill designed for AI assistants like Claude, Codex, and Antigravity. When a user names a machine or body part, the agent generates an interactive, playable cutaway drawing that explains how the object works. The tool runs locally using Python and a web browser.",
+      "why_it_matters": "It expands the capabilities of AI coding and chat assistants by adding a specialized interactive visualization skill.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.27445",
+      "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+      "url": "https://huggingface.co/papers/2612.27445",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 2.608,
+      "signals": {
+        "hf_upvotes": 5,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-29T00:00:00Z",
+      "summary": "Researchers introduce ContrastFlow, a test-time method to help generalist robot policies better ground their actions in relevant visual regions. Without requiring additional training or auxiliary models, the technique masks attended visual tokens to create a negative reference and amplifies contrast during flow integration. Experiments across multiple models and architectures show improved performance on simulated and real-world manipulation tasks.",
+      "why_it_matters": "It improves the reliability of vision-language-action models in robotics without requiring costly retraining.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.42483",
+      "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+      "url": "https://huggingface.co/papers/2612.42483",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 2.202,
+      "signals": {
+        "hf_upvotes": 3,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-29T00:00:00Z",
+      "summary": "This paper surveys team agents designed to help multiple human users collaborate in group workflows. It formalizes multi-user settings and team agents, organizing the literature around themes like information sharing, task planning, and privacy governance. The authors also outline open challenges such as permission continuity and joint human-machine cost evaluation.",
+      "why_it_matters": "It provides a comprehensive overview of how software agents can be structured to support multi-person teamwork rather than just single-user tasks.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.41890",
+      "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+      "url": "https://huggingface.co/papers/2612.41890",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 2.202,
+      "signals": {
+        "hf_upvotes": 3,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-29T00:00:00Z",
+      "summary": "The authors introduce Chronicle and WavAgentBench, a unified framework for data synthesis, post-training, and evaluation of real-time voice agents. The system utilizes a multi-stage post-training pipeline combining supervised fine-tuning and online reinforcement learning to address complex interaction challenges. The resulting models match frontier closed-source real-time voice models while preserving full-duplex spoken capabilities.",
+      "why_it_matters": "It provides a reproducible open-source framework and benchmark that helps train voice agents to match the performance of leading closed-source systems.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.42338",
+      "title": "Code2World2Action: Code-Guided World Action Models",
+      "url": "https://huggingface.co/papers/2612.42338",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 1.915,
+      "signals": {
+        "hf_upvotes": 2,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-29T00:00:00Z",
+      "summary": "This paper presents Coding-WAM, a method that improves robotic world action models by incorporating a coding agent and physics-based verification. The agent builds a digital simulation twin of the scene from an RGB-D image, tests the task programmatically, and renders a verified video for the robot control model to follow. This approach allows the same control policy to handle unseen tasks and layouts without relying on new human demonstration videos.",
+      "why_it_matters": "It combines code-based reasoning with visual robot control to improve how robots generalize to entirely new physical environments.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.40160",
+      "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+      "url": "https://huggingface.co/papers/2612.40160",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 1.112,
+      "signals": {
+        "hf_upvotes": 1,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-28T00:00:00Z",
+      "summary": "The researchers propose a deep learning framework called Product Error Networks to correct systematic errors and provide probabilistic uncertainty estimates for gridded radar rainfall data across the contiguous United States. Operating at hourly-to-daily timescales, the model maps auxiliary variables to surface observations to overcome coverage gaps and mountain blockages. Tested over a full year, the approach significantly reduces hourly mean absolute error in the western U.S. compared to established models.",
+      "why_it_matters": "It enhances the accuracy and reliability of radar-based precipitation data, which is critical for hydrology, meteorology, and hazard forecasting.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.38166",
+      "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+      "url": "https://huggingface.co/papers/2612.38166",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 1.112,
+      "signals": {
+        "hf_upvotes": 1,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-28T00:00:00Z",
+      "summary": "The paper introduces AF-JEV, an audio-faithful model designed to make fast audio decisions in a single forward pass without transcription. To solve the problem of models losing their ability to listen when new skills are added via adapters, the authors propose a technique called Prosody-Contrast Replay that selects specific stress-dependent audio data for replay. This training method ensures the model retains its listening capabilities while successfully learning new skills across a wide range of tasks.",
+      "why_it_matters": "It addresses a key training challenge in audio AI models, preventing them from forgetting core perceptual skills when expanding their capabilities.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.27322",
+      "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+      "url": "https://huggingface.co/papers/2612.27322",
+      "source": "hf_papers",
+      "category": "Model release",
+      "score": 1.112,
+      "signals": {
+        "hf_upvotes": 1,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-28T00:00:00Z",
+      "summary": "MinervaE is an open-source multilingual Mixture-of-Experts language model featuring 20 billion total parameters, with 3 billion active per token. Pretrained on roughly 8.3 trillion tokens across 24 European languages using English and Italian as pivot languages, the model is released alongside its training data, intermediate checkpoints, and documentation. It achieves strong general performance and leading results on Italian linguistic and cultural benchmarks.",
+      "why_it_matters": "It provides a fully transparent, open-source case study for training large multilingual language models with a focus on non-English European languages.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    }
+  ],
+  "more": [
+    {
+      "id": "web:2d6b01c8115b983a",
+      "title": "American companies must protect 'open-weight' AI from regulatory capture",
+      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+      "source": "hn",
+      "category": "Model release"
+    },
+    {
+      "id": "web:237cbba1f2ab3b8b",
+      "title": "Claude Desktop ran hidden system checks on users' PCs",
+      "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "arxiv:2612.44685",
+      "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
+      "url": "https://arxiv.org/abs/2612.44685",
+      "source": "arxiv",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.44684",
+      "title": "Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems",
+      "url": "https://arxiv.org/abs/2612.44684",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44678",
+      "title": "Reduced DM-RS Overhead in 6G NTNs with EP2D Channel Prediction",
+      "url": "https://arxiv.org/abs/2612.44678",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44674",
+      "title": "AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek",
+      "url": "https://arxiv.org/abs/2612.44674",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44671",
+      "title": "ModuleFit: Preserving Module Composition in Model Merge",
+      "url": "https://arxiv.org/abs/2612.44671",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44665",
+      "title": "Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model",
+      "url": "https://arxiv.org/abs/2612.44665",
+      "source": "arxiv",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.44654",
+      "title": "HeLEOsat: Estimating Surface Solar Irradiance from Low-Earth Orbit Satellite Observations",
+      "url": "https://arxiv.org/abs/2612.44654",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44652",
+      "title": "GeoAct: Queryable Geometric Representations for Autonomous Driving",
+      "url": "https://arxiv.org/abs/2612.44652",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44651",
+      "title": "Go-MLLM-Bench: Perception, Decisions, and State Updates in $19\\times 19$ Go",
+      "url": "https://arxiv.org/abs/2612.44651",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44650",
+      "title": "From Predictive Information to Intervention Value in Time Series Foundation Models",
+      "url": "https://arxiv.org/abs/2612.44650",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44648",
+      "title": "FLARE: Flight Length and Reward Estimation from LLM Preferences in Drone Swarms",
+      "url": "https://arxiv.org/abs/2612.44648",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44646",
+      "title": "Minimax Regret and Uniqueness of Optimal Stepsizes for Projected Online Gradient Descent",
+      "url": "https://arxiv.org/abs/2612.44646",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44641",
+      "title": "Where Does the Video Go? Tracing and Steering Visual Evidence Flow for Hallucination Mitigation in VideoLLMs",
+      "url": "https://arxiv.org/abs/2612.44641",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44638",
+      "title": "Stability of human review allocation under shared Wasserstein uncertainty",
+      "url": "https://arxiv.org/abs/2612.44638",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44629",
+      "title": "Suppression or Relocation? Safe-Anchored Relocation for LLM Unlearning",
+      "url": "https://arxiv.org/abs/2612.44629",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44628",
+      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.44628",
+      "source": "arxiv",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.44625",
+      "title": "Track-Aligned Interaction Modeling for Group Activity Recognition",
+      "url": "https://arxiv.org/abs/2612.44625",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44624",
+      "title": "Learning from Few Extremes: Conformal Prediction Using L-Moments",
+      "url": "https://arxiv.org/abs/2612.44624",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44623",
+      "title": "Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution",
+      "url": "https://arxiv.org/abs/2612.44623",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44619",
+      "title": "Inverse Forcing for World Action Modeling",
+      "url": "https://arxiv.org/abs/2612.44619",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44617",
+      "title": "Parts by Boundaries: Native Part-Aware 3D Generation with Seg-Voxel Representation",
+      "url": "https://arxiv.org/abs/2612.44617",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44616",
+      "title": "PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair",
+      "url": "https://arxiv.org/abs/2612.44616",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44613",
+      "title": "Gradient-Guided Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.44613",
+      "source": "arxiv",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.44607",
+      "title": "Approximate Graph Networks Contain Exact Dynamic Programs",
+      "url": "https://arxiv.org/abs/2612.44607",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44597",
+      "title": "Sobol-leverage collocation sets for the quasi-Newton phase of physics-informed neural network training",
+      "url": "https://arxiv.org/abs/2612.44597",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44595",
+      "title": "GameLoop: Recurrent Decision Model for Real-Time Visual Game Control",
+      "url": "https://arxiv.org/abs/2612.44595",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44592",
+      "title": "The Price of Joint Differential Privacy in Bandits",
+      "url": "https://arxiv.org/abs/2612.44592",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44591",
+      "title": "AdaPolar: Noise-Aware Polar Optimization for Deep Learning",
+      "url": "https://arxiv.org/abs/2612.44591",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44590",
+      "title": "AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization",
+      "url": "https://arxiv.org/abs/2612.44590",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44588",
+      "title": "Easy to Call, Hard to Use Effectively: Learning How and When to Use Visual Tools in Small MLLM Agents",
+      "url": "https://arxiv.org/abs/2612.44588",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44586",
+      "title": "QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution",
+      "url": "https://arxiv.org/abs/2612.44586",
+      "source": "arxiv",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.44581",
+      "title": "Blue-Decide-2B: A Single-Pass Decision Model for Multi-Question Warehouse CCTV Monitoring",
+      "url": "https://arxiv.org/abs/2612.44581",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44577",
+      "title": "Beyond Bitwise Consistency: Sparse Activation Replay for Heterogeneous LLM Training",
+      "url": "https://arxiv.org/abs/2612.44577",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44575",
+      "title": "PETTS-55K: A Fine-Grained Elite-Gameplay Dataset and Anticipation Framework Towards Professional-Level Robot Table Tennis",
+      "url": "https://arxiv.org/abs/2612.44575",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44574",
+      "title": "PanoFix: Scaffold-Conditioned Restoration for Poisson-Rendered Panoramas",
+      "url": "https://arxiv.org/abs/2612.44574",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44570",
+      "title": "Show, Don't Just Attribute: Grounding Interpretability Scores in Human Edits",
+      "url": "https://arxiv.org/abs/2612.44570",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44564",
+      "title": "RT-B: Bidirectional Neural Video Compression Towards Real-Time Decoding",
+      "url": "https://arxiv.org/abs/2612.44564",
+      "source": "arxiv",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44558",
+      "title": "ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation",
+      "url": "https://arxiv.org/abs/2612.44558",
+      "source": "arxiv",
+      "category": "Research"
+    }
+  ]
+}

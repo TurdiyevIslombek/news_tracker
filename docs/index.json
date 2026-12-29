@@ -1,19 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T22:38:11Z",
-  "latest": "2026-12-28",
+  "generated_at": "2026-12-29T07:20:40Z",
+  "latest": "2026-12-29",
   "days": [
     {
-      "date": "2026-12-28",
-      "headline": "Today's AI updates include debates over AI safety and model access, new tools related to Claude Desktop privacy discussions, and technical advancements in spatial reasoning models and training methods.",
+      "date": "2026-12-29",
+      "headline": "Anthropic removed a recent fraud prevention test from Claude Desktop after collecting certain hardware details, while a new analysis suggests instances of 'rogue AI' are driven by human configuration rather than spontaneous autonomy. In software and tooling updates, a group launched a cooperative to offer privacy-preserving AI services, and researchers introduced a method called TerraWeld for generating consistent 3D worlds from imperfect views.",
       "item_count": 15,
-      "generated_at": "2026-12-28T22:37:41Z"
+      "generated_at": "2026-12-29T07:19:15Z"
+    },
+    {
+      "date": "2026-12-28",
+      "headline": "Today's AI updates include new open-source tools for checking device logs and controlling desktop agents, insights into the engineering perspective at DeepSeek, and discussions surrounding safety and ethics at Anthropic.",
+      "item_count": 15,
+      "generated_at": "2026-12-29T07:19:15Z"
     },
     {
       "date": "2026-12-27",
       "headline": "Google DeepMind has updated its policies to prevent Gemini models from being used to break cryptographic schemes, while Intel has detailed its upcoming D270 GPU built for data center inference. Meanwhile, a proposed U.S. bill would require identity verification for certain AI model downloads, and estimates indicate Nvidia's AI chips will use up to 9 percent of global extreme ultraviolet lithography capacity in 2026.",
       "item_count": 9,
-      "generated_at": "2026-12-28T22:37:41Z"
+      "generated_at": "2026-12-29T07:19:15Z"
     },
     {
       "date": "2026-12-26",
@@ -25,13 +31,13 @@
       "date": "2026-12-25",
       "headline": "Recent developments in artificial intelligence include new benchmarks to evaluate coding agents on multi-step 3D game creation and self-improvement tasks, alongside policy discussions regarding user data privacy. Researchers also introduced frameworks for multi-agent organizations and multi-modality data processing, while technical studies explored solutions for memory management issues in hybrid language models. Additionally, users report that OpenAI tools have begun refusing to compose original music in editable formats, pushing users toward audio file generation instead.",
       "item_count": 15,
-      "generated_at": "2026-12-28T22:37:41Z"
+      "generated_at": "2026-12-29T07:19:15Z"
     },
     {
       "date": "2026-12-24",
       "headline": "Nvidia shifts focus toward building open frontier AI models for specialized sectors, while open-source advocates organize a coalition in Washington to influence incoming regulations. Meanwhile, new research introduces specialized memory models and evaluation benchmarks to help AI agents manage long-term tasks and browser interactions.",
       "item_count": 15,
-      "generated_at": "2026-12-28T22:37:41Z"
+      "generated_at": "2026-12-29T07:19:15Z"
     },
     {
       "date": "2026-12-23",
