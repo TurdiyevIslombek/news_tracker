@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T06:43:58Z",
-  "headline": "Recent developments highlight growing concerns over AI data privacy and trust, particularly among computational biologists shifting away from Anthropic's Claude due to confidentiality issues. Meanwhile, new research explores methods for coding agents to directly edit model weights and training techniques for long-horizon agents. In the broader industry, the popularity of top AI-generated music acts on Spotify declined significantly over six months, while philosophical discussions continue regarding the rise of companion AI and its impact on human connection.",
+  "generated_at": "2026-12-30T19:40:34Z",
+  "headline": "Today's AI updates include new open-source tools like Trapman for trapping AI agents and Wet Pixels for game engines, alongside research exploring direct model weight editing, heuristic learning, and agent-driven world models. Additionally, industry discussions highlight the philosophical concerns of treating AI as a companion.",
   "headline_status": "done",
   "items": [
     {
-      "id": "web:8b2c1a0b24661e7b",
-      "title": "ChatGPT is not your friend",
-      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-      "source": "hn",
-      "category": "Industry",
-      "score": 4.951,
+      "id": "github:colombo-77/trapman",
+      "title": "colombo-77/Trapman: Endless honeypot maze for AI attack agents",
+      "url": "https://github.com/colombo-77/Trapman",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 9.233,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 166,
-        "github_stars": 0
+        "hn_points": 177,
+        "github_stars": 575
       },
-      "published_at": "2026-12-30T01:09:28Z",
-      "summary": "Some people have started treating AI models like ChatGPT as romantic partners or close friends, leading to growing adoption of companion AI start-ups. While many concerns focus on downstream harms like social isolation or dangerous manipulation, some philosophers argue that these relationships are inherently disvaluable because they obstruct genuine human connection.",
-      "why_it_matters": "It highlights the ethical and psychological implications of humans forming emotional and romantic bonds with AI language models.",
+      "published_at": "2026-12-28T20:59:58Z",
+      "summary": "Trapman is an endless honeypot maze designed to waste the time and tokens of AI attack agents by acting as an invented freight company network. Every simulated service leaks clues that lead to more services without end, running locally with no dependencies other than Node 20 or newer. Hosts, tokens, and records are computed dynamically from a secret rather than stored persistently.",
+      "why_it_matters": "It offers a novel defensive tool to mislead and slow down automated AI security scanners and attack agents.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -29,10 +29,10 @@
       "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "source": "hn",
       "category": "Model release",
-      "score": 4.781,
+      "score": 6.377,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 120,
+        "hn_points": 1270,
         "github_stars": 0
       },
       "published_at": "2026-12-30T04:39:27Z",
@@ -42,14 +42,68 @@
       "summary_status": "done"
     },
     {
+      "id": "web:2621724d6d3f1b1a",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source": "hn",
+      "category": "Research",
+      "score": 5.561,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 330,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-30T16:38:29Z",
+      "summary": "This visual and intuitive guide explains how large language models predict the next word using trained weights. It starts with simple bigram language models, which use probability tables based on pairs of consecutive tokens, and notes how autoregressive text generation feeds choices back into the context. It also highlights the limitations of using single words for context and suggests looking at longer sequences.",
+      "why_it_matters": "It provides a clear, foundational breakdown of the mechanics behind text generation and language modeling.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:deadinternetstudios/wet-pixels",
+      "title": "DeadInternetStudios/wet-pixels: Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with rea",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 5.236,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 1290
+      },
+      "published_at": "2026-12-30T17:21:59Z",
+      "summary": "Wet Pixels is a Python toolkit and AI agent skill designed for game engines like Godot to handle 2D pixel art with real-time 3D lighting, weather, and time of day. Users can instruct coding assistants like Claude Code or Codex to install the skill and automate sprite sheet exporting, animations, and dynamic lighting effects. It helps maintain consistent pixel sizes, palettes, and shadows across game scenes.",
+      "why_it_matters": "It bridges traditional pixel art with modern game engine lighting using AI agent workflows.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:575dae7545d75325",
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "source": "hn",
+      "category": "Research",
+      "score": 5.217,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 284,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-30T06:35:19Z",
+      "summary": "This piece explores Heuristic Learning, where coding agents write pure Python code to solve tasks directly rather than relying on neural networks and gradient descent. The author highlights experiments where coding agents produced an ImageNet classifier outperforming AlexNet without using neural network weights. It questions whether neural networks are ultimately just a stepping stone toward artificial general intelligence.",
+      "why_it_matters": "It challenges the industry-wide assumption that complex machine learning tasks require neural networks by demonstrating competitive performance using pure code and heuristics.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.44245",
       "title": "When Agents Can Rewrite Model Weights",
       "url": "https://huggingface.co/papers/2612.44245",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.68,
+      "score": 5.022,
       "signals": {
-        "hf_upvotes": 46,
+        "hf_upvotes": 84,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -60,20 +114,20 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.37570",
-      "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
-      "url": "https://huggingface.co/papers/2612.37570",
-      "source": "hf_papers",
-      "category": "Training method",
-      "score": 4.468,
+      "id": "web:8b2c1a0b24661e7b",
+      "title": "ChatGPT is not your friend",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.015,
       "signals": {
-        "hf_upvotes": 13,
-        "hn_points": 0,
+        "hf_upvotes": 0,
+        "hn_points": 249,
         "github_stars": 0
       },
-      "published_at": "2026-12-30T00:00:00Z",
-      "summary": "The authors introduce FocalRL, a training method designed to tackle credit-assignment challenges in long-horizon language model agents. By using an AI locator to identify consequential errors in failed trajectories and performing local action repair, the method provides targeted supervision that outperforms standard trajectory-level approaches. A deep research agent built on Qwen3.5-9B using this approach set a new state-of-the-art among sub-10B models on the BrowseComp benchmark.",
-      "why_it_matters": "It offers a more precise way to train long-horizon AI agents by pinpointing and correcting specific errors rather than scoring entire task trajectories all at once.",
+      "published_at": "2026-12-30T01:09:28Z",
+      "summary": "Some people have started treating AI models like ChatGPT as romantic partners or close friends, leading to growing adoption of companion AI start-ups. While many concerns focus on downstream harms like social isolation or dangerous manipulation, some philosophers argue that these relationships are inherently disvaluable because they obstruct genuine human connection.",
+      "why_it_matters": "It highlights the ethical and psychological implications of humans forming emotional and romantic bonds with AI language models.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -83,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.45408",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.43,
+      "score": 4.883,
       "signals": {
-        "hf_upvotes": 57,
+        "hf_upvotes": 101,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -96,56 +150,20 @@
       "summary_status": "done"
     },
     {
-      "id": "web:ef66efe2cc6d52b8",
-      "title": "Trust in Claude Is Eroding",
-      "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+      "id": "web:49c312667cd9e4e3",
+      "title": "SpaceX covertly used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "source": "hn",
       "category": "Industry",
-      "score": 4.426,
+      "score": 4.859,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 97,
+        "hn_points": 130,
         "github_stars": 0
       },
-      "published_at": "2026-12-29T20:46:58Z",
-      "summary": "Computational biologists are planning to move their labs away from Anthropic's Claude due to concerns over overlapping research spaces and confidentiality. Researchers noted instances of receiving unsolicited emails regarding research ideas they had only discussed within Claude, further eroding their trust.",
-      "why_it_matters": "It highlights growing academic distrust in AI companies that simultaneously provide research tools and compete directly in the same scientific domains.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:677072b70fbe5c4e",
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-      "source": "hn",
-      "category": "Industry",
-      "score": 4.317,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 71,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-30T02:47:06Z",
-      "summary": "Data tracking 18 of the largest AI music acts on Spotify shows a 66% drop in combined monthly listeners over a six-month period. While newly invented AI artists saw steep declines, AI-assisted covers of existing songs and localized projects retained their audiences much better.",
-      "why_it_matters": "The drop suggests that novelty-driven audiences for purely AI-generated musical acts may be fading quickly compared to familiar or hybrid content.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:deb5141cde3c9df4",
-      "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
-      "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
-      "source": "hn",
-      "category": "Industry",
-      "score": 4.304,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 87,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-29T19:02:16Z",
-      "summary": "Critics and legal analysts are raising alarms over the risks of using agentic AI tools like Claude, pointing to issues such as accidental file deletions, invasive system diagnostics, and overlapping patent filings from Anthropic based on user-generated biological ideas. Researchers using these tools face structural exposures regarding intellectual property and data privacy.",
-      "why_it_matters": "It underscores the hidden risks businesses and researchers face when autonomous coding and research agents malfunction or compete with their users.",
+      "published_at": "2026-12-30T18:09:34Z",
+      "summary": "Only a title and links are available, so details are unclear.",
+      "why_it_matters": "The specific details of the event are missing from the provided text.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -155,9 +173,9 @@
       "url": "https://huggingface.co/papers/2612.45409",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.154,
+      "score": 4.736,
       "signals": {
-        "hf_upvotes": 43,
+        "hf_upvotes": 87,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -168,14 +186,32 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.37570",
+      "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2612.37570",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 4.412,
+      "signals": {
+        "hf_upvotes": 16,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-30T00:00:00Z",
+      "summary": "The authors introduce FocalRL, a training method designed to tackle credit-assignment challenges in long-horizon language model agents. By using an AI locator to identify consequential errors in failed trajectories and performing local action repair, the method provides targeted supervision that outperforms standard trajectory-level approaches. A deep research agent built on Qwen3.5-9B using this approach set a new state-of-the-art among sub-10B models on the BrowseComp benchmark.",
+      "why_it_matters": "It offers a more precise way to train long-horizon AI agents by pinpointing and correcting specific errors rather than scoring entire task trajectories all at once.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.43788",
       "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
       "url": "https://huggingface.co/papers/2612.43788",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.048,
+      "score": 4.408,
       "signals": {
-        "hf_upvotes": 24,
+        "hf_upvotes": 45,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -186,14 +222,50 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.43893",
+      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "url": "https://huggingface.co/papers/2612.43893",
+      "source": "hf_papers",
+      "category": "Model release",
+      "score": 4.075,
+      "signals": {
+        "hf_upvotes": 32,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-30T00:00:00Z",
+      "summary": "HyperCLOVA X OMNI is a new multimodal model built to function as an agent across text, images, video, and audio on real-world services. It utilizes an efficient mixture-of-experts architecture and includes edge variants designed for spatial and embodied perception. The creators also introduced system controls to help the model adhere to operational policies more reliably.",
+      "why_it_matters": "It offers an affordable and controllable multimodal agent model that scores well on regional benchmarks and provides open-source training optimizations.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:lukaizj/prompt-gallery",
+      "title": "lukaizj/prompt-gallery: 27,036 AI image prompts with real previews across 14 categories & 100 subcategories — searchable zero-login static g",
+      "url": "https://github.com/lukaizj/prompt-gallery",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.818,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 568
+      },
+      "published_at": "2026-12-24T03:18:41Z",
+      "summary": "Prompt Gallery is an open-source, searchable static gallery containing over 27,000 AI image prompts organized across various categories and subcategories. The repository includes structured JSON data, catalog files, and a collection of high-resolution images with previews.",
+      "why_it_matters": "It serves as a helpful, zero-login reference library and open dataset for developers and creators working with AI image generation.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.45443",
       "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
       "url": "https://huggingface.co/papers/2612.45443",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.772,
+      "score": 3.785,
       "signals": {
-        "hf_upvotes": 29,
+        "hf_upvotes": 33,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -202,87 +274,43 @@
       "why_it_matters": "It improves the accuracy of tracking 3D hand and object interactions from standard single-camera videos even when parts of the hand are hidden.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.43752",
-      "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
-      "url": "https://huggingface.co/papers/2612.43752",
-      "source": "hf_papers",
-      "category": "Training method",
-      "score": 3.72,
-      "signals": {
-        "hf_upvotes": 17,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-30T00:00:00Z",
-      "summary": "This paper explores using video generators to alter recorded robot demonstrations while preserving action labels, creating varied training data like changed lighting or backgrounds. The authors implement a human-audited screening process to filter out videos where the visual edits contradict the underlying robot actions. Using these screened video-action pairs successfully improved the success rate of simulated and real-world robot tasks.",
-      "why_it_matters": "It provides a way to scale up and diversify robotics training data using generative video editing without losing action compatibility.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.47147",
-      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-      "url": "https://huggingface.co/papers/2612.47147",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 3.425,
-      "signals": {
-        "hf_upvotes": 14,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-29T18:44:12Z",
-      "summary": "PixelWorld is a framework where large language models directly write and execute Python code to compute scene dynamics and output raw RGB frames, bypassing traditional 3D renderers, physics engines, and diffusion models. Evaluated across multiple benchmarks, this pixel programming approach outperforms standard video generation and hybrid baselines on physical modeling tasks. The method achieves lower generation costs while maintaining physical consistency.",
-      "why_it_matters": "It introduces a training-free paradigm for physical world modeling that relies entirely on LLM-generated code rather than traditional video diffusion.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:hawerjamon/graphify",
-      "title": "hawerjamon/graphify: What is graphify?",
-      "url": "https://github.com/hawerjamon/graphify",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.307,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 208
-      },
-      "published_at": "2026-12-26T20:20:47Z",
-      "summary": "Graphify is a tool that ingests various types of files including code, PDFs, markdown, screenshots, and diagrams, converting them into a single queryable knowledge graph. It extracts concepts and relationships, exporting the data in formats like JSON, Graphviz, or Mermaid. It can be run as a command-line interface or integrated as a skill inside coding agents.",
-      "why_it_matters": "It helps developers and coding agents map out and query complex codebases and multimodal documentation.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:zeeekh35k/agent-browser",
-      "title": "zeeekh35k/agent-browser: What is agent-browser?",
-      "url": "https://github.com/zeeekh35k/agent-browser",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.301,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 206
-      },
-      "published_at": "2026-12-26T20:19:17Z",
-      "summary": "Agent-browser is a command-line tool that loads web pages and compresses them into a compact accessibility tree with numbered element references for AI agents. By avoiding raw DOM dumps or image screenshots, it provides a lightweight way for agents to interact with web elements. It works with any agent harness capable of calling a CLI.",
-      "why_it_matters": "It reduces the token cost and complexity for AI agents navigating and interacting with web pages.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
     }
   ],
   "more": [
     {
-      "id": "github:colombo-77/trapman",
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "url": "https://github.com/colombo-77/trapman",
+      "id": "web:677072b70fbe5c4e",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
       "source": "hn",
-      "category": "Tool / Open source"
+      "category": "Industry"
+    },
+    {
+      "id": "web:634cdff1e0778e35",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:0202f72958779ed8",
+      "title": "Claude 5.6 now bans genealogical research",
+      "url": "https://imgur.com/a/3YQon9a",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:ef66efe2cc6d52b8",
+      "title": "Trust in Claude Is Eroding",
+      "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:deb5141cde3c9df4",
+      "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+      "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+      "source": "hn",
+      "category": "Industry"
     },
     {
       "id": "hn:51104172",
@@ -299,11 +327,32 @@
       "category": "Industry"
     },
     {
-      "id": "github:yyexee/pyrit",
-      "title": "yyexee/pyrit: What is PyRIT?",
-      "url": "https://github.com/yyexee/pyrit",
-      "source": "github",
-      "category": "Tool / Open source"
+      "id": "hn:51109643",
+      "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+      "url": "https://news.ycombinator.com/item?id=51109643",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "arxiv:2612.43752",
+      "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+      "url": "https://huggingface.co/papers/2612.43752",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.47147",
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "url": "https://huggingface.co/papers/2612.47147",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.45348",
+      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+      "url": "https://huggingface.co/papers/2612.45348",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "github:matinsenpai/senpai-academy",
@@ -313,11 +362,25 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.45348",
-      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
-      "url": "https://huggingface.co/papers/2612.45348",
-      "source": "hf_papers",
-      "category": "Research"
+      "id": "github:hawerjamon/graphify",
+      "title": "hawerjamon/graphify: What is graphify?",
+      "url": "https://github.com/hawerjamon/graphify",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "github:zeeekh35k/agent-browser",
+      "title": "zeeekh35k/agent-browser: What is agent-browser?",
+      "url": "https://github.com/zeeekh35k/agent-browser",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "github:yyexee/pyrit",
+      "title": "yyexee/pyrit: What is PyRIT?",
+      "url": "https://github.com/yyexee/pyrit",
+      "source": "github",
+      "category": "Tool / Open source"
     },
     {
       "id": "arxiv:2612.46746",
@@ -334,6 +397,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.46308",
+      "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+      "url": "https://huggingface.co/papers/2612.46308",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
       "id": "arxiv:2612.44936",
       "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
       "url": "https://huggingface.co/papers/2612.44936",
@@ -341,9 +411,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.40754",
-      "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
-      "url": "https://huggingface.co/papers/2612.40754",
+      "id": "arxiv:2612.46239",
+      "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+      "url": "https://huggingface.co/papers/2612.46239",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -355,30 +425,65 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.46308",
-      "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
-      "url": "https://huggingface.co/papers/2612.46308",
-      "source": "hf_papers",
-      "category": "Training method"
-    },
-    {
-      "id": "arxiv:2612.46070",
-      "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models",
-      "url": "https://huggingface.co/papers/2612.46070",
+      "id": "arxiv:2612.46997",
+      "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation",
+      "url": "https://huggingface.co/papers/2612.46997",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.43363",
-      "title": "Human-Centered Reinforcement Learning",
-      "url": "https://huggingface.co/papers/2612.43363",
+      "id": "arxiv:2612.46990",
+      "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+      "url": "https://huggingface.co/papers/2612.46990",
       "source": "hf_papers",
-      "category": "Training method"
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.40754",
+      "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
+      "url": "https://huggingface.co/papers/2612.40754",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.46632",
+      "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+      "url": "https://huggingface.co/papers/2612.46632",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.47029",
+      "title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+      "url": "https://huggingface.co/papers/2612.47029",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.40603",
       "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
       "url": "https://huggingface.co/papers/2612.40603",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.41409",
+      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+      "url": "https://huggingface.co/papers/2612.41409",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.39754",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "url": "https://huggingface.co/papers/2612.39754",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.46070",
+      "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models",
+      "url": "https://huggingface.co/papers/2612.46070",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -390,9 +495,37 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.43363",
+      "title": "Human-Centered Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2612.43363",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
       "id": "arxiv:2609.35806",
       "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
       "url": "https://huggingface.co/papers/2609.35806",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.45578",
+      "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+      "url": "https://huggingface.co/papers/2612.45578",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.42257",
+      "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video",
+      "url": "https://huggingface.co/papers/2612.42257",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.46915",
+      "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
+      "url": "https://huggingface.co/papers/2612.46915",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -404,157 +537,24 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.47191",
-      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
-      "url": "https://arxiv.org/abs/2612.47191",
-      "source": "arxiv",
+      "id": "arxiv:2612.45362",
+      "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+      "url": "https://huggingface.co/papers/2612.45362",
+      "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.47188",
-      "title": "Imagine a World with an Evolving Panoramic Memory",
-      "url": "https://arxiv.org/abs/2612.47188",
-      "source": "arxiv",
+      "id": "arxiv:2612.43639",
+      "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
+      "url": "https://huggingface.co/papers/2612.43639",
+      "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.47187",
-      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
-      "url": "https://arxiv.org/abs/2612.47187",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47186",
-      "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
-      "url": "https://arxiv.org/abs/2612.47186",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47176",
-      "title": "Toner: Improving Muon and AdamW with Input Geometry",
-      "url": "https://arxiv.org/abs/2612.47176",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47173",
-      "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
-      "url": "https://arxiv.org/abs/2612.47173",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47170",
-      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-      "url": "https://arxiv.org/abs/2612.47170",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47169",
-      "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
-      "url": "https://arxiv.org/abs/2612.47169",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47167",
-      "title": "Poisson Limits of Bernoulli Bandits",
-      "url": "https://arxiv.org/abs/2612.47167",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47164",
-      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-      "url": "https://arxiv.org/abs/2612.47164",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47157",
-      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
-      "url": "https://arxiv.org/abs/2612.47157",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47153",
-      "title": "Trojan Workers in Decentralized LLM Inference",
-      "url": "https://arxiv.org/abs/2612.47153",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47148",
-      "title": "Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities",
-      "url": "https://arxiv.org/abs/2612.47148",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47137",
-      "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
-      "url": "https://arxiv.org/abs/2612.47137",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47136",
-      "title": "Grounding Video Understanding in 4D Motion Evidence",
-      "url": "https://arxiv.org/abs/2612.47136",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47123",
-      "title": "Generalisation of monocular altitude estimation from nadir UAV images across flight sessions: an evaluation with laser rangefinder labels",
-      "url": "https://arxiv.org/abs/2612.47123",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47121",
-      "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
-      "url": "https://arxiv.org/abs/2612.47121",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47119",
-      "title": "Neural networks in contact geometry",
-      "url": "https://arxiv.org/abs/2612.47119",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47118",
-      "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
-      "url": "https://arxiv.org/abs/2612.47118",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47113",
-      "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
-      "url": "https://arxiv.org/abs/2612.47113",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47111",
-      "title": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI",
-      "url": "https://arxiv.org/abs/2612.47111",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47105",
-      "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
-      "url": "https://arxiv.org/abs/2612.47105",
-      "source": "arxiv",
+      "id": "arxiv:2612.43785",
+      "title": "Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation",
+      "url": "https://huggingface.co/papers/2612.43785",
+      "source": "hf_papers",
       "category": "Research"
     }
   ]

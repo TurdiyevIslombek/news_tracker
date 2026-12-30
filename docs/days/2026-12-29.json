@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-29",
-  "generated_at": "2026-12-30T06:43:58Z",
+  "generated_at": "2026-12-30T19:40:34Z",
   "headline": "Anthropic removes a device-scanning fraud prevention test following user criticism, while Sony updates its privacy policy to allow player data use for AI training without an opt-out option. Meanwhile, new releases include an open-source library for looped language models and a Windows studio tool for connecting AI agents to Google accounts.",
   "headline_status": "done",
   "items": [
@@ -11,11 +11,11 @@
       "url": "https://github.com/simeronAI/marlin",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 9.37,
+      "score": 9.714,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 497,
-        "github_stars": 276
+        "hn_points": 589,
+        "github_stars": 391
       },
       "published_at": "2026-12-24T13:38:43Z",
       "summary": "Marlin is an official PyTorch library, evaluation suite, and open-weight model family featuring recurrent KV memory for looped language models. The repository includes models like Marlin-4B and Marlin-9B, alongside benchmarks comparing their performance against various other models on hardware like the Apple M4 Max.",
@@ -29,10 +29,10 @@
       "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
       "source": "hn",
       "category": "Industry",
-      "score": 6.238,
+      "score": 6.299,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 932,
+        "hn_points": 1006,
         "github_stars": 0
       },
       "published_at": "2026-12-29T14:26:54Z",
@@ -42,33 +42,15 @@
       "summary_status": "done"
     },
     {
-      "id": "web:02098b1a61cb41f2",
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "source": "hn",
-      "category": "Industry",
-      "score": 6.131,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 1093,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-29T01:18:53Z",
-      "summary": "Anthropic removed a recent fraud prevention test from Claude Desktop that ran on a small percentage of free and paid accounts. The company stated that the test never read user chats or documents, and it is deleting the collected data and removing the code. The test gathered certain device identifiers and hardware information to help curb fake account creation and abuse.",
-      "why_it_matters": "It addresses user privacy concerns and transparency regarding data collection in desktop AI applications.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "web:316265e313d89da5",
       "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
       "url": "https://osano.ai/words/anthropic-is-evil",
       "source": "hn",
       "category": "Industry",
-      "score": 6.08,
+      "score": 6.172,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 681,
+        "hn_points": 764,
         "github_stars": 0
       },
       "published_at": "2026-12-29T18:35:08Z",
@@ -78,15 +60,33 @@
       "summary_status": "done"
     },
     {
+      "id": "web:02098b1a61cb41f2",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "hn",
+      "category": "Industry",
+      "score": 6.145,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 1113,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-29T01:18:53Z",
+      "summary": "Anthropic removed a recent fraud prevention test from Claude Desktop that ran on a small percentage of free and paid accounts. The company stated that the test never read user chats or documents, and it is deleting the collected data and removing the code. The test gathered certain device identifiers and hardware information to help curb fake account creation and abuse.",
+      "why_it_matters": "It addresses user privacy concerns and transparency regarding data collection in desktop AI applications.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:275a1740d585090f",
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "source": "hn",
       "category": "Industry",
-      "score": 5.956,
+      "score": 5.971,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 704,
+        "hn_points": 718,
         "github_stars": 0
       },
       "published_at": "2026-12-29T11:37:46Z",
@@ -101,10 +101,10 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "source": "hn",
       "category": "Industry",
-      "score": 5.874,
+      "score": 5.895,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 642,
+        "hn_points": 659,
         "github_stars": 0
       },
       "published_at": "2026-12-29T11:12:53Z",
@@ -119,11 +119,11 @@
       "url": "https://github.com/andrew-babo/gflow4ai",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 5.262,
+      "score": 5.272,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 2092
+        "github_stars": 2128
       },
       "published_at": "2026-12-29T09:47:29Z",
       "summary": "GFlow4AI is a free, open-source Windows application that turns user Google accounts into a creative studio. It allows AI agents like Claude, ChatGPT, or Cursor to create images and videos using Google Flow accounts via prompt boxes and local queues. The tool operates independently of Google by driving signed-in Chrome instances directly on a user's machine.",
@@ -137,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.42213",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.915,
+      "score": 4.947,
       "signals": {
-        "hf_upvotes": 29,
+        "hf_upvotes": 30,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -155,9 +155,9 @@
       "url": "https://huggingface.co/papers/2612.44721",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.686,
+      "score": 4.75,
       "signals": {
-        "hf_upvotes": 74,
+        "hf_upvotes": 79,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -173,9 +173,9 @@
       "url": "https://huggingface.co/papers/2612.45387",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.973,
+      "score": 4.058,
       "signals": {
-        "hf_upvotes": 33,
+        "hf_upvotes": 36,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -191,11 +191,11 @@
       "url": "https://github.com/HHAKOBIAN/claudus",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.83,
+      "score": 3.85,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 310
+        "github_stars": 321
       },
       "published_at": "2026-12-28T13:41:45Z",
       "summary": "Claudus is a free, open-source graphical user interface and code editor designed to work with Claude Code across macOS, Windows, and Linux. It allows users to monitor individual steps and agents, check code changes, and run multiple agents simultaneously. The application includes a setup guide, options for automated updates, and integration with local development environments.",
@@ -209,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.41976",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 3.691,
+      "score": 3.732,
       "signals": {
-        "hf_upvotes": 23,
+        "hf_upvotes": 24,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -227,9 +227,9 @@
       "url": "https://huggingface.co/papers/2612.42665",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.509,
+      "score": 3.649,
       "signals": {
-        "hf_upvotes": 19,
+        "hf_upvotes": 22,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -245,9 +245,9 @@
       "url": "https://huggingface.co/papers/2612.45136",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 3.416,
+      "score": 3.465,
       "signals": {
-        "hf_upvotes": 19,
+        "hf_upvotes": 20,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -263,9 +263,9 @@
       "url": "https://huggingface.co/papers/2612.31986",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 3.221,
+      "score": 3.458,
       "signals": {
-        "hf_upvotes": 14,
+        "hf_upvotes": 18,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -404,16 +404,16 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.44332",
-      "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
-      "url": "https://huggingface.co/papers/2612.44332",
+      "id": "arxiv:2612.44940",
+      "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+      "url": "https://huggingface.co/papers/2612.44940",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.44940",
-      "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
-      "url": "https://huggingface.co/papers/2612.44940",
+      "id": "arxiv:2612.44332",
+      "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+      "url": "https://huggingface.co/papers/2612.44332",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -467,6 +467,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.45296",
+      "title": "OMNIVIA Technical Report",
+      "url": "https://huggingface.co/papers/2612.45296",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.44439",
       "title": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction",
       "url": "https://huggingface.co/papers/2612.44439",
@@ -481,6 +488,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.41896",
+      "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+      "url": "https://huggingface.co/papers/2612.41896",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.44391",
       "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
       "url": "https://huggingface.co/papers/2612.44391",
@@ -491,20 +505,6 @@
       "id": "arxiv:2612.45079",
       "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
       "url": "https://huggingface.co/papers/2612.45079",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.41896",
-      "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
-      "url": "https://huggingface.co/papers/2612.41896",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.45296",
-      "title": "OMNIVIA Technical Report",
-      "url": "https://huggingface.co/papers/2612.45296",
       "source": "hf_papers",
       "category": "Research"
     },

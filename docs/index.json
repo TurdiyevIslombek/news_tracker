@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T06:44:56Z",
+  "generated_at": "2026-12-30T19:41:04Z",
   "latest": "2026-12-30",
   "days": [
     {
       "date": "2026-12-30",
-      "headline": "Recent developments highlight growing concerns over AI data privacy and trust, particularly among computational biologists shifting away from Anthropic's Claude due to confidentiality issues. Meanwhile, new research explores methods for coding agents to directly edit model weights and training techniques for long-horizon agents. In the broader industry, the popularity of top AI-generated music acts on Spotify declined significantly over six months, while philosophical discussions continue regarding the rise of companion AI and its impact on human connection.",
+      "headline": "Today's AI updates include new open-source tools like Trapman for trapping AI agents and Wet Pixels for game engines, alongside research exploring direct model weight editing, heuristic learning, and agent-driven world models. Additionally, industry discussions highlight the philosophical concerns of treating AI as a companion.",
       "item_count": 15,
-      "generated_at": "2026-12-30T06:43:58Z"
+      "generated_at": "2026-12-30T19:40:34Z"
     },
     {
       "date": "2026-12-29",
       "headline": "Anthropic removes a device-scanning fraud prevention test following user criticism, while Sony updates its privacy policy to allow player data use for AI training without an opt-out option. Meanwhile, new releases include an open-source library for looped language models and a Windows studio tool for connecting AI agents to Google accounts.",
       "item_count": 15,
-      "generated_at": "2026-12-30T06:43:58Z"
+      "generated_at": "2026-12-30T19:40:34Z"
     },
     {
       "date": "2026-12-28",
       "headline": "Today's AI updates include new open-source tools for checking device logs and controlling desktop agents, insights into the engineering perspective at DeepSeek, and discussions surrounding safety and ethics at Anthropic.",
       "item_count": 15,
-      "generated_at": "2026-12-30T06:43:58Z"
+      "generated_at": "2026-12-30T19:40:34Z"
     },
     {
       "date": "2026-12-27",

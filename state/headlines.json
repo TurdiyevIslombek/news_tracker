@@ -481,14 +481,14 @@
     "status": "done"
   },
   "2026-12-30": {
-    "headline": "Recent developments highlight growing concerns over AI data privacy and trust, particularly among computational biologists shifting away from Anthropic's Claude due to confidentiality issues. Meanwhile, new research explores methods for coding agents to directly edit model weights and training techniques for long-horizon agents. In the broader industry, the popularity of top AI-generated music acts on Spotify declined significantly over six months, while philosophical discussions continue regarding the rise of companion AI and its impact on human connection.",
+    "headline": "Today's AI updates include new open-source tools like Trapman for trapping AI agents and Wet Pixels for game engines, alongside research exploring direct model weight editing, heuristic learning, and agent-driven world models. Additionally, industry discussions highlight the philosophical concerns of treating AI as a companion.",
     "basis": [
-      "arxiv:2612.37570",
       "arxiv:2612.44245",
-      "arxiv:2612.45408",
-      "web:5d15ba3af1200e9f",
-      "web:8b2c1a0b24661e7b",
-      "web:ef66efe2cc6d52b8"
+      "github:colombo-77/trapman",
+      "github:deadinternetstudios/wet-pixels",
+      "web:2621724d6d3f1b1a",
+      "web:575dae7545d75325",
+      "web:5d15ba3af1200e9f"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
