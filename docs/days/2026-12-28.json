@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-28",
-  "generated_at": "2026-12-29T20:05:28Z",
+  "generated_at": "2026-12-30T06:43:58Z",
   "headline": "Today's AI updates include new open-source tools for checking device logs and controlling desktop agents, insights into the engineering perspective at DeepSeek, and discussions surrounding safety and ethics at Anthropic.",
   "headline_status": "done",
   "items": [
@@ -29,10 +29,10 @@
       "url": "https://twitter.com/centendwiz/status/2137249654743941211",
       "source": "hn",
       "category": "Industry",
-      "score": 6.824,
+      "score": 6.829,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 2036,
+        "hn_points": 2049,
         "github_stars": 0
       },
       "published_at": "2026-12-28T12:36:17Z",
@@ -47,10 +47,10 @@
       "url": "https://github.com/LayoutXML/Umber-Finch-check",
       "source": "hn",
       "category": "Tool / Open source",
-      "score": 6.525,
+      "score": 6.536,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1116,
+        "hn_points": 1132,
         "github_stars": 0
       },
       "published_at": "2026-12-28T20:36:56Z",
@@ -65,10 +65,10 @@
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "source": "hn",
       "category": "Industry",
-      "score": 6.293,
+      "score": 6.315,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 855,
+        "hn_points": 878,
         "github_stars": 0
       },
       "published_at": "2026-12-28T19:51:59Z",
@@ -101,9 +101,9 @@
       "url": "https://huggingface.co/papers/2612.41456",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.635,
+      "score": 4.666,
       "signals": {
-        "hf_upvotes": 96,
+        "hf_upvotes": 99,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -119,9 +119,9 @@
       "url": "https://huggingface.co/papers/2612.34357",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.624,
+      "score": 4.641,
       "signals": {
-        "hf_upvotes": 60,
+        "hf_upvotes": 61,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -173,11 +173,11 @@
       "url": "https://github.com/alesha-pro/Tundra",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.73,
+      "score": 3.782,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 377
+        "github_stars": 411
       },
       "published_at": "2026-12-26T08:00:49Z",
       "summary": "Tundra is an open-source language model inference engine tuned natively for NVIDIA Ampere GPUs on Linux and Windows. It allows users to run local models on hardware they already own, supporting features like tensor parallelism, offloading layers to RAM or NVMe, and providing an OpenAI- and Anthropic-compatible API. Prebuilt packages include support for standard and uncensored model variants.",
@@ -258,20 +258,20 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.40074",
-      "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
-      "url": "https://huggingface.co/papers/2612.40074",
+      "id": "arxiv:2612.32646",
+      "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+      "url": "https://huggingface.co/papers/2612.32646",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.078,
+      "score": 3.221,
       "signals": {
-        "hf_upvotes": 12,
+        "hf_upvotes": 14,
         "hn_points": 0,
         "github_stars": 0
       },
       "published_at": "2026-12-28T00:00:00Z",
-      "summary": "Researchers demonstrate that language models leave hidden statistical traces of trained traits in outputs that do not explicitly mention them, such as selecting larger numbers when prompted about heavy animals. The study shows these patterns reflect internal model knowledge and are processed differently across model layers.",
-      "why_it_matters": "It uncovers how subtle hidden biases and semantic properties manifest in seemingly unrelated token generation tasks within large language models.",
+      "summary": "Researchers have introduced EgoSandbox, a framework for testing how well AI-powered smart glasses can recall and distinguish between recurring daily routines over time. Using this framework, they built a benchmark called EgoDays containing multi-day histories and questions. Experiments showed that current memory methods struggle to separate similar days, achieving an accuracy of only 43.4%.",
+      "why_it_matters": "This research highlights a major limitation in current AI memory systems, showing they need significant improvement before they can reliably assist humans with everyday recollections.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
@@ -362,6 +362,13 @@
       "category": "Tool / Open source"
     },
     {
+      "id": "arxiv:2612.40074",
+      "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+      "url": "https://huggingface.co/papers/2612.40074",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.40783",
       "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
       "url": "https://huggingface.co/papers/2612.40783",
@@ -374,13 +381,6 @@
       "url": "https://huggingface.co/papers/2612.41334",
       "source": "hf_papers",
       "category": "Tool / Open source"
-    },
-    {
-      "id": "arxiv:2612.32646",
-      "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
-      "url": "https://huggingface.co/papers/2612.32646",
-      "source": "hf_papers",
-      "category": "Research"
     },
     {
       "id": "arxiv:2612.37753",

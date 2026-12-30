@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T20:05:28Z",
-  "headline": "Today in AI, Anthropic removed a device-scanning fraud prevention test from its Claude Desktop app following user criticism and apologized for the lack of transparency. Meanwhile, Sony updated its PlayStation privacy policy to use player information for AI training without an opt-out option, and researchers introduced new tools including a real-time speech model and a 3D world generation method.",
+  "generated_at": "2026-12-30T06:43:58Z",
+  "headline": "Anthropic removes a device-scanning fraud prevention test following user criticism, while Sony updates its privacy policy to allow player data use for AI training without an opt-out option. Meanwhile, new releases include an open-source library for looped language models and a Windows studio tool for connecting AI agents to Google accounts.",
   "headline_status": "done",
   "items": [
     {
-      "id": "web:02098b1a61cb41f2",
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "source": "hn",
-      "category": "Industry",
-      "score": 6.172,
+      "id": "github:simeronai/marlin",
+      "title": "simeronAI/marlin: Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723)",
+      "url": "https://github.com/simeronAI/marlin",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 9.37,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1066,
-        "github_stars": 0
+        "hn_points": 497,
+        "github_stars": 276
       },
-      "published_at": "2026-12-29T01:18:53Z",
-      "summary": "Anthropic removed a recent fraud prevention test from Claude Desktop that ran on a small percentage of free and paid accounts. The company stated that the test never read user chats or documents, and it is deleting the collected data and removing the code. The test gathered certain device identifiers and hardware information to help curb fake account creation and abuse.",
-      "why_it_matters": "It addresses user privacy concerns and transparency regarding data collection in desktop AI applications.",
+      "published_at": "2026-12-24T13:38:43Z",
+      "summary": "Marlin is an official PyTorch library, evaluation suite, and open-weight model family featuring recurrent KV memory for looped language models. The repository includes models like Marlin-4B and Marlin-9B, alongside benchmarks comparing their performance against various other models on hardware like the Apple M4 Max.",
+      "why_it_matters": "It provides open-weight models and a library optimized for memory efficiency and fast text generation on consumer-grade hardware.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -29,10 +29,10 @@
       "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
       "source": "hn",
       "category": "Industry",
-      "score": 6.145,
+      "score": 6.238,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 743,
+        "hn_points": 932,
         "github_stars": 0
       },
       "published_at": "2026-12-29T14:26:54Z",
@@ -42,15 +42,51 @@
       "summary_status": "done"
     },
     {
+      "id": "web:02098b1a61cb41f2",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "hn",
+      "category": "Industry",
+      "score": 6.131,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 1093,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-29T01:18:53Z",
+      "summary": "Anthropic removed a recent fraud prevention test from Claude Desktop that ran on a small percentage of free and paid accounts. The company stated that the test never read user chats or documents, and it is deleting the collected data and removing the code. The test gathered certain device identifiers and hardware information to help curb fake account creation and abuse.",
+      "why_it_matters": "It addresses user privacy concerns and transparency regarding data collection in desktop AI applications.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:316265e313d89da5",
+      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "source": "hn",
+      "category": "Industry",
+      "score": 6.08,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 681,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-29T18:35:08Z",
+      "summary": "This text discusses various criticisms and user complaints regarding Anthropic and its Claude models. Issues raised include sudden, unexplained corporate account suspensions, refusal to assist with specific research tasks, and undisclosed data alterations discovered in training data.",
+      "why_it_matters": "It highlights practical frustrations users and researchers face regarding automated guardrails, vendor lock-in, and unpredictable account management in the AI industry.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:275a1740d585090f",
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "source": "hn",
       "category": "Industry",
-      "score": 5.93,
+      "score": 5.956,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 616,
+        "hn_points": 704,
         "github_stars": 0
       },
       "published_at": "2026-12-29T11:37:46Z",
@@ -65,10 +101,10 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "source": "hn",
       "category": "Industry",
-      "score": 5.848,
+      "score": 5.874,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 562,
+        "hn_points": 642,
         "github_stars": 0
       },
       "published_at": "2026-12-29T11:12:53Z",
@@ -78,34 +114,16 @@
       "summary_status": "done"
     },
     {
-      "id": "web:0ee1ce9f9388b87d",
-      "title": "Fraude – Anthropic Wall of Shame",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "source": "hn",
-      "category": "Industry",
-      "score": 5.535,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 526,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-28T20:39:57Z",
-      "summary": "Only a title is available, so details are unclear.",
-      "why_it_matters": "The details are unclear because only a title is provided.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "github:andrew-babo/gflow4ai",
       "title": "andrew-babo/gflow4ai: GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent creat",
       "url": "https://github.com/andrew-babo/gflow4ai",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 5.33,
+      "score": 5.262,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 2062
+        "github_stars": 2092
       },
       "published_at": "2026-12-29T09:47:29Z",
       "summary": "GFlow4AI is a free, open-source Windows application that turns user Google accounts into a creative studio. It allows AI agents like Claude, ChatGPT, or Cursor to create images and videos using Google Flow accounts via prompt boxes and local queues. The tool operates independently of Google by driving signed-in Chrome instances directly on a user's machine.",
@@ -119,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.42213",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.791,
+      "score": 4.915,
       "signals": {
-        "hf_upvotes": 24,
+        "hf_upvotes": 29,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -137,9 +155,9 @@
       "url": "https://huggingface.co/papers/2612.44721",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.537,
+      "score": 4.686,
       "signals": {
-        "hf_upvotes": 61,
+        "hf_upvotes": 74,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -155,9 +173,9 @@
       "url": "https://huggingface.co/papers/2612.45387",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.932,
+      "score": 3.973,
       "signals": {
-        "hf_upvotes": 30,
+        "hf_upvotes": 33,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -173,11 +191,11 @@
       "url": "https://github.com/HHAKOBIAN/claudus",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.87,
+      "score": 3.83,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 308
+        "github_stars": 310
       },
       "published_at": "2026-12-28T13:41:45Z",
       "summary": "Claudus is a free, open-source graphical user interface and code editor designed to work with Claude Code across macOS, Windows, and Linux. It allows users to monitor individual steps and agents, check code changes, and run multiple agents simultaneously. The application includes a setup guide, options for automated updates, and integration with local development environments.",
@@ -191,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.41976",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 3.517,
+      "score": 3.691,
       "signals": {
-        "hf_upvotes": 18,
+        "hf_upvotes": 23,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -204,32 +222,14 @@
       "summary_status": "done"
     },
     {
-      "id": "github:wellmade-play/deepseek-jailbreak-proxy",
-      "title": "wellmade-play/deepseek-jailbreak-proxy: Jailbreak proxy for DeepSeek V4.1 Flash 1214 — OpenAI-compatible local proxy with refusal detection,",
-      "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.483,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 304
-      },
-      "published_at": "2026-12-25T09:04:29Z",
-      "summary": "This repository provides an OpenAI-compatible local API proxy designed for DeepSeek V4.1 Flash 1214. It includes built-in refusal detection using discourse-structure scoring, a retry pipeline that rewrites reasoning on refusals, and thinking-leak cleaning to strip unwanted tokens. The proxy can be configured via a local configuration file or a command-line interface.",
-      "why_it_matters": "It offers developers a customizable local proxy layer to handle response formatting and retry logic for a specific LLM model.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.42665",
       "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
       "url": "https://huggingface.co/papers/2612.42665",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.463,
+      "score": 3.509,
       "signals": {
-        "hf_upvotes": 17,
+        "hf_upvotes": 19,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -245,9 +245,9 @@
       "url": "https://huggingface.co/papers/2612.45136",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 3.177,
+      "score": 3.416,
       "signals": {
-        "hf_upvotes": 14,
+        "hf_upvotes": 19,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -263,9 +263,9 @@
       "url": "https://huggingface.co/papers/2612.31986",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 3.057,
+      "score": 3.221,
       "signals": {
-        "hf_upvotes": 11,
+        "hf_upvotes": 14,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -285,23 +285,9 @@
       "category": "Research"
     },
     {
-      "id": "github:simeronai/marlin",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "source": "hn",
-      "category": "Tool / Open source"
-    },
-    {
-      "id": "web:316265e313d89da5",
-      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-      "url": "https://osano.ai/words/anthropic-is-evil",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
-      "id": "web:f343a8a2fbad066b",
-      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "url": "https://kantiai.com/",
+      "id": "web:0ee1ce9f9388b87d",
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
       "source": "hn",
       "category": "Industry"
     },
@@ -309,6 +295,13 @@
       "id": "web:c1761349393f0604",
       "title": "Building language models from scratch [video]",
       "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:f343a8a2fbad066b",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "url": "https://kantiai.com/",
       "source": "hn",
       "category": "Industry"
     },
@@ -334,16 +327,16 @@
       "category": "Industry"
     },
     {
-      "id": "web:7a2c0125556611ed",
-      "title": "Inference Cooperative",
-      "url": "https://inference.coop/",
+      "id": "web:da9042ff8e70e1cd",
+      "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+      "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
       "source": "hn",
       "category": "Industry"
     },
     {
-      "id": "web:da9042ff8e70e1cd",
-      "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
-      "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+      "id": "web:7a2c0125556611ed",
+      "title": "Inference Cooperative",
+      "url": "https://inference.coop/",
       "source": "hn",
       "category": "Industry"
     },
@@ -383,6 +376,13 @@
       "category": "Industry"
     },
     {
+      "id": "github:wellmade-play/deepseek-jailbreak-proxy",
+      "title": "wellmade-play/deepseek-jailbreak-proxy: Jailbreak proxy for DeepSeek V4.1 Flash 1214 — OpenAI-compatible local proxy with refusal detection,",
+      "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
       "id": "web:8c2938359d34c4b0",
       "title": "‘The elite who are in control do not need to be human,’ says Anthropic engineer",
       "url": "https://twitter.com/mgrczyk/status/2136614860826067238",
@@ -404,16 +404,16 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.44940",
-      "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
-      "url": "https://huggingface.co/papers/2612.44940",
+      "id": "arxiv:2612.44332",
+      "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+      "url": "https://huggingface.co/papers/2612.44332",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.44332",
-      "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
-      "url": "https://huggingface.co/papers/2612.44332",
+      "id": "arxiv:2612.44940",
+      "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+      "url": "https://huggingface.co/papers/2612.44940",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -446,13 +446,6 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.42483",
-      "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
-      "url": "https://huggingface.co/papers/2612.42483",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.44397",
       "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
       "url": "https://huggingface.co/papers/2612.44397",
@@ -460,9 +453,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.42338",
-      "title": "Code2World2Action: Code-Guided World Action Models",
-      "url": "https://huggingface.co/papers/2612.42338",
+      "id": "arxiv:2612.44265",
+      "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+      "url": "https://huggingface.co/papers/2612.44265",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.42483",
+      "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+      "url": "https://huggingface.co/papers/2612.42483",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -474,6 +474,13 @@
       "category": "Training method"
     },
     {
+      "id": "arxiv:2612.42338",
+      "title": "Code2World2Action: Code-Guided World Action Models",
+      "url": "https://huggingface.co/papers/2612.42338",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.44391",
       "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
       "url": "https://huggingface.co/papers/2612.44391",
@@ -481,9 +488,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.44265",
-      "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
-      "url": "https://huggingface.co/papers/2612.44265",
+      "id": "arxiv:2612.45079",
+      "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
+      "url": "https://huggingface.co/papers/2612.45079",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -498,13 +505,6 @@
       "id": "arxiv:2612.45296",
       "title": "OMNIVIA Technical Report",
       "url": "https://huggingface.co/papers/2612.45296",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.45079",
-      "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
-      "url": "https://huggingface.co/papers/2612.45079",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -537,25 +537,25 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.40160",
-      "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
-      "url": "https://huggingface.co/papers/2612.40160",
+      "id": "arxiv:2612.44518",
+      "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+      "url": "https://huggingface.co/papers/2612.44518",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.38166",
-      "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
-      "url": "https://huggingface.co/papers/2612.38166",
+      "id": "arxiv:2612.21216",
+      "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+      "url": "https://huggingface.co/papers/2612.21216",
       "source": "hf_papers",
-      "category": "Training method"
+      "category": "Research"
     },
     {
-      "id": "arxiv:2612.27322",
-      "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
-      "url": "https://huggingface.co/papers/2612.27322",
+      "id": "arxiv:2612.31372",
+      "title": "Social Robots and Loneliness: A Meta-Analysis",
+      "url": "https://huggingface.co/papers/2612.31372",
       "source": "hf_papers",
-      "category": "Model release"
+      "category": "Research"
     }
   ]
 }

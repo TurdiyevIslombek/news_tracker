@@ -1,19 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T20:06:09Z",
-  "latest": "2026-12-29",
+  "generated_at": "2026-12-30T06:44:56Z",
+  "latest": "2026-12-30",
   "days": [
     {
-      "date": "2026-12-29",
-      "headline": "Today in AI, Anthropic removed a device-scanning fraud prevention test from its Claude Desktop app following user criticism and apologized for the lack of transparency. Meanwhile, Sony updated its PlayStation privacy policy to use player information for AI training without an opt-out option, and researchers introduced new tools including a real-time speech model and a 3D world generation method.",
+      "date": "2026-12-30",
+      "headline": "Recent developments highlight growing concerns over AI data privacy and trust, particularly among computational biologists shifting away from Anthropic's Claude due to confidentiality issues. Meanwhile, new research explores methods for coding agents to directly edit model weights and training techniques for long-horizon agents. In the broader industry, the popularity of top AI-generated music acts on Spotify declined significantly over six months, while philosophical discussions continue regarding the rise of companion AI and its impact on human connection.",
       "item_count": 15,
-      "generated_at": "2026-12-29T20:05:28Z"
+      "generated_at": "2026-12-30T06:43:58Z"
+    },
+    {
+      "date": "2026-12-29",
+      "headline": "Anthropic removes a device-scanning fraud prevention test following user criticism, while Sony updates its privacy policy to allow player data use for AI training without an opt-out option. Meanwhile, new releases include an open-source library for looped language models and a Windows studio tool for connecting AI agents to Google accounts.",
+      "item_count": 15,
+      "generated_at": "2026-12-30T06:43:58Z"
     },
     {
       "date": "2026-12-28",
       "headline": "Today's AI updates include new open-source tools for checking device logs and controlling desktop agents, insights into the engineering perspective at DeepSeek, and discussions surrounding safety and ethics at Anthropic.",
       "item_count": 15,
-      "generated_at": "2026-12-29T20:05:28Z"
+      "generated_at": "2026-12-30T06:43:58Z"
     },
     {
       "date": "2026-12-27",

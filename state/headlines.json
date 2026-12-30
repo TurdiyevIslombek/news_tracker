@@ -468,14 +468,27 @@
     "status": "done"
   },
   "2026-12-29": {
-    "headline": "Today in AI, Anthropic removed a device-scanning fraud prevention test from its Claude Desktop app following user criticism and apologized for the lack of transparency. Meanwhile, Sony updated its PlayStation privacy policy to use player information for AI training without an opt-out option, and researchers introduced new tools including a real-time speech model and a 3D world generation method.",
+    "headline": "Anthropic removes a device-scanning fraud prevention test following user criticism, while Sony updates its privacy policy to allow player data use for AI training without an opt-out option. Meanwhile, new releases include an open-source library for looped language models and a Windows studio tool for connecting AI agents to Google accounts.",
     "basis": [
-      "github:andrew-babo/gflow4ai",
+      "github:simeronai/marlin",
       "web:02098b1a61cb41f2",
-      "web:0ee1ce9f9388b87d",
       "web:267d9a2dafc27024",
       "web:275a1740d585090f",
+      "web:316265e313d89da5",
       "web:6f243d75f71e6f8a"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
+  },
+  "2026-12-30": {
+    "headline": "Recent developments highlight growing concerns over AI data privacy and trust, particularly among computational biologists shifting away from Anthropic's Claude due to confidentiality issues. Meanwhile, new research explores methods for coding agents to directly edit model weights and training techniques for long-horizon agents. In the broader industry, the popularity of top AI-generated music acts on Spotify declined significantly over six months, while philosophical discussions continue regarding the rise of companion AI and its impact on human connection.",
+    "basis": [
+      "arxiv:2612.37570",
+      "arxiv:2612.44245",
+      "arxiv:2612.45408",
+      "web:5d15ba3af1200e9f",
+      "web:8b2c1a0b24661e7b",
+      "web:ef66efe2cc6d52b8"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
