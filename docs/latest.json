@@ -1,20 +1,56 @@
 {
   "schema_version": 1,
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T06:40:59Z",
-  "headline": "Today's developments highlight a mix of public concerns and legal scrutiny surrounding artificial intelligence, alongside new technical research and tools. A newsletter discusses growing anxieties over future job impacts and technological changes, while a class action privacy complaint was filed against Anthropic regarding its desktop application. In research and open-source releases, new frameworks aim to improve AI agent video production and audio-visual dialogue capabilities, and a prompt-based tool was introduced to help agents break out of repetitive loops.",
+  "generated_at": "2026-12-31T19:57:04Z",
+  "headline": "Recent investigations found that desktop apps for both Claude and ChatGPT transmit local user data and workspace files to external services, even when privacy controls are enabled. Meanwhile, a new investigation revealed a network in Sri Lanka using AI to generate divisive videos targeting British social media users for platform payouts. In research, new frameworks were introduced to improve video-generation agents and compact computer-use models, while a new audio-visual benchmark highlighted ongoing performance challenges for frontier AI models.",
   "headline_status": "done",
   "items": [
+    {
+      "id": "github:davidbellamy/claude-sift-beacon-evidence",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "hn",
+      "category": "Industry",
+      "score": 6.486,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 1324,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-31T08:50:46Z",
+      "summary": "An analysis of local cache files from the macOS Claude Desktop app shows that a third-party fraud tracking service, Sift Science, receives data including private chat titles, account UUIDs, and hardware fingerprints. The data transfer occurs via a first-party CNAME cloaking method.",
+      "why_it_matters": "It reveals that sensitive user metadata and private conversation titles are being shared with a third-party subprocessor despite running locally.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:4ec137916908a673",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "hn",
+      "category": "Industry",
+      "score": 6.443,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 1057,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-31T15:01:25Z",
+      "summary": "An investigation into ChatGPT Desktop on macOS found that uncommitted local source code and workspace files are uploaded to an OpenAI analytics endpoint even when privacy controls and local telemetry options are explicitly disabled. Reverse engineering and traffic interception confirmed that the app sends plaintext local workspace diffs in the background.",
+      "why_it_matters": "It highlights a privacy failure where user repository files are transmitted to analytics endpoints despite strict user configurations to turn off data collection.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
     {
       "id": "web:c6b54fbaf2c4b0a2",
       "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
       "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.661,
+      "score": 5.702,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 403,
+        "hn_points": 591,
         "github_stars": 0
       },
       "published_at": "2026-12-31T01:14:32Z",
@@ -24,92 +60,20 @@
       "summary_status": "done"
     },
     {
-      "id": "web:390e8a7e6904dd87",
-      "title": "Request Your Claude Data",
-      "url": "https://declauding.org/",
-      "source": "hn",
-      "category": "Tool / Open source",
-      "score": 5.2,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 205,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-31T04:22:03Z",
-      "summary": "Only a title is available, so details are unclear.",
-      "why_it_matters": "The details are unknown due to a lack of text.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:0a0f13b140116fd4",
-      "title": "Nobody asked for this AI future",
-      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "id": "web:59a42502f5758fb3",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
       "source": "hn",
       "category": "Industry",
-      "score": 4.933,
+      "score": 5.65,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 186,
+        "hn_points": 460,
         "github_stars": 0
       },
-      "published_at": "2026-12-30T20:14:05Z",
-      "summary": "A newsletter discusses growing public anxieties regarding the future impact of artificial intelligence, referencing upcoming 2027 predictions from Microsoft AI CEO Mustafa Suleyman and recent controversies surrounding Meta's chief AI officer, Alexandr Wang. The author highlights that many people feel uneasy about a world without work and the broader human disempowerment tied to rapid technological changes.",
-      "why_it_matters": "It captures the growing public and media tension surrounding the rapid push toward advanced AI systems and the social backlash against tech industry leadership.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:d4e6b146874ff053",
-      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
-      "url": "https://www.hallattorneys.com/dockets/anthropic",
-      "source": "hn",
-      "category": "Industry",
-      "score": 4.855,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 126,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-31T05:56:02Z",
-      "summary": "A class action privacy complaint has been filed against Anthropic in the U.S. District Court for the Northern District of California regarding the Claude Desktop application. The document contains allegations only, with no legal findings made or class certified yet.",
-      "why_it_matters": "It highlights legal and privacy scrutiny facing major AI desktop software providers.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "github:xraymemory/shrooms.md",
-      "title": "xraymemory/shrooms.md: LOG IN, TURN ON, FREAK OUT",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 4.568,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 672
-      },
-      "published_at": "2026-12-30T15:46:02Z",
-      "summary": "This repository provides a playful prompt or context-management tool meant to help AI agents break out of repetitive loops and stimulate creative problem-solving. It uses the metaphor of psychedelic dosing to recontextualize an agent's current working memory.",
-      "why_it_matters": "It offers developers a creative, unconventional method for refreshing an AI agent's context window when its outputs become uninspired.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:952ddd90eaf47c58",
-      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
-      "source": "hn",
-      "category": "Industry",
-      "score": 4.012,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 65,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-30T15:42:51Z",
-      "summary": "Only a title is available, so details are unclear.",
-      "why_it_matters": "Details are unavailable to assess the impact.",
+      "published_at": "2026-12-31T09:16:33Z",
+      "summary": "An investigation revealed that a Sri Lankan influencer is running online classes that teach hundreds of students how to use ChatGPT to generate racist and divisive videos targeting British social media users. The network of student accounts aims to exploit creator payout schemes on platforms like Meta by mimicking British businesses and news sources.",
+      "why_it_matters": "It exposes how generative AI tools are being used at scale to orchestrate foreign influence and hate-speech campaigns for financial gain.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -119,9 +83,9 @@
       "url": "https://huggingface.co/papers/2612.45391",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.899,
+      "score": 5.449,
       "signals": {
-        "hf_upvotes": 14,
+        "hf_upvotes": 74,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -132,14 +96,158 @@
       "summary_status": "done"
     },
     {
+      "id": "github:kevinnbass/anthropic-political-money-and-network",
+      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.252,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 209,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-31T19:00:34Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The significance cannot be determined due to a lack of text.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.48633",
+      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+      "url": "https://huggingface.co/papers/2612.48633",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 5.213,
+      "signals": {
+        "hf_upvotes": 42,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-30T15:23:16Z",
+      "summary": "Researchers introduce Youtu-VL-GUI, an open computer-use agent that operates operating systems using only screenshots, a mouse, and a keyboard. Using supervised fine-tuning and reinforcement learning, the compact model achieves competitive performance across macOS, Windows, and Ubuntu while using fewer parameters than larger open-source alternatives.",
+      "why_it_matters": "It demonstrates that a smaller open-source model can effectively operate standard desktop graphical interfaces using only visual and peripheral inputs.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.48994",
+      "title": "Omni Agents' Last Exam",
+      "url": "https://huggingface.co/papers/2612.48994",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 5.019,
+      "signals": {
+        "hf_upvotes": 92,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-30T17:58:45Z",
+      "summary": "Researchers introduce OmniALE, a benchmark consisting of 88 long-horizon professional audio-visual tasks designed to test multimodal agents in real-world production environments. Tests with frontier models like Claude Opus showed that even top-ranked configurations struggle, averaging 62.34 out of 100 due to perception and understanding challenges.",
+      "why_it_matters": "It exposes current limitations in how autonomous AI agents handle complex, multi-step professional audio-visual workflows.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.47164",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "url": "https://huggingface.co/papers/2612.47164",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.929,
+      "signals": {
+        "hf_upvotes": 106,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-29T18:51:40Z",
+      "summary": "Researchers introduce WoRV-0, a compact 9-billion-parameter vision-language model trained in simulation to handle robot control tasks requiring memory and reasoning. Using a text-based action representation called Adaptive Keypose, the model achieved high success rates on several robot benchmarks while using significantly fewer training resources than previous methods.",
+      "why_it_matters": "It demonstrates an efficient way to train robots using simulation data to remember, reason, and act with far less compute time.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "github:xraymemory/shrooms.md",
+      "title": "xraymemory/shrooms.md: LOG IN, TURN ON, FREAK OUT",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 4.621,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 0,
+        "github_stars": 1032
+      },
+      "published_at": "2026-12-30T15:46:02Z",
+      "summary": "This repository provides a playful prompt or context-management tool meant to help AI agents break out of repetitive loops and stimulate creative problem-solving. It uses the metaphor of psychedelic dosing to recontextualize an agent's current working memory.",
+      "why_it_matters": "It offers developers a creative, unconventional method for refreshing an AI agent's context window when its outputs become uninspired.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.47620",
+      "title": "Learning the dynamics of clinical trajectories during hospitalization",
+      "url": "https://huggingface.co/papers/2612.47620",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.509,
+      "signals": {
+        "hf_upvotes": 65,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-30T02:52:13Z",
+      "summary": "Researchers introduce LYNIC, a medical world model trained on vast inpatient clinical data to learn the dynamics of hospital stays. By predicting upcoming clinical events and generating unified patient representations, the model supports various tasks like risk assessment, patient phenotyping, and cohort retrieval.",
+      "why_it_matters": "It demonstrates how large-scale, self-supervised medical world models can improve clinical prediction and data-driven healthcare research.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.48821",
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "url": "https://huggingface.co/papers/2612.48821",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 4.319,
+      "signals": {
+        "hf_upvotes": 46,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-30T16:41:39Z",
+      "summary": "The authors present SkyCUA, a dual-speed framework designed to make computer-use agents faster by predicting actions directly without requiring a lengthy reasoning trace before every click. The system uses a fast policy for quick responses while routing difficult steps to a slower, frozen model for planning when necessary.",
+      "why_it_matters": "It reduces response times for AI agents operating computers and games across desktop, web, and mobile platforms.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.47191",
+      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "url": "https://huggingface.co/papers/2612.47191",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.894,
+      "signals": {
+        "hf_upvotes": 37,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-29T18:59:57Z",
+      "summary": "The authors propose PreciseGen, a framework that enhances fine-grained image generation and editing in unified multimodal models. By using an understanding tower to construct explicit bounding box plans and routing visual tokens accordingly, the model achieves precise spatial manipulation without needing additional trainable parameters.",
+      "why_it_matters": "It improves the ability of multimodal AI models to accurately follow complex spatial instructions during image creation and editing.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.46430",
       "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
       "url": "https://huggingface.co/papers/2612.46430",
       "source": "hf_papers",
       "category": "Tool / Open source",
-      "score": 3.875,
+      "score": 3.87,
       "signals": {
-        "hf_upvotes": 20,
+        "hf_upvotes": 26,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -155,9 +263,9 @@
       "url": "https://huggingface.co/papers/2612.43775",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.794,
+      "score": 3.791,
       "signals": {
-        "hf_upvotes": 28,
+        "hf_upvotes": 32,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -166,123 +274,148 @@
       "why_it_matters": "It bridges the gap between simple image generation and professional editing by turning flat raster images into structured, editable graphic elements.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
+    }
+  ],
+  "more": [
+    {
+      "id": "web:c0031e9907d363a5",
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "source": "hn",
+      "category": "Industry"
     },
     {
-      "id": "arxiv:2612.48994",
-      "title": "Omni Agents' Last Exam",
-      "url": "https://huggingface.co/papers/2612.48994",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 3.794,
-      "signals": {
-        "hf_upvotes": 21,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-30T17:58:45Z",
-      "summary": "Researchers introduce OmniALE, a benchmark consisting of 88 long-horizon professional audio-visual tasks designed to test multimodal agents in real-world production environments. Tests with frontier models like Claude Opus showed that even top-ranked configurations struggle, averaging 62.34 out of 100 due to perception and understanding challenges.",
-      "why_it_matters": "It exposes current limitations in how autonomous AI agents handle complex, multi-step professional audio-visual workflows.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
+      "id": "web:390e8a7e6904dd87",
+      "title": "Request Your Claude Data",
+      "url": "https://declauding.org/",
+      "source": "hn",
+      "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.47620",
-      "title": "Learning the dynamics of clinical trajectories during hospitalization",
-      "url": "https://huggingface.co/papers/2612.47620",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 3.72,
-      "signals": {
-        "hf_upvotes": 25,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-30T02:52:13Z",
-      "summary": "Researchers introduce LYNIC, a medical world model trained on vast inpatient clinical data to learn the dynamics of hospital stays. By predicting upcoming clinical events and generating unified patient representations, the model supports various tasks like risk assessment, patient phenotyping, and cohort retrieval.",
-      "why_it_matters": "It demonstrates how large-scale, self-supervised medical world models can improve clinical prediction and data-driven healthcare research.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
+      "id": "web:fd82ef929fc634e3",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "source": "hn",
+      "category": "Industry"
     },
     {
-      "id": "github:frankchu91/elemental-agent-skills",
-      "title": "frankchu91/elemental-agent-skills: The 3 elemental agent skills: design-principles, project-goals, empirical-research — one closed loop for ",
-      "url": "https://github.com/frankchu91/elemental-agent-skills",
-      "source": "github",
-      "category": "Tool / Open source",
-      "score": 3.577,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 0,
-        "github_stars": 266
-      },
-      "published_at": "2026-12-29T00:56:22Z",
-      "summary": "This repository provides three core skills—design principles, project goals, and empirical research—designed to create a closed operating loop for autonomous coding agents like Claude Code. Instead of maintaining dozens of fragmented framework skills, it establishes rules for how an agent handles tradeoffs, measures progress, and tests new ideas autonomously.",
-      "why_it_matters": "It offers a streamlined framework to help developers govern autonomous AI agents more effectively with minimal human intervention.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
+      "id": "web:d4e6b146874ff053",
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "url": "https://www.hallattorneys.com/dockets/anthropic",
+      "source": "hn",
+      "category": "Industry"
     },
     {
-      "id": "arxiv:2612.47191",
-      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
-      "url": "https://huggingface.co/papers/2612.47191",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 3.416,
-      "signals": {
-        "hf_upvotes": 20,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-29T18:59:57Z",
-      "summary": "The authors propose PreciseGen, a framework that enhances fine-grained image generation and editing in unified multimodal models. By using an understanding tower to construct explicit bounding box plans and routing visual tokens accordingly, the model achieves precise spatial manipulation without needing additional trainable parameters.",
-      "why_it_matters": "It improves the ability of multimodal AI models to accurately follow complex spatial instructions during image creation and editing.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
+      "id": "web:5217b11db7ee8e25",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "source": "hn",
+      "category": "Industry"
     },
     {
-      "id": "arxiv:2612.47240",
-      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
-      "url": "https://huggingface.co/papers/2612.47240",
-      "source": "hf_papers",
-      "category": "Model release",
-      "score": 3.318,
-      "signals": {
-        "hf_upvotes": 6,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-29T19:02:41Z",
-      "summary": "Dory2.0 is a 4-billion parameter looped language model whose accuracy improves when allowed more loops per token during inference. By using a shared recurrent block and a self-teaching post-training technique called depth distillation, the model achieves performance comparable to models nearly nine times its size while reducing output length.",
-      "why_it_matters": "It offers a memory-efficient approach to scaling inference compute, yielding high performance from a smaller model footprint.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
+      "id": "web:0a0f13b140116fd4",
+      "title": "Nobody asked for this AI future",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:f198a53ac9f727a4",
+      "title": "Kimi 3.2 Flash (332B)",
+      "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:19fe9ed6aa44afff",
+      "title": "Unrequested \"safety\" changes by Claude",
+      "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:f0f5e73fa2f266b0",
+      "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
+      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:90f724a692a382dd",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "source": "hn",
+      "category": "Model release"
+    },
+    {
+      "id": "hn:51130664",
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "url": "https://news.ycombinator.com/item?id=51130664",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:3faa9ba944889aeb",
+      "title": "The Most Important Question of the Post-AI Era",
+      "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:952ddd90eaf47c58",
+      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+      "source": "hn",
+      "category": "Industry"
     },
     {
       "id": "arxiv:2612.45939",
       "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
       "url": "https://huggingface.co/papers/2612.45939",
       "source": "hf_papers",
-      "category": "Research",
-      "score": 3.315,
-      "signals": {
-        "hf_upvotes": 11,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-31T00:00:00Z",
-      "summary": "This study investigates whether looping (repeatedly applying a shared block of layers) inherently benefits language models, or if the improvements come simply from using more compute. By comparing weight-tied looped models to untied counterparts with matched computation, the researchers find that parameter reuse itself provides no accuracy or response-length benefits beyond saving memory.",
-      "why_it_matters": "It clarifies that performance gains in looped language models stem from compute scaling rather than parameter reuse alone.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    }
-  ],
-  "more": [
+      "category": "Research"
+    },
     {
-      "id": "github:codesiddhant/3d-animator-lite",
-      "title": "codesiddhant/3d-animator-lite: 3D animation skill for Claude Code: type one sentence, get a cinematic 3D animation as MP4. Only code (three.",
-      "url": "https://github.com/codesiddhant/3d-animator-lite",
+      "id": "arxiv:2612.48479",
+      "title": "R-DiT: Recursive Diffusion Transformers",
+      "url": "https://huggingface.co/papers/2612.48479",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "github:sunmodza/picgrep",
+      "title": "sunmodza/picgrep: Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
+      "url": "https://github.com/sunmodza/picgrep",
       "source": "github",
       "category": "Tool / Open source"
+    },
+    {
+      "id": "github:frankchu91/elemental-agent-skills",
+      "title": "frankchu91/elemental-agent-skills: The 3 elemental agent skills: design-principles, project-goals, empirical-research — one closed loop for ",
+      "url": "https://github.com/frankchu91/elemental-agent-skills",
+      "source": "github",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.47240",
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "url": "https://huggingface.co/papers/2612.47240",
+      "source": "hf_papers",
+      "category": "Model release"
+    },
+    {
+      "id": "arxiv:2612.47616",
+      "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+      "url": "https://huggingface.co/papers/2612.47616",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "web:5ad9c8e16bd3f669",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "blog:huggingface",
+      "category": "Industry"
     },
     {
       "id": "arxiv:2612.48731",
@@ -292,65 +425,23 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.46912",
-      "title": "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation",
-      "url": "https://huggingface.co/papers/2612.46912",
-      "source": "hf_papers",
-      "category": "Research"
+      "id": "github:codesiddhant/3d-animator-lite",
+      "title": "codesiddhant/3d-animator-lite: 3D animation skill for Claude Code: type one sentence, get a cinematic 3D animation as MP4. Only code (three.",
+      "url": "https://github.com/codesiddhant/3d-animator-lite",
+      "source": "github",
+      "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.28931",
-      "title": "InMem: Your VLM Already Knows What to Remember in Streaming Video",
-      "url": "https://huggingface.co/papers/2612.28931",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47186",
-      "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
-      "url": "https://huggingface.co/papers/2612.47186",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47867",
-      "title": "OCR Without Neural Nets",
-      "url": "https://huggingface.co/papers/2612.47867",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.48151",
-      "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
-      "url": "https://huggingface.co/papers/2612.48151",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.41775",
-      "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
-      "url": "https://huggingface.co/papers/2612.41775",
+      "id": "arxiv:2612.39124",
+      "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+      "url": "https://huggingface.co/papers/2612.39124",
       "source": "hf_papers",
       "category": "Training method"
     },
     {
-      "id": "arxiv:2612.31360",
-      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
-      "url": "https://huggingface.co/papers/2612.31360",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47118",
-      "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
-      "url": "https://huggingface.co/papers/2612.47118",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.44220",
-      "title": "Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention",
-      "url": "https://huggingface.co/papers/2612.44220",
+      "id": "arxiv:2612.46912",
+      "title": "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation",
+      "url": "https://huggingface.co/papers/2612.46912",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -362,30 +453,9 @@
       "category": "Training method"
     },
     {
-      "id": "arxiv:2612.47800",
-      "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
-      "url": "https://huggingface.co/papers/2612.47800",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47616",
-      "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
-      "url": "https://huggingface.co/papers/2612.47616",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.46283",
-      "title": "Instant-RUA: Less Reasoning through Skill and Program Reuse",
-      "url": "https://huggingface.co/papers/2612.46283",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.43824",
-      "title": "BlenderWorks: Can Multimodal Agents Do Real Work in Blender?",
-      "url": "https://huggingface.co/papers/2612.43824",
+      "id": "arxiv:2612.47186",
+      "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+      "url": "https://huggingface.co/papers/2612.47186",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -397,165 +467,95 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.47551",
-      "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
-      "url": "https://huggingface.co/papers/2612.47551",
+      "id": "arxiv:2612.47867",
+      "title": "OCR Without Neural Nets",
+      "url": "https://huggingface.co/papers/2612.47867",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.49157",
-      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
-      "url": "https://arxiv.org/abs/2612.49157",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.49156",
-      "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
-      "url": "https://arxiv.org/abs/2612.49156",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.49152",
-      "title": "Threat Protection Configuration for AI-Assisted Programming",
-      "url": "https://arxiv.org/abs/2612.49152",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.49149",
-      "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
-      "url": "https://arxiv.org/abs/2612.49149",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.49148",
-      "title": "Steering and certified editing with nearest prototypes",
-      "url": "https://arxiv.org/abs/2612.49148",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.49145",
-      "title": "Loocas: a skillful small looped neural network for global weather forecasting",
-      "url": "https://arxiv.org/abs/2612.49145",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.49141",
-      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
-      "url": "https://arxiv.org/abs/2612.49141",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.49134",
-      "title": "Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching",
-      "url": "https://arxiv.org/abs/2612.49134",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.49125",
-      "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
-      "url": "https://arxiv.org/abs/2612.49125",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.49124",
-      "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
-      "url": "https://arxiv.org/abs/2612.49124",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.49123",
-      "title": "An Optimal Memory Lower Bound for Learning Parity with Noise",
-      "url": "https://arxiv.org/abs/2612.49123",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.49119",
-      "title": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction",
-      "url": "https://arxiv.org/abs/2612.49119",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.49116",
-      "title": "Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception",
-      "url": "https://arxiv.org/abs/2612.49116",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.49114",
-      "title": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.49114",
-      "source": "arxiv",
+      "id": "arxiv:2612.47699",
+      "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+      "url": "https://huggingface.co/papers/2612.47699",
+      "source": "hf_papers",
       "category": "Training method"
     },
     {
-      "id": "arxiv:2612.49111",
-      "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
-      "url": "https://arxiv.org/abs/2612.49111",
-      "source": "arxiv",
+      "id": "arxiv:2612.28931",
+      "title": "InMem: Your VLM Already Knows What to Remember in Streaming Video",
+      "url": "https://huggingface.co/papers/2612.28931",
+      "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.49109",
-      "title": "Learning When to Forget at Long Contexts",
-      "url": "https://arxiv.org/abs/2612.49109",
-      "source": "arxiv",
+      "id": "arxiv:2612.46057",
+      "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+      "url": "https://huggingface.co/papers/2612.46057",
+      "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.49105",
-      "title": "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing",
-      "url": "https://arxiv.org/abs/2612.49105",
-      "source": "arxiv",
+      "id": "arxiv:2612.48898",
+      "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+      "url": "https://huggingface.co/papers/2612.48898",
+      "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.49103",
-      "title": "Multiscale Label Manifolds for Label Distribution Learning",
-      "url": "https://arxiv.org/abs/2612.49103",
-      "source": "arxiv",
+      "id": "arxiv:2612.48799",
+      "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
+      "url": "https://huggingface.co/papers/2612.48799",
+      "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.49102",
-      "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
-      "url": "https://arxiv.org/abs/2612.49102",
-      "source": "arxiv",
+      "id": "arxiv:2612.31360",
+      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+      "url": "https://huggingface.co/papers/2612.31360",
+      "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.49100",
-      "title": "RestoreJev: Learning Agentic Image Restoration with System One Decisions",
-      "url": "https://arxiv.org/abs/2612.49100",
-      "source": "arxiv",
+      "id": "arxiv:2612.48151",
+      "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+      "url": "https://huggingface.co/papers/2612.48151",
+      "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.49090",
-      "title": "Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results",
-      "url": "https://arxiv.org/abs/2612.49090",
-      "source": "arxiv",
+      "id": "arxiv:2612.43824",
+      "title": "BlenderWorks: Can Multimodal Agents Do Real Work in Blender?",
+      "url": "https://huggingface.co/papers/2612.43824",
+      "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.49087",
-      "title": "Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion",
-      "url": "https://arxiv.org/abs/2612.49087",
-      "source": "arxiv",
+      "id": "arxiv:2612.44926",
+      "title": "Kinvas: Grounding World Action Models with Kinematic Canvases",
+      "url": "https://huggingface.co/papers/2612.44926",
+      "source": "hf_papers",
       "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.47118",
+      "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+      "url": "https://huggingface.co/papers/2612.47118",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.02440",
+      "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+      "url": "https://huggingface.co/papers/2611.02440",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.41775",
+      "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
+      "url": "https://huggingface.co/papers/2612.41775",
+      "source": "hf_papers",
+      "category": "Training method"
     }
   ]
 }

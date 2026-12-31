@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-30",
-  "generated_at": "2026-12-31T06:40:59Z",
+  "generated_at": "2026-12-31T19:57:04Z",
   "headline": "Today's developments feature new technical tools and research, including a security honeypot to trap AI attack agents, a toolkit for adding dynamic lighting to pixel art in game engines, and studies exploring how coding agents can directly edit model weights or write Python code instead of using traditional neural networks. Researchers also introduced an interactive world model for real-time streaming, alongside educational guides explaining how large language models predict text.",
   "headline_status": "done",
   "items": [
@@ -11,33 +11,15 @@
       "url": "https://github.com/colombo-77/Trapman",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 9.569,
+      "score": 9.722,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 191,
-        "github_stars": 959
+        "github_stars": 1239
       },
       "published_at": "2026-12-28T20:59:58Z",
       "summary": "Trapman is an endless honeypot maze designed to waste the time and tokens of AI attack agents by acting as an invented freight company network. Every simulated service leaks clues that lead to more services without end, running locally with no dependencies other than Node 20 or newer. Hosts, tokens, and records are computed dynamically from a secret rather than stored persistently.",
       "why_it_matters": "It offers a novel defensive tool to mislead and slow down automated AI security scanners and attack agents.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "web:5d15ba3af1200e9f",
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "source": "hn",
-      "category": "Model release",
-      "score": 6.375,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 1391,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-30T04:39:27Z",
-      "summary": "Only a title is available, so details are unclear.",
-      "why_it_matters": "The provided text is too brief to determine significance.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -47,15 +29,33 @@
       "url": "https://www.jonathanlhuang.com/llms/",
       "source": "hn",
       "category": "Research",
-      "score": 6.269,
+      "score": 6.428,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 913,
+        "hn_points": 1113,
         "github_stars": 0
       },
       "published_at": "2026-12-30T16:38:29Z",
       "summary": "This visual and intuitive guide explains how large language models predict the next word using trained weights. It starts with simple bigram language models, which use probability tables based on pairs of consecutive tokens, and notes how autoregressive text generation feeds choices back into the context. It also highlights the limitations of using single words for context and suggests looking at longer sequences.",
       "why_it_matters": "It provides a clear, foundational breakdown of the mechanics behind text generation and language modeling.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:5d15ba3af1200e9f",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "source": "hn",
+      "category": "Model release",
+      "score": 6.39,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 1417,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-30T04:39:27Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The provided text is too brief to determine significance.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -83,10 +83,10 @@
       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "source": "hn",
       "category": "Industry",
-      "score": 5.824,
+      "score": 5.904,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 500,
+        "hn_points": 553,
         "github_stars": 0
       },
       "published_at": "2026-12-30T18:09:34Z",
@@ -101,11 +101,11 @@
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 5.57,
+      "score": 5.755,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 2689
+        "github_stars": 3657
       },
       "published_at": "2026-12-30T17:21:59Z",
       "summary": "Wet Pixels is a Python toolkit and AI agent skill designed for game engines like Godot to handle 2D pixel art with real-time 3D lighting, weather, and time of day. Users can instruct coding assistants like Claude Code or Codex to install the skill and automate sprite sheet exporting, animations, and dynamic lighting effects. It helps maintain consistent pixel sizes, palettes, and shadows across game scenes.",
@@ -119,10 +119,10 @@
       "url": "https://trinkle23897.github.io/beating-neural-nets/",
       "source": "hn",
       "category": "Research",
-      "score": 5.236,
+      "score": 5.246,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 321,
+        "hn_points": 325,
         "github_stars": 0
       },
       "published_at": "2026-12-30T06:35:19Z",
@@ -137,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.44245",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.024,
+      "score": 5.035,
       "signals": {
-        "hf_upvotes": 90,
+        "hf_upvotes": 91,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -155,10 +155,10 @@
       "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
       "source": "hn",
       "category": "Industry",
-      "score": 4.979,
+      "score": 4.991,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 259,
+        "hn_points": 263,
         "github_stars": 0
       },
       "published_at": "2026-12-30T01:09:28Z",
@@ -173,9 +173,9 @@
       "url": "https://huggingface.co/papers/2612.45409",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.939,
+      "score": 4.956,
       "signals": {
-        "hf_upvotes": 110,
+        "hf_upvotes": 112,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -186,32 +186,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.43788",
-      "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
-      "url": "https://huggingface.co/papers/2612.43788",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.405,
-      "signals": {
-        "hf_upvotes": 48,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-30T00:00:00Z",
-      "summary": "The authors propose Ruler-SI, a validation framework that adaptively allocates evaluation budgets for self-improving agents based on evaluation noise and observed score differences. By cutting off unpromising candidates early and stopping comparisons when decisions are clear, the framework reduces evaluation tokens by 35% while maintaining performance gains.",
-      "why_it_matters": "It makes the evaluation of self-improving AI models much more efficient by dynamically managing computational budgets.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.37570",
       "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
       "url": "https://huggingface.co/papers/2612.37570",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.404,
+      "score": 4.458,
       "signals": {
-        "hf_upvotes": 17,
+        "hf_upvotes": 18,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -222,14 +204,32 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.43788",
+      "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+      "url": "https://huggingface.co/papers/2612.43788",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.445,
+      "signals": {
+        "hf_upvotes": 50,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-30T00:00:00Z",
+      "summary": "The authors propose Ruler-SI, a validation framework that adaptively allocates evaluation budgets for self-improving agents based on evaluation noise and observed score differences. By cutting off unpromising candidates early and stopping comparisons when decisions are clear, the framework reduces evaluation tokens by 35% while maintaining performance gains.",
+      "why_it_matters": "It makes the evaluation of self-improving AI models much more efficient by dynamically managing computational budgets.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.43893",
       "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
       "url": "https://huggingface.co/papers/2612.43893",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.151,
+      "score": 4.227,
       "signals": {
-        "hf_upvotes": 37,
+        "hf_upvotes": 40,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -263,9 +263,9 @@
       "url": "https://huggingface.co/papers/2612.45443",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.785,
+      "score": 3.813,
       "signals": {
-        "hf_upvotes": 34,
+        "hf_upvotes": 35,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -334,18 +334,18 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2612.43752",
-      "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
-      "url": "https://huggingface.co/papers/2612.43752",
-      "source": "hf_papers",
-      "category": "Training method"
-    },
-    {
       "id": "arxiv:2612.47147",
       "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
       "url": "https://huggingface.co/papers/2612.47147",
       "source": "hf_papers",
       "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.43752",
+      "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+      "url": "https://huggingface.co/papers/2612.43752",
+      "source": "hf_papers",
+      "category": "Training method"
     },
     {
       "id": "arxiv:2612.46308",
@@ -411,16 +411,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.45943",
-      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
-      "url": "https://huggingface.co/papers/2612.45943",
+      "id": "arxiv:2612.44936",
+      "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
+      "url": "https://huggingface.co/papers/2612.44936",
       "source": "hf_papers",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.44936",
-      "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
-      "url": "https://huggingface.co/papers/2612.44936",
+      "id": "arxiv:2612.45943",
+      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+      "url": "https://huggingface.co/papers/2612.45943",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -435,6 +435,13 @@
       "id": "arxiv:2612.46632",
       "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
       "url": "https://huggingface.co/papers/2612.46632",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.40603",
+      "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+      "url": "https://huggingface.co/papers/2612.40603",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -467,23 +474,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.41409",
-      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
-      "url": "https://huggingface.co/papers/2612.41409",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.40603",
-      "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
-      "url": "https://huggingface.co/papers/2612.40603",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.39754",
       "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
       "url": "https://huggingface.co/papers/2612.39754",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.41409",
+      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+      "url": "https://huggingface.co/papers/2612.41409",
       "source": "hf_papers",
       "category": "Research"
     },

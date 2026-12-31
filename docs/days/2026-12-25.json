@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-25",
-  "generated_at": "2026-12-29T20:05:28Z",
+  "generated_at": "2026-12-31T19:57:04Z",
   "headline": "Recent developments in artificial intelligence include new benchmarks to evaluate coding agents on multi-step 3D game creation and self-improvement tasks, alongside policy discussions regarding user data privacy. Researchers also introduced frameworks for multi-agent organizations and multi-modality data processing, while technical studies explored solutions for memory management issues in hybrid language models. Additionally, users report that OpenAI tools have begun refusing to compose original music in editable formats, pushing users toward audio file generation instead.",
   "headline_status": "done",
   "items": [
@@ -544,16 +544,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.41457",
-      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
-      "url": "https://arxiv.org/abs/2612.41457",
+      "id": "arxiv:2612.41455",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "url": "https://arxiv.org/abs/2612.41455",
       "source": "arxiv",
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.41455",
-      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
-      "url": "https://arxiv.org/abs/2612.41455",
+      "id": "arxiv:2612.41453",
+      "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
+      "url": "https://arxiv.org/abs/2612.41453",
       "source": "arxiv",
       "category": "Research"
     }

@@ -494,14 +494,14 @@
     "status": "done"
   },
   "2026-12-31": {
-    "headline": "Today's developments highlight a mix of public concerns and legal scrutiny surrounding artificial intelligence, alongside new technical research and tools. A newsletter discusses growing anxieties over future job impacts and technological changes, while a class action privacy complaint was filed against Anthropic regarding its desktop application. In research and open-source releases, new frameworks aim to improve AI agent video production and audio-visual dialogue capabilities, and a prompt-based tool was introduced to help agents break out of repetitive loops.",
+    "headline": "Recent investigations found that desktop apps for both Claude and ChatGPT transmit local user data and workspace files to external services, even when privacy controls are enabled. Meanwhile, a new investigation revealed a network in Sri Lanka using AI to generate divisive videos targeting British social media users for platform payouts. In research, new frameworks were introduced to improve video-generation agents and compact computer-use models, while a new audio-visual benchmark highlighted ongoing performance challenges for frontier AI models.",
     "basis": [
-      "github:xraymemory/shrooms.md",
-      "web:0a0f13b140116fd4",
-      "web:390e8a7e6904dd87",
-      "web:952ddd90eaf47c58",
-      "web:c6b54fbaf2c4b0a2",
-      "web:d4e6b146874ff053"
+      "arxiv:2612.45391",
+      "github:davidbellamy/claude-sift-beacon-evidence",
+      "github:kevinnbass/anthropic-political-money-and-network",
+      "web:4ec137916908a673",
+      "web:59a42502f5758fb3",
+      "web:c6b54fbaf2c4b0a2"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
