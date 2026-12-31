@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-29",
-  "generated_at": "2026-12-30T19:40:34Z",
+  "generated_at": "2026-12-31T06:40:59Z",
   "headline": "Anthropic removes a device-scanning fraud prevention test following user criticism, while Sony updates its privacy policy to allow player data use for AI training without an opt-out option. Meanwhile, new releases include an open-source library for looped language models and a Windows studio tool for connecting AI agents to Google accounts.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://github.com/simeronAI/marlin",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 9.714,
+      "score": 9.724,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 589,
+        "hn_points": 597,
         "github_stars": 391
       },
       "published_at": "2026-12-24T13:38:43Z",
@@ -29,10 +29,10 @@
       "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
       "source": "hn",
       "category": "Industry",
-      "score": 6.299,
+      "score": 6.317,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1006,
+        "hn_points": 1029,
         "github_stars": 0
       },
       "published_at": "2026-12-29T14:26:54Z",
@@ -47,10 +47,10 @@
       "url": "https://osano.ai/words/anthropic-is-evil",
       "source": "hn",
       "category": "Industry",
-      "score": 6.172,
+      "score": 6.189,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 764,
+        "hn_points": 780,
         "github_stars": 0
       },
       "published_at": "2026-12-29T18:35:08Z",
@@ -83,10 +83,10 @@
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "source": "hn",
       "category": "Industry",
-      "score": 5.971,
+      "score": 5.976,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 718,
+        "hn_points": 722,
         "github_stars": 0
       },
       "published_at": "2026-12-29T11:37:46Z",
@@ -101,10 +101,10 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "source": "hn",
       "category": "Industry",
-      "score": 5.895,
+      "score": 5.898,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 659,
+        "hn_points": 662,
         "github_stars": 0
       },
       "published_at": "2026-12-29T11:12:53Z",
@@ -119,11 +119,11 @@
       "url": "https://github.com/andrew-babo/gflow4ai",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 5.272,
+      "score": 5.274,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 2128
+        "github_stars": 2135
       },
       "published_at": "2026-12-29T09:47:29Z",
       "summary": "GFlow4AI is a free, open-source Windows application that turns user Google accounts into a creative studio. It allows AI agents like Claude, ChatGPT, or Cursor to create images and videos using Google Flow accounts via prompt boxes and local queues. The tool operates independently of Google by driving signed-in Chrome instances directly on a user's machine.",
@@ -155,9 +155,9 @@
       "url": "https://huggingface.co/papers/2612.44721",
       "source": "hf_papers",
       "category": "Model release",
-      "score": 4.75,
+      "score": 4.763,
       "signals": {
-        "hf_upvotes": 79,
+        "hf_upvotes": 80,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -191,11 +191,11 @@
       "url": "https://github.com/HHAKOBIAN/claudus",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.85,
+      "score": 3.881,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 321
+        "github_stars": 338
       },
       "published_at": "2026-12-28T13:41:45Z",
       "summary": "Claudus is a free, open-source graphical user interface and code editor designed to work with Claude Code across macOS, Windows, and Linux. It allows users to monitor individual steps and agents, check code changes, and run multiple agents simultaneously. The application includes a setup guide, options for automated updates, and integration with local development environments.",
@@ -245,9 +245,9 @@
       "url": "https://huggingface.co/papers/2612.45136",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 3.465,
+      "score": 3.512,
       "signals": {
-        "hf_upvotes": 20,
+        "hf_upvotes": 21,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -299,16 +299,16 @@
       "category": "Industry"
     },
     {
-      "id": "web:f343a8a2fbad066b",
-      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "url": "https://kantiai.com/",
+      "id": "web:b32dc927a78c111f",
+      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
       "source": "hn",
       "category": "Industry"
     },
     {
-      "id": "web:b32dc927a78c111f",
-      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+      "id": "web:f343a8a2fbad066b",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "url": "https://kantiai.com/",
       "source": "hn",
       "category": "Industry"
     },

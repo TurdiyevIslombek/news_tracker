@@ -481,14 +481,27 @@
     "status": "done"
   },
   "2026-12-30": {
-    "headline": "Today's AI updates include new open-source tools like Trapman for trapping AI agents and Wet Pixels for game engines, alongside research exploring direct model weight editing, heuristic learning, and agent-driven world models. Additionally, industry discussions highlight the philosophical concerns of treating AI as a companion.",
+    "headline": "Today's developments feature new technical tools and research, including a security honeypot to trap AI attack agents, a toolkit for adding dynamic lighting to pixel art in game engines, and studies exploring how coding agents can directly edit model weights or write Python code instead of using traditional neural networks. Researchers also introduced an interactive world model for real-time streaming, alongside educational guides explaining how large language models predict text.",
     "basis": [
-      "arxiv:2612.44245",
+      "arxiv:2612.45408",
       "github:colombo-77/trapman",
       "github:deadinternetstudios/wet-pixels",
       "web:2621724d6d3f1b1a",
-      "web:575dae7545d75325",
+      "web:49c312667cd9e4e3",
       "web:5d15ba3af1200e9f"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
+  },
+  "2026-12-31": {
+    "headline": "Today's developments highlight a mix of public concerns and legal scrutiny surrounding artificial intelligence, alongside new technical research and tools. A newsletter discusses growing anxieties over future job impacts and technological changes, while a class action privacy complaint was filed against Anthropic regarding its desktop application. In research and open-source releases, new frameworks aim to improve AI agent video production and audio-visual dialogue capabilities, and a prompt-based tool was introduced to help agents break out of repetitive loops.",
+    "basis": [
+      "github:xraymemory/shrooms.md",
+      "web:0a0f13b140116fd4",
+      "web:390e8a7e6904dd87",
+      "web:952ddd90eaf47c58",
+      "web:c6b54fbaf2c4b0a2",
+      "web:d4e6b146874ff053"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
