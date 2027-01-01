@@ -1,38 +1,20 @@
 {
   "schema_version": 1,
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T19:57:04Z",
-  "headline": "Recent investigations found that desktop apps for both Claude and ChatGPT transmit local user data and workspace files to external services, even when privacy controls are enabled. Meanwhile, a new investigation revealed a network in Sri Lanka using AI to generate divisive videos targeting British social media users for platform payouts. In research, new frameworks were introduced to improve video-generation agents and compact computer-use models, while a new audio-visual benchmark highlighted ongoing performance challenges for frontier AI models.",
+  "generated_at": "2027-01-01T07:08:12Z",
+  "headline": "Recent investigations revealed that desktop apps for ChatGPT and Claude transmit user workspace and local device data in the background despite privacy settings. Meanwhile, developers released River-1-Base, a new open-weight model with 2.66 trillion parameters, and introduced various new research agents and benchmarks.",
   "headline_status": "done",
   "items": [
-    {
-      "id": "github:davidbellamy/claude-sift-beacon-evidence",
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "source": "hn",
-      "category": "Industry",
-      "score": 6.486,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 1324,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-31T08:50:46Z",
-      "summary": "An analysis of local cache files from the macOS Claude Desktop app shows that a third-party fraud tracking service, Sift Science, receives data including private chat titles, account UUIDs, and hardware fingerprints. The data transfer occurs via a first-party CNAME cloaking method.",
-      "why_it_matters": "It reveals that sensitive user metadata and private conversation titles are being shared with a third-party subprocessor despite running locally.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
     {
       "id": "web:4ec137916908a673",
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "source": "hn",
       "category": "Industry",
-      "score": 6.443,
+      "score": 6.561,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1057,
+        "hn_points": 1375,
         "github_stars": 0
       },
       "published_at": "2026-12-31T15:01:25Z",
@@ -42,15 +24,51 @@
       "summary_status": "done"
     },
     {
+      "id": "github:davidbellamy/claude-sift-beacon-evidence",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "hn",
+      "category": "Industry",
+      "score": 6.424,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 1351,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-31T08:50:46Z",
+      "summary": "An analysis of local cache files from the macOS Claude Desktop app shows that a third-party fraud tracking service, Sift Science, receives data including private chat titles, account UUIDs, and hardware fingerprints. The data transfer occurs via a first-party CNAME cloaking method.",
+      "why_it_matters": "It reveals that sensitive user metadata and private conversation titles are being shared with a third-party subprocessor despite running locally.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:90f724a692a382dd",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "source": "hn",
+      "category": "Model release",
+      "score": 6.188,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 779,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-31T18:35:42Z",
+      "summary": "River-1-Base is a 2.66-trillion-parameter open-weight foundation model that activates 52.8 billion parameters per token and supports a 1-million-token context window. Built using NVIDIA GB300 GPUs, the model was trained on 15.42 trillion tokens at high hardware efficiency. It aims to compete with proprietary frontier models while giving organizations full ownership.",
+      "why_it_matters": "It demonstrates that extreme model sparsity and high hardware efficiency can produce frontier-level open-weight models at a fraction of the usual training cost.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:c6b54fbaf2c4b0a2",
       "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
       "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.702,
+      "score": 5.657,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 591,
+        "hn_points": 605,
         "github_stars": 0
       },
       "published_at": "2026-12-31T01:14:32Z",
@@ -65,10 +83,10 @@
       "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
       "source": "hn",
       "category": "Industry",
-      "score": 5.65,
+      "score": 5.649,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 460,
+        "hn_points": 507,
         "github_stars": 0
       },
       "published_at": "2026-12-31T09:16:33Z",
@@ -83,9 +101,9 @@
       "url": "https://huggingface.co/papers/2612.45391",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.449,
+      "score": 5.462,
       "signals": {
-        "hf_upvotes": 74,
+        "hf_upvotes": 76,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -96,32 +114,14 @@
       "summary_status": "done"
     },
     {
-      "id": "github:kevinnbass/anthropic-political-money-and-network",
-      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
-      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
-      "source": "hn",
-      "category": "Industry",
-      "score": 5.252,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 209,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-31T19:00:34Z",
-      "summary": "Only a title is available, so details are unclear.",
-      "why_it_matters": "The significance cannot be determined due to a lack of text.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.48633",
       "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
       "url": "https://huggingface.co/papers/2612.48633",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.213,
+      "score": 5.233,
       "signals": {
-        "hf_upvotes": 42,
+        "hf_upvotes": 45,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -137,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.48994",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.019,
+      "score": 4.988,
       "signals": {
-        "hf_upvotes": 92,
+        "hf_upvotes": 94,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -155,9 +155,9 @@
       "url": "https://huggingface.co/papers/2612.47164",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.929,
+      "score": 4.92,
       "signals": {
-        "hf_upvotes": 106,
+        "hf_upvotes": 108,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -173,11 +173,11 @@
       "url": "https://github.com/xraymemory/shrooms.md",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.621,
+      "score": 4.612,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 1032
+        "github_stars": 1102
       },
       "published_at": "2026-12-30T15:46:02Z",
       "summary": "This repository provides a playful prompt or context-management tool meant to help AI agents break out of repetitive loops and stimulate creative problem-solving. It uses the metaphor of psychedelic dosing to recontextualize an agent's current working memory.",
@@ -191,9 +191,9 @@
       "url": "https://huggingface.co/papers/2612.47620",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.509,
+      "score": 4.49,
       "signals": {
-        "hf_upvotes": 65,
+        "hf_upvotes": 66,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -209,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.48821",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.319,
+      "score": 4.331,
       "signals": {
-        "hf_upvotes": 46,
+        "hf_upvotes": 49,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -227,7 +227,7 @@
       "url": "https://huggingface.co/papers/2612.47191",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.894,
+      "score": 3.867,
       "signals": {
         "hf_upvotes": 37,
         "hn_points": 0,
@@ -245,7 +245,7 @@
       "url": "https://huggingface.co/papers/2612.46430",
       "source": "hf_papers",
       "category": "Tool / Open source",
-      "score": 3.87,
+      "score": 3.809,
       "signals": {
         "hf_upvotes": 26,
         "hn_points": 0,
@@ -263,7 +263,7 @@
       "url": "https://huggingface.co/papers/2612.43775",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.791,
+      "score": 3.76,
       "signals": {
         "hf_upvotes": 32,
         "hn_points": 0,
@@ -278,9 +278,23 @@
   ],
   "more": [
     {
+      "id": "github:kevinnbass/anthropic-political-money-and-network",
+      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
       "id": "web:c0031e9907d363a5",
       "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
       "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:fd82ef929fc634e3",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
       "source": "hn",
       "category": "Industry"
     },
@@ -290,13 +304,6 @@
       "url": "https://declauding.org/",
       "source": "hn",
       "category": "Tool / Open source"
-    },
-    {
-      "id": "web:fd82ef929fc634e3",
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "source": "hn",
-      "category": "Industry"
     },
     {
       "id": "web:d4e6b146874ff053",
@@ -313,16 +320,16 @@
       "category": "Industry"
     },
     {
-      "id": "web:0a0f13b140116fd4",
-      "title": "Nobody asked for this AI future",
-      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "id": "web:f198a53ac9f727a4",
+      "title": "Kimi 3.2 Flash (332B)",
+      "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
       "source": "hn",
       "category": "Industry"
     },
     {
-      "id": "web:f198a53ac9f727a4",
-      "title": "Kimi 3.2 Flash (332B)",
-      "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+      "id": "web:0a0f13b140116fd4",
+      "title": "Nobody asked for this AI future",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
       "source": "hn",
       "category": "Industry"
     },
@@ -339,13 +346,6 @@
       "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
       "source": "hn",
       "category": "Industry"
-    },
-    {
-      "id": "web:90f724a692a382dd",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://river.ai/river-1-base",
-      "source": "hn",
-      "category": "Model release"
     },
     {
       "id": "hn:51130664",
@@ -369,18 +369,11 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2612.45939",
-      "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
-      "url": "https://huggingface.co/papers/2612.45939",
+      "id": "arxiv:2612.47240",
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "url": "https://huggingface.co/papers/2612.47240",
       "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.48479",
-      "title": "R-DiT: Recursive Diffusion Transformers",
-      "url": "https://huggingface.co/papers/2612.48479",
-      "source": "hf_papers",
-      "category": "Research"
+      "category": "Model release"
     },
     {
       "id": "github:sunmodza/picgrep",
@@ -390,6 +383,13 @@
       "category": "Tool / Open source"
     },
     {
+      "id": "arxiv:2612.48479",
+      "title": "R-DiT: Recursive Diffusion Transformers",
+      "url": "https://huggingface.co/papers/2612.48479",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "github:frankchu91/elemental-agent-skills",
       "title": "frankchu91/elemental-agent-skills: The 3 elemental agent skills: design-principles, project-goals, empirical-research — one closed loop for ",
       "url": "https://github.com/frankchu91/elemental-agent-skills",
@@ -397,11 +397,11 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.47240",
-      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
-      "url": "https://huggingface.co/papers/2612.47240",
+      "id": "arxiv:2612.45939",
+      "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+      "url": "https://huggingface.co/papers/2612.45939",
       "source": "hf_papers",
-      "category": "Model release"
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.47616",
@@ -418,13 +418,6 @@
       "category": "Industry"
     },
     {
-      "id": "arxiv:2612.48731",
-      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
-      "url": "https://huggingface.co/papers/2612.48731",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "github:codesiddhant/3d-animator-lite",
       "title": "codesiddhant/3d-animator-lite: 3D animation skill for Claude Code: type one sentence, get a cinematic 3D animation as MP4. Only code (three.",
       "url": "https://github.com/codesiddhant/3d-animator-lite",
@@ -432,11 +425,25 @@
       "category": "Tool / Open source"
     },
     {
+      "id": "arxiv:2612.48731",
+      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+      "url": "https://huggingface.co/papers/2612.48731",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.39124",
       "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
       "url": "https://huggingface.co/papers/2612.39124",
       "source": "hf_papers",
       "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.47186",
+      "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+      "url": "https://huggingface.co/papers/2612.47186",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.46912",
@@ -453,13 +460,6 @@
       "category": "Training method"
     },
     {
-      "id": "arxiv:2612.47186",
-      "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
-      "url": "https://huggingface.co/papers/2612.47186",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.48085",
       "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
       "url": "https://huggingface.co/papers/2612.48085",
@@ -474,11 +474,25 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.31360",
+      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+      "url": "https://huggingface.co/papers/2612.31360",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.47699",
       "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
       "url": "https://huggingface.co/papers/2612.47699",
       "source": "hf_papers",
       "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.48151",
+      "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+      "url": "https://huggingface.co/papers/2612.48151",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.28931",
@@ -509,23 +523,16 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.31360",
-      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
-      "url": "https://huggingface.co/papers/2612.31360",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.48151",
-      "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
-      "url": "https://huggingface.co/papers/2612.48151",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.43824",
       "title": "BlenderWorks: Can Multimodal Agents Do Real Work in Blender?",
       "url": "https://huggingface.co/papers/2612.43824",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2611.02440",
+      "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+      "url": "https://huggingface.co/papers/2611.02440",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -540,13 +547,6 @@
       "id": "arxiv:2612.47118",
       "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
       "url": "https://huggingface.co/papers/2612.47118",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2611.02440",
-      "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
-      "url": "https://huggingface.co/papers/2611.02440",
       "source": "hf_papers",
       "category": "Research"
     },

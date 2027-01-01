@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-30",
-  "generated_at": "2026-12-31T19:57:04Z",
+  "generated_at": "2027-01-01T07:08:12Z",
   "headline": "Today's developments feature new technical tools and research, including a security honeypot to trap AI attack agents, a toolkit for adding dynamic lighting to pixel art in game engines, and studies exploring how coding agents can directly edit model weights or write Python code instead of using traditional neural networks. Researchers also introduced an interactive world model for real-time streaming, alongside educational guides explaining how large language models predict text.",
   "headline_status": "done",
   "items": [
@@ -11,11 +11,11 @@
       "url": "https://github.com/colombo-77/Trapman",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 9.722,
+      "score": 9.849,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 191,
-        "github_stars": 1239
+        "github_stars": 1531
       },
       "published_at": "2026-12-28T20:59:58Z",
       "summary": "Trapman is an endless honeypot maze designed to waste the time and tokens of AI attack agents by acting as an invented freight company network. Every simulated service leaks clues that lead to more services without end, running locally with no dependencies other than Node 20 or newer. Hosts, tokens, and records are computed dynamically from a secret rather than stored persistently.",
@@ -29,10 +29,10 @@
       "url": "https://www.jonathanlhuang.com/llms/",
       "source": "hn",
       "category": "Research",
-      "score": 6.428,
+      "score": 6.44,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1113,
+        "hn_points": 1130,
         "github_stars": 0
       },
       "published_at": "2026-12-30T16:38:29Z",
@@ -83,10 +83,10 @@
       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "source": "hn",
       "category": "Industry",
-      "score": 5.904,
+      "score": 5.917,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 553,
+        "hn_points": 562,
         "github_stars": 0
       },
       "published_at": "2026-12-30T18:09:34Z",
@@ -101,11 +101,11 @@
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 5.755,
+      "score": 5.848,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 3657
+        "github_stars": 4272
       },
       "published_at": "2026-12-30T17:21:59Z",
       "summary": "Wet Pixels is a Python toolkit and AI agent skill designed for game engines like Godot to handle 2D pixel art with real-time 3D lighting, weather, and time of day. Users can instruct coding assistants like Claude Code or Codex to install the skill and automate sprite sheet exporting, animations, and dynamic lighting effects. It helps maintain consistent pixel sizes, palettes, and shadows across game scenes.",
@@ -186,6 +186,24 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.43788",
+      "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+      "url": "https://huggingface.co/papers/2612.43788",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.465,
+      "signals": {
+        "hf_upvotes": 51,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-30T00:00:00Z",
+      "summary": "The authors propose Ruler-SI, a validation framework that adaptively allocates evaluation budgets for self-improving agents based on evaluation noise and observed score differences. By cutting off unpromising candidates early and stopping comparisons when decisions are clear, the framework reduces evaluation tokens by 35% while maintaining performance gains.",
+      "why_it_matters": "It makes the evaluation of self-improving AI models much more efficient by dynamically managing computational budgets.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.37570",
       "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
       "url": "https://huggingface.co/papers/2612.37570",
@@ -200,24 +218,6 @@
       "published_at": "2026-12-30T00:00:00Z",
       "summary": "The authors introduce FocalRL, a training method designed to tackle credit-assignment challenges in long-horizon language model agents. By using an AI locator to identify consequential errors in failed trajectories and performing local action repair, the method provides targeted supervision that outperforms standard trajectory-level approaches. A deep research agent built on Qwen3.5-9B using this approach set a new state-of-the-art among sub-10B models on the BrowseComp benchmark.",
       "why_it_matters": "It offers a more precise way to train long-horizon AI agents by pinpointing and correcting specific errors rather than scoring entire task trajectories all at once.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.43788",
-      "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
-      "url": "https://huggingface.co/papers/2612.43788",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.445,
-      "signals": {
-        "hf_upvotes": 50,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-30T00:00:00Z",
-      "summary": "The authors propose Ruler-SI, a validation framework that adaptively allocates evaluation budgets for self-improving agents based on evaluation noise and observed score differences. By cutting off unpromising candidates early and stopping comparisons when decisions are clear, the framework reduces evaluation tokens by 35% while maintaining performance gains.",
-      "why_it_matters": "It makes the evaluation of self-improving AI models much more efficient by dynamically managing computational budgets.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },

@@ -1,31 +1,37 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T19:57:36Z",
-  "latest": "2026-12-31",
+  "generated_at": "2027-01-01T07:08:55Z",
+  "latest": "2027-01-01",
   "days": [
     {
-      "date": "2026-12-31",
-      "headline": "Recent investigations found that desktop apps for both Claude and ChatGPT transmit local user data and workspace files to external services, even when privacy controls are enabled. Meanwhile, a new investigation revealed a network in Sri Lanka using AI to generate divisive videos targeting British social media users for platform payouts. In research, new frameworks were introduced to improve video-generation agents and compact computer-use models, while a new audio-visual benchmark highlighted ongoing performance challenges for frontier AI models.",
+      "date": "2027-01-01",
+      "headline": "Grok 5 Launches in Beta for Engineering Tasks, While New Frameworks Target Robotics and Open-Source Tools Emerge",
       "item_count": 15,
-      "generated_at": "2026-12-31T19:57:04Z"
+      "generated_at": "2027-01-01T07:08:12Z"
+    },
+    {
+      "date": "2026-12-31",
+      "headline": "Recent investigations revealed that desktop apps for ChatGPT and Claude transmit user workspace and local device data in the background despite privacy settings. Meanwhile, developers released River-1-Base, a new open-weight model with 2.66 trillion parameters, and introduced various new research agents and benchmarks.",
+      "item_count": 15,
+      "generated_at": "2027-01-01T07:08:12Z"
     },
     {
       "date": "2026-12-30",
       "headline": "Today's developments feature new technical tools and research, including a security honeypot to trap AI attack agents, a toolkit for adding dynamic lighting to pixel art in game engines, and studies exploring how coding agents can directly edit model weights or write Python code instead of using traditional neural networks. Researchers also introduced an interactive world model for real-time streaming, alongside educational guides explaining how large language models predict text.",
       "item_count": 15,
-      "generated_at": "2026-12-31T19:57:04Z"
+      "generated_at": "2027-01-01T07:08:12Z"
     },
     {
       "date": "2026-12-29",
       "headline": "Anthropic removes a device-scanning fraud prevention test following user criticism, while Sony updates its privacy policy to allow player data use for AI training without an opt-out option. Meanwhile, new releases include an open-source library for looped language models and a Windows studio tool for connecting AI agents to Google accounts.",
       "item_count": 15,
-      "generated_at": "2026-12-31T19:57:04Z"
+      "generated_at": "2027-01-01T07:08:12Z"
     },
     {
       "date": "2026-12-28",
       "headline": "Today's AI updates include new open-source tools for checking device logs and controlling desktop agents, insights into the engineering perspective at DeepSeek, and discussions surrounding safety and ethics at Anthropic.",
       "item_count": 15,
-      "generated_at": "2026-12-31T19:57:04Z"
+      "generated_at": "2027-01-01T07:08:12Z"
     },
     {
       "date": "2026-12-27",

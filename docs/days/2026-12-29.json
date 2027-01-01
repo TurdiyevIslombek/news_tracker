@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-29",
-  "generated_at": "2026-12-31T19:57:04Z",
+  "generated_at": "2027-01-01T07:08:12Z",
   "headline": "Anthropic removes a device-scanning fraud prevention test following user criticism, while Sony updates its privacy policy to allow player data use for AI training without an opt-out option. Meanwhile, new releases include an open-source library for looped language models and a Windows studio tool for connecting AI agents to Google accounts.",
   "headline_status": "done",
   "items": [
@@ -119,11 +119,11 @@
       "url": "https://github.com/andrew-babo/gflow4ai",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 5.28,
+      "score": 5.281,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 2156
+        "github_stars": 2161
       },
       "published_at": "2026-12-29T09:47:29Z",
       "summary": "GFlow4AI is a free, open-source Windows application that turns user Google accounts into a creative studio. It allows AI agents like Claude, ChatGPT, or Cursor to create images and videos using Google Flow accounts via prompt boxes and local queues. The tool operates independently of Google by driving signed-in Chrome instances directly on a user's machine.",

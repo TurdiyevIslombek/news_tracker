@@ -494,14 +494,27 @@
     "status": "done"
   },
   "2026-12-31": {
-    "headline": "Recent investigations found that desktop apps for both Claude and ChatGPT transmit local user data and workspace files to external services, even when privacy controls are enabled. Meanwhile, a new investigation revealed a network in Sri Lanka using AI to generate divisive videos targeting British social media users for platform payouts. In research, new frameworks were introduced to improve video-generation agents and compact computer-use models, while a new audio-visual benchmark highlighted ongoing performance challenges for frontier AI models.",
+    "headline": "Recent investigations revealed that desktop apps for ChatGPT and Claude transmit user workspace and local device data in the background despite privacy settings. Meanwhile, developers released River-1-Base, a new open-weight model with 2.66 trillion parameters, and introduced various new research agents and benchmarks.",
     "basis": [
       "arxiv:2612.45391",
       "github:davidbellamy/claude-sift-beacon-evidence",
-      "github:kevinnbass/anthropic-political-money-and-network",
       "web:4ec137916908a673",
       "web:59a42502f5758fb3",
+      "web:90f724a692a382dd",
       "web:c6b54fbaf2c4b0a2"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
+  },
+  "2027-01-01": {
+    "headline": "Grok 5 Launches in Beta for Engineering Tasks, While New Frameworks Target Robotics and Open-Source Tools Emerge",
+    "basis": [
+      "arxiv:2612.51192",
+      "hn:51139409",
+      "web:6a1ecda269e9e2bb",
+      "web:ba74a8e8f40814a5",
+      "web:bf63ea3e0bc63a71",
+      "web:fa35ced1d3e0e8e6"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"
