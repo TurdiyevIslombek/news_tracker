@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-31",
-  "generated_at": "2027-01-01T07:08:12Z",
+  "generated_at": "2027-01-01T19:58:00Z",
   "headline": "Recent investigations revealed that desktop apps for ChatGPT and Claude transmit user workspace and local device data in the background despite privacy settings. Meanwhile, developers released River-1-Base, a new open-weight model with 2.66 trillion parameters, and introduced various new research agents and benchmarks.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "source": "hn",
       "category": "Industry",
-      "score": 6.561,
+      "score": 6.609,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1375,
+        "hn_points": 1461,
         "github_stars": 0
       },
       "published_at": "2026-12-31T15:01:25Z",
@@ -29,10 +29,10 @@
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "source": "hn",
       "category": "Industry",
-      "score": 6.424,
+      "score": 6.43,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1351,
+        "hn_points": 1361,
         "github_stars": 0
       },
       "published_at": "2026-12-31T08:50:46Z",
@@ -47,10 +47,10 @@
       "url": "https://river.ai/river-1-base",
       "source": "hn",
       "category": "Model release",
-      "score": 6.188,
+      "score": 6.419,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 779,
+        "hn_points": 1040,
         "github_stars": 0
       },
       "published_at": "2026-12-31T18:35:42Z",
@@ -60,38 +60,38 @@
       "summary_status": "done"
     },
     {
-      "id": "web:c6b54fbaf2c4b0a2",
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-      "source": "hn",
-      "category": "Industry",
-      "score": 5.657,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 605,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-31T01:14:32Z",
-      "summary": "Only a title is available, so details are unclear.",
-      "why_it_matters": "The details are unknown due to a lack of text.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "web:59a42502f5758fb3",
       "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
       "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
       "source": "hn",
       "category": "Industry",
-      "score": 5.649,
+      "score": 5.681,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 507,
+        "hn_points": 528,
         "github_stars": 0
       },
       "published_at": "2026-12-31T09:16:33Z",
       "summary": "An investigation revealed that a Sri Lankan influencer is running online classes that teach hundreds of students how to use ChatGPT to generate racist and divisive videos targeting British social media users. The network of student accounts aims to exploit creator payout schemes on platforms like Meta by mimicking British businesses and news sources.",
       "why_it_matters": "It exposes how generative AI tools are being used at scale to orchestrate foreign influence and hate-speech campaigns for financial gain.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "web:c6b54fbaf2c4b0a2",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.674,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 618,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-31T01:14:32Z",
+      "summary": "Only a title is available, so details are unclear.",
+      "why_it_matters": "The details are unknown due to a lack of text.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -119,9 +119,9 @@
       "url": "https://huggingface.co/papers/2612.48633",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.233,
+      "score": 5.254,
       "signals": {
-        "hf_upvotes": 45,
+        "hf_upvotes": 46,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -137,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.48994",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.988,
+      "score": 5.009,
       "signals": {
-        "hf_upvotes": 94,
+        "hf_upvotes": 96,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -155,9 +155,9 @@
       "url": "https://huggingface.co/papers/2612.47164",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.92,
+      "score": 4.947,
       "signals": {
-        "hf_upvotes": 108,
+        "hf_upvotes": 111,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -173,11 +173,11 @@
       "url": "https://github.com/xraymemory/shrooms.md",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.612,
+      "score": 4.632,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 1102
+        "github_stars": 1140
       },
       "published_at": "2026-12-30T15:46:02Z",
       "summary": "This repository provides a playful prompt or context-management tool meant to help AI agents break out of repetitive loops and stimulate creative problem-solving. It uses the metaphor of psychedelic dosing to recontextualize an agent's current working memory.",
@@ -191,9 +191,9 @@
       "url": "https://huggingface.co/papers/2612.47620",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.49,
+      "score": 4.534,
       "signals": {
-        "hf_upvotes": 66,
+        "hf_upvotes": 69,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -209,9 +209,9 @@
       "url": "https://huggingface.co/papers/2612.48821",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 4.331,
+      "score": 4.513,
       "signals": {
-        "hf_upvotes": 49,
+        "hf_upvotes": 59,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -227,9 +227,9 @@
       "url": "https://huggingface.co/papers/2612.47191",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.867,
+      "score": 3.918,
       "signals": {
-        "hf_upvotes": 37,
+        "hf_upvotes": 39,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -240,38 +240,38 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.46430",
-      "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
-      "url": "https://huggingface.co/papers/2612.46430",
+      "id": "arxiv:2612.47240",
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "url": "https://huggingface.co/papers/2612.47240",
       "source": "hf_papers",
-      "category": "Tool / Open source",
-      "score": 3.809,
+      "category": "Model release",
+      "score": 3.869,
       "signals": {
-        "hf_upvotes": 26,
+        "hf_upvotes": 13,
         "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-31T00:00:00Z",
-      "summary": "The authors present VisualFD-27k, a 27,300-hour dataset of full-duplex audio-visual dialogues synthesized from real-world videos, along with a benchmark called VisualFD-Bench. Fine-tuning a multimodal model on this data improves its real-time interaction, user intent tracking, and self-revision capabilities.",
-      "why_it_matters": "It provides large-scale data and evaluation tools for building AI assistants that can listen, see, and speak concurrently while handling interruptions and visual context changes.",
+      "published_at": "2026-12-29T19:02:41Z",
+      "summary": "Dory2.0 is a 4-billion parameter looped language model whose accuracy improves when allowed more loops per token during inference. By using a shared recurrent block and a self-teaching post-training technique called depth distillation, the model achieves performance comparable to models nearly nine times its size while reducing output length.",
+      "why_it_matters": "It offers a memory-efficient approach to scaling inference compute, yielding high performance from a smaller model footprint.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.43775",
-      "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
-      "url": "https://huggingface.co/papers/2612.43775",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 3.76,
+      "id": "github:sunmodza/picgrep",
+      "title": "sunmodza/picgrep: Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
+      "url": "https://github.com/sunmodza/picgrep",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 3.835,
       "signals": {
-        "hf_upvotes": 32,
+        "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 0
+        "github_stars": 408
       },
-      "published_at": "2026-12-30T00:00:00Z",
-      "summary": "The paper introduces DesignX, a visual design agent and decomposition framework that helps non-experts create professional designs and converts flat images into editable vector, text, and raster layers. It uses a template library, retrieval skills, a vision-language model, and a diffusion transformer to break down and rebuild visual designs.",
-      "why_it_matters": "It bridges the gap between simple image generation and professional editing by turning flat raster images into structured, editable graphic elements.",
+      "published_at": "2026-12-29T18:36:56Z",
+      "summary": "picgrep is a local command-line tool written in Rust designed to search local images using object detection, layout checks, OCR, and CLIP embeddings. It allows users and AI coding agents to filter images locally in milliseconds without sending them to the cloud. Benchmark results show that combining an AI agent with picgrep increases accuracy while reducing token usage, API costs, and processing time compared to standard methods.",
+      "why_it_matters": "It gives AI coding agents an efficient way to search and filter local image folders offline, saving time and token costs.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
@@ -285,16 +285,16 @@
       "category": "Industry"
     },
     {
-      "id": "web:c0031e9907d363a5",
-      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "id": "web:fd82ef929fc634e3",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
       "source": "hn",
       "category": "Industry"
     },
     {
-      "id": "web:fd82ef929fc634e3",
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "id": "web:c0031e9907d363a5",
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
       "source": "hn",
       "category": "Industry"
     },
@@ -362,25 +362,25 @@
       "category": "Industry"
     },
     {
+      "id": "arxiv:2612.46430",
+      "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+      "url": "https://huggingface.co/papers/2612.46430",
+      "source": "hf_papers",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2612.43775",
+      "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+      "url": "https://huggingface.co/papers/2612.43775",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "web:952ddd90eaf47c58",
       "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
       "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
       "source": "hn",
       "category": "Industry"
-    },
-    {
-      "id": "arxiv:2612.47240",
-      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
-      "url": "https://huggingface.co/papers/2612.47240",
-      "source": "hf_papers",
-      "category": "Model release"
-    },
-    {
-      "id": "github:sunmodza/picgrep",
-      "title": "sunmodza/picgrep: Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
-      "url": "https://github.com/sunmodza/picgrep",
-      "source": "github",
-      "category": "Tool / Open source"
     },
     {
       "id": "arxiv:2612.48479",
@@ -400,6 +400,13 @@
       "id": "arxiv:2612.45939",
       "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
       "url": "https://huggingface.co/papers/2612.45939",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.48731",
+      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+      "url": "https://huggingface.co/papers/2612.48731",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -425,16 +432,16 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2612.48731",
-      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
-      "url": "https://huggingface.co/papers/2612.48731",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.39124",
       "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
       "url": "https://huggingface.co/papers/2612.39124",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.44628",
+      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.44628",
       "source": "hf_papers",
       "category": "Training method"
     },
@@ -453,13 +460,6 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.44628",
-      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
-      "url": "https://huggingface.co/papers/2612.44628",
-      "source": "hf_papers",
-      "category": "Training method"
-    },
-    {
       "id": "arxiv:2612.48085",
       "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
       "url": "https://huggingface.co/papers/2612.48085",
@@ -470,6 +470,13 @@
       "id": "arxiv:2612.47867",
       "title": "OCR Without Neural Nets",
       "url": "https://huggingface.co/papers/2612.47867",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.28931",
+      "title": "InMem: Your VLM Already Knows What to Remember in Streaming Video",
+      "url": "https://huggingface.co/papers/2612.28931",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -491,13 +498,6 @@
       "id": "arxiv:2612.48151",
       "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
       "url": "https://huggingface.co/papers/2612.48151",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.28931",
-      "title": "InMem: Your VLM Already Knows What to Remember in Streaming Video",
-      "url": "https://huggingface.co/papers/2612.28931",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -551,11 +551,11 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.41775",
-      "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
-      "url": "https://huggingface.co/papers/2612.41775",
+      "id": "arxiv:2612.47800",
+      "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+      "url": "https://huggingface.co/papers/2612.47800",
       "source": "hf_papers",
-      "category": "Training method"
+      "category": "Research"
     }
   ]
 }

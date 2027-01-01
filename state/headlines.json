@@ -507,14 +507,14 @@
     "status": "done"
   },
   "2027-01-01": {
-    "headline": "Grok 5 Launches in Beta for Engineering Tasks, While New Frameworks Target Robotics and Open-Source Tools Emerge",
+    "headline": "Today's AI developments include the beta release of the Grok 5 model, new benchmarks for testing coding agents on real-world applications, and a robotics framework that uses video simulation for self-improvement without physical execution. Meanwhile, users discussed account management frustrations and alternatives for Anthropic's Claude, and a curated repository of free developer APIs was shared.",
     "basis": [
-      "arxiv:2612.51192",
+      "github:7shdcd77cb-ship-it/awesome-free-ai-apis",
       "hn:51139409",
-      "web:6a1ecda269e9e2bb",
+      "hn:51145835",
       "web:ba74a8e8f40814a5",
       "web:bf63ea3e0bc63a71",
-      "web:fa35ced1d3e0e8e6"
+      "web:c988cf4f6af06b95"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"

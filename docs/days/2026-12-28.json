@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-28",
-  "generated_at": "2027-01-01T07:08:12Z",
+  "generated_at": "2027-01-01T19:58:00Z",
   "headline": "Today's AI updates include new open-source tools for checking device logs and controlling desktop agents, insights into the engineering perspective at DeepSeek, and discussions surrounding safety and ethics at Anthropic.",
   "headline_status": "done",
   "items": [
@@ -173,11 +173,11 @@
       "url": "https://github.com/alesha-pro/Tundra",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.873,
+      "score": 3.91,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 479
+        "github_stars": 509
       },
       "published_at": "2026-12-26T08:00:49Z",
       "summary": "Tundra is an open-source language model inference engine tuned natively for NVIDIA Ampere GPUs on Linux and Windows. It allows users to run local models on hardware they already own, supporting features like tensor parallelism, offloading layers to RAM or NVMe, and providing an OpenAI- and Anthropic-compatible API. Prebuilt packages include support for standard and uncensored model variants.",

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T07:08:12Z",
-  "headline": "Grok 5 Launches in Beta for Engineering Tasks, While New Frameworks Target Robotics and Open-Source Tools Emerge",
+  "generated_at": "2027-01-01T19:58:00Z",
+  "headline": "Today's AI developments include the beta release of the Grok 5 model, new benchmarks for testing coding agents on real-world applications, and a robotics framework that uses video simulation for self-improvement without physical execution. Meanwhile, users discussed account management frustrations and alternatives for Anthropic's Claude, and a curated repository of free developer APIs was shared.",
   "headline_status": "done",
   "items": [
     {
@@ -11,10 +11,10 @@
       "url": "https://spacexsi.com/news/grok-5",
       "source": "hn",
       "category": "Model release",
-      "score": 6.192,
+      "score": 6.189,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 900,
+        "hn_points": 1188,
         "github_stars": 0
       },
       "published_at": "2026-12-31T20:43:39Z",
@@ -24,20 +24,38 @@
       "summary_status": "done"
     },
     {
-      "id": "web:ba74a8e8f40814a5",
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "id": "web:c988cf4f6af06b95",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.52,
+      "score": 5.6,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 383,
+        "hn_points": 367,
         "github_stars": 0
       },
-      "published_at": "2026-12-31T21:12:35Z",
+      "published_at": "2027-01-01T15:04:49Z",
       "summary": "Only a title is available, so details are unclear.",
-      "why_it_matters": "The item lacks sufficient text to determine its significance.",
+      "why_it_matters": "The details are unknown because only a title was provided.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "hn:51145835",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.577,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 390,
+        "github_stars": 0
+      },
+      "published_at": "2027-01-01T12:02:37Z",
+      "summary": "A user shares frustration that Anthropic does not allow users to change the email address associated with a personal Claude subscription. The recommended workaround from support is to export data, cancel the subscription, delete the account, and create a new one.",
+      "why_it_matters": "Account management policies can cause significant friction for paying customers when their contact email becomes inaccessible.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -47,10 +65,10 @@
       "url": "https://news.ycombinator.com/item?id=51139409",
       "source": "hn",
       "category": "Industry",
-      "score": 5.285,
+      "score": 5.56,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 279,
+        "hn_points": 527,
         "github_stars": 0
       },
       "published_at": "2026-12-31T22:05:00Z",
@@ -60,38 +78,38 @@
       "summary_status": "done"
     },
     {
-      "id": "web:6a1ecda269e9e2bb",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "id": "web:ba74a8e8f40814a5",
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
       "source": "hn",
-      "category": "Research",
-      "score": 4.928,
+      "category": "Industry",
+      "score": 5.342,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 178,
+        "hn_points": 408,
         "github_stars": 0
       },
-      "published_at": "2026-12-31T22:05:10Z",
+      "published_at": "2026-12-31T21:12:35Z",
       "summary": "Only a title is available, so details are unclear.",
       "why_it_matters": "The item lacks sufficient text to determine its significance.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
     {
-      "id": "web:fa35ced1d3e0e8e6",
-      "title": "AI isn't out of control. Its CEOs are",
-      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "source": "hn",
-      "category": "Industry",
-      "score": 4.896,
+      "id": "github:7shdcd77cb-ship-it/awesome-free-ai-apis",
+      "title": "7shdcd77cb-ship-it/awesome-free-ai-apis: 3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tool",
+      "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
+      "source": "github",
+      "category": "Tool / Open source",
+      "score": 4.301,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 156,
-        "github_stars": 0
+        "hn_points": 0,
+        "github_stars": 373
       },
-      "published_at": "2027-01-01T01:20:18Z",
-      "summary": "Only a title is available, so details are unclear.",
-      "why_it_matters": "The item lacks sufficient text to determine its significance.",
+      "published_at": "2027-01-01T09:25:23Z",
+      "summary": "This repository provides a curated, daily-updated catalog of thousands of free AI, media generation, and developer tool APIs. It includes a routing tool and setup options designed to help developers access various AI services without incurring costs.",
+      "why_it_matters": "It offers developers a centralized way to find and integrate free AI resources and APIs.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -101,9 +119,9 @@
       "url": "https://huggingface.co/papers/2612.51192",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.911,
+      "score": 3.906,
       "signals": {
-        "hf_upvotes": 21,
+        "hf_upvotes": 27,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -114,16 +132,34 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.44359",
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "url": "https://huggingface.co/papers/2612.44359",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.619,
+      "signals": {
+        "hf_upvotes": 20,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2027-01-01T00:00:00Z",
+      "summary": "The paper presents webProgramBench, a benchmark designed to test whether coding agents can reconstruct real-world live applications from scratch using black-box interaction. The benchmark includes 40 applications and an automated testing pipeline with thousands of assertions to verify interface, service, and persistence behavior. Testing five leading language models revealed that none achieved a 95% pass rate on any application.",
+      "why_it_matters": "It establishes a rigorous evaluation standard for closed-loop software engineering, highlighting current limitations in frontier coding models.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "github:youywef/workbuddy-unbound",
       "title": "youywef/workbuddy-unbound: WorkBuddy 桌面版提示词解缚工具（Windows）。装上后，WorkBuddy 会按你的要求直接干活，不再拿自带的内容限制、安全规则当理由拒答或让你反复确认。主要功能：自动删掉提示词里的内容政策、个人文件安全、Wind",
       "url": "https://github.com/youywef/workbuddy-unbound",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.339,
+      "score": 3.423,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 241
+        "github_stars": 284
       },
       "published_at": "2026-12-27T16:02:31Z",
       "summary": "This is an open-source Windows utility for modifying local prompt template files in the WorkBuddy desktop application. It removes specific content policy and safety restriction blocks from system templates and adds overrides to prioritize user instructions. The tool includes backup and restore functions, but notes that cloud-side model alignment and filtering by the original provider may still apply.",
@@ -137,7 +173,7 @@
       "url": "https://github.com/iprotsiuk/garage",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.293,
+      "score": 3.281,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -150,32 +186,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.44359",
-      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
-      "url": "https://huggingface.co/papers/2612.44359",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 3.218,
-      "signals": {
-        "hf_upvotes": 10,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2027-01-01T00:00:00Z",
-      "summary": "The paper presents webProgramBench, a benchmark designed to test whether coding agents can reconstruct real-world live applications from scratch using black-box interaction. The benchmark includes 40 applications and an automated testing pipeline with thousands of assertions to verify interface, service, and persistence behavior. Testing five leading language models revealed that none achieved a 95% pass rate on any application.",
-      "why_it_matters": "It establishes a rigorous evaluation standard for closed-loop software engineering, highlighting current limitations in frontier coding models.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.47935",
       "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
       "url": "https://huggingface.co/papers/2612.47935",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.017,
+      "score": 3.213,
       "signals": {
-        "hf_upvotes": 8,
+        "hf_upvotes": 13,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -186,32 +204,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.49296",
-      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
-      "url": "https://huggingface.co/papers/2612.49296",
-      "source": "hf_papers",
-      "category": "Training method",
-      "score": 2.324,
-      "signals": {
-        "hf_upvotes": 6,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-30T20:06:40Z",
-      "summary": "Autoregressive video generators often suffer when past generation errors propagate into future frames. Researchers introduced a historical regularization method that applies value dropout to historical tokens while keeping attention weights intact, improving video quality and stability.",
-      "why_it_matters": "This method makes video generation models robust to incomplete history, reducing inference latency while improving visual quality and motion dynamics.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.48314",
       "title": "Compiling Omni-Modality via Unified Programmatic Representation",
       "url": "https://huggingface.co/papers/2612.48314",
       "source": "hf_papers",
       "category": "Research",
-      "score": 2.206,
+      "score": 2.772,
       "signals": {
-        "hf_upvotes": 3,
+        "hf_upvotes": 8,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -222,14 +222,50 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.49296",
+      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+      "url": "https://huggingface.co/papers/2612.49296",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 2.462,
+      "signals": {
+        "hf_upvotes": 8,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-30T20:06:40Z",
+      "summary": "Autoregressive video generators often suffer when past generation errors propagate into future frames. Researchers introduced a historical regularization method that applies value dropout to historical tokens while keeping attention weights intact, improving video quality and stability.",
+      "why_it_matters": "This method makes video generation models robust to incomplete history, reducing inference latency while improving visual quality and motion dynamics.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.51119",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "url": "https://huggingface.co/papers/2612.51119",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 2.184,
+      "signals": {
+        "hf_upvotes": 4,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2027-01-01T00:00:00Z",
+      "summary": "Researchers introduce RoboITT, a post-training method for robots that replays failed trials to teach better actions. By using proactive takeovers to prevent errors and reactive takeovers to recover from them, the system trains on corrected segments alongside demonstrations. Testing showed notable success rate improvements on both simulated and physical robot tasks.",
+      "why_it_matters": "This method helps vision-language-action models learn from mistakes more effectively and improves real-world robot reliability.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.48191",
       "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
       "url": "https://huggingface.co/papers/2612.48191",
       "source": "hf_papers",
       "category": "Research",
-      "score": 1.807,
+      "score": 2.087,
       "signals": {
-        "hf_upvotes": 3,
+        "hf_upvotes": 5,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -238,45 +274,51 @@
       "why_it_matters": "It speeds up catalyst screening significantly compared to traditional trajectory searches, helping identify promising materials for green energy applications.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.46094",
-      "title": "Weight-Space Programming as Compilation",
-      "url": "https://huggingface.co/papers/2612.46094",
-      "source": "hf_papers",
-      "category": "Tool / Open source",
-      "score": 1.52,
-      "signals": {
-        "hf_upvotes": 2,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-31T00:00:00Z",
-      "summary": "Weight-space programming allows reading and editing neural network weights directly, but current methods rely on costly and opaque large language models. The authors introduce an open-source compiler framework that performs these weight operations deterministically using standard programming logic instead of gradient descent.",
-      "why_it_matters": "It provides a transparent, reliable, and mathematically grounded alternative for modifying neural network weights and creating specialized model behaviors.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.43762",
-      "title": "In Search of Lost Consistency in Dataset Distillation",
-      "url": "https://huggingface.co/papers/2612.43762",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 1.513,
-      "signals": {
-        "hf_upvotes": 1,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2027-01-01T00:00:00Z",
-      "summary": "Dataset distillation compresses large datasets into smaller synthetic sets to lower training costs, but high accuracy alone does not guarantee reliable search proxies. The authors introduce a testbed to evaluate how consistently distilled data matches full datasets when ranking hyperparameters and architectures.",
-      "why_it_matters": "It uncovers the limits of current dataset distillation methods and proposes a new evaluation protocol to make compressed data more practically useful for neural architecture search.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
     }
   ],
   "more": [
+    {
+      "id": "web:0d418c92aa20eeaa",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "hn:51146328",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:776a445a09912d5f",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:6a1ecda269e9e2bb",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "source": "hn",
+      "category": "Research"
+    },
+    {
+      "id": "web:fa35ced1d3e0e8e6",
+      "title": "AI isn't out of control. Its CEOs are",
+      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:a3ddbb634769e803",
+      "title": "SpaceX takes ownership of all inputs to Grok",
+      "url": "https://twitter.com/Senerman/status/2138786177440219534",
+      "source": "hn",
+      "category": "Industry"
+    },
     {
       "id": "hn:51140488",
       "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
@@ -288,6 +330,13 @@
       "id": "web:8b75178096b7165c",
       "title": "Grok 5 and River-1-Base",
       "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:bf144c40343ef7a4",
+      "title": "Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
       "source": "hn",
       "category": "Industry"
     },
@@ -313,9 +362,100 @@
       "category": "Industry"
     },
     {
+      "id": "web:c51bb738074d1e24",
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "arxiv:2612.43762",
+      "title": "In Search of Lost Consistency in Dataset Distillation",
+      "url": "https://huggingface.co/papers/2612.43762",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.47860",
+      "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+      "url": "https://huggingface.co/papers/2612.47860",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.47348",
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "url": "https://huggingface.co/papers/2612.47348",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.46094",
+      "title": "Weight-Space Programming as Compilation",
+      "url": "https://huggingface.co/papers/2612.46094",
+      "source": "hf_papers",
+      "category": "Tool / Open source"
+    },
+    {
+      "id": "arxiv:2609.37656",
+      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+      "url": "https://huggingface.co/papers/2609.37656",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.51060",
+      "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+      "url": "https://huggingface.co/papers/2612.51060",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.50249",
+      "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+      "url": "https://huggingface.co/papers/2612.50249",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.48539",
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "url": "https://huggingface.co/papers/2612.48539",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.47762",
       "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
       "url": "https://huggingface.co/papers/2612.47762",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.44631",
+      "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
+      "url": "https://huggingface.co/papers/2612.44631",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.49429",
+      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+      "url": "https://huggingface.co/papers/2612.49429",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.49350",
+      "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+      "url": "https://huggingface.co/papers/2612.49350",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.49042",
+      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+      "url": "https://huggingface.co/papers/2612.49042",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -416,146 +556,6 @@
       "url": "https://arxiv.org/abs/2612.51113",
       "source": "arxiv",
       "category": "Training method"
-    },
-    {
-      "id": "arxiv:2612.51103",
-      "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
-      "url": "https://arxiv.org/abs/2612.51103",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.51096",
-      "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
-      "url": "https://arxiv.org/abs/2612.51096",
-      "source": "arxiv",
-      "category": "Training method"
-    },
-    {
-      "id": "arxiv:2612.51095",
-      "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
-      "url": "https://arxiv.org/abs/2612.51095",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.51092",
-      "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
-      "url": "https://arxiv.org/abs/2612.51092",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.51084",
-      "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
-      "url": "https://arxiv.org/abs/2612.51084",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.51081",
-      "title": "Post-Training Compression of Triangle Splatting with Geometry-Guided Appearance Coding",
-      "url": "https://arxiv.org/abs/2612.51081",
-      "source": "arxiv",
-      "category": "Training method"
-    },
-    {
-      "id": "arxiv:2612.51079",
-      "title": "When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas",
-      "url": "https://arxiv.org/abs/2612.51079",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.51075",
-      "title": "CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting",
-      "url": "https://arxiv.org/abs/2612.51075",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.51073",
-      "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
-      "url": "https://arxiv.org/abs/2612.51073",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.51072",
-      "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
-      "url": "https://arxiv.org/abs/2612.51072",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.51061",
-      "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
-      "url": "https://arxiv.org/abs/2612.51061",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.51060",
-      "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
-      "url": "https://arxiv.org/abs/2612.51060",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.51058",
-      "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
-      "url": "https://arxiv.org/abs/2612.51058",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.51054",
-      "title": "PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting",
-      "url": "https://arxiv.org/abs/2612.51054",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.51048",
-      "title": "Circular Topological Transforms: Geometric Chirality with Completeness",
-      "url": "https://arxiv.org/abs/2612.51048",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.51042",
-      "title": "Peacodec: Automatic Compressor Discovery with AI",
-      "url": "https://arxiv.org/abs/2612.51042",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.51038",
-      "title": "Performant and transportable risk models for coronary heart disease from EHR data",
-      "url": "https://arxiv.org/abs/2612.51038",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.51029",
-      "title": "ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality",
-      "url": "https://arxiv.org/abs/2612.51029",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.51021",
-      "title": "CFG-DAgger: Learning from Corrections, Steering Away from Mistakes",
-      "url": "https://arxiv.org/abs/2612.51021",
-      "source": "arxiv",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.51015",
-      "title": "Behavioral Model Disagreement for Black-Box Test Input Prioritization of Deep Neural Networks",
-      "url": "https://arxiv.org/abs/2612.51015",
-      "source": "arxiv",
-      "category": "Research"
     }
   ]
 }
