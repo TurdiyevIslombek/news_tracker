@@ -507,14 +507,27 @@
     "status": "done"
   },
   "2027-01-01": {
-    "headline": "Today's AI developments include the beta release of the Grok 5 model, new benchmarks for testing coding agents on real-world applications, and a robotics framework that uses video simulation for self-improvement without physical execution. Meanwhile, users discussed account management frustrations and alternatives for Anthropic's Claude, and a curated repository of free developer APIs was shared.",
+    "headline": "Today's AI updates include the beta launch of Grok 5, focusing on coding, engineering, and knowledge work with discounted API pricing during the preview period. In research, new frameworks have been introduced to improve robotics through video-based self-improvement and to enhance vision-language models for editable 3D indoor scene reconstruction. Meanwhile, developer discussions on online forums explore alternative models to Claude and potential career pivots if artificial intelligence replaces software engineering.",
     "basis": [
       "github:7shdcd77cb-ship-it/awesome-free-ai-apis",
       "hn:51139409",
       "hn:51145835",
-      "web:ba74a8e8f40814a5",
+      "hn:51146328",
       "web:bf63ea3e0bc63a71",
       "web:c988cf4f6af06b95"
+    ],
+    "by": "gemini/gemini-3.5-flash-lite",
+    "status": "done"
+  },
+  "2027-01-02": {
+    "headline": "Recent developments highlight growing concerns over AI vendor dependency and data privacy, alongside the rise of software agents running tools autonomously. Meanwhile, researchers are exploring how to adapt digital environments specifically for AI agents and improve models' experimental reasoning capabilities. New open-source tools have also emerged, ranging from a D&D server with an AI dungeon master to a browser-based 3D character creator.",
+    "basis": [
+      "arxiv:2612.39189",
+      "github:hyp3rclaw/crayon-humans",
+      "hn:51147014",
+      "web:774bc38cec7a6169",
+      "web:89d21443e7e23346",
+      "web:ca07ed9e350d65ff"
     ],
     "by": "gemini/gemini-3.5-flash-lite",
     "status": "done"

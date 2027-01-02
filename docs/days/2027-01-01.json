@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T19:58:00Z",
-  "headline": "Today's AI developments include the beta release of the Grok 5 model, new benchmarks for testing coding agents on real-world applications, and a robotics framework that uses video simulation for self-improvement without physical execution. Meanwhile, users discussed account management frustrations and alternatives for Anthropic's Claude, and a curated repository of free developer APIs was shared.",
+  "generated_at": "2027-01-02T06:39:31Z",
+  "headline": "Today's AI updates include the beta launch of Grok 5, focusing on coding, engineering, and knowledge work with discounted API pricing during the preview period. In research, new frameworks have been introduced to improve robotics through video-based self-improvement and to enhance vision-language models for editable 3D indoor scene reconstruction. Meanwhile, developer discussions on online forums explore alternative models to Claude and potential career pivots if artificial intelligence replaces software engineering.",
   "headline_status": "done",
   "items": [
     {
@@ -11,10 +11,10 @@
       "url": "https://spacexsi.com/news/grok-5",
       "source": "hn",
       "category": "Model release",
-      "score": 6.189,
+      "score": 6.149,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1188,
+        "hn_points": 1212,
         "github_stars": 0
       },
       "published_at": "2026-12-31T20:43:39Z",
@@ -24,15 +24,33 @@
       "summary_status": "done"
     },
     {
+      "id": "hn:51146328",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "source": "hn",
+      "category": "Industry",
+      "score": 5.712,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 500,
+        "github_stars": 0
+      },
+      "published_at": "2027-01-01T13:04:49Z",
+      "summary": "This is an online forum discussion asking software developers what career paths they might pivot to if artificial intelligence replaces software engineering. Only a title is available, so details are unclear.",
+      "why_it_matters": "It reflects developer anxiety about the future impact of automation on software engineering jobs.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:c988cf4f6af06b95",
       "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
       "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.6,
+      "score": 5.664,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 367,
+        "hn_points": 447,
         "github_stars": 0
       },
       "published_at": "2027-01-01T15:04:49Z",
@@ -47,10 +65,10 @@
       "url": "https://news.ycombinator.com/item?id=51145835",
       "source": "hn",
       "category": "Industry",
-      "score": 5.577,
+      "score": 5.557,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 390,
+        "hn_points": 423,
         "github_stars": 0
       },
       "published_at": "2027-01-01T12:02:37Z",
@@ -65,10 +83,10 @@
       "url": "https://news.ycombinator.com/item?id=51139409",
       "source": "hn",
       "category": "Industry",
-      "score": 5.56,
+      "score": 5.52,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 527,
+        "hn_points": 539,
         "github_stars": 0
       },
       "published_at": "2026-12-31T22:05:00Z",
@@ -78,34 +96,16 @@
       "summary_status": "done"
     },
     {
-      "id": "web:ba74a8e8f40814a5",
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
-      "source": "hn",
-      "category": "Industry",
-      "score": 5.342,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 408,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-31T21:12:35Z",
-      "summary": "Only a title is available, so details are unclear.",
-      "why_it_matters": "The item lacks sufficient text to determine its significance.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "github:7shdcd77cb-ship-it/awesome-free-ai-apis",
       "title": "7shdcd77cb-ship-it/awesome-free-ai-apis: 3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tool",
       "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.301,
+      "score": 4.233,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 373
+        "github_stars": 380
       },
       "published_at": "2027-01-01T09:25:23Z",
       "summary": "This repository provides a curated, daily-updated catalog of thousands of free AI, media generation, and developer tool APIs. It includes a routing tool and setup options designed to help developers access various AI services without incurring costs.",
@@ -119,9 +119,9 @@
       "url": "https://huggingface.co/papers/2612.51192",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.906,
+      "score": 4.151,
       "signals": {
-        "hf_upvotes": 27,
+        "hf_upvotes": 37,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -132,14 +132,32 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.48539",
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "url": "https://huggingface.co/papers/2612.48539",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.01,
+      "signals": {
+        "hf_upvotes": 32,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2027-01-01T00:00:00Z",
+      "summary": "Researchers introduce ReconViaGen-Agent, a framework designed to improve how open-weight vision-language models (models that understand both images and text) handle editable 3D indoor scene reconstruction. Instead of using code for every single item, the approach combines a dedicated 3D object model with a coding agent to handle room structures, materials, and lighting more accurately.",
+      "why_it_matters": "It helps open-weight vision models achieve better geometric accuracy and rendering quality for 3D scenes.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.44359",
       "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
       "url": "https://huggingface.co/papers/2612.44359",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.619,
+      "score": 3.649,
       "signals": {
-        "hf_upvotes": 20,
+        "hf_upvotes": 22,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -155,11 +173,11 @@
       "url": "https://github.com/youywef/workbuddy-unbound",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.423,
+      "score": 3.447,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 284
+        "github_stars": 297
       },
       "published_at": "2026-12-27T16:02:31Z",
       "summary": "This is an open-source Windows utility for modifying local prompt template files in the WorkBuddy desktop application. It removes specific content policy and safety restriction blocks from system templates and adds overrides to prioritize user instructions. The tool includes backup and restore functions, but notes that cloud-side model alignment and filtering by the original provider may still apply.",
@@ -173,7 +191,7 @@
       "url": "https://github.com/iprotsiuk/garage",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.281,
+      "score": 3.279,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
@@ -191,7 +209,7 @@
       "url": "https://huggingface.co/papers/2612.47935",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.213,
+      "score": 3.152,
       "signals": {
         "hf_upvotes": 13,
         "hn_points": 0,
@@ -209,9 +227,9 @@
       "url": "https://huggingface.co/papers/2612.48314",
       "source": "hf_papers",
       "category": "Research",
-      "score": 2.772,
+      "score": 2.816,
       "signals": {
-        "hf_upvotes": 8,
+        "hf_upvotes": 9,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -227,9 +245,9 @@
       "url": "https://huggingface.co/papers/2612.49296",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 2.462,
+      "score": 2.539,
       "signals": {
-        "hf_upvotes": 8,
+        "hf_upvotes": 9,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -245,33 +263,15 @@
       "url": "https://huggingface.co/papers/2612.51119",
       "source": "hf_papers",
       "category": "Training method",
-      "score": 2.184,
+      "score": 2.459,
       "signals": {
-        "hf_upvotes": 4,
+        "hf_upvotes": 6,
         "hn_points": 0,
         "github_stars": 0
       },
       "published_at": "2027-01-01T00:00:00Z",
       "summary": "Researchers introduce RoboITT, a post-training method for robots that replays failed trials to teach better actions. By using proactive takeovers to prevent errors and reactive takeovers to recover from them, the system trains on corrected segments alongside demonstrations. Testing showed notable success rate improvements on both simulated and physical robot tasks.",
       "why_it_matters": "This method helps vision-language-action models learn from mistakes more effectively and improves real-world robot reliability.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.48191",
-      "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
-      "url": "https://huggingface.co/papers/2612.48191",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 2.087,
-      "signals": {
-        "hf_upvotes": 5,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-31T00:00:00Z",
-      "summary": "Discovering heterogeneous catalysts requires evaluating slow activation barriers. Researchers developed a physics-in-the-loop generative framework called CatPass that uses a shared Flow-DiT backbone to predict transition-state kinetics quickly and accurately.",
-      "why_it_matters": "It speeds up catalyst screening significantly compared to traditional trajectory searches, helping identify promising materials for green energy applications.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     }
@@ -285,9 +285,9 @@
       "category": "Industry"
     },
     {
-      "id": "hn:51146328",
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "url": "https://news.ycombinator.com/item?id=51146328",
+      "id": "web:a3ddbb634769e803",
+      "title": "SpaceX takes ownership of all inputs to Grok",
+      "url": "https://twitter.com/Senerman/status/2138786177440219534",
       "source": "hn",
       "category": "Industry"
     },
@@ -295,6 +295,13 @@
       "id": "web:776a445a09912d5f",
       "title": "Newer Claude seems more willing to implement user tracking",
       "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:ba74a8e8f40814a5",
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
       "source": "hn",
       "category": "Industry"
     },
@@ -313,23 +320,9 @@
       "category": "Industry"
     },
     {
-      "id": "web:a3ddbb634769e803",
-      "title": "SpaceX takes ownership of all inputs to Grok",
-      "url": "https://twitter.com/Senerman/status/2138786177440219534",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
       "id": "hn:51140488",
       "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
       "url": "https://news.ycombinator.com/item?id=51140488",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
-      "id": "web:8b75178096b7165c",
-      "title": "Grok 5 and River-1-Base",
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
       "source": "hn",
       "category": "Industry"
     },
@@ -341,9 +334,23 @@
       "category": "Industry"
     },
     {
+      "id": "web:8b75178096b7165c",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
       "id": "web:26cf138d18d00cd0",
       "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
       "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "source": "hn",
+      "category": "Industry"
+    },
+    {
+      "id": "web:c51bb738074d1e24",
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
       "source": "hn",
       "category": "Industry"
     },
@@ -362,23 +369,23 @@
       "category": "Industry"
     },
     {
-      "id": "web:c51bb738074d1e24",
-      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-      "source": "hn",
-      "category": "Industry"
+      "id": "arxiv:2612.47860",
+      "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+      "url": "https://huggingface.co/papers/2612.47860",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2612.48191",
+      "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+      "url": "https://huggingface.co/papers/2612.48191",
+      "source": "hf_papers",
+      "category": "Research"
     },
     {
       "id": "arxiv:2612.43762",
       "title": "In Search of Lost Consistency in Dataset Distillation",
       "url": "https://huggingface.co/papers/2612.43762",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47860",
-      "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
-      "url": "https://huggingface.co/papers/2612.47860",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -418,9 +425,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.48539",
-      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
-      "url": "https://huggingface.co/papers/2612.48539",
+      "id": "arxiv:2612.49429",
+      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+      "url": "https://huggingface.co/papers/2612.49429",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -435,13 +442,6 @@
       "id": "arxiv:2612.44631",
       "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
       "url": "https://huggingface.co/papers/2612.44631",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.49429",
-      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
-      "url": "https://huggingface.co/papers/2612.49429",
       "source": "hf_papers",
       "category": "Research"
     },

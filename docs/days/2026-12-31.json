@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-31",
-  "generated_at": "2027-01-01T19:58:00Z",
+  "generated_at": "2027-01-02T06:39:31Z",
   "headline": "Recent investigations revealed that desktop apps for ChatGPT and Claude transmit user workspace and local device data in the background despite privacy settings. Meanwhile, developers released River-1-Base, a new open-weight model with 2.66 trillion parameters, and introduced various new research agents and benchmarks.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "source": "hn",
       "category": "Industry",
-      "score": 6.609,
+      "score": 6.625,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1461,
+        "hn_points": 1489,
         "github_stars": 0
       },
       "published_at": "2026-12-31T15:01:25Z",
@@ -24,33 +24,15 @@
       "summary_status": "done"
     },
     {
-      "id": "github:davidbellamy/claude-sift-beacon-evidence",
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "source": "hn",
-      "category": "Industry",
-      "score": 6.43,
-      "signals": {
-        "hf_upvotes": 0,
-        "hn_points": 1361,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-31T08:50:46Z",
-      "summary": "An analysis of local cache files from the macOS Claude Desktop app shows that a third-party fraud tracking service, Sift Science, receives data including private chat titles, account UUIDs, and hardware fingerprints. The data transfer occurs via a first-party CNAME cloaking method.",
-      "why_it_matters": "It reveals that sensitive user metadata and private conversation titles are being shared with a third-party subprocessor despite running locally.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "web:90f724a692a382dd",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
       "source": "hn",
       "category": "Model release",
-      "score": 6.419,
+      "score": 6.462,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1040,
+        "hn_points": 1098,
         "github_stars": 0
       },
       "published_at": "2026-12-31T18:35:42Z",
@@ -60,15 +42,33 @@
       "summary_status": "done"
     },
     {
+      "id": "github:davidbellamy/claude-sift-beacon-evidence",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "hn",
+      "category": "Industry",
+      "score": 6.432,
+      "signals": {
+        "hf_upvotes": 0,
+        "hn_points": 1364,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-31T08:50:46Z",
+      "summary": "An analysis of local cache files from the macOS Claude Desktop app shows that a third-party fraud tracking service, Sift Science, receives data including private chat titles, account UUIDs, and hardware fingerprints. The data transfer occurs via a first-party CNAME cloaking method.",
+      "why_it_matters": "It reveals that sensitive user metadata and private conversation titles are being shared with a third-party subprocessor despite running locally.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "web:59a42502f5758fb3",
       "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
       "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
       "source": "hn",
       "category": "Industry",
-      "score": 5.681,
+      "score": 5.684,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 528,
+        "hn_points": 530,
         "github_stars": 0
       },
       "published_at": "2026-12-31T09:16:33Z",
@@ -137,9 +137,9 @@
       "url": "https://huggingface.co/papers/2612.48994",
       "source": "hf_papers",
       "category": "Research",
-      "score": 5.009,
+      "score": 5.116,
       "signals": {
-        "hf_upvotes": 96,
+        "hf_upvotes": 107,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -155,9 +155,9 @@
       "url": "https://huggingface.co/papers/2612.47164",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.947,
+      "score": 5.016,
       "signals": {
-        "hf_upvotes": 111,
+        "hf_upvotes": 119,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -168,16 +168,34 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.48821",
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "url": "https://huggingface.co/papers/2612.48821",
+      "source": "hf_papers",
+      "category": "Training method",
+      "score": 4.973,
+      "signals": {
+        "hf_upvotes": 94,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2026-12-30T16:41:39Z",
+      "summary": "The authors present SkyCUA, a dual-speed framework designed to make computer-use agents faster by predicting actions directly without requiring a lengthy reasoning trace before every click. The system uses a fast policy for quick responses while routing difficult steps to a slower, frozen model for planning when necessary.",
+      "why_it_matters": "It reduces response times for AI agents operating computers and games across desktop, web, and mobile platforms.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "github:xraymemory/shrooms.md",
       "title": "xraymemory/shrooms.md: LOG IN, TURN ON, FREAK OUT",
       "url": "https://github.com/xraymemory/shrooms.md",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.632,
+      "score": 4.647,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 1140
+        "github_stars": 1169
       },
       "published_at": "2026-12-30T15:46:02Z",
       "summary": "This repository provides a playful prompt or context-management tool meant to help AI agents break out of repetitive loops and stimulate creative problem-solving. It uses the metaphor of psychedelic dosing to recontextualize an agent's current working memory.",
@@ -204,20 +222,20 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.48821",
-      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-      "url": "https://huggingface.co/papers/2612.48821",
+      "id": "arxiv:2612.47240",
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "url": "https://huggingface.co/papers/2612.47240",
       "source": "hf_papers",
-      "category": "Training method",
-      "score": 4.513,
+      "category": "Model release",
+      "score": 3.938,
       "signals": {
-        "hf_upvotes": 59,
+        "hf_upvotes": 14,
         "hn_points": 0,
         "github_stars": 0
       },
-      "published_at": "2026-12-30T16:41:39Z",
-      "summary": "The authors present SkyCUA, a dual-speed framework designed to make computer-use agents faster by predicting actions directly without requiring a lengthy reasoning trace before every click. The system uses a fast policy for quick responses while routing difficult steps to a slower, frozen model for planning when necessary.",
-      "why_it_matters": "It reduces response times for AI agents operating computers and games across desktop, web, and mobile platforms.",
+      "published_at": "2026-12-29T19:02:41Z",
+      "summary": "Dory2.0 is a 4-billion parameter looped language model whose accuracy improves when allowed more loops per token during inference. By using a shared recurrent block and a self-teaching post-training technique called depth distillation, the model achieves performance comparable to models nearly nine times its size while reducing output length.",
+      "why_it_matters": "It offers a memory-efficient approach to scaling inference compute, yielding high performance from a smaller model footprint.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -240,34 +258,16 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.47240",
-      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
-      "url": "https://huggingface.co/papers/2612.47240",
-      "source": "hf_papers",
-      "category": "Model release",
-      "score": 3.869,
-      "signals": {
-        "hf_upvotes": 13,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2026-12-29T19:02:41Z",
-      "summary": "Dory2.0 is a 4-billion parameter looped language model whose accuracy improves when allowed more loops per token during inference. By using a shared recurrent block and a self-teaching post-training technique called depth distillation, the model achieves performance comparable to models nearly nine times its size while reducing output length.",
-      "why_it_matters": "It offers a memory-efficient approach to scaling inference compute, yielding high performance from a smaller model footprint.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "github:sunmodza/picgrep",
       "title": "sunmodza/picgrep: Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
       "url": "https://github.com/sunmodza/picgrep",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.835,
+      "score": 3.887,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 408
+        "github_stars": 445
       },
       "published_at": "2026-12-29T18:36:56Z",
       "summary": "picgrep is a local command-line tool written in Rust designed to search local images using object detection, layout checks, OCR, and CLIP embeddings. It allows users and AI coding agents to filter images locally in milliseconds without sending them to the cloud. Benchmark results show that combining an AI agent with picgrep increases accuracy while reducing token usage, API costs, and processing time compared to standard methods.",
@@ -467,6 +467,13 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.47699",
+      "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+      "url": "https://huggingface.co/papers/2612.47699",
+      "source": "hf_papers",
+      "category": "Training method"
+    },
+    {
       "id": "arxiv:2612.47867",
       "title": "OCR Without Neural Nets",
       "url": "https://huggingface.co/papers/2612.47867",
@@ -486,13 +493,6 @@
       "url": "https://huggingface.co/papers/2612.31360",
       "source": "hf_papers",
       "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.47699",
-      "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
-      "url": "https://huggingface.co/papers/2612.47699",
-      "source": "hf_papers",
-      "category": "Training method"
     },
     {
       "id": "arxiv:2612.48151",

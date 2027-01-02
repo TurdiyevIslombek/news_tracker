@@ -1,31 +1,37 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T19:58:30Z",
-  "latest": "2027-01-01",
+  "generated_at": "2027-01-02T06:40:13Z",
+  "latest": "2027-01-02",
   "days": [
     {
+      "date": "2027-01-02",
+      "headline": "Recent developments highlight growing concerns over AI vendor dependency and data privacy, alongside the rise of software agents running tools autonomously. Meanwhile, researchers are exploring how to adapt digital environments specifically for AI agents and improve models' experimental reasoning capabilities. New open-source tools have also emerged, ranging from a D&D server with an AI dungeon master to a browser-based 3D character creator.",
+      "item_count": 12,
+      "generated_at": "2027-01-02T06:39:31Z"
+    },
+    {
       "date": "2027-01-01",
-      "headline": "Today's AI developments include the beta release of the Grok 5 model, new benchmarks for testing coding agents on real-world applications, and a robotics framework that uses video simulation for self-improvement without physical execution. Meanwhile, users discussed account management frustrations and alternatives for Anthropic's Claude, and a curated repository of free developer APIs was shared.",
+      "headline": "Today's AI updates include the beta launch of Grok 5, focusing on coding, engineering, and knowledge work with discounted API pricing during the preview period. In research, new frameworks have been introduced to improve robotics through video-based self-improvement and to enhance vision-language models for editable 3D indoor scene reconstruction. Meanwhile, developer discussions on online forums explore alternative models to Claude and potential career pivots if artificial intelligence replaces software engineering.",
       "item_count": 15,
-      "generated_at": "2027-01-01T19:58:00Z"
+      "generated_at": "2027-01-02T06:39:31Z"
     },
     {
       "date": "2026-12-31",
       "headline": "Recent investigations revealed that desktop apps for ChatGPT and Claude transmit user workspace and local device data in the background despite privacy settings. Meanwhile, developers released River-1-Base, a new open-weight model with 2.66 trillion parameters, and introduced various new research agents and benchmarks.",
       "item_count": 15,
-      "generated_at": "2027-01-01T19:58:00Z"
+      "generated_at": "2027-01-02T06:39:31Z"
     },
     {
       "date": "2026-12-30",
       "headline": "Today's developments feature new technical tools and research, including a security honeypot to trap AI attack agents, a toolkit for adding dynamic lighting to pixel art in game engines, and studies exploring how coding agents can directly edit model weights or write Python code instead of using traditional neural networks. Researchers also introduced an interactive world model for real-time streaming, alongside educational guides explaining how large language models predict text.",
       "item_count": 15,
-      "generated_at": "2027-01-01T19:58:00Z"
+      "generated_at": "2027-01-02T06:39:31Z"
     },
     {
       "date": "2026-12-29",
       "headline": "Anthropic removes a device-scanning fraud prevention test following user criticism, while Sony updates its privacy policy to allow player data use for AI training without an opt-out option. Meanwhile, new releases include an open-source library for looped language models and a Windows studio tool for connecting AI agents to Google accounts.",
       "item_count": 15,
-      "generated_at": "2027-01-01T19:58:00Z"
+      "generated_at": "2027-01-02T06:39:31Z"
     },
     {
       "date": "2026-12-28",

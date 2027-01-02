@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-30",
-  "generated_at": "2027-01-01T19:58:00Z",
+  "generated_at": "2027-01-02T06:39:31Z",
   "headline": "Today's developments feature new technical tools and research, including a security honeypot to trap AI attack agents, a toolkit for adding dynamic lighting to pixel art in game engines, and studies exploring how coding agents can directly edit model weights or write Python code instead of using traditional neural networks. Researchers also introduced an interactive world model for real-time streaming, alongside educational guides explaining how large language models predict text.",
   "headline_status": "done",
   "items": [
@@ -11,11 +11,11 @@
       "url": "https://github.com/colombo-77/Trapman",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 10.045,
+      "score": 10.18,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 191,
-        "github_stars": 2122
+        "github_stars": 2659
       },
       "published_at": "2026-12-28T20:59:58Z",
       "summary": "Trapman is an endless honeypot maze designed to waste the time and tokens of AI attack agents by acting as an invented freight company network. Every simulated service leaks clues that lead to more services without end, running locally with no dependencies other than Node 20 or newer. Hosts, tokens, and records are computed dynamically from a secret rather than stored persistently.",
@@ -83,11 +83,11 @@
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 5.951,
+      "score": 6.0,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 5077
+        "github_stars": 5505
       },
       "published_at": "2026-12-30T17:21:59Z",
       "summary": "Wet Pixels is a Python toolkit and AI agent skill designed for game engines like Godot to handle 2D pixel art with real-time 3D lighting, weather, and time of day. Users can instruct coding assistants like Claude Code or Codex to install the skill and automate sprite sheet exporting, animations, and dynamic lighting effects. It helps maintain consistent pixel sizes, palettes, and shadows across game scenes.",
