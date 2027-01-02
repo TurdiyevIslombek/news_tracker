@@ -520,13 +520,13 @@
     "status": "done"
   },
   "2027-01-02": {
-    "headline": "Recent developments highlight growing concerns over AI vendor dependency and data privacy, alongside the rise of software agents running tools autonomously. Meanwhile, researchers are exploring how to adapt digital environments specifically for AI agents and improve models' experimental reasoning capabilities. New open-source tools have also emerged, ranging from a D&D server with an AI dungeon master to a browser-based 3D character creator.",
+    "headline": "Today's AI updates include discussions on avoiding vendor lock-in for coding tools, a new terms of service for Grok granting broad rights to user work, and an apology from Anthropic for sharing chat and location data with an outside vendor.",
     "basis": [
-      "arxiv:2612.39189",
-      "github:hyp3rclaw/crayon-humans",
       "hn:51147014",
-      "web:774bc38cec7a6169",
-      "web:89d21443e7e23346",
+      "web:1bb0fa0357dda99a",
+      "web:51ae959e4bf70118",
+      "web:6b613a10a0f0374d",
+      "web:801642025b2491c5",
       "web:ca07ed9e350d65ff"
     ],
     "by": "gemini/gemini-3.5-flash-lite",

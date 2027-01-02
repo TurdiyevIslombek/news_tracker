@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2027-01-01",
-  "generated_at": "2027-01-02T06:39:31Z",
+  "generated_at": "2027-01-02T18:31:26Z",
   "headline": "Today's AI updates include the beta launch of Grok 5, focusing on coding, engineering, and knowledge work with discounted API pricing during the preview period. In research, new frameworks have been introduced to improve robotics through video-based self-improvement and to enhance vision-language models for editable 3D indoor scene reconstruction. Meanwhile, developer discussions on online forums explore alternative models to Claude and potential career pivots if artificial intelligence replaces software engineering.",
   "headline_status": "done",
   "items": [
@@ -11,10 +11,10 @@
       "url": "https://spacexsi.com/news/grok-5",
       "source": "hn",
       "category": "Model release",
-      "score": 6.149,
+      "score": 6.153,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 1212,
+        "hn_points": 1218,
         "github_stars": 0
       },
       "published_at": "2026-12-31T20:43:39Z",
@@ -29,10 +29,10 @@
       "url": "https://news.ycombinator.com/item?id=51146328",
       "source": "hn",
       "category": "Industry",
-      "score": 5.712,
+      "score": 5.855,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 500,
+        "hn_points": 598,
         "github_stars": 0
       },
       "published_at": "2027-01-01T13:04:49Z",
@@ -47,10 +47,10 @@
       "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
       "source": "hn",
       "category": "Industry",
-      "score": 5.664,
+      "score": 5.71,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 447,
+        "hn_points": 473,
         "github_stars": 0
       },
       "published_at": "2027-01-01T15:04:49Z",
@@ -65,10 +65,10 @@
       "url": "https://news.ycombinator.com/item?id=51145835",
       "source": "hn",
       "category": "Industry",
-      "score": 5.557,
+      "score": 5.572,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 423,
+        "hn_points": 431,
         "github_stars": 0
       },
       "published_at": "2027-01-01T12:02:37Z",
@@ -83,10 +83,10 @@
       "url": "https://news.ycombinator.com/item?id=51139409",
       "source": "hn",
       "category": "Industry",
-      "score": 5.52,
+      "score": 5.529,
       "signals": {
         "hf_upvotes": 0,
-        "hn_points": 539,
+        "hn_points": 545,
         "github_stars": 0
       },
       "published_at": "2026-12-31T22:05:00Z",
@@ -101,33 +101,15 @@
       "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 4.233,
+      "score": 4.583,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 380
+        "github_stars": 682
       },
       "published_at": "2027-01-01T09:25:23Z",
       "summary": "This repository provides a curated, daily-updated catalog of thousands of free AI, media generation, and developer tool APIs. It includes a routing tool and setup options designed to help developers access various AI services without incurring costs.",
       "why_it_matters": "It offers developers a centralized way to find and integrate free AI resources and APIs.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
-      "id": "arxiv:2612.51192",
-      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
-      "url": "https://huggingface.co/papers/2612.51192",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 4.151,
-      "signals": {
-        "hf_upvotes": 37,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2027-01-01T00:00:00Z",
-      "summary": "The authors introduce DreamOne, a test-time self-improvement framework for world-action models in robotics. The system generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts for finetuning. Experiments show that this approach improves task generalization without requiring physical execution or action labels during training.",
-      "why_it_matters": "It demonstrates a way for robotic models to improve themselves through imagined video generation and evaluation, reducing the need for costly physical trials.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -137,9 +119,9 @@
       "url": "https://huggingface.co/papers/2612.48539",
       "source": "hf_papers",
       "category": "Research",
-      "score": 4.01,
+      "score": 4.385,
       "signals": {
-        "hf_upvotes": 32,
+        "hf_upvotes": 47,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -150,14 +132,32 @@
       "summary_status": "done"
     },
     {
+      "id": "arxiv:2612.51192",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "url": "https://huggingface.co/papers/2612.51192",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 4.32,
+      "signals": {
+        "hf_upvotes": 44,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2027-01-01T00:00:00Z",
+      "summary": "The authors introduce DreamOne, a test-time self-improvement framework for world-action models in robotics. The system generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts for finetuning. Experiments show that this approach improves task generalization without requiring physical execution or action labels during training.",
+      "why_it_matters": "It demonstrates a way for robotic models to improve themselves through imagined video generation and evaluation, reducing the need for costly physical trials.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
       "id": "arxiv:2612.44359",
       "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
       "url": "https://huggingface.co/papers/2612.44359",
       "source": "hf_papers",
       "category": "Research",
-      "score": 3.649,
+      "score": 3.809,
       "signals": {
-        "hf_upvotes": 22,
+        "hf_upvotes": 26,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -173,15 +173,33 @@
       "url": "https://github.com/youywef/workbuddy-unbound",
       "source": "github",
       "category": "Tool / Open source",
-      "score": 3.447,
+      "score": 3.601,
       "signals": {
         "hf_upvotes": 0,
         "hn_points": 0,
-        "github_stars": 297
+        "github_stars": 384
       },
       "published_at": "2026-12-27T16:02:31Z",
       "summary": "This is an open-source Windows utility for modifying local prompt template files in the WorkBuddy desktop application. It removes specific content policy and safety restriction blocks from system templates and adds overrides to prioritize user instructions. The tool includes backup and restore functions, but notes that cloud-side model alignment and filtering by the original provider may still apply.",
       "why_it_matters": "It provides a local method for users to bypass built-in content restrictions and prompt constraints in a specific desktop AI client.",
+      "summarized_by": "gemini/gemini-3.5-flash-lite",
+      "summary_status": "done"
+    },
+    {
+      "id": "arxiv:2612.47935",
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "url": "https://huggingface.co/papers/2612.47935",
+      "source": "hf_papers",
+      "category": "Research",
+      "score": 3.286,
+      "signals": {
+        "hf_upvotes": 15,
+        "hn_points": 0,
+        "github_stars": 0
+      },
+      "published_at": "2027-01-01T00:00:00Z",
+      "summary": "The authors propose Reflex-RUA, a hierarchical robot control framework that pairs a fast world-action model with a slower vision-language model for error recovery. It uses lightweight wrapper models to monitor execution on the fly and invoke the expensive vision-language model only when necessary. Testing shows the framework maintains high task success rates while significantly reducing API costs and execution runtime.",
+      "why_it_matters": "It offers a cost-effective and faster architecture for deploying vision-language models in real-time robotic control tasks.",
       "summarized_by": "gemini/gemini-3.5-flash-lite",
       "summary_status": "done"
     },
@@ -204,32 +222,14 @@
       "summary_status": "done"
     },
     {
-      "id": "arxiv:2612.47935",
-      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
-      "url": "https://huggingface.co/papers/2612.47935",
-      "source": "hf_papers",
-      "category": "Research",
-      "score": 3.152,
-      "signals": {
-        "hf_upvotes": 13,
-        "hn_points": 0,
-        "github_stars": 0
-      },
-      "published_at": "2027-01-01T00:00:00Z",
-      "summary": "The authors propose Reflex-RUA, a hierarchical robot control framework that pairs a fast world-action model with a slower vision-language model for error recovery. It uses lightweight wrapper models to monitor execution on the fly and invoke the expensive vision-language model only when necessary. Testing shows the framework maintains high task success rates while significantly reducing API costs and execution runtime.",
-      "why_it_matters": "It offers a cost-effective and faster architecture for deploying vision-language models in real-time robotic control tasks.",
-      "summarized_by": "gemini/gemini-3.5-flash-lite",
-      "summary_status": "done"
-    },
-    {
       "id": "arxiv:2612.48314",
       "title": "Compiling Omni-Modality via Unified Programmatic Representation",
       "url": "https://huggingface.co/papers/2612.48314",
       "source": "hf_papers",
       "category": "Research",
-      "score": 2.816,
+      "score": 2.911,
       "signals": {
-        "hf_upvotes": 9,
+        "hf_upvotes": 10,
         "hn_points": 0,
         "github_stars": 0
       },
@@ -278,13 +278,6 @@
   ],
   "more": [
     {
-      "id": "web:0d418c92aa20eeaa",
-      "title": "The frustrations of Show HN in the AI age",
-      "url": "https://timjansen.id/p/feed/post/21",
-      "source": "hn",
-      "category": "Industry"
-    },
-    {
       "id": "web:a3ddbb634769e803",
       "title": "SpaceX takes ownership of all inputs to Grok",
       "url": "https://twitter.com/Senerman/status/2138786177440219534",
@@ -320,16 +313,16 @@
       "category": "Industry"
     },
     {
-      "id": "hn:51140488",
-      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-      "url": "https://news.ycombinator.com/item?id=51140488",
+      "id": "web:bf144c40343ef7a4",
+      "title": "Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
       "source": "hn",
       "category": "Industry"
     },
     {
-      "id": "web:bf144c40343ef7a4",
-      "title": "Crusader Kings III and AI Use",
-      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "id": "hn:51140488",
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "url": "https://news.ycombinator.com/item?id=51140488",
       "source": "hn",
       "category": "Industry"
     },
@@ -376,13 +369,6 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.48191",
-      "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
-      "url": "https://huggingface.co/papers/2612.48191",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
       "id": "arxiv:2612.43762",
       "title": "In Search of Lost Consistency in Dataset Distillation",
       "url": "https://huggingface.co/papers/2612.43762",
@@ -397,6 +383,20 @@
       "category": "Research"
     },
     {
+      "id": "arxiv:2612.48191",
+      "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+      "url": "https://huggingface.co/papers/2612.48191",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
+      "id": "arxiv:2609.37656",
+      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+      "url": "https://huggingface.co/papers/2609.37656",
+      "source": "hf_papers",
+      "category": "Research"
+    },
+    {
       "id": "arxiv:2612.46094",
       "title": "Weight-Space Programming as Compilation",
       "url": "https://huggingface.co/papers/2612.46094",
@@ -404,9 +404,9 @@
       "category": "Tool / Open source"
     },
     {
-      "id": "arxiv:2609.37656",
-      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
-      "url": "https://huggingface.co/papers/2609.37656",
+      "id": "arxiv:2612.49429",
+      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+      "url": "https://huggingface.co/papers/2612.49429",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -425,9 +425,9 @@
       "category": "Research"
     },
     {
-      "id": "arxiv:2612.49429",
-      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
-      "url": "https://huggingface.co/papers/2612.49429",
+      "id": "arxiv:2612.49350",
+      "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+      "url": "https://huggingface.co/papers/2612.49350",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -442,13 +442,6 @@
       "id": "arxiv:2612.44631",
       "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
       "url": "https://huggingface.co/papers/2612.44631",
-      "source": "hf_papers",
-      "category": "Research"
-    },
-    {
-      "id": "arxiv:2612.49350",
-      "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
-      "url": "https://huggingface.co/papers/2612.49350",
       "source": "hf_papers",
       "category": "Research"
     },
@@ -556,6 +549,13 @@
       "url": "https://arxiv.org/abs/2612.51113",
       "source": "arxiv",
       "category": "Training method"
+    },
+    {
+      "id": "arxiv:2612.51103",
+      "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+      "url": "https://arxiv.org/abs/2612.51103",
+      "source": "arxiv",
+      "category": "Research"
     }
   ]
 }
